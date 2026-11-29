@@ -875,3 +875,10 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - timeline.js: all C./EV./anchor names exist in timeline.json (node check); 0 text layers outside the safe box. synth_sfx.js: 18 WAVs in sfx/.
 - Step 9: c25 (Tue 1 Dec 9 AM ET) ~67 h away, not due tonight (60 h rule).
 - Open: laptop must bake the fluid (--bake-fluid) before the final render; check the rigid-body fall at ~67 s in the filmstrip.
+
+## 2026-11-29 (laptop, hiyh-3d-pagi) smoke-alarm-date-3d (3d-39) rendered
+- No RunPod pods. GPU stills read fine (orange section caps as designed), no build_scene.py changes. Final 2283 frames in ~1 h 37 min (~2.5 s/frame, RTX 4060). Smoke.mp4 76.1 s, -15.5 LUFS, -1.6 dB peak, 0 text outside the safe box, 67 duplicate captions dropped.
+- Covers A/B/C composited with Remotion cover.sh from the fal.ai heroes. Cloud prep (trig_01V1ATKgERLKKhBsgWHAi9J4) fired right after QA.
+- YouTube comments: 3 unanswered (pipe lining "why not liner at the start", Hoover Dam elevator, runway 777 follow-up); drafts sent to Rizky, nothing posted.
+- Carousels: none `ready`; c21 (23 Nov) not yet 7 days past.
+- Waiting: "setuju A/B/C" for Thu 3 Dec PM. Also still `rendered` without approval: 3d-44a tp-valve-3d (Wed 2 Dec PM), 3d-32, 3d-34.
