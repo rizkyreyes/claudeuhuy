@@ -1,0 +1,23 @@
+{
+  "slides": [
+    { "type": "cover", "bg": "bg/cover.jpg", "title": "5 holiday baking myths that wreck your Christmas cookies", "sub": "Swipe" },
+    { "type": "myth", "bg": "bg/rawdough.jpg", "myth": "Raw cookie dough is safe if there are no eggs in it.",
+      "fact": "Raw flour can carry E. coli. Milling grain into flour doesn't kill germs, baking does. The FDA says skip raw dough, eggs or not.",
+      "source": "U.S. Food and Drug Administration" },
+    { "type": "myth", "bg": "bg/swap.jpg", "myth": "Baking soda and baking powder are basically the same thing.",
+      "fact": "They're not interchangeable. Baking soda needs an acid in the recipe to work and is about 3 to 4 times stronger. Baking powder brings its own acid.",
+      "source": "University of Illinois Extension" },
+    { "type": "myth", "bg": "bg/test.jpg", "myth": "Baking powder lasts forever in the pantry.",
+      "fact": "It loses its lift over time. Stir 1 teaspoon into 1/3 cup hot water. If it bubbles hard, it's good. A few lazy bubbles? Get a new can.",
+      "source": "Penn State Extension" },
+    { "type": "myth", "bg": "bg/scoop.jpg", "myth": "Just scoop the flour straight out of the bag with the cup.",
+      "fact": "Scooping packs it in, so you end up with too much. Fluff it, spoon it into the cup and sweep it level. Or weigh it: 120 grams per cup of all-purpose.",
+      "source": "King Arthur Baking" },
+    { "type": "myth", "bg": "bg/storage.jpg", "myth": "Flour never goes bad.",
+      "fact": "Whole wheat flour has natural oils that go rancid at room temperature. Keep it in the fridge or freezer. White flour keeps longer, but not forever.",
+      "source": "Penn State Extension" },
+    { "type": "end", "bg": "bg/end.jpg", "title": "Which one have you been doing?",
+      "cta": "Follow for the real reason behind everyday stuff",
+      "sources": ["FDA: Say No to Raw Dough", "U of Illinois Extension", "Penn State Extension", "King Arthur Baking"] }
+  ]
+}

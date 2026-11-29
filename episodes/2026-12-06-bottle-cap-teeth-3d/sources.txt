@@ -1,0 +1,51 @@
+# bottle-cap-teeth-3d (3d-42) — claim -> source. Checked 29 Nov 2026 (cloud). WebFetch is DNS-blocked from the sandbox (wikipedia, asme.org, byo.com),
+# so claims are locked from WebSearch excerpts quoting the pages below, plus the Oct 2026 b-roll research in projects/bottle-cap-teeth/publish/sources.txt.
+# Re-open the links on the laptop if in doubt.
+
+"Those twenty-one teeth on a bottle cap ..." / "Today's standard cap has twenty-one."
+  - Standard crown cap today has 21 teeth (international standard); Painter's first crown had 24.
+    https://www.asme.org/topics-resources/content/one-cap-to-bottle-them-all  https://engines.egr.uh.edu/episode/3366
+    https://en.wikipedia.org/wiki/Crown_cork  https://byo.com/articles/crowing-glory-a-brief-history-of-crown-caps/
+"... are the only thing keeping your drink from going flat." / "The gas inside is pushing up on that thin lid the whole time, and one weak spot lets the fizz hiss out."
+  - Framing. Carbonated drinks are bottled under CO2 pressure; the crimped crown + liner hold it (gasket patents: the liner must seal against
+    internal pressure and keep oxygen out). The liner is the actual seal (see below), so "teeth" = the part that clamps that seal down. NO pressure
+    number is spoken: sources disagree (2 atm abs. for beer at 20 C in one patent; 30-60 psi for soda from weak sources).
+    https://patents.google.com/patent/US5955163 (gasket composition for crown caps)  https://www.chemedx.org/blog/what-pressure-inside-bottle-soda
+"It's a thin disc of steel, plated with tin or chrome."
+  - ArcelorMittal steel advisor: crown corks (pry-off or twist) are made of chromium- or tin-plated steel; patents: tin plate shell.
+    https://packaging.arcelormittal.com/app/steeladvisor/743/Crown%20corks  https://patents.google.com/patent/US3092280A
+"Around the edge, the metal is pleated into teeth, and inside sits a soft plastic liner."
+  - Crown = corrugated/fluted skirt; modern liners are PVC or PVC-free plastic compounds (the 1892 original used a cork disc with paper).
+    https://patents.google.com/patent/US5955163  https://patents.google.com/patent/US10450448  https://www.invent.org/inductees/william-painter
+"At the factory, a filled bottle slides under a crowning head. A plunger holds the cap flat on the glass, and a narrow throat comes down around it.
+ It squeezes every tooth inward and bends it under the lip of the bottle neck."
+  - Crowning patents: a plunger applies uniform pressure on the cap top while the crimping throat (conical inner wall) descends over the cap and
+    neck and bends the skirt onto the crowning ring (the bead/lip of the glass finish).
+    https://patents.google.com/patent/US3371463A  https://patents.google.com/patent/US3793800A  https://patents.google.com/patent/US2017411A
+    https://patents.google.com/patent/US3524294A
+"The teeth hook under the glass like tiny claws. That grip pulls the cap down, and the liner gets squashed against the rounded rim of the glass.
+ That squashed ring is the real seal."
+  - Patents: the gasket/liner is compressed between the metal of the crown and the rounded, upward-facing sealing surface of the glass finish;
+    the sealing compound ring is pressed against the upper rim when the cap is crimped.
+    https://patents.google.com/patent/US3229842A  https://patents.google.com/patent/US3092280A
+"It keeps gas in and air out, because oxygen can make beer taste stale."
+  - Gasket patents: the beer crown liner must prevent ingress of oxygen and off-flavours (oxygen-scavenging liners exist for that reason).
+    https://patents.google.com/patent/US5955163  https://patents.google.com/patent/US10450448
+"The first crown cap was patented in eighteen ninety-two by William Painter, and it had twenty-four teeth."
+  - U.S. patents issued 2 Feb 1892 to William Painter, Baltimore (number disputed between sources: 468,226 vs 468,258, so no number is said);
+    first crown had 24 teeth. https://www.invent.org/inductees/william-painter  https://lemelson.mit.edu/resources/william-painter
+    https://patents.google.com/patent/US468226  https://patents.google.com/patent/US468258
+"Why twenty-one? Nobody has a solid answer."
+  - Brewers Journal: 1930s tests found 24 too tight / hard to open; UH Engines of Our Ingenuity frames it as grip vs metal integrity; cap-maker
+    blogs claim "multiple of three". No primary engineering document found -> said as "nobody has a solid answer" (same honesty as the Oct b-roll).
+    https://www.brewersjournal.info/?p=19038  https://engines.egr.uh.edu/episode/3366
+    https://www.archyde.com/the-science-behind-the-21-teeth-of-soda-and-beer-bottle-caps/
+"Two years later, Painter patented an opener."
+  - U.S. Patent 514,200 "Capped-Bottle Opener", William Painter, Baltimore, Feb 1894 (5 or 6 Feb by source), assigned to Crown Cork & Seal.
+    (A counter-mounted uncapper by Bernardin was patented in July 1893, so the script does NOT say "the first opener".)
+    https://patents.google.com/patent/US514200  https://allaboutbeer.com/article/bottle-openers/
+"It hooks under the teeth, levers them up, and the cap pops off."
+  - How a lever opener works (hook under the crown skirt, fulcrum on the cap top). Common knowledge; patent 514,200 describes the lifter.
+
+Visuals: generic, unbranded caps and bottles, no text, no real person (Painter is only named, never shown). Simplified illustration, drawn to scale
+in mm but the crowning head is a stylised generic machine. Covers: fal.ai openai/gpt-image-2 (AI illustration of a generic cap, no brand).
