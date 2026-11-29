@@ -1,0 +1,13 @@
+{
+ "slug": "gas-meter-regulator-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "The gas coming into your house has no smell at all. That rotten egg smell is added on purpose, so you catch a leak before it can explode. In 1937, a leak nobody could smell blew up a Texas school, and almost three hundred people died. Now, gas companies add a sulfur compound, mercaptan, so you smell a leak long before there's enough to burn. The smell is only half the system. The main under your street can run up to sixty psi. Your stove wants about a quarter psi. That's this bell by your meter: the regulator. Inside, a rubber diaphragm sits under a spring. House-side gas pushes up. The spring pushes down. Turn on the furnace, pressure dips, the spring wins, a valve opens wider. Turn it off, pressure climbs, the diaphragm lifts and shuts it. No power needed. Then the meter counts. Little bellows fill and empty, and every stroke adds up in cubic feet. Above the spring is a tiny vent. In winter, snow or ice can block it, and the pressure in your home can spike, or drop to nothing. So clear it with your hands or a soft broom, never a shovel. Is your gas meter outside, or down in the basement? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}

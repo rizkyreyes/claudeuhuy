@@ -1,0 +1,54 @@
+# gas-meter-regulator-3d (3d-50a) — claim -> source. Checked 29 Nov 2026 (cloud, web search excerpts; re-open on the laptop if in doubt).
+
+"The gas coming into your house has no smell at all. That rotten egg smell is added on purpose, so you catch a leak before it can explode."
+  - Natural gas is colorless, odorless and tasteless; utilities add mercaptan (a sulfur compound, rotten-egg smell) so leaks can be noticed.
+    https://kcc.ks.gov/natural-gas-pipeline-safety-liquid-pipeline/natural-gas-safety
+    https://www.tpr.org/news/2015-10-08/whats-that-smell-how-natural-gas-is-odorized-for-safety
+    https://www.csu.org/blog/your-nose-knows-gas-safety
+"In 1937, a leak nobody could smell blew up a Texas school, and almost three hundred people died."
+  - New London (Texas) school explosion, 1937: odorless gas leaked into the building undetected; ~294 students and teachers died (sources
+    give 294 to "nearly 300"); Texas then required an odorant. Minnesota State Fire Marshal newsletter "What is that smell"; WFAA.
+    https://dps.mn.gov/divisions/sfm/for-fire-departments/sfmd-newsletter/Pages/sept-jenson-what-is-that-smell.aspx
+    https://wfaa.com/article/news/local/why-natural-gas-smells-like-rotten-eggs/287-bfab0cfe-59c8-487c-b743-e189904d2cdf
+    (On screen: "NEW LONDON, TEXAS", a generic schoolhouse block, no people, no explosion detail.)
+"Now, gas companies add a sulfur compound, mercaptan, so you smell a leak long before there's enough to burn."
+  - 49 CFR 192.625: gas in distribution lines must be odorized so it is readily detectable by a person with a normal sense of smell at one-fifth
+    of the lower explosive limit. https://www.law.cornell.edu/cfr/text/49/192.625  https://www.phmsa.dot.gov/regulations/title49/section/192.625
+    (Gauge in the video: gold ring at 1/5 of the tube = "you smell it", red ring at the top = "it can burn" = lower explosive limit.)
+"The main under your street can run up to sixty psi."
+  - Distribution mains / service lines: from over 60 psi down to as low as 1/4 psi depending on the system (Citizens Energy Group "Meters &
+    Lines"); 25-60 psi in underground mains (Hunker); 49 CFR 192.197 covers systems with MAOP 60 psig or less with a service regulator.
+    https://info.citizensenergygroup.com/meters-lines  https://www.hunker.com/12578103/natural-gas-pressure-in-a-house
+    https://www.law.cornell.edu/cfr/text/49/192.197   ("can run up to" kept on purpose: many mains run much lower.)
+"Your stove wants about a quarter psi."
+  - Residential delivery about 1/4 psi (7 in. water column); SoCalGas: many homes ~8 in. w.c. / 1/3 psi; AGA schematic: service regulator
+    outlet typically under 1 psig. https://www.hunker.com/12578103/natural-gas-pressure-in-a-house
+    https://www.socalgas.com/business/builder-services/elevated-pressure  https://www.aga.org/wp-content/uploads/2022/12/consumer-natural-gas-service-schematics.pdf
+"That's this bell by your meter: the regulator."
+  - Service regulator installed on the service line ahead of the meter to reduce pressure to building pressure, usually utility-owned.
+    https://opentextbc.ca/plumbing4b/chapter/describe-pressure-regulators/
+"Inside, a rubber diaphragm sits under a spring. House-side gas pushes up. The spring pushes down. Turn on the furnace, pressure dips, the
+ spring wins, a valve opens wider. Turn it off, pressure climbs, the diaphragm lifts and shuts it. No power needed."
+  - Spring-loaded regulator: balance between the spring and the outlet pressure on the diaphragm; outlet pressure drops -> spring pushes the
+    diaphragm down and opens the valve; pressure rises -> diaphragm lifts, valve closes toward the setpoint (self-operated, no external power).
+    Emerson/Fisher "Principles of operation / regulator sizing theory":
+    https://www.emerson.com/documents/automation/manual-principles-of-operations-regulator-sizing-theory-fisher-en-140668.pdf
+    https://opentextbc.ca/plumbing4b/chapter/describe-pressure-regulators/  https://www.hunker.com/13414886/how-a-natural-gas-regulator-works/
+"Then the meter counts. Little bellows fill and empty, and every stroke adds up in cubic feet."
+  - Diaphragm (bellows) meters: the most common residential type; chambers formed by movable diaphragms fill and empty in turn; each cycle
+    registers a set volume; US registers usually read cubic feet. https://en.wikipedia.org/wiki/Gas_meter
+"Above the spring is a tiny vent. In winter, snow or ice can block it, and the pressure in your home can spike, or drop to nothing."
+  - The vent lets the spring chamber breathe (atmospheric reference on the back of the diaphragm): opentextbc.ca (above).
+  - Blocked regulator vent: pressure into the home could increase to a dangerous level or decrease so gas stops reaching appliances
+    (Lancaster, OH / Charlottesville utility sheets); MN DPS: ice or snow blocking the regulator vent can cause a malfunction -> leak, fire,
+    explosion or loss of service. https://dps.mn.gov/divisions/ops/homeowners/keep-gas-meter-clear
+    https://www.lancasterohio.gov/DocumentCenter/View/218/Hazardous-Conditions-Associated-with-Snow-and-Ice-PDF
+    https://charlottesville.gov/DocumentCenter/View/15488/Gas-Meter-and-Equipment-Safety-Tips-for-Winter-Weather-PDF
+"So clear it with your hands or a soft broom, never a shovel."
+  - Clear the meter and vent by hand or with a soft broom; never use a shovel, snow blower or sharp tools; don't chip ice.
+    https://dps.mn.gov/divisions/ops/homeowners/keep-gas-meter-clear  https://www.eversource.com/content/business/safety/natural-gas-safety/winter-safety-tips
+    https://we-energies.com/safety/vent-meter
+Caption / pinned comment: "If you smell gas, leave first, don't flip switches, call 911 or the gas company from outside."
+  - KCC natural gas safety; utility safety pages (above): leave the area, avoid sparks (switches, phones), call from a safe place.
+Dropped (not verified well enough / not needed): "two tablespoons odorize gas for 32 homes" (single utility), the exact odorant chemistry
+(TBM / THT blends vary by utility), exact main pressure for any one street.
