@@ -20,7 +20,7 @@ for CRF in 21 23 25 27; do
   [ "$(stat -c %s "$OUT")" -lt 48000000 ] && break
 done
 cp "$COVER" "$REPO/thumbnails/$BASE.png"
-cd "$REPO"; git pull -q
+cd "$REPO"; for i in 1 2 3 4; do timeout 200 git -c core.compression=0 pull -q --rebase --autostash && break; sleep 5; done
 git add "media/$SLUG.mp4" "thumbnails/$BASE.png"
 git commit -q -m "$SLUG: upload file with cover $OPT
 

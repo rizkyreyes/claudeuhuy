@@ -38,7 +38,7 @@ const plan = [
   { channel: "youtube", channelId: "6ab290a4ea19ca0bdeb603a4", dueAt: at(SLOTS.youtube),
     metadata: { youtube: { type: "short", title, categoryId: "27", privacy: "public", madeForKids: false, isAiGenerated: true, notifySubscribers: true } } },
   // Facebook Page via Buffer from 30 Nov 2026 (Rizky): IG caption ("Send this to..."), IG slot; IG upload now WITHOUT Share to Facebook.
-  { channel: "facebook", channelId: "6b0d9e318541f09ecbf7e5b4", dueAt: at(SLOTS.instagram), metadata: { facebook: { type: "reel" } }, text: igCap || cap },
+  { channel: "facebook", channelId: "6b0d9e318541f09ecbf7e5b4", dueAt: at(AM ? 9 : 19), metadata: { facebook: { type: "reel" } }, text: igCap || cap },
   // Instagram dropped 24 Nov 2026: Rizky uploads IG by hand from the app (shares to the Facebook Page); fb-page-push task sends him the file.
 ].map(p => ({ text: cap, ...p, schedulingType: "automatic", mode: "customScheduled", assets }));
 console.log(`target ${dow} ${date} (ET ${off}); one video per ET day: check list_posts for ${date} before creating`);
