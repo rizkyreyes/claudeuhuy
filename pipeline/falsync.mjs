@@ -61,6 +61,25 @@ export function saveDataUri(uri, out) {
   fs.mkdirSync(path.dirname(out), { recursive: true }); fs.writeFileSync(out, Buffer.from(m[1], "base64")); return out;
 }
 
+function geminiKey() {
+  for (const v of ["GEMINI_API_KEY", "GOOGLE_API_KEY"]) if (process.env[v]) return process.env[v].trim();
+  const f = path.join(os.homedir(), ".config/hyperframe-pro/gemini.env");
+  if (fs.existsSync(f)) { const m = fs.readFileSync(f, "utf8").match(/(?:GEMINI|GOOGLE)_API_KEY\s*=\s*(.+)/); if (m) return m[1].trim(); }
+  return null;
+}
+export async function nanoBanana(prompt, w, h, out) {
+  const k = geminiKey(); if (!k) throw new Error("Nano Banana fallback: no GEMINI_API_KEY (env or ~/.config/hyperframe-pro/gemini.env)");
+  const ar = w / h < 0.7 ? "9:16" : w / h > 1.4 ? "16:9" : "1:1";
+  const r = await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image:generateContent", {
+    method: "POST", headers: { "x-goog-api-key": k, "Content-Type": "application/json" },
+    body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseModalities: ["IMAGE"], imageConfig: { aspectRatio: ar } } }) });
+  const t = await r.text(); if (!r.ok) throw new Error(`nano banana ${r.status} ${t.slice(0, 300)}`);
+  const part = JSON.parse(t).candidates?.[0]?.content?.parts?.find(x => x.inlineData);
+  if (!part) throw new Error(`nano banana: no image in reply ${t.slice(0, 300)}`);
+  fs.mkdirSync(path.dirname(out), { recursive: true }); fs.writeFileSync(out, Buffer.from(part.inlineData.data, "base64"));
+  console.log(`${out} ok nano-banana ${ar} (resize to ${w}x${h} if needed)`);
+}
+
 if (process.argv[1] && process.argv[1].endsWith("falsync.mjs")) {
   const [cmd, ...a] = process.argv.slice(2);
   if (cmd === "probe") {
@@ -68,8 +87,15 @@ if (process.argv[1] && process.argv[1].endsWith("falsync.mjs")) {
     console.log(`fal probe: HTTP ${r.status} — ${r.status === 200 || r.status === 422 ? "credential WORKS" : r.status === 401 ? "NO credential" : "check"} (local key: ${K ? "yes" : "no, relying on proxy"})`);
   } else if (cmd === "image") {
     const [out, size, quality, ...p] = a; const [w, h] = size.split("x").map(Number);
-    const { request_id, json } = await run("openai/gpt-image-2", { prompt: p.join(" "), image_size: { width: w, height: h }, quality, num_images: 1, output_format: "jpeg", sync_mode: true }, path.basename(out));
-    saveDataUri(json.images?.[0]?.url, out); console.log(`${out} ok ${request_id}`);
+    try {
+      const { request_id, json } = await run("openai/gpt-image-2", { prompt: p.join(" "), image_size: { width: w, height: h }, quality, num_images: 1, output_format: "jpeg", sync_mode: true }, path.basename(out));
+      saveDataUri(json.images?.[0]?.url, out); console.log(`${out} ok ${request_id}`);
+    } catch (e) {
+      // Rizky 30 Nov 2026: fal.ai balance out -> make the cover with Nano Banana (Gemini 2.5 Flash Image) instead.
+      if (!/balance|insufficient|credit|quota|payment|locked|402|403/i.test(e.message)) throw e;
+      console.log(`fal.ai unavailable (${e.message.slice(0, 120)}) -> Nano Banana`);
+      await nanoBanana(p.join(" "), w, h, out);
+    }
   } else if (cmd === "cdn") {
     try { const r = await fetch("https://v3b.fal.media/", { method: "HEAD" }); console.log(`fal.media reachable (HTTP ${r.status}) — use ltx`); }
     catch (e) { console.log(`fal.media NOT reachable (${e.cause?.message || e.message}) — use video (minimax) instead`); }
