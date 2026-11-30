@@ -26,6 +26,7 @@ if (AM) Object.assign(SLOTS, { tiktok: 9, instagram: 9, youtube: 12 });   // 2 v
 const pub = fs.readFileSync(path.join(epDir, "publish.md"), "utf8");
 const title = (pub.match(/\*\*([^*]*#shorts)\*\*/) || (pub.split(/^## YouTube title.*$/m)[1] || "").match(/\*\*([^*]+)\*\*/) || [])[1];   // 21 Nov: short title, no #shorts
 const cap = (pub.split(/^## Caption.*$/m)[1] || "").split(/^## /m)[0].trim();
+const igCap = (pub.split(/^## Instagram caption.*$/m)[1] || "").split(/^## /m)[0].trim();
 if (!title || !cap) throw new Error("publish.md: title or caption not found");
 if (title.length > 100) throw new Error(`YouTube title too long (${title.length})`);
 
@@ -36,7 +37,9 @@ const plan = [
   { channel: "tiktok", channelId: "6ab28e9cea19ca0bdeb5efbd", dueAt: at(SLOTS.tiktok), metadata: { tiktok: { isAiGenerated: true } } },
   { channel: "youtube", channelId: "6ab290a4ea19ca0bdeb603a4", dueAt: at(SLOTS.youtube),
     metadata: { youtube: { type: "short", title, categoryId: "27", privacy: "public", madeForKids: false, isAiGenerated: true, notifySubscribers: true } } },
+  // Facebook Page via Buffer from 30 Nov 2026 (Rizky): IG caption ("Send this to..."), IG slot; IG upload now WITHOUT Share to Facebook.
+  { channel: "facebook", channelId: "6b0d9e318541f09ecbf7e5b4", dueAt: at(SLOTS.instagram), metadata: { facebook: { type: "reel" } }, text: igCap || cap },
   // Instagram dropped 24 Nov 2026: Rizky uploads IG by hand from the app (shares to the Facebook Page); fb-page-push task sends him the file.
-].map(p => ({ ...p, schedulingType: "automatic", mode: "customScheduled", text: cap, assets }));
+].map(p => ({ text: cap, ...p, schedulingType: "automatic", mode: "customScheduled", assets }));
 console.log(`target ${dow} ${date} (ET ${off}); one video per ET day: check list_posts for ${date} before creating`);
 console.log(JSON.stringify(plan, null, 1));
