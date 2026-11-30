@@ -1,0 +1,40 @@
+# pot-lid-hole-3d (3d-43) — claim -> source. Checked 30 Nov 2026 (cloud). Claims locked from WebSearch excerpts quoting the pages below
+# (WebFetch not used; publisher pages were blocked by the proxy in Oct too), plus the Oct 2026 b-roll research in projects/pot-lid-hole/publish/sources.txt.
+
+"That little hole in your pot lid isn't for a thermometer. It's a steam vent."
+  - Snopes asked manufacturers after a viral post (X, Dec 2023) claimed the hole is for a meat thermometer. OXO customer service: the holes
+    vent a bit of steam, keep the lid from rattling and equalize air pressure inside and outside the pot.
+    https://www.snopes.com/articles/466000/thermometer-hole-pot-lids/  https://www.snopes.com/articles/465956/slow-cooker-lid-hole/
+"... without it, your lid rattles and your pot is more likely to boil over." / "Plug the hole, and the pot may boil over faster."
+  - Snopes: plugging the hole with a thermometer might make water boil over faster (same Snopes report). Lid steam-vent patents describe vents
+    that reduce lid rattle and spill-over: https://patents.google.com/patent/US4917262  https://patents.justia.com/patent/20140014657
+"Heat comes up through the bottom, and the water there turns into steam."
+  - Basic physics of boiling (vapor bubbles form at the heated bottom). Common knowledge, no number.
+"One cup of water becomes about sixteen hundred cups of steam."
+  - Water at 212 F / 1 atm expands ~1,600x when it becomes steam (UIUC Physics Van Q&A: vapor density at 100 C ~1/1600 of the liquid; steam
+    table calc 1,602x). Wikipedia's Steam article says ~1,700x (other reference conditions) -> said as "about".
+    https://van.physics.illinois.edu/ask/listing/30776
+"All of it rises and hits the lid. With nowhere to go, it pushes the lid up, puffs out the side, and drops back down. ... That's the rattle."
+  - Mechanism of the rattle the OXO rep describes (vent "prevents the pot lid from rattling"). Illustration, no number.
+"Now add pasta or rice. Their starch coats every bubble, so the bubbles stop popping. They stack up, climb the walls, and push toward the rim."
+  - Starch from pasta/rice/oats makes a sticky film on bubbles so they resist bursting, stack and rise up the pot; pure water doesn't foam up.
+    https://www.cqu.edu.au/news/1213779/can-a-wooden-spoon-really-stop-a-pot-from-boiling-over
+    https://www.mentalfloss.com/article/647424/why-does-placing-wooden-spoon-across-pot-keep-pasta-water-boiling-over
+"The little hole gives the steam a steady way out. It keeps the pressure under the lid about the same as the air outside, so the lid sits still.
+ A cookware maker told Snopes just that."
+  - OXO rep to Snopes (above): vents steam, prevents rattling, equalizes pressure. Hamilton Beach FAQ: the hole "allows excess steam to escape
+    to avoid build up." https://blog.hamiltonbeach.com/top-10-slow-cooker-questions-answered/
+"A pressure cooker does the opposite on purpose. It locks the lid and traps the steam, so water boils at about two hundred fifty degrees instead
+ of two twelve. That's why it has a safety valve."
+  - ~15 psi above atmospheric raises the boiling point to ~121 C / ~250 F (Wikipedia Pressure cooking; Penn State Extension; Modernist Cuisine);
+    cookers vent excess pressure through a valve, often with a backup valve.
+    https://en.wikipedia.org/wiki/Pressure_cooking  https://extension.psu.edu/preparing-meals-with-pressure-cookers
+    https://modernistcuisine.com/mc/how-pressure-cookers-work/
+"Some slow cookers do have a hole made for a thermometer."
+  - Hamilton Beach (to Snopes): some, but not all, of its slow cooker models have a hole made for a thermometer; some come with a probe.
+    https://www.snopes.com/articles/465956/slow-cooker-lid-hole/
+
+DROPPED: any "lid boils X % faster" number (America's Test Kitchen tests disagree: ~25 % at 2 qt, small gain at 4 qt); glass lids shattering
+without the hole (forum/anecdotal); draining pasta through the hole (blog only).
+Visuals: generic, unbranded pot, lid, pressure cooker and slow cooker; no text, no people. Simplified illustration (cm scale, one generic design
+each). Covers: fal.ai openai/gpt-image-2 (AI illustration of a generic pot, no brand).
