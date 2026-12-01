@@ -121,7 +121,7 @@ bed("sewer", C.drips, C.but - 0.2, 0.18);
 bed("rush", EV.flow[0], EV.flow[1] - 0.3, 0.22); bed("rush", C.liquid, C.one2 - 0.2, 0.2); bed("rush", EV.share, C.drips, 0.2);
 for (const [a, b] of EV.drips) for (let t = a + 0.2; t < b - 0.2; t += 0.55) sound("drip", t, 0.28);
 sound("setping", EV.level, 0.35);
-sound("car", EV.car_land, 0.7); sound("crumble", EV.crush, 0.5);
+sound("car", EV.car_land, 0.28); sound("crumble", EV.crush, 0.5);
 sound("gurgle", EV.rise[0], 0.5); bed("rush", EV.rise[0] + 1.0, EV.rise[1], 0.18);
 sound("squelch", EV.mud[0], 0.5); sound("squelch", EV.mud[0] + 1.3, 0.35);
 sound("squelch", EV.puddles[0] + 0.2, 0.4);
