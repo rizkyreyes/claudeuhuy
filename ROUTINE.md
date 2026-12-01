@@ -37,6 +37,8 @@ Use BOTH tools as much as the credits allow; web search is only a fallback. Log 
 4. Packaging: vidIQ `vidiq_score_title` on 2-3 title options, `vidiq_similar_thumbnails` / Nexlev `get_similar_thumbnails` for cover patterns.
 5. If a tool errors or is out of credits, note it in research-log.md and continue with the other; never skip both.
 
+**REF rows (Rizky 1 Dec 2026):** when a queue row's notes carry `REF <channel> '<title>' <videoId>`, that outlier is THE model for this episode. Before the script: watch it (vidIQ `vidiq_video_watch` / Nexlev `watch_youtube_video_and_ask`) and pull its thumbnail (`vidiq_get_images`). Copy its hook pattern, structure and cover layout (composition, text size/placement, colour of the stake word, before/after or red-X device) into format-scan.md and cover.md, using our own words, our 3D render and our own title. Never reuse their footage, image or exact title. **Length stays over 60 s (Rizky 1 Dec 2026)** even if the reference is shorter.
+
 ## Step 1b — Viral format scan (EVERY episode, before any script; Rizky 11 Nov 2026, YouTube-growth list item 3)
 Before writing, find what is going viral RIGHT NOW in our niche and adapt its format (never its words, title, thumbnail or footage):
 1. Run `vidiq_outliers` (YouTube Shorts, last 30 days) and `vidiq_instagram_tiktok_outlier_search` (TikTok + Reels) on: the episode topic, plus "how it works", "engineering", "3d animation", "construction", "cutaway". Keep videos at 5x+ their channel's median.

@@ -27,3 +27,7 @@ episodes/*/render*.mp4
 episodes/*/proxy*
 cache_fluid/
 __pycache__/
+drafts/*/*/frames*/
+drafts/*/*/*.blend
+drafts/*/*/*.blend1
+drafts/*/*/render*.mp4
