@@ -1,0 +1,1396 @@
+{
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "modelId": "eleven_v4_turbo",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "The fire in your furnace never touches the air you breathe. A thin metal wall keeps them apart, and if it cracks, carbon monoxide can ride your ducts into every room. When the thermostat calls for heat, a small fan called the inducer starts first and clears out old exhaust. Then the burners light, and the flames fire into a sealed metal chamber, the heat exchanger. Outside the chamber, a bigger fan, the blower, waits a moment so it doesn't blow cold air. Then it pulls house air through the filter and pushes it across the hot metal. The air picks up the heat, never the exhaust, and flows out your vents. The exhaust goes the other way, up a flue pipe to the outdoors. Many newer furnaces add a second heat exchanger that pulls out so much heat, the exhaust can leave through a plastic pipe. But that metal heats up and cools down every time the furnace runs. After years of that, it can crack. A clogged filter makes it worse, because the metal runs too hot. Through a crack, exhaust can slip into the air stream. Carbon monoxide has no color and no smell. That's why safety agencies say get your furnace checked every year, and put a carbon monoxide alarm in your home. When did you last change your furnace filter? Tell me in the comments.",
+   "wav": "vo.wav",
+   "duration": 74.48,
+   "speechStart": 0,
+   "speechEnd": 74.56,
+   "words": [
+    {
+     "id": "w0",
+     "text": "The",
+     "start": 0,
+     "end": 0.133
+    },
+    {
+     "id": "w1",
+     "text": "fire",
+     "start": 0.16,
+     "end": 0.42
+    },
+    {
+     "id": "w2",
+     "text": "in",
+     "start": 0.48,
+     "end": 0.6
+    },
+    {
+     "id": "w3",
+     "text": "your",
+     "start": 0.64,
+     "end": 0.78
+    },
+    {
+     "id": "w4",
+     "text": "furnace",
+     "start": 0.8,
+     "end": 1.253
+    },
+    {
+     "id": "w5",
+     "text": "never",
+     "start": 1.36,
+     "end": 1.776
+    },
+    {
+     "id": "w6",
+     "text": "touches",
+     "start": 1.84,
+     "end": 2.211
+    },
+    {
+     "id": "w7",
+     "text": "the",
+     "start": 2.24,
+     "end": 2.307
+    },
+    {
+     "id": "w8",
+     "text": "air",
+     "start": 2.32,
+     "end": 2.507
+    },
+    {
+     "id": "w9",
+     "text": "you",
+     "start": 2.56,
+     "end": 2.72
+    },
+    {
+     "id": "w10",
+     "text": "breathe.",
+     "start": 2.76,
+     "end": 3.52
+    },
+    {
+     "id": "w11",
+     "text": "A",
+     "start": 3.6,
+     "end": 3.68
+    },
+    {
+     "id": "w12",
+     "text": "thin",
+     "start": 3.8,
+     "end": 3.92
+    },
+    {
+     "id": "w13",
+     "text": "metal",
+     "start": 4,
+     "end": 4.24
+    },
+    {
+     "id": "w14",
+     "text": "wall",
+     "start": 4.32,
+     "end": 4.64
+    },
+    {
+     "id": "w15",
+     "text": "keeps",
+     "start": 4.68,
+     "end": 4.88
+    },
+    {
+     "id": "w16",
+     "text": "them",
+     "start": 4.92,
+     "end": 4.96
+    },
+    {
+     "id": "w17",
+     "text": "apart,",
+     "start": 5.04,
+     "end": 5.68
+    },
+    {
+     "id": "w18",
+     "text": "and",
+     "start": 5.72,
+     "end": 5.76
+    },
+    {
+     "id": "w19",
+     "text": "if",
+     "start": 5.84,
+     "end": 5.92
+    },
+    {
+     "id": "w20",
+     "text": "it",
+     "start": 5.96,
+     "end": 6
+    },
+    {
+     "id": "w21",
+     "text": "cracks,",
+     "start": 6.08,
+     "end": 6.8
+    },
+    {
+     "id": "w22",
+     "text": "carbon",
+     "start": 6.88,
+     "end": 7.12
+    },
+    {
+     "id": "w23",
+     "text": "monoxide",
+     "start": 7.2,
+     "end": 7.68
+    },
+    {
+     "id": "w24",
+     "text": "can",
+     "start": 7.76,
+     "end": 7.92
+    },
+    {
+     "id": "w25",
+     "text": "ride",
+     "start": 8,
+     "end": 8.24
+    },
+    {
+     "id": "w26",
+     "text": "your",
+     "start": 8.32,
+     "end": 8.4
+    },
+    {
+     "id": "w27",
+     "text": "ducts",
+     "start": 8.52,
+     "end": 8.72
+    },
+    {
+     "id": "w28",
+     "text": "into",
+     "start": 8.8,
+     "end": 9.12
+    },
+    {
+     "id": "w29",
+     "text": "every",
+     "start": 9.2,
+     "end": 9.44
+    },
+    {
+     "id": "w30",
+     "text": "room.",
+     "start": 9.52,
+     "end": 10.4
+    },
+    {
+     "id": "w31",
+     "text": "When",
+     "start": 10.44,
+     "end": 10.48
+    },
+    {
+     "id": "w32",
+     "text": "the",
+     "start": 10.56,
+     "end": 10.64
+    },
+    {
+     "id": "w33",
+     "text": "thermostat",
+     "start": 10.72,
+     "end": 11.2
+    },
+    {
+     "id": "w34",
+     "text": "calls",
+     "start": 11.32,
+     "end": 11.44
+    },
+    {
+     "id": "w35",
+     "text": "for",
+     "start": 11.52,
+     "end": 11.68
+    },
+    {
+     "id": "w36",
+     "text": "heat,",
+     "start": 11.8,
+     "end": 12.16
+    },
+    {
+     "id": "w37",
+     "text": "a",
+     "start": 12.24,
+     "end": 12.32
+    },
+    {
+     "id": "w38",
+     "text": "small",
+     "start": 12.48,
+     "end": 12.64
+    },
+    {
+     "id": "w39",
+     "text": "fan",
+     "start": 12.72,
+     "end": 13.04
+    },
+    {
+     "id": "w40",
+     "text": "called",
+     "start": 13.12,
+     "end": 13.28
+    },
+    {
+     "id": "w41",
+     "text": "the",
+     "start": 13.32,
+     "end": 13.36
+    },
+    {
+     "id": "w42",
+     "text": "inducer",
+     "start": 13.44,
+     "end": 14.08
+    },
+    {
+     "id": "w43",
+     "text": "starts",
+     "start": 14.28,
+     "end": 14.48
+    },
+    {
+     "id": "w44",
+     "text": "first",
+     "start": 14.68,
+     "end": 14.88
+    },
+    {
+     "id": "w45",
+     "text": "and",
+     "start": 14.96,
+     "end": 15.04
+    },
+    {
+     "id": "w46",
+     "text": "clears",
+     "start": 15.12,
+     "end": 15.36
+    },
+    {
+     "id": "w47",
+     "text": "out",
+     "start": 15.48,
+     "end": 15.6
+    },
+    {
+     "id": "w48",
+     "text": "old",
+     "start": 15.68,
+     "end": 15.76
+    },
+    {
+     "id": "w49",
+     "text": "exhaust.",
+     "start": 15.84,
+     "end": 16.88
+    },
+    {
+     "id": "w50",
+     "text": "Then",
+     "start": 17,
+     "end": 17.12
+    },
+    {
+     "id": "w51",
+     "text": "the",
+     "start": 17.2,
+     "end": 17.28
+    },
+    {
+     "id": "w52",
+     "text": "burners",
+     "start": 17.4,
+     "end": 17.68
+    },
+    {
+     "id": "w53",
+     "text": "light,",
+     "start": 17.76,
+     "end": 18.187
+    },
+    {
+     "id": "w54",
+     "text": "and",
+     "start": 18.213,
+     "end": 18.24
+    },
+    {
+     "id": "w55",
+     "text": "the",
+     "start": 18.32,
+     "end": 18.4
+    },
+    {
+     "id": "w56",
+     "text": "flames",
+     "start": 18.48,
+     "end": 18.88
+    },
+    {
+     "id": "w57",
+     "text": "fire",
+     "start": 18.96,
+     "end": 19.28
+    },
+    {
+     "id": "w58",
+     "text": "into",
+     "start": 19.36,
+     "end": 19.52
+    },
+    {
+     "id": "w59",
+     "text": "a",
+     "start": 19.6,
+     "end": 19.68
+    },
+    {
+     "id": "w60",
+     "text": "sealed",
+     "start": 19.76,
+     "end": 20
+    },
+    {
+     "id": "w61",
+     "text": "metal",
+     "start": 20.08,
+     "end": 20.32
+    },
+    {
+     "id": "w62",
+     "text": "chamber,",
+     "start": 20.4,
+     "end": 20.96
+    },
+    {
+     "id": "w63",
+     "text": "the",
+     "start": 21.04,
+     "end": 21.12
+    },
+    {
+     "id": "w64",
+     "text": "heat",
+     "start": 21.2,
+     "end": 21.28
+    },
+    {
+     "id": "w65",
+     "text": "exchanger.",
+     "start": 21.36,
+     "end": 22.4
+    },
+    {
+     "id": "w66",
+     "text": "Outside",
+     "start": 22.64,
+     "end": 22.88
+    },
+    {
+     "id": "w67",
+     "text": "the",
+     "start": 22.92,
+     "end": 22.96
+    },
+    {
+     "id": "w68",
+     "text": "chamber,",
+     "start": 23.04,
+     "end": 23.52
+    },
+    {
+     "id": "w69",
+     "text": "a",
+     "start": 23.6,
+     "end": 23.68
+    },
+    {
+     "id": "w70",
+     "text": "bigger",
+     "start": 23.72,
+     "end": 24
+    },
+    {
+     "id": "w71",
+     "text": "fan,",
+     "start": 24.16,
+     "end": 24.48
+    },
+    {
+     "id": "w72",
+     "text": "the",
+     "start": 24.56,
+     "end": 24.64
+    },
+    {
+     "id": "w73",
+     "text": "blower,",
+     "start": 24.68,
+     "end": 25.36
+    },
+    {
+     "id": "w74",
+     "text": "waits",
+     "start": 25.44,
+     "end": 25.68
+    },
+    {
+     "id": "w75",
+     "text": "a",
+     "start": 25.72,
+     "end": 25.76
+    },
+    {
+     "id": "w76",
+     "text": "moment",
+     "start": 25.92,
+     "end": 26.08
+    },
+    {
+     "id": "w77",
+     "text": "so",
+     "start": 26.12,
+     "end": 26.16
+    },
+    {
+     "id": "w78",
+     "text": "it",
+     "start": 26.24,
+     "end": 26.32
+    },
+    {
+     "id": "w79",
+     "text": "doesn't",
+     "start": 26.4,
+     "end": 26.64
+    },
+    {
+     "id": "w80",
+     "text": "blow",
+     "start": 26.68,
+     "end": 26.8
+    },
+    {
+     "id": "w81",
+     "text": "cold",
+     "start": 26.88,
+     "end": 27.2
+    },
+    {
+     "id": "w82",
+     "text": "air.",
+     "start": 27.28,
+     "end": 28
+    },
+    {
+     "id": "w83",
+     "text": "Then",
+     "start": 28.08,
+     "end": 28.32
+    },
+    {
+     "id": "w84",
+     "text": "it",
+     "start": 28.4,
+     "end": 28.56
+    },
+    {
+     "id": "w85",
+     "text": "pulls",
+     "start": 28.68,
+     "end": 28.88
+    },
+    {
+     "id": "w86",
+     "text": "house",
+     "start": 29.04,
+     "end": 29.2
+    },
+    {
+     "id": "w87",
+     "text": "air",
+     "start": 29.28,
+     "end": 29.44
+    },
+    {
+     "id": "w88",
+     "text": "through",
+     "start": 29.56,
+     "end": 29.68
+    },
+    {
+     "id": "w89",
+     "text": "the",
+     "start": 29.76,
+     "end": 29.84
+    },
+    {
+     "id": "w90",
+     "text": "filter",
+     "start": 30.04,
+     "end": 30.24
+    },
+    {
+     "id": "w91",
+     "text": "and",
+     "start": 30.36,
+     "end": 30.48
+    },
+    {
+     "id": "w92",
+     "text": "pushes",
+     "start": 30.56,
+     "end": 30.8
+    },
+    {
+     "id": "w93",
+     "text": "it",
+     "start": 30.84,
+     "end": 30.88
+    },
+    {
+     "id": "w94",
+     "text": "across",
+     "start": 30.96,
+     "end": 31.28
+    },
+    {
+     "id": "w95",
+     "text": "the",
+     "start": 31.36,
+     "end": 31.44
+    },
+    {
+     "id": "w96",
+     "text": "hot",
+     "start": 31.52,
+     "end": 31.6
+    },
+    {
+     "id": "w97",
+     "text": "metal.",
+     "start": 31.76,
+     "end": 32.48
+    },
+    {
+     "id": "w98",
+     "text": "The",
+     "start": 32.56,
+     "end": 32.64
+    },
+    {
+     "id": "w99",
+     "text": "air",
+     "start": 32.72,
+     "end": 32.96
+    },
+    {
+     "id": "w100",
+     "text": "picks",
+     "start": 33.04,
+     "end": 33.2
+    },
+    {
+     "id": "w101",
+     "text": "up",
+     "start": 33.28,
+     "end": 33.36
+    },
+    {
+     "id": "w102",
+     "text": "the",
+     "start": 33.4,
+     "end": 33.44
+    },
+    {
+     "id": "w103",
+     "text": "heat,",
+     "start": 33.52,
+     "end": 34.08
+    },
+    {
+     "id": "w104",
+     "text": "never",
+     "start": 34.16,
+     "end": 34.4
+    },
+    {
+     "id": "w105",
+     "text": "the",
+     "start": 34.44,
+     "end": 34.48
+    },
+    {
+     "id": "w106",
+     "text": "exhaust,",
+     "start": 34.56,
+     "end": 35.28
+    },
+    {
+     "id": "w107",
+     "text": "and",
+     "start": 35.36,
+     "end": 35.44
+    },
+    {
+     "id": "w108",
+     "text": "flows",
+     "start": 35.6,
+     "end": 35.76
+    },
+    {
+     "id": "w109",
+     "text": "out",
+     "start": 35.84,
+     "end": 35.92
+    },
+    {
+     "id": "w110",
+     "text": "your",
+     "start": 36,
+     "end": 36.08
+    },
+    {
+     "id": "w111",
+     "text": "vents.",
+     "start": 36.28,
+     "end": 36.96
+    },
+    {
+     "id": "w112",
+     "text": "The",
+     "start": 37,
+     "end": 37.04
+    },
+    {
+     "id": "w113",
+     "text": "exhaust",
+     "start": 37.12,
+     "end": 37.6
+    },
+    {
+     "id": "w114",
+     "text": "goes",
+     "start": 37.68,
+     "end": 37.84
+    },
+    {
+     "id": "w115",
+     "text": "the",
+     "start": 37.92,
+     "end": 38
+    },
+    {
+     "id": "w116",
+     "text": "other",
+     "start": 38.12,
+     "end": 38.24
+    },
+    {
+     "id": "w117",
+     "text": "way,",
+     "start": 38.32,
+     "end": 38.64
+    },
+    {
+     "id": "w118",
+     "text": "up",
+     "start": 38.72,
+     "end": 38.8
+    },
+    {
+     "id": "w119",
+     "text": "a",
+     "start": 38.88,
+     "end": 38.96
+    },
+    {
+     "id": "w120",
+     "text": "flue",
+     "start": 39,
+     "end": 39.2
+    },
+    {
+     "id": "w121",
+     "text": "pipe",
+     "start": 39.32,
+     "end": 39.44
+    },
+    {
+     "id": "w122",
+     "text": "to",
+     "start": 39.52,
+     "end": 39.6
+    },
+    {
+     "id": "w123",
+     "text": "the",
+     "start": 39.64,
+     "end": 39.68
+    },
+    {
+     "id": "w124",
+     "text": "outdoors.",
+     "start": 39.76,
+     "end": 40.88
+    },
+    {
+     "id": "w125",
+     "text": "Many",
+     "start": 40.96,
+     "end": 41.12
+    },
+    {
+     "id": "w126",
+     "text": "newer",
+     "start": 41.28,
+     "end": 41.52
+    },
+    {
+     "id": "w127",
+     "text": "furnaces",
+     "start": 41.56,
+     "end": 42.08
+    },
+    {
+     "id": "w128",
+     "text": "add",
+     "start": 42.12,
+     "end": 42.16
+    },
+    {
+     "id": "w129",
+     "text": "a",
+     "start": 42.24,
+     "end": 42.4
+    },
+    {
+     "id": "w130",
+     "text": "second",
+     "start": 42.56,
+     "end": 42.72
+    },
+    {
+     "id": "w131",
+     "text": "heat",
+     "start": 42.8,
+     "end": 42.88
+    },
+    {
+     "id": "w132",
+     "text": "exchanger",
+     "start": 42.96,
+     "end": 43.44
+    },
+    {
+     "id": "w133",
+     "text": "that",
+     "start": 43.52,
+     "end": 43.6
+    },
+    {
+     "id": "w134",
+     "text": "pulls",
+     "start": 43.68,
+     "end": 43.88
+    },
+    {
+     "id": "w135",
+     "text": "out",
+     "start": 43.92,
+     "end": 44.24
+    },
+    {
+     "id": "w136",
+     "text": "so",
+     "start": 44.32,
+     "end": 44.4
+    },
+    {
+     "id": "w137",
+     "text": "much",
+     "start": 44.48,
+     "end": 44.64
+    },
+    {
+     "id": "w138",
+     "text": "heat,",
+     "start": 44.72,
+     "end": 45.227
+    },
+    {
+     "id": "w139",
+     "text": "the",
+     "start": 45.253,
+     "end": 45.28
+    },
+    {
+     "id": "w140",
+     "text": "exhaust",
+     "start": 45.4,
+     "end": 45.76
+    },
+    {
+     "id": "w141",
+     "text": "can",
+     "start": 45.84,
+     "end": 46
+    },
+    {
+     "id": "w142",
+     "text": "leave",
+     "start": 46.12,
+     "end": 46.24
+    },
+    {
+     "id": "w143",
+     "text": "through",
+     "start": 46.28,
+     "end": 46.32
+    },
+    {
+     "id": "w144",
+     "text": "a",
+     "start": 46.48,
+     "end": 46.533
+    },
+    {
+     "id": "w145",
+     "text": "plastic",
+     "start": 46.587,
+     "end": 46.88
+    },
+    {
+     "id": "w146",
+     "text": "pipe.",
+     "start": 46.96,
+     "end": 47.813
+    },
+    {
+     "id": "w147",
+     "text": "But",
+     "start": 47.867,
+     "end": 47.92
+    },
+    {
+     "id": "w148",
+     "text": "that",
+     "start": 48.04,
+     "end": 48.16
+    },
+    {
+     "id": "w149",
+     "text": "metal",
+     "start": 48.32,
+     "end": 48.48
+    },
+    {
+     "id": "w150",
+     "text": "heats",
+     "start": 48.56,
+     "end": 48.8
+    },
+    {
+     "id": "w151",
+     "text": "up",
+     "start": 48.88,
+     "end": 49.04
+    },
+    {
+     "id": "w152",
+     "text": "and",
+     "start": 49.12,
+     "end": 49.2
+    },
+    {
+     "id": "w153",
+     "text": "cools",
+     "start": 49.28,
+     "end": 49.6
+    },
+    {
+     "id": "w154",
+     "text": "down",
+     "start": 49.8,
+     "end": 50
+    },
+    {
+     "id": "w155",
+     "text": "every",
+     "start": 50.08,
+     "end": 50.32
+    },
+    {
+     "id": "w156",
+     "text": "time",
+     "start": 50.4,
+     "end": 50.56
+    },
+    {
+     "id": "w157",
+     "text": "the",
+     "start": 50.64,
+     "end": 50.72
+    },
+    {
+     "id": "w158",
+     "text": "furnace",
+     "start": 50.76,
+     "end": 51.04
+    },
+    {
+     "id": "w159",
+     "text": "runs.",
+     "start": 51.12,
+     "end": 51.973
+    },
+    {
+     "id": "w160",
+     "text": "After",
+     "start": 52.107,
+     "end": 52.24
+    },
+    {
+     "id": "w161",
+     "text": "years",
+     "start": 52.32,
+     "end": 52.48
+    },
+    {
+     "id": "w162",
+     "text": "of",
+     "start": 52.56,
+     "end": 52.64
+    },
+    {
+     "id": "w163",
+     "text": "that,",
+     "start": 52.72,
+     "end": 53.227
+    },
+    {
+     "id": "w164",
+     "text": "it",
+     "start": 53.253,
+     "end": 53.28
+    },
+    {
+     "id": "w165",
+     "text": "can",
+     "start": 53.36,
+     "end": 53.52
+    },
+    {
+     "id": "w166",
+     "text": "crack.",
+     "start": 53.6,
+     "end": 54.48
+    },
+    {
+     "id": "w167",
+     "text": "A",
+     "start": 54.56,
+     "end": 54.587
+    },
+    {
+     "id": "w168",
+     "text": "clogged",
+     "start": 54.613,
+     "end": 54.88
+    },
+    {
+     "id": "w169",
+     "text": "filter",
+     "start": 54.96,
+     "end": 55.28
+    },
+    {
+     "id": "w170",
+     "text": "makes",
+     "start": 55.36,
+     "end": 55.44
+    },
+    {
+     "id": "w171",
+     "text": "it",
+     "start": 55.52,
+     "end": 55.68
+    },
+    {
+     "id": "w172",
+     "text": "worse,",
+     "start": 55.72,
+     "end": 56.16
+    },
+    {
+     "id": "w173",
+     "text": "because",
+     "start": 56.24,
+     "end": 56.32
+    },
+    {
+     "id": "w174",
+     "text": "the",
+     "start": 56.36,
+     "end": 56.4
+    },
+    {
+     "id": "w175",
+     "text": "metal",
+     "start": 56.48,
+     "end": 56.72
+    },
+    {
+     "id": "w176",
+     "text": "runs",
+     "start": 56.8,
+     "end": 57.04
+    },
+    {
+     "id": "w177",
+     "text": "too",
+     "start": 57.16,
+     "end": 57.28
+    },
+    {
+     "id": "w178",
+     "text": "hot.",
+     "start": 57.68,
+     "end": 58.16
+    },
+    {
+     "id": "w179",
+     "text": "Through",
+     "start": 58.24,
+     "end": 58.32
+    },
+    {
+     "id": "w180",
+     "text": "a",
+     "start": 58.4,
+     "end": 58.48
+    },
+    {
+     "id": "w181",
+     "text": "crack,",
+     "start": 58.56,
+     "end": 59.08
+    },
+    {
+     "id": "w182",
+     "text": "exhaust",
+     "start": 59.12,
+     "end": 59.52
+    },
+    {
+     "id": "w183",
+     "text": "can",
+     "start": 59.6,
+     "end": 59.84
+    },
+    {
+     "id": "w184",
+     "text": "slip",
+     "start": 59.92,
+     "end": 60.16
+    },
+    {
+     "id": "w185",
+     "text": "into",
+     "start": 60.24,
+     "end": 60.4
+    },
+    {
+     "id": "w186",
+     "text": "the",
+     "start": 60.48,
+     "end": 60.56
+    },
+    {
+     "id": "w187",
+     "text": "air",
+     "start": 60.6,
+     "end": 60.64
+    },
+    {
+     "id": "w188",
+     "text": "stream.",
+     "start": 60.8,
+     "end": 61.64
+    },
+    {
+     "id": "w189",
+     "text": "Carbon",
+     "start": 61.68,
+     "end": 61.92
+    },
+    {
+     "id": "w190",
+     "text": "monoxide",
+     "start": 62,
+     "end": 62.56
+    },
+    {
+     "id": "w191",
+     "text": "has",
+     "start": 62.64,
+     "end": 62.88
+    },
+    {
+     "id": "w192",
+     "text": "no",
+     "start": 63,
+     "end": 63.12
+    },
+    {
+     "id": "w193",
+     "text": "color",
+     "start": 63.36,
+     "end": 63.6
+    },
+    {
+     "id": "w194",
+     "text": "and",
+     "start": 63.72,
+     "end": 63.84
+    },
+    {
+     "id": "w195",
+     "text": "no",
+     "start": 63.96,
+     "end": 64.08
+    },
+    {
+     "id": "w196",
+     "text": "smell.",
+     "start": 64.16,
+     "end": 64.92
+    },
+    {
+     "id": "w197",
+     "text": "That's",
+     "start": 64.96,
+     "end": 65.12
+    },
+    {
+     "id": "w198",
+     "text": "why",
+     "start": 65.24,
+     "end": 65.36
+    },
+    {
+     "id": "w199",
+     "text": "safety",
+     "start": 65.4,
+     "end": 65.68
+    },
+    {
+     "id": "w200",
+     "text": "agencies",
+     "start": 65.76,
+     "end": 66.24
+    },
+    {
+     "id": "w201",
+     "text": "say",
+     "start": 66.4,
+     "end": 66.56
+    },
+    {
+     "id": "w202",
+     "text": "get",
+     "start": 66.64,
+     "end": 66.72
+    },
+    {
+     "id": "w203",
+     "text": "your",
+     "start": 66.8,
+     "end": 66.88
+    },
+    {
+     "id": "w204",
+     "text": "furnace",
+     "start": 66.96,
+     "end": 67.28
+    },
+    {
+     "id": "w205",
+     "text": "checked",
+     "start": 67.48,
+     "end": 67.68
+    },
+    {
+     "id": "w206",
+     "text": "every",
+     "start": 67.76,
+     "end": 68.08
+    },
+    {
+     "id": "w207",
+     "text": "year,",
+     "start": 68.16,
+     "end": 68.667
+    },
+    {
+     "id": "w208",
+     "text": "and",
+     "start": 68.773,
+     "end": 68.88
+    },
+    {
+     "id": "w209",
+     "text": "put",
+     "start": 68.96,
+     "end": 69.04
+    },
+    {
+     "id": "w210",
+     "text": "a",
+     "start": 69.08,
+     "end": 69.12
+    },
+    {
+     "id": "w211",
+     "text": "carbon",
+     "start": 69.2,
+     "end": 69.44
+    },
+    {
+     "id": "w212",
+     "text": "monoxide",
+     "start": 69.52,
+     "end": 69.92
+    },
+    {
+     "id": "w213",
+     "text": "alarm",
+     "start": 70,
+     "end": 70.24
+    },
+    {
+     "id": "w214",
+     "text": "in",
+     "start": 70.32,
+     "end": 70.4
+    },
+    {
+     "id": "w215",
+     "text": "your",
+     "start": 70.48,
+     "end": 70.56
+    },
+    {
+     "id": "w216",
+     "text": "home.",
+     "start": 70.96,
+     "end": 71.4
+    },
+    {
+     "id": "w217",
+     "text": "When",
+     "start": 71.44,
+     "end": 71.52
+    },
+    {
+     "id": "w218",
+     "text": "did",
+     "start": 71.6,
+     "end": 71.68
+    },
+    {
+     "id": "w219",
+     "text": "you",
+     "start": 71.76,
+     "end": 71.84
+    },
+    {
+     "id": "w220",
+     "text": "last",
+     "start": 71.96,
+     "end": 72.08
+    },
+    {
+     "id": "w221",
+     "text": "change",
+     "start": 72.16,
+     "end": 72.32
+    },
+    {
+     "id": "w222",
+     "text": "your",
+     "start": 72.4,
+     "end": 72.48
+    },
+    {
+     "id": "w223",
+     "text": "furnace",
+     "start": 72.52,
+     "end": 72.8
+    },
+    {
+     "id": "w224",
+     "text": "filter?",
+     "start": 73.12,
+     "end": 73.52
+    },
+    {
+     "id": "w225",
+     "text": "Tell",
+     "start": 73.56,
+     "end": 73.6
+    },
+    {
+     "id": "w226",
+     "text": "me",
+     "start": 73.68,
+     "end": 73.72
+    },
+    {
+     "id": "w227",
+     "text": "in",
+     "start": 73.76,
+     "end": 73.8
+    },
+    {
+     "id": "w228",
+     "text": "the",
+     "start": 73.84,
+     "end": 73.92
+    },
+    {
+     "id": "w229",
+     "text": "comments.",
+     "start": 74.12,
+     "end": 74.56
+    }
+   ]
+  }
+ ]
+}

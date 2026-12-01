@@ -1,0 +1,47 @@
+# furnace-heat-exchanger-3d (3d-51) — claim -> source. Checked 1 Dec 2026 (cloud). Claims locked from WebSearch excerpts quoting the pages below.
+
+"The fire in your furnace never touches the air you breathe. A thin metal wall keeps them apart"
+  - Gas furnaces burn fuel inside a sealed heat exchanger (hollow metal tubes/thin sheets); house air is blown across its outside and picks up
+    the heat, flue gases are vented outside. Carrier "How does a gas furnace work"; Goodman "How a central gas heating system works";
+    opentextbc Basic HVAC "Gas heat".
+    https://www.carrier.com/us/en/residential/hvac-resources/furnaces/how-does-a-gas-furnace-work/
+    https://goodmanmfg.com/resources/hvac-learning-center/hvac-101/how-a-central-gas-heating-system-works
+    https://opentextbc.ca/basichvac/chapter/gas-heat/
+"... and if it cracks, carbon monoxide can ride your ducts into every room." / "Through a crack, exhaust can slip into the air stream."
+  - When the heat exchanger cracks, combustion gases can cross into the air stream and be carried through the ductwork (Lennox, Trane
+    troubleshooting, HVAC.com). Technical Safety BC incident investigations: heat-exchanger failures that put measurable / high CO inside homes.
+    https://www.lennox.com/residential/lennox-life/consumer/furnace-cracked-heat-exchanger
+    https://www.trane.com/residential/en/resources/troubleshooting/gas-furnaces/cracked-heat-exchanger/
+    https://www.technicalsafetybc.ca/regulatory-resources/incident-investigations/furnace-heat-exchanger-failure-leads-carbon-monoxide-spilling-home
+    https://www.technicalsafetybc.ca/regulatory-resources/incident-investigations/cracked-heat-exchanger-residential-furnace-results-carbon-monoxide-exposure
+"When the thermostat calls for heat, a small fan called the inducer starts first and clears out old exhaust. Then the burners light, and the
+ flames fire into a sealed metal chamber, the heat exchanger."
+  - Sequence: thermostat calls for heat -> inducer (draft inducer fan) starts and pre-purges stray combustion gases from the heat exchanger ->
+    igniter lights the burners -> heat exchanger warms -> blower starts (Carrier furnace parts page; HVAC.com; Sears Home Services).
+    https://www.carrier.com/us/en/residential/hvac-resources/furnaces/furnace-parts/  https://hvac.com/expert-advice/how-does-a-gas-furnace-work
+"Outside the chamber, a bigger fan, the blower, waits a moment so it doesn't blow cold air. Then it pulls house air through the filter and
+ pushes it across the hot metal ... flows out your vents. The exhaust goes the other way, up a flue pipe to the outdoors."
+  - Blower starts after a short delay so it doesn't blow cold air, pulls household air through the filter, across the heat exchanger and out
+    the vents; flue carries spent combustion gases outside (Carrier, HVAC.com, Amana "How a central gas furnace works").
+    https://amana-hac.com/resources/hvac-facts/how-a-central-gas-furnace-works
+"Many newer furnaces add a second heat exchanger that pulls out so much heat, the exhaust can leave through a plastic pipe."
+  - Condensing furnaces use a secondary heat exchanger (>90 % AFUE); flue temperatures are cool enough for PVC vent pipes; condensate drains
+    away (PNNL Building America Solution Center; DOE workshop slides; Trane "What is a condensing furnace").
+    https://basc.pnnl.gov/resource-guides/combustion-furnaces  https://www.trane.com/residential/en/resources/blog/what-is-a-condensing-furnace/
+"But that metal heats up and cools down every time the furnace runs. After years of that, it can crack. A clogged filter makes it worse,
+ because the metal runs too hot."
+  - Metal expands and contracts each heating cycle; after years it can weaken and crack; restricted airflow (clogged filter) overheats the
+    heat exchanger and is named as a leading cause of cracks (HVAC.com "5 signs of a cracked heat exchanger", Lennox, Trane).
+    https://www.hvac.com/expert-advice/5-signs-of-a-cracked-heat-exchanger/
+"Carbon monoxide has no color and no smell."
+  - CDC: CO is a colorless, odorless, poisonous gas from incomplete combustion. https://www.cdc.gov/mmwr/volumes/66/wr/mm6608a9.htm
+"That's why safety agencies say get your furnace checked every year, and put a carbon monoxide alarm in your home."
+  - U.S. CPSC: yearly professional inspection of fuel-burning heating systems + at least one CO alarm per home.
+    https://www.cpsc.gov/Newsroom/News-Releases/2005/Install-a-carbon-monoxide-alarm-in-your-homeCPSC-Urges-Annual-Furnace-Inspection-to-Prevent-CO-Deaths
+    https://www.cpsc.gov/Recalls/2001/CPSC-Recommends-Carbon-Monoxide-Alarm-for-Every-Home/
+
+DROPPED: CO death counts (CDC ~393-480/yr, data years differ -> not said; can go in the description as "hundreds" only if wanted), flame
+temperatures, AFUE numbers in the VO, "most cracks leak CO" (sources say a crack is unsafe whether or not it leaks; contractor blogs debate it),
+brand-specific failures (Technical Safety BC Carrier secondary HX notice).
+Visuals: generic, unbranded upflow furnace (4 clamshell cells, inshot burners, inducer, blower), generic house, thermostat and CO alarm; no text,
+no people. Simplified illustration (cm scale). Covers: fal.ai openai/gpt-image-2 (AI illustration, generic furnace/house, no brand).

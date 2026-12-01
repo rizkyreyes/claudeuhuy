@@ -1,0 +1,23 @@
+{
+  "slides": [
+    { "type": "cover", "bg": "bg/cover.jpg", "title": "5 cast iron skillet myths you probably still believe", "sub": "Swipe" },
+    { "type": "myth", "bg": "bg/soap.jpg", "myth": "Never use soap on a cast iron skillet.",
+      "fact": "A little mild dish soap is fine. The seasoning can handle soap, water and a good scrub. Just dry the pan right away.",
+      "source": "Lodge Cast Iron" },
+    { "type": "myth", "bg": "bg/heat.jpg", "myth": "Cast iron heats evenly.",
+      "fact": "Iron spreads heat slowly, so you get hot spots right over the burner. What it's great at is holding heat. Give it a longer preheat.",
+      "source": "America's Test Kitchen" },
+    { "type": "myth", "bg": "bg/tomato.jpg", "myth": "You can never cook tomatoes in cast iron.",
+      "fact": "A well-seasoned pan handles a quick tomato or lemon sauce. Long simmers are the problem: keep acidic cooking under 45 minutes and don't store leftovers in it.",
+      "source": "Lodge Cast Iron" },
+    { "type": "myth", "bg": "bg/rust.jpg", "myth": "A rusty skillet is ruined.",
+      "fact": "Rust scrubs off. Steel wool and warm soapy water, rinse, dry it completely, then re-season it with a thin coat of oil.",
+      "source": "Lodge Cast Iron" },
+    { "type": "myth", "bg": "bg/metal.jpg", "myth": "Metal spatulas will ruin the seasoning.",
+      "fact": "Any utensil works, metal included, once the seasoning is built up. Just go a little easier on a brand-new pan.",
+      "source": "Lodge Cast Iron" },
+    { "type": "end", "bg": "bg/end.jpg", "title": "Which one were you told growing up?",
+      "cta": "Follow for the real reason behind everyday stuff",
+      "sources": ["Lodge Cast Iron: myths + care", "America's Test Kitchen", "Virginia Tech News"] }
+  ]
+}
