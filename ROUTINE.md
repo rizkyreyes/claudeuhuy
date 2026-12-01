@@ -29,6 +29,14 @@ curl -s -o /dev/null -w "%{http_code}\n" https://api.elevenlabs.io/v1/voices/TX3
 - Skip a topic covered in the last 30 days.
 - In each new 7-topic batch, make about one big build a two-parter (`<slug>-p1` / `<slug>-p2` on consecutive days, playbook "Follower growth" 6). Topics requested in comments (marked in the topic bank) count as demand evidence and go first when they also pass the YouTube check.
 
+## Step 1a — Nexlev + vidIQ research (EVERY batch and EVERY episode, BEFORE picking topics or writing; Rizky 1 Dec 2026: "maximise both tools")
+Use BOTH tools as much as the credits allow; web search is only a fallback. Log what you ran in `state/research-log.md` (date, tool, query, top finds).
+1. **Topic ideas (when a new batch is needed, and to re-rank the queue):** Nexlev `search_viral_videos_small_channels`, `faceless_outliers_videos`, `video_lab_idea_engine`, `get_niche_overview` (home systems / how-it-works / 3D animation), `latest_discovered_faceless_niches`; vidIQ `vidiq_keyword_research` (volume + competition for "how does X work"), `vidiq_trending_videos`, `vidiq_youtube_video_idea`. A topic needs demand evidence from at least one of these.
+2. **Outliers for the episode topic:** Nexlev `search_videos` / `youtube_search` sorted by views + `faceless_outliers_videos`; vidIQ `vidiq_outliers` (Shorts, 30 days) and `vidiq_instagram_tiktok_outlier_search`. Keep 5x+ channel median. These feed Step 1b.
+3. **Reference channels (same format or same US home-owner audience):** keep `state/reference-channels.md` (channel, handle, why it matches, subs, median views, best recent outlier). Refresh weekly with Nexlev `get_similar_channels` (seed: our channel UCNsUhFLkRc9hwR4c8QWkq8A and the best reference channels), `search_shorts_niche_finder_channels`, `youtube_channel_outliers` / `youtube_channel_shorts` on each reference channel, and vidIQ `vidiq_similar_channels` / `vidiq_list_competitors` / `vidiq_channel_videos`. Before each script, check the reference channels' newest outliers for this topic or format.
+4. Packaging: vidIQ `vidiq_score_title` on 2-3 title options, `vidiq_similar_thumbnails` / Nexlev `get_similar_thumbnails` for cover patterns.
+5. If a tool errors or is out of credits, note it in research-log.md and continue with the other; never skip both.
+
 ## Step 1b — Viral format scan (EVERY episode, before any script; Rizky 11 Nov 2026, YouTube-growth list item 3)
 Before writing, find what is going viral RIGHT NOW in our niche and adapt its format (never its words, title, thumbnail or footage):
 1. Run `vidiq_outliers` (YouTube Shorts, last 30 days) and `vidiq_instagram_tiktok_outlier_search` (TikTok + Reels) on: the episode topic, plus "how it works", "engineering", "3d animation", "construction", "cutaway". Keep videos at 5x+ their channel's median.
