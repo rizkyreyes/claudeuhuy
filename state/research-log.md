@@ -11,3 +11,11 @@
 | 2 Dec 2026 | vidIQ vidiq_instagram_tiktok_outlier_search (format) | never put this in your house, wrong vs right 3D | @bithousedigital tile on drywall 221.8K (410x), @nexgen.remodel pavers 1.3M (10.8x), @getinsideo radiator knob 447.1K (274x), @cutawaylabs toilet tablet 508.3K (31.9x), @notstopbob porch swing 49.1K (30.6x): wrong-way failure in cross-section, then the right build |
 | 2 Dec 2026 | vidIQ vidiq_keyword_research | thermostat placement | "thermostat" 609K/mo (US 38%), "smart thermostat" 157K/mo; "thermostat placement" <750/mo, competition 19 |
 | 2 Dec 2026 | vidIQ vidiq_score_title (x2) | 3d-61 titles | "Never Put Your Thermostat Here" 85, "Where to Put Your Thermostat" 82. ~2,419 credits left |
+| 2 Dec 2026 (14 UTC) | vidIQ vidiq_balance | - | 2,419 credits at start (3d-62 chimney) |
+| 2 Dec 2026 | Nexlev youtube_video_details + watch_youtube_video_and_ask | REF NRHez7lQj4Y | Structure Unknown "Chimney Cap, Damper, Smoke Shelf Explained" 708K, 8 s static split "WRONG DESIGN" (red X, black smoke) vs "RIGHT DESIGN" (green check), fire crackle only, hard loop |
+| 2 Dec 2026 | vidIQ vidiq_get_images | REF thumbnail | same split frame, yellow title "HOW CHIMNEY DESIGN AFFECTS SMOKE FLOW" |
+| 2 Dec 2026 | vidIQ vidiq_outliers (Shorts) | chimney fireplace how it works inside | Daniel Cárdenas "Why Brick Fireplaces Smoke (and the Fix)" 588K 35x; Farmer Footage "What's Inside a Heated Wall?" 2.4M 264x; DesignSmart masonry heaters 124-343K; Santa chimney 227K |
+| 2 Dec 2026 | vidIQ vidiq_instagram_tiktok_outlier_search | inside a chimney 3D cutaway | @smart.diy1 smoke shelf split 644K 28x; @simple_explanation26 3D chimney schematic 153K; @premier.chimney flue tile POV 259K 198x; @1hidden_by_design roof 5.2M 77 s |
+| 2 Dec 2026 | Nexlev faceless_outliers_videos | chimney + fireplace, creosote, cap, damper | REF top match (0.83, 24x); Wild Line solar chimney 1.2M 38x; firewood long-form 95-355x |
+| 2 Dec 2026 | vidIQ vidiq_keyword_research (research + questions) | how a chimney works / chimney | "chimney" 645K/mo, "fireplace" 8.8M/mo; questions: "how to clean chimney" ~6.6K, "how to check your chimney is safe" ~5.3K (competition 12), "how to install a chimney damper" ~5.2K |
+| 2 Dec 2026 | vidIQ vidiq_score_title (x2) | 3d-62 titles | "What's Hiding Inside Your Chimney" 88, "How Your Chimney Works" 82. ~2,384 credits left |
