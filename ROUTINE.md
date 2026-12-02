@@ -4,9 +4,15 @@ You are the **nightly cloud prep run** for Hidden In Your Home, a faceless short
 
 From 24 Oct 2026 the channel makes **one 3D cross-section explainer per day** (Blender), replacing the old b-roll pipeline (archived in `docs/archive/ROUTINE-broll.md`; do not run it). **Read `docs/3d-playbook.md` first; it holds every rule and overrides other docs.**
 
-Your job tonight: prepare **one complete episode** so that when Rizky's laptop starts in the morning, only the GPU render, the Tesseract assembly and his approval are left. You do **not** do the final render, you do **not** post anything, and you never call Buffer `create_post` / `edit_post`.
+Your job: prepare **as many complete episodes as the limits allow, one after another** (see "No episode cap" below), so that when Rizky's laptop starts in the morning, only the GPU render, the Tesseract assembly and his approval are left. You do **not** do the final render, you do **not** post anything, and you never call Buffer `create_post` / `edit_post`.
 
 Work on `main`: `git pull` first, commit and push to `main` at the end. Never leave work on a `claude/` branch. Never print, log or commit an API key. Never invent facts, numbers or quotes. Never depict a real, identifiable person.
+
+## No episode cap (Rizky, 2 Dec 2026; overrides every "one" or "two episodes per night" line)
+- Finish one episode completely (Steps 1-8), commit and push it, then `git pull` and take the next `todo` row. Repeat until a limit stops you. Step 9 once per run.
+- **Claim first:** runs can overlap. Before any work on a row, `git pull`, set its status to `prepping <UTC time, ISO>`, commit and push. Push rejected → pull again; if another run claimed the row, take the next one. Skip rows claimed under 3 hours ago. A claim older than 3 hours is a stopped run: renew the claim and continue from the files already in its folder (reuse an existing VO, never record it twice).
+- Commit and push after each step, so a stopped run can be continued. Set `prepped` only when the episode is complete.
+- **Limit hit** (Claude usage, ElevenLabs, fal, rate limits): short rate limit → wait and retry. Longer → push what is done, log the limit and its reset time, end the run. The trigger fires every 3 hours and continues once the limit has reset. ElevenLabs under 2,000 characters: start no new VO; finish the work that needs none. vidIQ/Nexlev credits out: use web research and continue.
 
 ## Step 0 — Preflight
 ```bash
@@ -15,14 +21,14 @@ which ffmpeg ffprobe || (apt-get update -qq && apt-get install -y -qq ffmpeg)
 curl -s -o /dev/null -w "%{http_code}\n" https://api.elevenlabs.io/v1/voices/TX3LPaxmHKxFdv7VOQHJ      # 200 = ElevenLabs credential works
 ```
 - ElevenLabs not 200 → stop, log in `docs/run-log.md`, push, tell Rizky which credential is missing.
-- Characters left (`/v1/user/subscription`: character_limit − character_count) < 2,000 → stop and ask Rizky to top up.
+- Characters left (`/v1/user/subscription`: character_limit − character_count) < 2,000 → no new VO; follow "Limit hit" above and tell Rizky.
 - Install Blender for CPU test stills (about 385 MB; skip if it fails, the laptop will check instead):
   `wget -q -O /tmp/b.tar.xz https://download.blender.org/release/Blender5.2/blender-5.2.3-linux-x64.tar.xz && mkdir -p /opt/blender && tar -xf /tmp/b.tar.xz -C /opt/blender --strip-components=1` (plus `apt-get install -y -qq libxi6 libxkbcommon0 libsm6 libxrender1 libgl1 libxxf86vm1 libxfixes3 libegl1` if it complains).
 
 ## Step 1 — Pick the topic
 - **Skip guard:** Rizky sometimes starts this run by hand. Skip Steps 1-8 (spend no ElevenLabs characters) ONLY if `state/queue-3d.md` has no `todo` row left whose target day lacks a `prepped` episode AND no new topics are needed. A recent "prepped" commit for a DIFFERENT episode is NOT a reason to skip (7 Nov 2026: the guard wrongly skipped ships-float because canal-locks was prepped hours earlier). Still do Step 9, and say so in the final message.
 - Open `state/queue-3d.md`. Take the first row with status `todo` whose target day has no `prepped` episode yet. Its target day sets the publishing slots (playbook table).
-- **From 23 Nov 2026 (Rizky): prep TWO episodes per night (the next two `todo` rows: one AM, one PM slot of the same ET day), and research 14 topics per batch, hidden systems in or right under the home first (FB + Buffer data 21-22 Nov).** Older rule kept for reference: if no `todo` rows are left, research 7 new topics, **big systems only** (Rizky, 2 Nov 2026, after the channel audit: big infrastructure averaged ~3,900 views vs ~1,200 for small household objects): bridges, tunnels, dams, water towers, canal locks, subways, sewers, airports, ports, power plants, skyscrapers, ships, rail; no small household objects (toilets, drains, appliances), append them to `docs/topic-bank-3d.md` and `state/queue-3d.md`, then take the first. Selection rule (Rizky, 31 Oct 2026):
+- **From 23 Nov 2026 (Rizky): research 14 topics per batch, hidden systems in or right under the home first (FB + Buffer data 21-22 Nov).** Older rule kept for reference: if no `todo` rows are left, research 7 new topics, **big systems only** (Rizky, 2 Nov 2026, after the channel audit: big infrastructure averaged ~3,900 views vs ~1,200 for small household objects): bridges, tunnels, dams, water towers, canal locks, subways, sewers, airports, ports, power plants, skyscrapers, ships, rail; no small household objects (toilets, drains, appliances), append them to `docs/topic-bank-3d.md` and `state/queue-3d.md`, then take the first. Selection rule (Rizky, 31 Oct 2026):
   1. **Demand first: pick the topics people ask about most on the internet.** Evidence = search volume for "how does X work / how is X built / why doesn't X" questions (vidIQ `vidiq_keyword_research` if connected), Google "People also ask" / autocomplete, Reddit (r/explainlikeimfive, r/NoStupidQuestions, r/AskEngineers) and Quora threads. Write the evidence down per topic.
   2. **Then check YouTube coverage** for the same question (`vidiq_youtube_search` / `vidiq_outliers`, or a web search on youtube.com): is there already a good explainer, how many views, how old, is it a 3D cutaway? Prefer high demand with no or weak/old coverage; a topic that is already well covered is fine only if old uploads still get views and our 3D cutaway angle adds something.
   3. Record per topic in the topic bank: the question people ask, the demand evidence, the YouTube coverage found (top video, views, year), and Blender feasibility.
