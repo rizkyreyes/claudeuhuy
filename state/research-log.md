@@ -31,3 +31,6 @@
 - vidIQ balance 2,281. vidiq_outliers Shorts "frozen pipe burst" (flood clips 6-17x, no explainers), vidiq_instagram_tiktok_outlier_search (builtworld.explained wardrobe/outside wall 139x, plumber spray-in-wall 4.3x, frozen hose 292x, yoursites.co 3D floor 61x), vidiq_keyword_research "why do pipes burst" (frozen pipes ~49.7K/mo, frozen pipe burst ~5.3K/mo). vidiq_get_images REF thumbnail.
 - Nexlev watch_youtube_video_and_ask on REF y-LnAAIQbOE (one-mechanism step-by-step side cutaway).
 - WebFetch blocked (livescience, multco, jlconline): search extracts used.
+- 3d-67 yard-hole-heats-house-3d: Nexlev watch REF yroWQUHP7Co; vidIQ get_images (yroWQUHP7Co, _JXu-L-4tCc), outliers "geothermal heat pump" (One Second Tales 711K 58x, DesignSmart 773K 43x, Build With Jrk 1.9M 477x), keywords ("heat pump" ~328K/mo), title scores 86/82.
+- 3d-65 ice-dam-never-3d: Nexlev watch l0mTXtWX3-I; vidIQ get_images (l0mTXtWX3-I, H6-VW-HNA8M), keywords ("ice dams" ~12.3K/mo, "roof ice dams" +94 %), title scores 93/85.
+- 3d-68 inside-garbage-truck-3d: Nexlev watch Kfkf5EO0vZw; vidIQ get_images, keywords ("garbage truck" ~288K/mo), title scores 85/82. vidIQ ~2,215 credits left at the end of the run.

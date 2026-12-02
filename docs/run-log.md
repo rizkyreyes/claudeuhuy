@@ -1039,3 +1039,8 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - timeline.js: all C./EV./anchor names exist; 42 duplicate captions dropped, 0 outside the safe box, 0 labels skipped. synth_sfx.js: 15 WAVs (new: hydraulic-whine, packer-crunch, can-bang, bag-thump, spark-crackle, street-morning, diesel-idle).
 - Covers: 3 fal.ai heroes first try, no logos, no stray text. B suggested (battery fire in the packed trash).
 - Open for the laptop: rigid + fluid bake; on GPU check the bags land in the hopper at ~14.8 s, the ejector steps read during 36-48 s (1.6 s strokes), the tailgate + eject at 49.5-55 s (block slides out over the dirt), the fire glow + sparks at 62-67 s are not blown out. Lower third of some body shots is road: captions sit there.
+
+## 2026-12-02 (cloud) run summary, ~18:55-19:50 UTC
+- Prepped 4 episodes: 3d-66 pipe-burst-not-frozen-3d (75.9 s), 3d-67 yard-hole-heats-house-3d (73.9 s), 3d-65 ice-dam-never-3d (renewed stale claim, 73.6 s), 3d-68 inside-garbage-truck-3d (75.5 s). Sun 6 Dec and Mon 7 Dec now both have AM + PM episodes.
+- Stopped after 3d-68 because this session's context was nearly full (a fresh session keeps the quality up); no API limit hit. ElevenLabs 22,089 characters left, fal.ai worked (12 covers first try), vidIQ ~2,215 credits. Next todo rows: 3d-53 frost-free-spigot-3d (Wed 9 Dec AM), 3d-56, 3d-57, 3d-58... The next 3-hourly firing continues there.
+- Step 9: c27 (Sat 5 Dec 9 AM ET) not due yet in this run (> 60 h away until ~02:00 UTC Thu 3 Dec); the next firing makes it.
