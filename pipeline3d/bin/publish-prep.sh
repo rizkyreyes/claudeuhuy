@@ -15,7 +15,7 @@ D=$("$FFPROBE" -v error -show_entries format=duration -of csv=p=0 "$VID"); W=$(a
 OUT="$REPO/media/$SLUG.mp4"
 for CRF in 21 23 25 27; do
   "$FFMPEG" -v error -y -i "$VID" -loop 1 -framerate 30 -i "$COVER" -filter_complex \
-    "[1:v]scale=1080:1920,format=yuv420p,trim=end_frame=2,setpts=PTS-STARTPTS[c];[0:v]format=yuv420p[v];[v][c]concat=n=2:v=1:a=0[o];[0:a]alimiter=limit=0.85,apad=whole_dur=$W[a]" \
+    "[1:v]scale=1080:1920,format=yuv420p,trim=end_frame=2,setpts=PTS-STARTPTS[c];[0:v]format=yuv420p[v];[v][c]concat=n=2:v=1:a=0[o];[0:a]alimiter=limit=0.79:level=false,apad=whole_dur=$W[a]" \
     -map "[o]" -map "[a]" -c:v libx264 -crf $CRF -preset slow -c:a aac -b:a 192k -movflags +faststart "$OUT"
   [ "$(stat -c %s "$OUT")" -lt 48000000 ] && break
 done
