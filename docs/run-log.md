@@ -939,3 +939,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Covers: 3 fal.ai heroes (MEDIUM, first try each), no stray text. A (furnace cutaway in a basement) suggested; B (house section in snow, ducts to every room); C (macro crack, fire | cyan air).
 - Open for the laptop: `--bake-fluid` before the final; on GPU check the cell glow isn't blown out (17-28 s), the house beads read at phone size (7-10 s, 35.9-41 s), the red rooms fading on "no color, no smell" (62-65 s), dust clumps landing (73.8-75 s).
 - Step 9: c26 slot Thu 3 Dec 9 AM ET was ~47 h away (< 60 h): made **c26-cast-iron-myths** (soap, even heating, tomatoes, rust, metal utensils), 7 tt slides, row `ready` (Lodge, America's Test Kitchen, Virginia Tech News).
+
+## 2026-12-02 (laptop) furnace-heat-exchanger-3d
+- Approved cover A, scheduled for Tue 8 Dec 2026 AM: TikTok 6b0f634ac64318af5250e023, YT 6b0f634dc64318af5250e0bc, IG 6b0f634f5cc14d2c86ac9270. 
