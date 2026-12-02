@@ -983,3 +983,12 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Covers: 3 fal.ai heroes (MEDIUM, first try each), no stray text. A (basement flooded like a pool in a lightning storm) suggested; B (dead pump/flooded vs green pump/dry split, REF before/after); C (pit close-up).
 - Open for the laptop: rigid bake + --bake-fluid before the final; on GPU check the wet-soil line reads at 10-18 s, the seep beads at 27.6-30.5 s, pebbles land around the pipe ~35-36 s, beads inside the semi-transparent drain pipe read at 38-44 s, the flap slam at ~58.2 s, the power-off at ~64.1 s. timeline.js: 97 type/caption layers, 121 audio layers, nothing outside the safe box.
 - Step 9: no carousel. c27 (Sat 5 Dec 9 AM ET) is ~70 h away at 16:15 UTC (> 60 h); a later run makes it.
+
+## 2026-12-02 (cloud, ~16:20-17:20 UTC) potholes-come-back-3d (3d-64, Sat 5 Dec PM)
+- VO take 1 = 74.80 s (234 words, ~1,250 characters). Longest VO gap 0.48 s. Video 76.18 s, 2,285 frames.
+- REF watched (Nexlev) + thumbnail pulled (vidIQ): Things Explained qeYe2Sw9qi8, 2.6M; its cover (character frame) fails the glance test, not used. Applied: failed-patch loop + pumping reveal, moved up front in one road section.
+- Facts: PennDOT / TxDOT / MDOT / WisDOT pothole lifecycle, USGS ~9 % ice expansion, FAA/DOT pumping definition, NCHRP + CBS MN + Equipment World on winter cold patch, Caltrans / Iowa DOT / U Arkansas on square cuts + sealed edges. No costs or counts claimed.
+- 8 CPU stills checked twice; fixed: soil ended in frame (bottom to -1400, water table off), wet base too teal, cold patch glow too pink, layer shot framed on sky; layer labels' anchors moved on screen.
+- fx: hdri sunset (background on), glare, particles (2 rain + mud spray), rigid (6 asphalt chunks at the break + 40 cold-patch lumps; laptop bake), Mantaflow squirt at the crack (res 48, 3.2 s, --bake-fluid only), scatter (trees + grass on the verge), engine cycles.
+- Covers: 3 fal.ai heroes first try, no stray text. A (tire into the pothole, water squirting, soaked void) suggested.
+- Open for the laptop: rigid + fluid bake; car passes p1/p2 windows touch for ~0.06 s at 33.0 s (car off screen then, check); on GPU check the 5 cm lift + gap read at 21-29 s, squirt beads at 34-41 s, chunks fall at ~46.4 s, lumps at ~50.7 s.
