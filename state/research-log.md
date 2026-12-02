@@ -26,3 +26,8 @@
 | 2 Dec 2026 | Nexlev watch_youtube_video_and_ask, vidIQ get_images | REF qeYe2Sw9qi8 (3d-64) | 132 s story: fixed Monday back Friday, two failed repairs, truck squirts muddy water, late cutaway: clogged drain + soaked sub-base + pumping; cover = character frame |
 | 2 Dec 2026 | vidIQ vidiq_outliers (Shorts) + instagram_tiktok_outlier_search | why potholes form / pothole 3D | You Built It dirt->road 5.7M; Things Explained bridge bump 706K/1 day; IG driveway cracks 985K 269x; IG pothole repair timelapse 2M; TikTok REF 974K 168x |
 | 2 Dec 2026 | vidIQ vidiq_score_title (x2) | 3d-64 titles | "Why Potholes Keep Coming Back" 84, "How a Pothole Really Forms" 82. ~2,331 credits left |
+
+## 2026-12-02 (cloud ~19:00 UTC) pipe-burst-not-frozen-3d (3d-66)
+- vidIQ balance 2,281. vidiq_outliers Shorts "frozen pipe burst" (flood clips 6-17x, no explainers), vidiq_instagram_tiktok_outlier_search (builtworld.explained wardrobe/outside wall 139x, plumber spray-in-wall 4.3x, frozen hose 292x, yoursites.co 3D floor 61x), vidiq_keyword_research "why do pipes burst" (frozen pipes ~49.7K/mo, frozen pipe burst ~5.3K/mo). vidiq_get_images REF thumbnail.
+- Nexlev watch_youtube_video_and_ask on REF y-LnAAIQbOE (one-mechanism step-by-step side cutaway).
+- WebFetch blocked (livescience, multco, jlconline): search extracts used.
