@@ -1103,8 +1103,8 @@ if FLUID_BAKE: fx.bake_fluid(FL_DOM)
 # ================= export cues, events and projected anchors for the typography =================
 def W(o, p=(0, 0, 0)): return ("obj", o, p)
 AP = {
-    "waterTableL": W(WTL, (-300, 0, 0)), "waterTableR": W(WTL, (700, 0, 0)), "wall": (-12, 0, -120), "wallBottom": (-25, 0, -235), "seam": (0, 0, FZ),
-    "crack": (121, 0, -250), "drain": (32, 0, DZ), "drainBack": (200, 488, DZ), "gravel": (120, 0, -278), "footing": (-15, 0, -272),
+    "waterTableL": W(WTL, (-110, 0, 0)), "waterTableR": W(WTL, (700, 0, 0)), "wall": (-12, 0, -120), "wallBottom": (-25, 0, -235), "seam": (0, 0, FZ),
+    "crack": (121, 0, -250), "drain": (32, 0, DZ), "drainBack": (200, 488, DZ), "gravel": (120, 0, -278), "footing": (8, 0, -264),
     "pit": (PX, 0, -270), "pitTop": (PX, 0, FZ), "pump": (PX, 10, PZ0 + 14), "float": W(FLOAT), "valve": (PX, 10, VZ), "outlet": (760, 10, GZ + 6),
     "pipeUp": (PX, 10, -60), "battery": (310, 55, FZ + 26), "backup": (PX + 9, 14, PZ0 + 45), "basement": (210, 260, -150), "floor": (210, 200, FZ),
 }
