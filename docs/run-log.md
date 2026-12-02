@@ -984,7 +984,7 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Open for the laptop: rigid bake + --bake-fluid before the final; on GPU check the wet-soil line reads at 10-18 s, the seep beads at 27.6-30.5 s, pebbles land around the pipe ~35-36 s, beads inside the semi-transparent drain pipe read at 38-44 s, the flap slam at ~58.2 s, the power-off at ~64.1 s. timeline.js: 97 type/caption layers, 121 audio layers, nothing outside the safe box.
 - Step 9: no carousel. c27 (Sat 5 Dec 9 AM ET) is ~70 h away at 16:15 UTC (> 60 h); a later run makes it.
 
-## 2026-12-02 (cloud, ~16:20-17:20 UTC) potholes-come-back-3d (3d-64, Sat 5 Dec PM)
+## 2026-12-02 (cloud, ~16:00-16:27 UTC) potholes-come-back-3d (3d-64, Sat 5 Dec PM)
 - VO take 1 = 74.80 s (234 words, ~1,250 characters). Longest VO gap 0.48 s. Video 76.18 s, 2,285 frames.
 - REF watched (Nexlev) + thumbnail pulled (vidIQ): Things Explained qeYe2Sw9qi8, 2.6M; its cover (character frame) fails the glance test, not used. Applied: failed-patch loop + pumping reveal, moved up front in one road section.
 - Facts: PennDOT / TxDOT / MDOT / WisDOT pothole lifecycle, USGS ~9 % ice expansion, FAA/DOT pumping definition, NCHRP + CBS MN + Equipment World on winter cold patch, Caltrans / Iowa DOT / U Arkansas on square cuts + sealed edges. No costs or counts claimed.
