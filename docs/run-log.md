@@ -1016,7 +1016,7 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Covers: 3 fal.ai heroes first try, no stray text. A suggested. B has a burning fireplace in the room (contradicts "no flame"): regenerate B or skip it.
 - Open for the laptop: rigid + fluid bake; on GPU check the warm band reads at 4.8-11.5 s, the trench drop at 12-15 s, the clods + backfill at 25.3-26.5 s, beads visible on the pipes at 28-36 s, the summer swap at 62.4 s (snow off, grass on) and back to snow for the CTA. "How It's Built #50" assumes 3d-65 = #48, 3d-66 = #49.
 
-## 2026-12-02 (cloud, ~19:32-20:05 UTC) ice-dam-never-3d (3d-65, Sun 6 Dec AM)
+## 2026-12-02 (cloud, ~19:32-19:41 UTC) ice-dam-never-3d (3d-65, Sun 6 Dec AM)
 - The 16:27Z claim of another run had no files after 3 h: renewed at 19:32Z and prepared from scratch (no VO existed, so no double recording).
 - VO take 1 = 72.24 s (236 words, ~1,250 characters; 22229 ElevenLabs characters left after). Longest VO gap 0.56 s. Video 73.62 s.
 - REF watched (Nexlev, The World of B l0mTXtWX3-I) + thumbnails (vidIQ: World of B + PETOPIA H6-VW-HNA8M): NEVER claim + wrong-vs-right fix. vidIQ keywords (ice dams ~12.3K/mo, prevention ~9.6K, roof ice dams +94 %), 2 title scores (93/85).
