@@ -970,3 +970,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Covers: 3 fal.ai heroes (MEDIUM, first try each), no stray text. B (tar-coated burning flue vs clean flue, REF split) suggested; A (cutaway chimney on a snowy house at night); C (close: open damper, fire up the liner).
 - Open for the laptop: rigid bake + `--bake-fluid` before the final (chunks/debris float in the cloud stills, expected); on GPU check the creosote layers read as black tar at 36-40 s, the flue flames are not one blown-out bar at 43.5-50 s (glare), the heat beads through the brick at 51-52.6 s, the damper motion reads at 53-60 s, the debris lands on the shelf at 62.5-64 s. The house interior is simple boxes (no furniture): fine for a section, add dressing only if Rizky asks.
 - Step 9: no carousel tonight. c27 (Sat 5 Dec 9 AM ET) is ~72 h away (> 60 h); the next run makes it.
+
+## 2026-12-02 (laptop) thermostat-wall-never-3d
+- Approved cover B, scheduled for Fri 4 Dec 2026 AM: TikTok 6b1034e3ff593e8eb8a7e594, YT 6b1034e64a5b2d7f9f827a8d, IG manual. FB 6b1034e8ff593e8eb8a7e717; v2 upload
