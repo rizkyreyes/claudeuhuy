@@ -1074,8 +1074,8 @@ WINC = ((-60, -170, 150), (-60, 30, 165), 28)
 FAUC = ((150, -160, 135), (FX, -30, 98), 32)
 TRAPW = ((10, -290, 85), (10, PY, 58), 30)
 SHOTS = [  # (t, cam loc, target, lens[, "cut"])
-    (0.0, (-138, -86, 82), (-5, PY, 52), 28),                                      # hook: ice plug left, split + spray right
-    (C["and"] - 0.2, (-140, -118, 92), (0, PY, 54), 28),
+    (0.0, (-165, -120, 86), (-32, PY, 52), 28),                                      # hook: ice plug left, split + spray right
+    (C["and"] - 0.2, (-160, -132, 90), (-28, PY, 54), 28),
     (C["and"] + 0.3, (20, -430, 140), (15, 0, 112), 28, "cut"),                      # the drywall slides in, the stain spreads
     (C["thaws"] + 0.6, (20, -460, 145), (15, 0, 112), 28),
     (C["heres"], (-15, -380, 120), (-15, 0, 95), 28, "cut"),                        # the pipe in the cold outside wall
