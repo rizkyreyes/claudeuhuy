@@ -1035,7 +1035,7 @@ if FLUID_BAKE: fx.bake_fluid(FL_DOM)
 
 # ================= export cues, events and projected anchors for the typography =================
 def W(o, p=(0, 0, 0)): return ("obj", o, p)
-AP = {"asphalt": (-110, 0, -6), "base": (-110, 0, -28), "soil": (-110, 0, -150), "crack": (70, 0, -4), "ice": W(ICE), "gap": (SPX, 0, AZ + 1),
+AP = {"asphalt": (-30, 0, -6), "base": (-10, 0, -28), "soil": (-20, 0, -110), "crack": (70, 0, -4), "ice": W(ICE), "gap": (SPX, 0, AZ + 1),
       "spot": (SPX, SPY, 0), "spotSec": (SPX, 0, -6), "baseSpot": (SPX, 0, -38), "patch": (SPX, 0, 0), "edge": (1, 0, -4), "seal": (120, 0, 0), "hole": (SPX, SPY, -10)}
 anchors = {k: [] for k in AP}
 for fr in range(1, FRAMES + 1):
