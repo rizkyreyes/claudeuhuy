@@ -1,7 +1,7 @@
 # Publish pack: furnace-heat-exchanger-3d (3d-51), target Tue 8 Dec 2026 AM
 
-Nothing is posted until Rizky says "setuju" on the final video + caption. AM video of Tue 8 Dec (PM = 3d-52 frozen-pipe-burst-3d): check Buffer first.
-Teased by 3d-43 pot lid ("NEXT: YOUR FURNACE"). Ends on "NEXT: WHY FROZEN PIPES BURST" = 3d-52 frozen-pipe-burst-3d (Tue 8 Dec PM, the next video posted).
+Nothing is posted until Rizky says "setuju" on the final video + caption. AM video of Tue 8 Dec: check Buffer first.
+Teased by 3d-43 pot lid ("NEXT: YOUR FURNACE"). Ends on "NEXT: YOUR OUTDOOR FAUCET" = 3d-53 frost-free-spigot-3d (Wed 9 Dec AM, the next video posted).
 
 ## YouTube title (21 Nov rule: ~30 chars, no hashtags)
 - **The Wall Inside Your Furnace** (28 chars) — vidIQ score 85
@@ -31,7 +31,7 @@ Quick winter check: change the filter, get the furnace looked at once a year, an
 
 Add to the "How It's Built" playlist. Related video: 3d-50a gas meter (same "gas in your home" theme).
 
-## Slots (Tuesday, AM video; PM = frozen pipes at TikTok 6 PM / YT 8 PM)
+## Slots (Tuesday, AM video)
 | Platform | ET | WIB |
 |---|---|---|
 | TikTok (Buffer) | Tue 8 Dec, 9:00 AM | Tue 8 Dec, 21:00 |
