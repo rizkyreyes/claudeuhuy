@@ -1022,8 +1022,8 @@ else: fx.bake_rigid(max(1, F(C["buried"]) - 10), FRAMES)
 if FLUID_BAKE: fx.bake_fluid(FL_DOM)
 
 # ================= export cues, events and projected anchors for the typography =================
-AP = {"deep": (1500, 0, -420), "surface": (1500, 0, 8), "trench": (1300, 0, -60), "bore": (1500, 0, -1800), "loop": (1100, 0, -132), "pipe": (1400, 0, -150),
-      "ret": (1400, 0, -115), "fill": (360, 0, -115), "heatpump": (240, 0, -150), "comp": (205, 0, -260), "coil": (285, 0, -200), "duct": (250, 0, -60),
+AP = {"deep": (1500, 0, -420), "surface": (1500, 0, 8), "trench": (1300, 0, -60), "bore": (1500, 0, -1800), "loop": (1100, 0, -132), "pipe": (1700, 0, -150),
+      "ret": (1800, 0, -115), "fill": (360, 0, -115), "heatpump": (240, 0, -150), "comp": (205, 0, -260), "coil": (285, 0, -200), "duct": (250, 0, -60),
       "register": (250, 0, 0), "room": (0, 300, 150), "yard": (1300, 0, 10), "house": (0, 0, 420)}
 anchors = {k: [] for k in AP}
 for fr in range(1, FRAMES + 1):
