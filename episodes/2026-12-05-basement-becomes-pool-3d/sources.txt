@@ -1,0 +1,45 @@
+Sources: basement-becomes-pool-3d (3d-63), checked 2 Dec 2026 (cloud). WebFetch was blocked by the cloud network policy for ag.ndsu.edu and
+fargond.gov, so these claims rest on search-result extracts of the pages below; the laptop can re-open them.
+
+Claim: after heavy rain or snowmelt the soil fills with water and the water table rises; groundwater pushes on basement walls and up under the slab (hydrostatic pressure)
+- Wikipedia, Basement waterproofing (hydrostatic pressure from groundwater on walls and floor). https://en.wikipedia.org/wiki/Basement_waterproofing
+- PNNL Building America Solution Center, footing drain pipe (water forced upward by hydrostatic pressure is collected by interior drains and routed to a sump). https://basc.pnnl.gov/resource-guides/footing-drain-pipe
+- Angi, groundwater in your basement. https://angi.com/articles/your-basement-risk-damage-groundwater.htm
+- Fargo ND, how sump pumps work (drain tile catches rain and snowmelt around the house). https://fargond.gov/live/property-ownership/sump-pumps/how-sump-pumps-work
+
+Claim: if the ground is soaked to the top, the bottom of an 8 ft wall takes about 500 lb per square foot
+- Physics: water weighs 62.4 lb/ft3 (ICC sample doc, multiple engineering sources); hydrostatic pressure = 62.4 x depth = 62.4 x 8 = 499 psf at 8 ft.
+  https://shop.iccsafe.org/media/wysiwyg/material/4036S24-Sample.pdf
+  https://bpc-website.pages.dev/science/ (works the same 8 ft example to ~499 psf; commercial page, used only as a cross-check)
+  Note: this is the water pressure alone, fully saturated soil; soil pressure is extra and not claimed.
+
+Claim: water often enters at the seam where the wall meets the floor (cove joint), the weakest spot
+- EPP Concrete (cove joint: wall, footer and floor are separate pours; water comes through when pressure builds). https://eppconcrete.com/?p=10057
+- EngineerFix, how to stop ground water from entering your basement (joint = point of least resistance). https://engineerfix.com/how-to-stop-ground-water-from-entering-your-basement/
+
+Claim: drain tile = perforated pipe in gravel beside the footing, under the floor; carries water to the sump pit
+- PNNL BASC footing drain pipe + drainage tile wrapped in fabric (4 in perforated pipe, >= 6 in clean gravel, beside the footing). https://basc.pnnl.gov/resource-guides/footing-drain-pipe
+  https://basc.pnnl.gov/building-science-measures/drainage-tile-wrapped-fabric-filter
+- Ask The Builder, foundation drain tile (alongside the footing). https://www.askthebuilder.com/foundation-drain-tile/
+- HGTV, interior basement drainage systems (channel cut in the slab near the walls, tile under the floor leads to a sump pit). https://www.hgtv.com/how-to/home-improvement/basement-drainage-systems
+- NDSU Extension AE1573 Sump Pump Questions (sump = pit where water from drain tile collects). https://www.ag.ndsu.edu/PUBLICATIONS/home-farm/sump-pump-questions
+
+Claim: pump with a float; water rises, float lifts, switches the pump on; pumps water up a pipe and out
+- HowStuffWorks sump pump; Wikipedia Sump pump; Pentair sump pump FAQ (vertical float switch). https://home.howstuffworks.com/sump-pump.htm
+  https://en.wikipedia.org/wiki/Sump_pump  https://www.pentair.com/content/pentair/en-us/education-support/frequently-asked-questions/sump-pump-info-faq.html
+
+Claim: discharge often 10 ft or more from the house so it doesn't soak back in
+- Fairfax County VA new-home sump discharge policy (at least 10 ft from the foundation). https://www.fairfaxcounty.gov/landdevelopment/sites/landdevelopment/files/assets/documents/20-07-sump-pump-discharge-policy-for-new-homes.pdf
+- Algoma WI ordinance (10 ft from any foundation). https://ecode360.com/30692457
+- Arlington Heights IL recommendations (10 ft). https://cms2.revize.com/revize/arlington/Sump%20Pump%20-%20Downspout%20Recommendations.pdf
+- Angi / EngineerFix: 10-20 ft. Local rules vary (Strathcona AB: 5 ft), hence "often".
+
+Claim: check valve stops the water falling back into the pit when the pump stops
+- Lowe's backup sump pump project; NDSU AE1573. https://www.lowes.com/projects/repair-and-maintain/backup-sump-pump-bg/project
+
+Claim: storms that raise the water also knock out power; no power = no pump; many homes add a battery backup pump with a higher float
+- Lowe's (backup pump with a float set higher than the primary). https://www.lowes.com/projects/repair-and-maintain/backup-sump-pump-bg/project
+- Roto-Rooter FAQ, why you need a battery backup (storms cause outages that stop the primary pump). https://www.rotorooter.com/frequently-asked-questions/sump-pumps/why-do-i-need-a-battery-backup-for-my-sump-pump
+- Star Tribune, your sump pump is guaranteed to fail sometime. https://m.startribune.com/your-sump-pump-is-guaranteed-to-fail-sometime-here-s-a-backup-plan/425468673/
+
+Dropped: FEMA "one inch of water = $25,000" (FEMA pages disagree: one inch vs five inches), pump lifespan (3-5 vs 7-10 years).
