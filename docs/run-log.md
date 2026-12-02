@@ -973,3 +973,13 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 
 ## 2026-12-02 (laptop) thermostat-wall-never-3d
 - Approved cover B, scheduled for Fri 4 Dec 2026 AM: TikTok 6b1034e3ff593e8eb8a7e594, YT 6b1034e64a5b2d7f9f827a8d, IG manual. FB 6b1034e8ff593e8eb8a7e717; v2 upload
+
+## 2026-12-02 (cloud, ~15:00-16:20 UTC) basement-becomes-pool-3d (3d-63, Sat 5 Dec AM)
+- Claimed 14:5x UTC. VO take 1 = 74.72 s (240 words, ~1,250 characters; 23,259 left after). Longest VO gap 0.56 s. Video 76.10 s, 2,283 frames.
+- REF watched (Nexlev watch_youtube_video_and_ask) + cover pulled (vidIQ get_images): Low Poly Films LFH7PrA2ZN4, 10.2M, problem -> fix chain, side cutaway cover. Applied: problem -> fix chain + "becomes a swimming pool" hook shown as the flooded basement in frame 0.
+- Facts: hydrostatic 62.4 lb/ft3 x 8 ft = ~500 psf (water alone), cove joint, drain tile in gravel beside the footing, float switch, 10 ft discharge (several local codes; "often"), check valve, battery backup with a higher float. Dropped FEMA "1 inch = $25,000" (FEMA pages disagree 1 vs 5 in). WebFetch blocked for ag.ndsu.edu + fargond.gov (search extracts used).
+- Blender 5.2.3 installed in the cloud; 8 CPU stills (25 %, 8 samples) checked twice; fixed: soil read as water (too teal) -> brown dry / grey wet, wide shot too far, soil ended mid-frame (bottom to -1400), pit water too bright, footing label anchor off-screen (label dropped), water-table label anchor moved.
+- fx: hdri night, glare, particles (3 rain emitters), rigid (36 gravel pebbles onto the drain tile; bake on the laptop, cloud uses --no-rigid-bake), Mantaflow outlet splash (res 48, 3.5 s, only with --bake-fluid), scatter (grass on both lawns + pebbles on the trench gravel), engine cycles. No unexplained "[fx] skipped".
+- Covers: 3 fal.ai heroes (MEDIUM, first try each), no stray text. A (basement flooded like a pool in a lightning storm) suggested; B (dead pump/flooded vs green pump/dry split, REF before/after); C (pit close-up).
+- Open for the laptop: rigid bake + --bake-fluid before the final; on GPU check the wet-soil line reads at 10-18 s, the seep beads at 27.6-30.5 s, pebbles land around the pipe ~35-36 s, beads inside the semi-transparent drain pipe read at 38-44 s, the flap slam at ~58.2 s, the power-off at ~64.1 s. timeline.js: 97 type/caption layers, 121 audio layers, nothing outside the safe box.
+- Step 9: no carousel. c27 (Sat 5 Dec 9 AM ET) is ~70 h away at 16:15 UTC (> 60 h); a later run makes it.
