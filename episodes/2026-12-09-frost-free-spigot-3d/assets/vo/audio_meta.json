@@ -1,0 +1,1432 @@
+{
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "modelId": "eleven_v4_turbo",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "The valve on a frost-free outdoor faucet isn't behind the handle. It sits inside your house, as much as a foot behind the wall. And one garden hose can still make it burst. An old-style spigot shuts the water off right at the outside wall. So all winter, water sits in the coldest spot of the house. When it freezes, ice takes up about nine percent more room, and the pipe splits. The frost-free version moves the shutoff indoors. The handle outside turns a long metal rod. The rod runs through a tube to a rubber washer and a seat in the heated part of the house. Turn the handle, and the washer presses against the seat, so the water stops where it's warm. Everything outside that point is just an empty tube. It's installed with a slight downward slope toward the outside, so the water left in the tube runs out of the spout. Now screw on a garden hose and leave it there. The hose blocks the spout, so the water can't drain. It stays in the tube, freezes, and splits it. And because the split is inside your wall, you often won't see it until spring, when you open the faucet and water sprays into the wall instead of out the spout. So before the first freeze, unscrew the hose. Is your garden hose still hooked up outside? Tell me in the comments.",
+   "wav": "vo.wav",
+   "duration": 72.72,
+   "speechStart": 0,
+   "speechEnd": 72.8,
+   "words": [
+    {
+     "id": "w0",
+     "text": "The",
+     "start": 0,
+     "end": 0.133
+    },
+    {
+     "id": "w1",
+     "text": "valve",
+     "start": 0.16,
+     "end": 0.44
+    },
+    {
+     "id": "w2",
+     "text": "on",
+     "start": 0.48,
+     "end": 0.58
+    },
+    {
+     "id": "w3",
+     "text": "a",
+     "start": 0.6,
+     "end": 0.64
+    },
+    {
+     "id": "w4",
+     "text": "frost-free",
+     "start": 0.72,
+     "end": 1.36
+    },
+    {
+     "id": "w5",
+     "text": "outdoor",
+     "start": 1.44,
+     "end": 1.76
+    },
+    {
+     "id": "w6",
+     "text": "faucet",
+     "start": 1.84,
+     "end": 2.32
+    },
+    {
+     "id": "w7",
+     "text": "isn't",
+     "start": 2.44,
+     "end": 2.64
+    },
+    {
+     "id": "w8",
+     "text": "behind",
+     "start": 2.72,
+     "end": 3.04
+    },
+    {
+     "id": "w9",
+     "text": "the",
+     "start": 3.12,
+     "end": 3.2
+    },
+    {
+     "id": "w10",
+     "text": "handle.",
+     "start": 3.28,
+     "end": 3.88
+    },
+    {
+     "id": "w11",
+     "text": "It",
+     "start": 4.08,
+     "end": 4.16
+    },
+    {
+     "id": "w12",
+     "text": "sits",
+     "start": 4.24,
+     "end": 4.56
+    },
+    {
+     "id": "w13",
+     "text": "inside",
+     "start": 4.64,
+     "end": 5.04
+    },
+    {
+     "id": "w14",
+     "text": "your",
+     "start": 5.12,
+     "end": 5.2
+    },
+    {
+     "id": "w15",
+     "text": "house,",
+     "start": 5.36,
+     "end": 5.68
+    },
+    {
+     "id": "w16",
+     "text": "as",
+     "start": 5.72,
+     "end": 5.76
+    },
+    {
+     "id": "w17",
+     "text": "much",
+     "start": 5.84,
+     "end": 5.92
+    },
+    {
+     "id": "w18",
+     "text": "as",
+     "start": 6,
+     "end": 6.04
+    },
+    {
+     "id": "w19",
+     "text": "a",
+     "start": 6.08,
+     "end": 6.24
+    },
+    {
+     "id": "w20",
+     "text": "foot",
+     "start": 6.32,
+     "end": 6.56
+    },
+    {
+     "id": "w21",
+     "text": "behind",
+     "start": 6.64,
+     "end": 6.8
+    },
+    {
+     "id": "w22",
+     "text": "the",
+     "start": 6.84,
+     "end": 6.88
+    },
+    {
+     "id": "w23",
+     "text": "wall.",
+     "start": 6.96,
+     "end": 7.68
+    },
+    {
+     "id": "w24",
+     "text": "And",
+     "start": 7.8,
+     "end": 7.92
+    },
+    {
+     "id": "w25",
+     "text": "one",
+     "start": 8,
+     "end": 8.16
+    },
+    {
+     "id": "w26",
+     "text": "garden",
+     "start": 8.24,
+     "end": 8.48
+    },
+    {
+     "id": "w27",
+     "text": "hose",
+     "start": 8.56,
+     "end": 8.8
+    },
+    {
+     "id": "w28",
+     "text": "can",
+     "start": 8.88,
+     "end": 9.12
+    },
+    {
+     "id": "w29",
+     "text": "still",
+     "start": 9.2,
+     "end": 9.44
+    },
+    {
+     "id": "w30",
+     "text": "make",
+     "start": 9.52,
+     "end": 9.6
+    },
+    {
+     "id": "w31",
+     "text": "it",
+     "start": 9.68,
+     "end": 9.76
+    },
+    {
+     "id": "w32",
+     "text": "burst.",
+     "start": 9.96,
+     "end": 10.64
+    },
+    {
+     "id": "w33",
+     "text": "An",
+     "start": 10.72,
+     "end": 10.8
+    },
+    {
+     "id": "w34",
+     "text": "old-style",
+     "start": 10.88,
+     "end": 11.36
+    },
+    {
+     "id": "w35",
+     "text": "spigot",
+     "start": 11.44,
+     "end": 11.92
+    },
+    {
+     "id": "w36",
+     "text": "shuts",
+     "start": 11.96,
+     "end": 12.16
+    },
+    {
+     "id": "w37",
+     "text": "the",
+     "start": 12.2,
+     "end": 12.24
+    },
+    {
+     "id": "w38",
+     "text": "water",
+     "start": 12.32,
+     "end": 12.56
+    },
+    {
+     "id": "w39",
+     "text": "off",
+     "start": 12.72,
+     "end": 12.88
+    },
+    {
+     "id": "w40",
+     "text": "right",
+     "start": 12.96,
+     "end": 13.04
+    },
+    {
+     "id": "w41",
+     "text": "at",
+     "start": 13.12,
+     "end": 13.16
+    },
+    {
+     "id": "w42",
+     "text": "the",
+     "start": 13.2,
+     "end": 13.36
+    },
+    {
+     "id": "w43",
+     "text": "outside",
+     "start": 13.6,
+     "end": 13.84
+    },
+    {
+     "id": "w44",
+     "text": "wall.",
+     "start": 13.96,
+     "end": 14.48
+    },
+    {
+     "id": "w45",
+     "text": "So",
+     "start": 14.6,
+     "end": 14.72
+    },
+    {
+     "id": "w46",
+     "text": "all",
+     "start": 14.8,
+     "end": 14.96
+    },
+    {
+     "id": "w47",
+     "text": "winter,",
+     "start": 15.16,
+     "end": 15.52
+    },
+    {
+     "id": "w48",
+     "text": "water",
+     "start": 15.6,
+     "end": 15.92
+    },
+    {
+     "id": "w49",
+     "text": "sits",
+     "start": 15.96,
+     "end": 16.16
+    },
+    {
+     "id": "w50",
+     "text": "in",
+     "start": 16.2,
+     "end": 16.24
+    },
+    {
+     "id": "w51",
+     "text": "the",
+     "start": 16.32,
+     "end": 16.48
+    },
+    {
+     "id": "w52",
+     "text": "coldest",
+     "start": 16.56,
+     "end": 16.96
+    },
+    {
+     "id": "w53",
+     "text": "spot",
+     "start": 17.04,
+     "end": 17.28
+    },
+    {
+     "id": "w54",
+     "text": "of",
+     "start": 17.32,
+     "end": 17.36
+    },
+    {
+     "id": "w55",
+     "text": "the",
+     "start": 17.44,
+     "end": 17.52
+    },
+    {
+     "id": "w56",
+     "text": "house.",
+     "start": 17.72,
+     "end": 18.32
+    },
+    {
+     "id": "w57",
+     "text": "When",
+     "start": 18.36,
+     "end": 18.4
+    },
+    {
+     "id": "w58",
+     "text": "it",
+     "start": 18.48,
+     "end": 18.64
+    },
+    {
+     "id": "w59",
+     "text": "freezes,",
+     "start": 18.72,
+     "end": 19.28
+    },
+    {
+     "id": "w60",
+     "text": "ice",
+     "start": 19.36,
+     "end": 19.6
+    },
+    {
+     "id": "w61",
+     "text": "takes",
+     "start": 19.72,
+     "end": 19.84
+    },
+    {
+     "id": "w62",
+     "text": "up",
+     "start": 19.92,
+     "end": 20
+    },
+    {
+     "id": "w63",
+     "text": "about",
+     "start": 20.16,
+     "end": 20.32
+    },
+    {
+     "id": "w64",
+     "text": "nine",
+     "start": 20.4,
+     "end": 20.48
+    },
+    {
+     "id": "w65",
+     "text": "percent",
+     "start": 20.64,
+     "end": 21.04
+    },
+    {
+     "id": "w66",
+     "text": "more",
+     "start": 21.16,
+     "end": 21.28
+    },
+    {
+     "id": "w67",
+     "text": "room,",
+     "start": 21.44,
+     "end": 21.84
+    },
+    {
+     "id": "w68",
+     "text": "and",
+     "start": 21.88,
+     "end": 21.92
+    },
+    {
+     "id": "w69",
+     "text": "the",
+     "start": 22,
+     "end": 22.08
+    },
+    {
+     "id": "w70",
+     "text": "pipe",
+     "start": 22.2,
+     "end": 22.32
+    },
+    {
+     "id": "w71",
+     "text": "splits.",
+     "start": 22.36,
+     "end": 23.28
+    },
+    {
+     "id": "w72",
+     "text": "The",
+     "start": 23.36,
+     "end": 23.44
+    },
+    {
+     "id": "w73",
+     "text": "frost-free",
+     "start": 23.48,
+     "end": 24
+    },
+    {
+     "id": "w74",
+     "text": "version",
+     "start": 24.08,
+     "end": 24.48
+    },
+    {
+     "id": "w75",
+     "text": "moves",
+     "start": 24.6,
+     "end": 24.72
+    },
+    {
+     "id": "w76",
+     "text": "the",
+     "start": 24.76,
+     "end": 24.8
+    },
+    {
+     "id": "w77",
+     "text": "shutoff",
+     "start": 24.88,
+     "end": 25.36
+    },
+    {
+     "id": "w78",
+     "text": "indoors.",
+     "start": 25.56,
+     "end": 26.32
+    },
+    {
+     "id": "w79",
+     "text": "The",
+     "start": 26.36,
+     "end": 26.4
+    },
+    {
+     "id": "w80",
+     "text": "handle",
+     "start": 26.48,
+     "end": 26.72
+    },
+    {
+     "id": "w81",
+     "text": "outside",
+     "start": 26.8,
+     "end": 27.36
+    },
+    {
+     "id": "w82",
+     "text": "turns",
+     "start": 27.48,
+     "end": 27.64
+    },
+    {
+     "id": "w83",
+     "text": "a",
+     "start": 27.68,
+     "end": 27.84
+    },
+    {
+     "id": "w84",
+     "text": "long",
+     "start": 28,
+     "end": 28.16
+    },
+    {
+     "id": "w85",
+     "text": "metal",
+     "start": 28.24,
+     "end": 28.48
+    },
+    {
+     "id": "w86",
+     "text": "rod.",
+     "start": 28.56,
+     "end": 29.28
+    },
+    {
+     "id": "w87",
+     "text": "The",
+     "start": 29.36,
+     "end": 29.44
+    },
+    {
+     "id": "w88",
+     "text": "rod",
+     "start": 29.6,
+     "end": 29.76
+    },
+    {
+     "id": "w89",
+     "text": "runs",
+     "start": 29.84,
+     "end": 30.08
+    },
+    {
+     "id": "w90",
+     "text": "through",
+     "start": 30.16,
+     "end": 30.24
+    },
+    {
+     "id": "w91",
+     "text": "a",
+     "start": 30.32,
+     "end": 30.4
+    },
+    {
+     "id": "w92",
+     "text": "tube",
+     "start": 30.6,
+     "end": 30.8
+    },
+    {
+     "id": "w93",
+     "text": "to",
+     "start": 30.84,
+     "end": 30.88
+    },
+    {
+     "id": "w94",
+     "text": "a",
+     "start": 30.96,
+     "end": 31.04
+    },
+    {
+     "id": "w95",
+     "text": "rubber",
+     "start": 31.12,
+     "end": 31.36
+    },
+    {
+     "id": "w96",
+     "text": "washer",
+     "start": 31.6,
+     "end": 31.84
+    },
+    {
+     "id": "w97",
+     "text": "and",
+     "start": 31.88,
+     "end": 31.92
+    },
+    {
+     "id": "w98",
+     "text": "a",
+     "start": 32.04,
+     "end": 32.16
+    },
+    {
+     "id": "w99",
+     "text": "seat",
+     "start": 32.32,
+     "end": 32.48
+    },
+    {
+     "id": "w100",
+     "text": "in",
+     "start": 32.52,
+     "end": 32.56
+    },
+    {
+     "id": "w101",
+     "text": "the",
+     "start": 32.64,
+     "end": 32.72
+    },
+    {
+     "id": "w102",
+     "text": "heated",
+     "start": 32.76,
+     "end": 33.04
+    },
+    {
+     "id": "w103",
+     "text": "part",
+     "start": 33.12,
+     "end": 33.2
+    },
+    {
+     "id": "w104",
+     "text": "of",
+     "start": 33.28,
+     "end": 33.32
+    },
+    {
+     "id": "w105",
+     "text": "the",
+     "start": 33.36,
+     "end": 33.44
+    },
+    {
+     "id": "w106",
+     "text": "house.",
+     "start": 33.84,
+     "end": 34.293
+    },
+    {
+     "id": "w107",
+     "text": "Turn",
+     "start": 34.347,
+     "end": 34.4
+    },
+    {
+     "id": "w108",
+     "text": "the",
+     "start": 34.44,
+     "end": 34.48
+    },
+    {
+     "id": "w109",
+     "text": "handle,",
+     "start": 34.56,
+     "end": 35.067
+    },
+    {
+     "id": "w110",
+     "text": "and",
+     "start": 35.093,
+     "end": 35.12
+    },
+    {
+     "id": "w111",
+     "text": "the",
+     "start": 35.2,
+     "end": 35.28
+    },
+    {
+     "id": "w112",
+     "text": "washer",
+     "start": 35.48,
+     "end": 35.68
+    },
+    {
+     "id": "w113",
+     "text": "presses",
+     "start": 35.76,
+     "end": 36.08
+    },
+    {
+     "id": "w114",
+     "text": "against",
+     "start": 36.24,
+     "end": 36.4
+    },
+    {
+     "id": "w115",
+     "text": "the",
+     "start": 36.48,
+     "end": 36.56
+    },
+    {
+     "id": "w116",
+     "text": "seat,",
+     "start": 36.68,
+     "end": 36.88
+    },
+    {
+     "id": "w117",
+     "text": "so",
+     "start": 36.96,
+     "end": 37.04
+    },
+    {
+     "id": "w118",
+     "text": "the",
+     "start": 37.12,
+     "end": 37.2
+    },
+    {
+     "id": "w119",
+     "text": "water",
+     "start": 37.36,
+     "end": 37.52
+    },
+    {
+     "id": "w120",
+     "text": "stops",
+     "start": 37.6,
+     "end": 37.92
+    },
+    {
+     "id": "w121",
+     "text": "where",
+     "start": 37.96,
+     "end": 38
+    },
+    {
+     "id": "w122",
+     "text": "it's",
+     "start": 38.08,
+     "end": 38.24
+    },
+    {
+     "id": "w123",
+     "text": "warm.",
+     "start": 38.32,
+     "end": 39
+    },
+    {
+     "id": "w124",
+     "text": "Everything",
+     "start": 39.04,
+     "end": 39.36
+    },
+    {
+     "id": "w125",
+     "text": "outside",
+     "start": 39.6,
+     "end": 39.84
+    },
+    {
+     "id": "w126",
+     "text": "that",
+     "start": 39.92,
+     "end": 40.08
+    },
+    {
+     "id": "w127",
+     "text": "point",
+     "start": 40.2,
+     "end": 40.32
+    },
+    {
+     "id": "w128",
+     "text": "is",
+     "start": 40.4,
+     "end": 40.56
+    },
+    {
+     "id": "w129",
+     "text": "just",
+     "start": 40.64,
+     "end": 40.8
+    },
+    {
+     "id": "w130",
+     "text": "an",
+     "start": 40.88,
+     "end": 40.96
+    },
+    {
+     "id": "w131",
+     "text": "empty",
+     "start": 41.04,
+     "end": 41.36
+    },
+    {
+     "id": "w132",
+     "text": "tube.",
+     "start": 41.44,
+     "end": 42.107
+    },
+    {
+     "id": "w133",
+     "text": "It's",
+     "start": 42.133,
+     "end": 42.24
+    },
+    {
+     "id": "w134",
+     "text": "installed",
+     "start": 42.48,
+     "end": 42.72
+    },
+    {
+     "id": "w135",
+     "text": "with",
+     "start": 42.76,
+     "end": 42.8
+    },
+    {
+     "id": "w136",
+     "text": "a",
+     "start": 42.96,
+     "end": 43
+    },
+    {
+     "id": "w137",
+     "text": "slight",
+     "start": 43.04,
+     "end": 43.36
+    },
+    {
+     "id": "w138",
+     "text": "downward",
+     "start": 43.44,
+     "end": 43.84
+    },
+    {
+     "id": "w139",
+     "text": "slope",
+     "start": 43.92,
+     "end": 44.16
+    },
+    {
+     "id": "w140",
+     "text": "toward",
+     "start": 44.24,
+     "end": 44.48
+    },
+    {
+     "id": "w141",
+     "text": "the",
+     "start": 44.56,
+     "end": 44.64
+    },
+    {
+     "id": "w142",
+     "text": "outside,",
+     "start": 45.08,
+     "end": 45.547
+    },
+    {
+     "id": "w143",
+     "text": "so",
+     "start": 45.573,
+     "end": 45.6
+    },
+    {
+     "id": "w144",
+     "text": "the",
+     "start": 45.68,
+     "end": 45.76
+    },
+    {
+     "id": "w145",
+     "text": "water",
+     "start": 45.92,
+     "end": 46.08
+    },
+    {
+     "id": "w146",
+     "text": "left",
+     "start": 46.16,
+     "end": 46.24
+    },
+    {
+     "id": "w147",
+     "text": "in",
+     "start": 46.32,
+     "end": 46.36
+    },
+    {
+     "id": "w148",
+     "text": "the",
+     "start": 46.4,
+     "end": 46.48
+    },
+    {
+     "id": "w149",
+     "text": "tube",
+     "start": 46.56,
+     "end": 46.96
+    },
+    {
+     "id": "w150",
+     "text": "runs",
+     "start": 47.04,
+     "end": 47.28
+    },
+    {
+     "id": "w151",
+     "text": "out",
+     "start": 47.36,
+     "end": 47.44
+    },
+    {
+     "id": "w152",
+     "text": "of",
+     "start": 47.48,
+     "end": 47.52
+    },
+    {
+     "id": "w153",
+     "text": "the",
+     "start": 47.6,
+     "end": 47.68
+    },
+    {
+     "id": "w154",
+     "text": "spout.",
+     "start": 47.76,
+     "end": 48.44
+    },
+    {
+     "id": "w155",
+     "text": "Now",
+     "start": 48.48,
+     "end": 48.8
+    },
+    {
+     "id": "w156",
+     "text": "screw",
+     "start": 48.88,
+     "end": 49.12
+    },
+    {
+     "id": "w157",
+     "text": "on",
+     "start": 49.2,
+     "end": 49.28
+    },
+    {
+     "id": "w158",
+     "text": "a",
+     "start": 49.32,
+     "end": 49.36
+    },
+    {
+     "id": "w159",
+     "text": "garden",
+     "start": 49.4,
+     "end": 49.68
+    },
+    {
+     "id": "w160",
+     "text": "hose",
+     "start": 49.72,
+     "end": 50.08
+    },
+    {
+     "id": "w161",
+     "text": "and",
+     "start": 50.2,
+     "end": 50.32
+    },
+    {
+     "id": "w162",
+     "text": "leave",
+     "start": 50.4,
+     "end": 50.48
+    },
+    {
+     "id": "w163",
+     "text": "it",
+     "start": 50.52,
+     "end": 50.56
+    },
+    {
+     "id": "w164",
+     "text": "there.",
+     "start": 50.64,
+     "end": 51.16
+    },
+    {
+     "id": "w165",
+     "text": "The",
+     "start": 51.2,
+     "end": 51.28
+    },
+    {
+     "id": "w166",
+     "text": "hose",
+     "start": 51.36,
+     "end": 51.68
+    },
+    {
+     "id": "w167",
+     "text": "blocks",
+     "start": 51.76,
+     "end": 52.08
+    },
+    {
+     "id": "w168",
+     "text": "the",
+     "start": 52.16,
+     "end": 52.24
+    },
+    {
+     "id": "w169",
+     "text": "spout,",
+     "start": 52.32,
+     "end": 52.667
+    },
+    {
+     "id": "w170",
+     "text": "so",
+     "start": 52.693,
+     "end": 52.72
+    },
+    {
+     "id": "w171",
+     "text": "the",
+     "start": 52.8,
+     "end": 52.88
+    },
+    {
+     "id": "w172",
+     "text": "water",
+     "start": 53.04,
+     "end": 53.2
+    },
+    {
+     "id": "w173",
+     "text": "can't",
+     "start": 53.28,
+     "end": 53.52
+    },
+    {
+     "id": "w174",
+     "text": "drain.",
+     "start": 53.6,
+     "end": 54.28
+    },
+    {
+     "id": "w175",
+     "text": "It",
+     "start": 54.32,
+     "end": 54.4
+    },
+    {
+     "id": "w176",
+     "text": "stays",
+     "start": 54.48,
+     "end": 54.72
+    },
+    {
+     "id": "w177",
+     "text": "in",
+     "start": 54.76,
+     "end": 54.8
+    },
+    {
+     "id": "w178",
+     "text": "the",
+     "start": 54.84,
+     "end": 54.88
+    },
+    {
+     "id": "w179",
+     "text": "tube,",
+     "start": 54.96,
+     "end": 55.56
+    },
+    {
+     "id": "w180",
+     "text": "freezes,",
+     "start": 55.6,
+     "end": 56.32
+    },
+    {
+     "id": "w181",
+     "text": "and",
+     "start": 56.4,
+     "end": 56.48
+    },
+    {
+     "id": "w182",
+     "text": "splits",
+     "start": 56.56,
+     "end": 56.88
+    },
+    {
+     "id": "w183",
+     "text": "it.",
+     "start": 57.16,
+     "end": 57.467
+    },
+    {
+     "id": "w184",
+     "text": "And",
+     "start": 57.493,
+     "end": 57.52
+    },
+    {
+     "id": "w185",
+     "text": "because",
+     "start": 57.6,
+     "end": 57.84
+    },
+    {
+     "id": "w186",
+     "text": "the",
+     "start": 57.92,
+     "end": 58
+    },
+    {
+     "id": "w187",
+     "text": "split",
+     "start": 58.08,
+     "end": 58.24
+    },
+    {
+     "id": "w188",
+     "text": "is",
+     "start": 58.32,
+     "end": 58.48
+    },
+    {
+     "id": "w189",
+     "text": "inside",
+     "start": 58.56,
+     "end": 58.96
+    },
+    {
+     "id": "w190",
+     "text": "your",
+     "start": 59.04,
+     "end": 59.2
+    },
+    {
+     "id": "w191",
+     "text": "wall,",
+     "start": 59.4,
+     "end": 59.627
+    },
+    {
+     "id": "w192",
+     "text": "you",
+     "start": 59.653,
+     "end": 59.68
+    },
+    {
+     "id": "w193",
+     "text": "often",
+     "start": 59.76,
+     "end": 60
+    },
+    {
+     "id": "w194",
+     "text": "won't",
+     "start": 60.04,
+     "end": 60.24
+    },
+    {
+     "id": "w195",
+     "text": "see",
+     "start": 60.32,
+     "end": 60.4
+    },
+    {
+     "id": "w196",
+     "text": "it",
+     "start": 60.48,
+     "end": 60.56
+    },
+    {
+     "id": "w197",
+     "text": "until",
+     "start": 60.72,
+     "end": 60.88
+    },
+    {
+     "id": "w198",
+     "text": "spring,",
+     "start": 60.96,
+     "end": 61.56
+    },
+    {
+     "id": "w199",
+     "text": "when",
+     "start": 61.6,
+     "end": 61.68
+    },
+    {
+     "id": "w200",
+     "text": "you",
+     "start": 61.72,
+     "end": 61.76
+    },
+    {
+     "id": "w201",
+     "text": "open",
+     "start": 61.84,
+     "end": 62.08
+    },
+    {
+     "id": "w202",
+     "text": "the",
+     "start": 62.12,
+     "end": 62.16
+    },
+    {
+     "id": "w203",
+     "text": "faucet",
+     "start": 62.24,
+     "end": 62.64
+    },
+    {
+     "id": "w204",
+     "text": "and",
+     "start": 62.72,
+     "end": 62.8
+    },
+    {
+     "id": "w205",
+     "text": "water",
+     "start": 62.96,
+     "end": 63.12
+    },
+    {
+     "id": "w206",
+     "text": "sprays",
+     "start": 63.2,
+     "end": 63.52
+    },
+    {
+     "id": "w207",
+     "text": "into",
+     "start": 63.6,
+     "end": 63.84
+    },
+    {
+     "id": "w208",
+     "text": "the",
+     "start": 63.92,
+     "end": 64
+    },
+    {
+     "id": "w209",
+     "text": "wall",
+     "start": 64.16,
+     "end": 64.32
+    },
+    {
+     "id": "w210",
+     "text": "instead",
+     "start": 64.48,
+     "end": 64.64
+    },
+    {
+     "id": "w211",
+     "text": "of",
+     "start": 64.72,
+     "end": 64.8
+    },
+    {
+     "id": "w212",
+     "text": "out",
+     "start": 64.88,
+     "end": 64.96
+    },
+    {
+     "id": "w213",
+     "text": "the",
+     "start": 65.04,
+     "end": 65.12
+    },
+    {
+     "id": "w214",
+     "text": "spout.",
+     "start": 65.2,
+     "end": 65.88
+    },
+    {
+     "id": "w215",
+     "text": "So",
+     "start": 65.92,
+     "end": 66.24
+    },
+    {
+     "id": "w216",
+     "text": "before",
+     "start": 66.44,
+     "end": 66.64
+    },
+    {
+     "id": "w217",
+     "text": "the",
+     "start": 66.72,
+     "end": 66.8
+    },
+    {
+     "id": "w218",
+     "text": "first",
+     "start": 66.92,
+     "end": 67.04
+    },
+    {
+     "id": "w219",
+     "text": "freeze,",
+     "start": 67.12,
+     "end": 67.8
+    },
+    {
+     "id": "w220",
+     "text": "unscrew",
+     "start": 67.84,
+     "end": 68.32
+    },
+    {
+     "id": "w221",
+     "text": "the",
+     "start": 68.4,
+     "end": 68.48
+    },
+    {
+     "id": "w222",
+     "text": "hose.",
+     "start": 68.52,
+     "end": 69.32
+    },
+    {
+     "id": "w223",
+     "text": "Is",
+     "start": 69.36,
+     "end": 69.44
+    },
+    {
+     "id": "w224",
+     "text": "your",
+     "start": 69.52,
+     "end": 69.6
+    },
+    {
+     "id": "w225",
+     "text": "garden",
+     "start": 69.64,
+     "end": 69.92
+    },
+    {
+     "id": "w226",
+     "text": "hose",
+     "start": 69.96,
+     "end": 70.16
+    },
+    {
+     "id": "w227",
+     "text": "still",
+     "start": 70.24,
+     "end": 70.4
+    },
+    {
+     "id": "w228",
+     "text": "hooked",
+     "start": 70.48,
+     "end": 70.64
+    },
+    {
+     "id": "w229",
+     "text": "up",
+     "start": 70.72,
+     "end": 70.8
+    },
+    {
+     "id": "w230",
+     "text": "outside?",
+     "start": 71.24,
+     "end": 71.707
+    },
+    {
+     "id": "w231",
+     "text": "Tell",
+     "start": 71.733,
+     "end": 71.76
+    },
+    {
+     "id": "w232",
+     "text": "me",
+     "start": 71.84,
+     "end": 71.92
+    },
+    {
+     "id": "w233",
+     "text": "in",
+     "start": 71.96,
+     "end": 72
+    },
+    {
+     "id": "w234",
+     "text": "the",
+     "start": 72.04,
+     "end": 72.08
+    },
+    {
+     "id": "w235",
+     "text": "comments.",
+     "start": 72.16,
+     "end": 72.8
+    }
+   ]
+  }
+ ]
+}
