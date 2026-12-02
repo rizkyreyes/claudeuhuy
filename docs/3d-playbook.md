@@ -55,7 +55,7 @@ Hidden In Your Home switched from b-roll videos to **3D cross-section explainers
 - **Video stays 100% Blender.** Only the cover/thumbnail is made with fal.ai (`openai/gpt-image-2` via `pipeline/falsync.mjs`, quality MEDIUM — Rizky 14 Nov 2026, high cost ~$0.15/image; 1088x1920; one image per option, no extra retries unless Rizky asks). **Fallback (Rizky 30 Nov 2026): if fal.ai balance is out, falsync.mjs image switches to Nano Banana (Gemini 2.5 Flash Image, 9:16) automatically; needs GEMINI_API_KEY (env or ~/.config/hyperframe-pro/gemini.env). Note "nano banana" in cover.md.**
 - Image = the episode's subject, whole, looking high-tech and premium: photoreal-CGI 3D cutaway/cross-section, VARIED backgrounds per episode and per option (daylight sky, sunset, storm, real street or landscape, studio — never the same dark blue every time), dramatic light, glowing internals (reference look: @american_civil_works wind-turbine reel). It must still match what the video shows (same type of object and the same key parts), so the viewer is not misled.
 - Text = **only the object's name**, e.g. "WIND TURBINE", "CITY SEWERS". Poppins ExtraBold, 1–3 words, no statement/claim, no question, no brand line. Added in Tesseract on top of the AI image, never drawn by the AI.
-- Keep title + subject inside the central **3:4 crop (y 240–1680)**.
+- Keep title + subject inside the central **3:4 crop (y 240–1680)**. Title centre y >= 440 px (Rizky 2 Dec 2026: 300 was too high; Cover.tsx enforces it, so write `pos X: center 440`).
 - Three options per episode (A/B/C) = three different AI images (angle / setting / cutaway depth), same name text. Files: cover/cover_A.png, cover_B.png, cover_C.png.
 - Note in cover.md the fal prompt used for each option.
 
