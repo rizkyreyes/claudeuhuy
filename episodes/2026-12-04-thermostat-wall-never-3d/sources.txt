@@ -1,0 +1,43 @@
+Sources: thermostat-wall-never-3d (3d-61), checked 2 Dec 2026 (cloud). Fetching manufacturer pages directly was blocked by the cloud network policy
+(trane.com, carrier.com, energy.gov, inspectapedia.com, sws.nrel.gov), so claims rest on search-result extracts of these pages; the laptop can re-open them.
+
+Claim: sun on the thermostat can switch the heat off while the rest of the house is still cold
+- Trane, furnace short cycling troubleshooting: a thermostat in direct sunlight can switch off the heat regardless of the temperature in the rest of the house; move a thermostat placed near a vent or in sun.
+  https://www.trane.com/residential/en/resources/troubleshooting/gas-furnaces/furnace-short-cycling/
+- Carrier, understanding furnace short cycling: direct sunlight among the thermostat problems behind short cycling; install on an interior wall away from direct sunlight, exterior doors, windows, air vents, drafts and heat-producing appliances.
+  https://www.carrier.com/residential/en/us/products/furnaces/furnace-short-cycling/
+- Lennox, thermostat location: placement near heat sources, direct sunlight or drafts makes it misjudge the system; near a sunny window or air vent it can shut the system off too early.
+  https://www.lennox.com/residential/lennox-life/consumer/thermostat-location
+  https://www.lennox.com/residential/lennox-life/consumer/furnace-short-cycling
+
+Claim: it only senses the air around it; drafts from a door/window make it think the house is colder, so the heat keeps running
+- HVAC.com, a guide to thermostat location (drafts from doors and windows make it think the home is cooler than it is, so the system runs more).
+  https://www.hvac.com/expert-advice/thermostat-location/
+- Archived U.S. DOE Energy Savers widget (2009): place thermostats away from direct sunlight, drafts, doorways, skylights and windows.
+  https://webarchive.library.unt.edu/eot2008/20090508005312if_/http://www.energysavers.gov/includes/widgetbox.html
+- NREL Standard Work Specifications 5.0101.1 Thermostat replacement: install where it reflects the zone temperature, not exposed to radiant heat sources, warm/cold walls or drafts.
+  https://sws.nrel.gov/spec/501011
+
+Claim: kitchen, lamp or TV heat makes it read warm
+- Carrier (heat-producing appliances, above); HomeServe "no appliances near thermostat"; RISMedia "why you shouldn't put lamps or electronics near your thermostat".
+  https://homeserve.com/en-us/blog/home-improvement/no-appliances-near-thermostat
+  https://www.rismedia.com/2021/10/01/why-you-shouldnt-put-lamps-or-electronics-near-your-thermostat/
+
+Claim: above a heat vent -> warm air hits it, it shuts off, restarts = short cycling; manufacturers say short cycling adds wear to furnace parts
+- Trane (short cycling: increased wear and tear on furnace components; thermostat near an air vent), Bryant furnace short cycling (increased wear on furnace components), Carrier (above).
+  https://www.bryant.com/en/us/products/gas-furnaces/furnace-short-cycling
+
+Claim: behind every thermostat is a hole where the wires come through the wall; unsealed, air from the wall (even attic/crawl space air) reaches the sensor; installation manuals say plug it with insulation
+- Resideo/Honeywell installation instructions 69-2759EFS and White-Rodgers manuals: "Push excess wire into wall and plug hole with fire-resistant material (such as fiberglass insulation) to prevent drafts from affecting thermostat operation."
+  https://res.cloudinary.com/dzhpkjoqj/Resideo/69-2759EFS.pdf
+  https://caraudio.manualsonline.com/manuals/mfg/white_rodgers/1f5913.html?p=2
+- Home Depot, how to install a thermostat (same sealing step); InspectAPedia thermostat accuracy (wall convection currents and attic/crawl-space air through a large wire opening foul the reading).
+  https://www.homedepot.com/c/ah/how-to-install-a-thermostat/9ba683603be9fa5395fab90ebfe13c6
+  https://inspectapedia.com/heat/Thermostat_Accuracy_Improvement.php
+
+Claim: right spot = inside wall, near the middle of the house, about five feet up, away from sun, doors, vents and heat
+- Carrier + Trane (interior wall, central location, away from sun/doors/windows/vents/appliances), above.
+- Mounting height: common residential guidance ~52-60 in to the centre of the unit (Home Depot guide; Nest install help). "About five feet" = rounded (52-60 in is 4.3-5 ft).
+  https://support.google.com/googlenest/answer/9274936?hl=en
+
+Dropped (not verified or sources disagree): any dollar/percent savings from moving a thermostat, exact degrees of error from sun, a single "correct" height, code requirements (ADA 48 in max is for accessibility, not accuracy).
