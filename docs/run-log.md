@@ -941,4 +941,4 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Step 9: c26 slot Thu 3 Dec 9 AM ET was ~47 h away (< 60 h): made **c26-cast-iron-myths** (soap, even heating, tomatoes, rust, metal utensils), 7 tt slides, row `ready` (Lodge, America's Test Kitchen, Virginia Tech News).
 
 ## 2026-12-02 (laptop) furnace-heat-exchanger-3d
-- Approved cover A, scheduled for Tue 8 Dec 2026 AM: TikTok 6b0f634ac64318af5250e023, YT 6b0f634dc64318af5250e0bc, IG 6b0f634f5cc14d2c86ac9270. 
+- Approved cover A, scheduled for Tue 8 Dec 2026 AM: TikTok 6b0f634ac64318af5250e023, YT 6b0f634dc64318af5250e0bc, FB 6b0f634f5cc14d2c86ac9270. 
