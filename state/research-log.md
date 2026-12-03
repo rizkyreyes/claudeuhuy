@@ -106,3 +106,4 @@
 - vidIQ keyword_research US "carbon monoxide detector": ~34K/mo (US 18.3K), +122 %, comp 29; "carbon monoxide" ~168K/mo +32.5 %.
 - vidIQ IG/TikTok outlier search: @pickbangers "This invisible gas..." 215.3K (255.7x).
 - Nexlev youtube_search shorts by views: REF XoUYdwwlxKE 50K (watched with Nexlev); end-of-life beep 391K; alarm test 161K; 3D how-it-works shorts all <1.2K.
+- Titles (vidiq_score_title, short): "What's Inside a CO Detector" 92, "How a CO Alarm Works" 92, "How Carbon Monoxide Detectors Work" 91.
