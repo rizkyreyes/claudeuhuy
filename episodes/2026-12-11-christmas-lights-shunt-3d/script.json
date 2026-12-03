@@ -1,0 +1,13 @@
+{
+ "slug": "christmas-lights-shunt-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Every bulb on a classic string of Christmas lights hides a second wire, and it's the reason one dead bulb doesn't kill them all. Without it, one burned-out filament would black out the whole string. Each tiny bulb runs on only about two and a half volts. So around fifty share the outlet's one hundred twenty volts in one loop. That's series wiring. The current passes through every filament in turn. Break the loop anywhere, and it all goes dark. Inside each bulb, the filament hangs on two lead wires. Wrapped around them, just below, is the hidden wire: the shunt. It's coated in insulation, so while the filament works, current ignores it. Then the filament snaps. Now all one hundred twenty volts land on that one dead bulb. That burns straight through the coating. The shunt welds the wires together, and current flows past the break. The dead bulb stays dark, but the rest stay lit. There's a catch. Every other bulb now gets more voltage, glows brighter, and burns out sooner. And the shunt lives inside the bulb. Pull a bulb out, or let one work loose, and its shunt leaves with it. The loop opens, and that whole section goes dark. When half your string went out, did you check every single bulb? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}
