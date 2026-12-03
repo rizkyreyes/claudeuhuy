@@ -1,0 +1,23 @@
+{
+  "slides": [
+    { "type": "cover", "bg": "bg/cover.jpg", "title": "5 winter heating myths that cost you money", "sub": "Swipe" },
+    { "type": "myth", "bg": "bg/thermo.jpg", "myth": "Crank the thermostat way up and the house heats faster.",
+      "fact": "Your furnace puts out the same heat at 68 or 85. A higher setting just runs it longer and overshoots. Set the number you actually want.",
+      "source": "Trane, Entergy, BC Hydro" },
+    { "type": "myth", "bg": "bg/vent.jpg", "myth": "Closing vents in empty rooms saves energy.",
+      "fact": "The blower still pushes the same air. Closed vents just build pressure in the ducts and force warm air out through leaks into your walls.",
+      "source": "Popular Science" },
+    { "type": "myth", "bg": "bg/fan.jpg", "myth": "Ceiling fans are only for summer.",
+      "fact": "Flip it to clockwise on low speed. The gentle updraft pushes the warm air stuck at the ceiling back down to you.",
+      "source": "ENERGY STAR" },
+    { "type": "myth", "bg": "bg/heater.jpg", "myth": "A space heater always saves money.",
+      "fact": "Only if you turn the main heat down and warm one small room. Run it with the furnace set the same and you pay for both.",
+      "source": "Missouri Dept. of Natural Resources" },
+    { "type": "myth", "bg": "bg/filter.jpg", "myth": "The furnace filter only needs changing once a year.",
+      "fact": "Check it every month and change it at least every 3 months. A clogged filter slows the airflow and makes the system work harder.",
+      "source": "ENERGY STAR" },
+    { "type": "end", "bg": "bg/end.jpg", "title": "Which one do you still do every winter?",
+      "cta": "Follow for the real reason behind everyday stuff",
+      "sources": ["ENERGY STAR", "Popular Science", "Missouri DNR", "Trane / Entergy / BC Hydro"] }
+  ]
+}
