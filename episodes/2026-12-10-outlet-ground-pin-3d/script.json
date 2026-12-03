@@ -1,0 +1,13 @@
+{
+ "slug": "outlet-ground-pin-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "The round third hole in your outlet has one job: keeping a metal appliance from shocking you. Behind the wall, it's wired to a bare copper wire running back to your breaker panel. And in some homes, that wire isn't there at all. Your outlet holds three wires. The hot wire brings the power in. The neutral, on the wider slot, carries it back to the panel. The ground wire carries nothing, until something goes wrong. In a toaster or a washer, the metal case is connected to that third prong. Now say a hot wire inside works loose and touches the case. The whole case is now live, at a hundred and twenty volts. With a ground, that current gets a short, easy path: through the prong, down the bare wire, back to the panel, where the ground joins the neutral. Almost nothing slows it down, so the current spikes. The breaker senses far too much current and trips. Power off, before anyone touches it. Without a ground, nothing spikes, and nothing trips. The case just sits there, live, waiting. The next path is whoever touches it. That's why you never snap off the third prong. And in some older homes, a three-hole outlet was put in with no ground wire behind it. A cheap plug-in tester shows it in seconds. Have you ever tested the outlets in your house? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}
