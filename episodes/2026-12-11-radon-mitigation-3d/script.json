@@ -1,0 +1,13 @@
+{
+ "slug": "radon-mitigation-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Some houses have a pipe that pulls a radioactive gas out from under the floor. The gas is radon, and the EPA calls it the leading cause of lung cancer in people who've never smoked. You can't see or smell it. It comes from uranium breaking down in the soil, and drifts up through the gravel. Then your house pulls it in. Warm air rising inside leaves the basement at slightly lower pressure than the soil. So the gas slips through cracks in the slab, the joint at the wall, and gaps around pipes. The EPA estimates about twenty-one thousand lung cancer deaths a year from radon, and says to fix a home at four picocuries per liter or more. The fix starts with a hole through the slab and a small pit dug in the gravel: the suction pit. A plastic pipe rises from it to an inline fan in the attic or outside. The fan pulls nonstop, so the air under the slab sits at lower pressure than your basement. The gas flows into the pipe instead of the cracks, and leaves above the roof. The cracks get sealed. That can cut radon by up to ninety-nine percent. On the pipe, a U-tube shows it's working: uneven liquid means the fan is pulling. Even means it stopped. The only way to know your level is a test. Have you ever tested your home for radon? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}
