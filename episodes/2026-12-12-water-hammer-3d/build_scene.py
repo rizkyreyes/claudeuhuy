@@ -1202,8 +1202,8 @@ SHOTS = [  # (t, cam loc, target, lens[, "cut"])
     (cue("gently") + 0.4, (48, -120, 92), (26, 0, 94), 50),
     (cue("it2"), (30, -68, 104), (22, 0, 100), 50, "cut"),                         # piles up at the valve
     (cue("spikes") + 0.6, (28, -60, 102), (21, 0, 100), 50),
-    (cue("races") - 0.15, (58, -265, 48), (38, 0, 44), 50, "cut"),   # races down, elbow, bounces
-    (cue("elbow"), (64, -250, 40), (38, 0, 40), 50),
+    (cue("races") - 0.15, (58, -265, 40), (38, 0, 32), 45, "cut"),   # races down, elbow, bounces
+    (cue("elbow"), (64, -250, 38), (38, 0, 32), 45),
     (cue("if"), (50, -62, 64), (36, 0, 60), 50, "cut"),                            # loose strap, pipe jumps into the stud
     (cue("jumps") - 0.2, (46, -46, 62), (37, 0, 60), 50),
     (cue("thats"), (60, -150, 60), (36, 0, 56), 50, "cut"),                        # that's the bang
@@ -1290,7 +1290,7 @@ if FLUID_BAKE: fx.bake_fluid(FL_DOM)
 
 # ================= export cues, events and projected anchors for the typography =================
 J = lambda p: (lambda t: (p[0] + jump(t), p[1], p[2]))
-AP = {"valve": J((XV, -2.2, ZT + 2.6)), "tee": J((PX, 0, ZT)), "elbow": J((PX + 1.0, 0, ZE)), "copper": J((PX, 0, 40.0)),
+AP = {"pipeCam": lambda t: (PX + jump(t), 0, max(ZE + 4, min(ZT - 4, cam_tgt[min(FRAMES - 1, int(round(t * FPS)))].z))), "valve": J((XV, -2.2, ZT + 2.6)), "tee": J((PX, 0, ZT)), "elbow": J((PX + 1.0, 0, ZE)), "copper": J((PX, 0, 40.0)),
       "studL": (0.0, -4.45, 75.0), "studR": (40.6, -4.45, 75.0), "strap": lambda t: (PX + 0.6 * jump(t), -1.4, ZS), "hit": (STUD_FACE, -2.0, ZS),
       "coupling": J((PX, 0, ZC)), "leak": (PX - 1.4, -0.6, 6.0), "solenoid": (SOL[0], SOL[1] - 1.0, SOL[2] + 3.0), "washer": ((WX0 + WX1) / 2, WY0, 60.0),
       "chamber": J((PX, 0, AC_Z0 + 18.0)), "chamberW": J((PX, 0, AC_Z0 + 2.0)), "air": lambda t: (PX + jump(t), 0, (zp(t) + AR_Z1) / 2),
