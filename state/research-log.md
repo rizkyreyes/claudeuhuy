@@ -34,3 +34,7 @@
 - 3d-67 yard-hole-heats-house-3d: Nexlev watch REF yroWQUHP7Co; vidIQ get_images (yroWQUHP7Co, _JXu-L-4tCc), outliers "geothermal heat pump" (One Second Tales 711K 58x, DesignSmart 773K 43x, Build With Jrk 1.9M 477x), keywords ("heat pump" ~328K/mo), title scores 86/82.
 - 3d-65 ice-dam-never-3d: Nexlev watch l0mTXtWX3-I; vidIQ get_images (l0mTXtWX3-I, H6-VW-HNA8M), keywords ("ice dams" ~12.3K/mo, "roof ice dams" +94 %), title scores 93/85.
 - 3d-68 inside-garbage-truck-3d: Nexlev watch Kfkf5EO0vZw; vidIQ get_images, keywords ("garbage truck" ~288K/mo), title scores 85/82. vidIQ ~2,215 credits left at the end of the run.
+
+## 2026-12-03 (cloud ~00:56 UTC) frost-free-spigot-3d (3d-53), packaging (Step 1a item 4, owed from the 2 Dec run)
+- vidIQ balance 2,106 at start. vidiq_score_title (short, our channel): "Why Your Outdoor Faucet Bursts" 85, "How a Frost-Free Faucet Works" 82.
+- vidiq_keyword_research "outdoor faucet freeze": < 750/mo (comp 26); related "outdoor faucet" < 750/mo, "how to replace an outdoor faucet" < 750/mo; broad "home improvement" ~449K/mo (US 27 %). Low search, as in the 2 Dec scan: the views come from the feed, so the title leads with the stake. ~2,091 credits left.
