@@ -1022,15 +1022,17 @@ SHOTS = [  # (t, cam loc, target, lens[, "cut"])
     (C["floor"], (PX - 70, -380, ZEXH - 60), (PX, 0, ZEXH - 25), 30),                  # ... up the pipe, out above the roof
     (C["the2"], *WIDE, "cut"),                                                           # radon in the basement (no system)
     (C["you"] - 0.01, (0, -1300, -110), (0, 0, -110), 30),
-    (C["you"], (-150, -460, -560), (-150, 0, -500), 34, "cut"),                         # uranium in the rock, gas drifts up
+    (C["you"], (-150, -460, -590), (-150, 0, -560), 34, "cut"),                         # uranium in the rock, gas drifts up
+    (C["and2"], (-150, -460, -560), (-150, 0, -530), 34),
     (C["then"] - 0.01, (-150, -430, -330), (-150, 0, -300), 34),
     (C["then"], (0, -1600, -20), (0, 0, -20), 30, "cut"),                               # the house pulls it in (warm air rising)
     (C["leaves"], (0, -1450, -40), (0, 0, -40), 30),
     (C["the8"], (0, -1050, -140), (0, 0, -150), 30),
     (C["so"], (-150, -250, -175), (-150, 0, -232), 34, "cut"),                          # the crack
     (C["slab"] + 0.2, (-160, -235, -178), (-152, 0, -232), 34),
-    (C["the11"], (-360, -240, -175), (-385, 0, -232), 34),                              # the joint
-    (C["and3"], (-80, -230, -175), (-62, 0, -230), 34),                                 # gaps around pipes
+    (C["the11"] + 0.3, (-360, -240, -175), (-385, 0, -232), 34),                        # the joint
+    (C["and3"], (-365, -240, -176), (-388, 0, -232), 34),
+    (C["gaps"] + 0.3, (-80, -230, -175), (-62, 0, -230), 34),                           # gaps around pipes
     (C["the13"], (0, -1150, -110), (0, 0, -110), 30, "cut"),                            # EPA estimate, action level
     (C["the14"] - 0.01, (0, -950, -110), (0, 0, -110), 30),
     (C["the14"], (PX - 30, -210, -168), (PX, 0, -238), 34, "cut"),                      # hole through the slab
@@ -1120,7 +1122,7 @@ if FLUID_BAKE: fx.bake_fluid(FL_DOM)
 # ================= export cues, events and projected anchors for the typography =================
 AP = {"pit": (PX, 0, ZSLAB0 - 10), "hole": (PX, -2, ZSLAB1), "pipe": (PX - 5.5, -1, -120), "pipehigh": (PX - 5.5, -1, 250), "fan": (PX - 15, -2, ZFANC),
       "exhaust": (PX, 0, ZEXH + 4), "roof": (PX, 0, ZROOF), "slab": (-250, -1, (ZSLAB0 + ZSLAB1) / 2), "gravel": (-250, -1, (ZGRAV + ZSLAB0) / 2),
-      "soil": (-250, -1, -420), "rock": (-150, -1, -700), "crack": (-151, -1, ZSLAB1), "crack2": (89, -1, ZSLAB1), "joint": (XW0, -1, ZSLAB1),
+      "soil": (-250, -1, -420), "rock": (-150, -1, -585), "crack": (-151, -1, ZSLAB1), "crack2": (89, -1, ZSLAB1), "joint": (XW0, -1, ZSLAB1),
       "pipegap": (-60, -1, ZSLAB1), "basement": (0, -1, -100), "house": (0, -1, 180), "attic": (0, -1, 400), "mano": (MX0, -1, MZ0 + 50),
       "manoL": (TL, -2.3, MZ0 + LIQ0 + DH), "manoR": (TR, -2.3, MZ0 + LIQ0 - DH), "testkit": (60, 25, ZSLAB1 + 8)}
 anchors = {k: [] for k in AP}
