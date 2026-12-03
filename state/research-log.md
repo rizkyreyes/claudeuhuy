@@ -101,3 +101,8 @@
 - Nexlev youtube_search shorts "garage door torsion spring how it works" (live 600K+, 3D < 17K), Nexlev watch_tiktok_video_and_ask (REF: 200 lb / 10 lb / 8 turns / 10,000 cycles claims; we keep only the cycle rating, multi-sourced).
 - Web: search extracts (DASMA, Clopay, Garaga, Precision Door, Angi, WRAL, Networx, Raynor, Inspect & Test, Bob Vila).
 - 3d-73 packaging: vidIQ score_title (short, our channel): "The Spring That Can Hurt You" 89, "What Really Lifts Your Garage Door" 87, "How Garage Door Springs Work" 81. vidIQ ~1,640 credits left.
+
+## 3d-74 co-alarm-3d (3 Dec 2026, cloud)
+- vidIQ keyword_research US "carbon monoxide detector": ~34K/mo (US 18.3K), +122 %, comp 29; "carbon monoxide" ~168K/mo +32.5 %.
+- vidIQ IG/TikTok outlier search: @pickbangers "This invisible gas..." 215.3K (255.7x).
+- Nexlev youtube_search shorts by views: REF XoUYdwwlxKE 50K (watched with Nexlev); end-of-life beep 391K; alarm test 161K; 3D how-it-works shorts all <1.2K.

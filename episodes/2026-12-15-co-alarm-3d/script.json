@@ -1,0 +1,13 @@
+{
+ "slug": "co-alarm-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "A carbon monoxide alarm doesn't smell the gas. It runs a tiny chemical reaction that turns it into electricity. That matters, because carbon monoxide has no color and no smell, and it can kill people in their sleep. It comes from burning fuel: a furnace, a gas water heater, a generator, a car running in an attached garage. When you breathe it in, it grabs the hemoglobin in your blood, the part that's supposed to carry oxygen. Less oxygen reaches your brain and heart, and you might just get a headache or feel dizzy, which is easy to mistake for the flu. Inside the alarm sits a small sealed cell. Air seeps in through a porous membrane to an electrode, soaked in an acid electrolyte. When a carbon monoxide molecule lands there, it reacts and becomes carbon dioxide, and that reaction releases electrons. Those electrons flow through a wire to a second electrode, where oxygen picks them up and turns into water. So the more carbon monoxide in the air, the more current flows. The alarm's chip keeps measuring that current, and when it climbs too high, the horn goes off. The cell slowly wears out, so every alarm has an end-of-life date, often after about five to seven years. Check the back of yours. Is there a carbon monoxide alarm near your bedroom? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}

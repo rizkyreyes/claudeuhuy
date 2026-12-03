@@ -1,0 +1,33 @@
+Sources: co-alarm-3d (3d-74), checked 3 Dec 2026 (cloud). Claims come from search-result extracts (CDC, EPA, CPSC, NIST, state health departments, a Cole-Parmer/TSI sensor note, sensor patents). Only claims two or more sources agree on are used. Exactly one number is spoken: the alarm life of "about five to seven years". Minnesota Dept. of Health gives 5-7 years and Vermont about 5. The VO says "often" and tells viewers to check the date on the back.
+
+Claim (hook): a CO alarm doesn't "smell" the gas; its electrochemical sensor turns the CO reaction into an electrical current
+- NIST "How do carbon monoxide detectors work?" (the most common type uses electrodes in an electrolyte; CO entering the gas-permeable compartment causes a reaction that makes the current surge) https://www.nist.gov/how-do-you-measure-it/how-do-carbon-monoxide-detectors-work
+- Cole-Parmer "The theory behind carbon monoxide electrochemical sensors" https://www.coleparmer.com/tech-article/carbon-monoxide-electrochemical-sensors
+- SafeHome.org "What do carbon monoxide detectors do and how do they work?" https://www.safehome.org/home-safety/carbon-monoxide-detector/
+
+Claim ("no color and no smell"; "can kill people in their sleep")
+- CDC "Carbon monoxide poisoning basics" / FAQ (odorless, colorless; people who are sleeping can die before they have symptoms; symptoms are often described as flu-like) https://www.cdc.gov/co/faqs.htm , https://www.cdc.gov/co/
+- Minnesota Dept. of Health "CO poisoning in your home" https://www.health.state.mn.us/co
+- CPSC "Carbon monoxide: the invisible killer" (pub. 464) https://www.cpsc.gov/s3fs-public/464-Invisible_Killer_082022_0.pdf
+
+Claim ("comes from burning fuel: a furnace, a gas water heater, a generator, a car running in an attached garage")
+- CDC FAQ (above); EPA "Carbon monoxide's impact on indoor air quality" https://epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality ; Indiana DHS CO safety https://www.in.gov/dhs/get-prepared/fire-safety/carbon-monoxide
+
+Claim ("grabs the hemoglobin, the part that's supposed to carry oxygen; less oxygen reaches brain and heart; headache, dizzy; easy to mistake for the flu")
+- CDC MMWR (CO combines with hemoglobin to form carboxyhemoglobin, reducing oxygen delivery) https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5650a1.htm
+- Iowa HHS epi manual, carbon monoxide https://hhs.iowa.gov/center-acute-disease-epidemiology/epi-manual/environmental-disease/carbon-monoxide
+- CDC FAQ (headache, dizziness, "flu-like") (above)
+
+Claim ("small sealed cell; air seeps in through a porous membrane to an electrode soaked in an acid electrolyte; CO reacts and becomes CO2, releasing electrons; electrons flow through a wire to a second electrode where oxygen picks them up and turns into water; more CO, more current")
+- Cole-Parmer/TSI note (electrolyte typically acidic; working/counter/reference electrodes; filter) (above)
+- NIST (above)
+- Patents: US 9151729 "Carbon monoxide sensor system" (CO + H2O -> CO2 + 2H+ + 2e- at the working electrode; overall CO + 1/2 O2 -> CO2); US 5338429 "Electrochemical toxic gas sensor"; US 8303788 (porous PTFE diffusion barrier; current proportional to CO concentration) https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9151729 , https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5338429 , https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8303788
+  Note: the visual shows 2 electrodes (working + counter); some cells add a reference electrode, which is not mentioned.
+
+Claim ("the chip keeps measuring the current; when it climbs too high, the horn goes off")
+- NIST (alarm sounds when enough CO is present long enough) (above); SafeHome (above)
+
+Claim ("the cell slowly wears out; end-of-life date, often after about five to seven years; check the back")
+- Minnesota Dept. of Health (replace CO alarms every 5-7 years / per manufacturer) https://www.health.state.mn.us/co
+- Vermont Dept. of Health (about every 5 years) https://www.healthvermont.gov/co
+- REF/other shorts: the "end of life beep" clips (Kidde end-of-life beep 391K) confirm that end-of-life chirps are common
