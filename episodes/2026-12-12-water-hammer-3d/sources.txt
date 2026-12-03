@@ -1,0 +1,57 @@
+Sources: water-hammer-3d (3d-60), checked 3 Dec 2026 (cloud). siouxchief.com and www.bobvila.com could not be opened from this session (WebFetch: host not resolvable); claims come from search-result extracts of the pages below (the laptop can re-open them). Only claims two or more sources agree on are used. No pressure-spike psi number is stated in the video: the REF short shows "170 PSI" on a gauge, which no source here confirms, so we do not use it.
+
+Claim: water hammer is a pressure surge that happens when moving water is suddenly stopped or forced to change direction, most often by a valve that closes fast
+- Wikipedia "Water hammer" https://en.wikipedia.org/wiki/Water_hammer
+- KSB "Risk of pressure surges" https://www.ksb.com/en-ca/magazine/tips-and-tricks/risk-of-pressure-surges
+- WaterWorld "What is water hammer?" https://waterworld.com/water-utility-management/article/55238460/what-is-water-hammer
+
+Claim (hook / "washer valve snaps shut in a split second"): washing machines and dishwashers fill through electrically operated solenoid valves that close almost instantly at the end of the fill; this is the most common cause of water hammer in homes
+- Benjamin Franklin Plumbing "What's water hammer and how do I fix it" https://www.benjaminfranklinplumbing.com/expert-tips/general-plumbing/what-s-water-hammer-and-how-do-i-fix-it/
+- Consumer Reports "How to stop water hammer from your washing machine" https://www.consumerreports.org/washing-machines/stop-water-hammer-washing-machine/
+- Bob Vila "What is water hammer, and how can I fix it?" https://www.bobvila.com/articles/water-hammer/
+
+Claim: water barely compresses, so the moving column cannot slow down gently; its motion turns into a pressure spike (Joukowsky: pressure rise = density x wave speed x velocity change)
+- KSB "Risk of pressure surges" (liquids have very low compressibility, so the pressure energy can be very high) (above)
+- FIU lecture "Waterhammer" https://web.eng.fiu.edu/arleon/courses/Transient_flows/Lectures/Waterhammer.pdf
+- TU Delft CT5550 "Waterhammer" https://ocw.tudelft.nl/wp-content/uploads/CT5550_Waterhammer.pdf
+
+Claim ("races back down the pipe at thousands of feet per second"): the pressure wave travels at close to the speed of sound in the water-filled pipe, typically around 1,000 m/s (about 3,300 ft/s) in steel pipe; bulk water ~1,481 m/s (about 4,860 ft/s)
+- University of Adelaide thesis hdl 106045 https://digital.library.adelaide.edu.au/dspace/bitstream/2440/106045/3/hdl_106045.pdf (pulse travels close to the speed of sound, typically ~1000 m/s in a water-filled steel pipe)
+- COMSOL "Water hammer verification" https://doc.comsol.com/6.3/doc/com.comsol.help.models.pipe.water_hammer_verification/water_hammer_verification.html (effective wave speed 1037 m/s vs 1481 m/s bulk water)
+- Wikipedia "Water hammer" (above)
+
+Claim ("hits the next elbow and bounces back and forth until it fades"): the wave reflects at the next obstacle/change in the pipe (tee, elbow, change of section, source) and travels back and forth until it dies out
+- KSB "Risk of pressure surges" (above)
+- WVU "Water hammer" https://actat.wvu.edu/files/d/fff32802-3ad5-459a-b650-03b425caf04f/water-hammer.pdf
+- Wikipedia "Water hammer" (above)
+
+Claim ("if the pipe isn't strapped tight, it jumps and slams into the wood. That's the bang."): pipes that are not properly secured move/shake and knock against framing; securing loose pipes with straps is a standard quieting fix
+- Bob Vila "How to quiet loud pipes" https://www.bobvila.com/articles/15-how-to-quiet-loud-pipes/
+- Benjamin Franklin Plumbing (above)
+
+Claim ("every surge strains the joints and fittings; over the years that can end in a leak"): repeated pressure surges wear joints, fittings and valves and can lead to leaks; bad water hammer can damage the pipes or fixtures attached to them
+- WaterWorld "Damage Control: Avoiding Destructive Water Hammer Conditions" https://www.waterworld.com/municipal/technologies/pumps/article/16192896/damage-control-avoiding-destructive-water-hammer-conditions
+- KSB "Risk of pressure surges" (premature aging and wear of valves and pipes from frequent shocks) (above)
+- Bob Vila "What is water hammer" (above)
+Note: the video says "can", never "will", and gives no time frame.
+
+Claim ("older homes fought it with a capped stub of pipe full of air; the air slowly dissolves into the water and the stub fills up"): air chambers are capped vertical pipe stubs holding air; with nothing separating air and water, the air is absorbed and the chamber becomes waterlogged; draining the system recharges them
+- Sioux Chief "Water Hammer Control" white paper https://siouxchief.com/docs/default-source/technical-documents/other/supply/Water-Hammer-Control---White-Paper
+- Dahl water hammer arrestor product literature https://www.supplyhouse.com/Dahl-Water-Hammer-Arrestors-21244000
+- InspectAPedia "Water hammer arrester selection, installation, codes" https://inspectapedia.com/plumbing/Water-Hammer-Arrestor-Installation.php
+
+Claim ("today plumbing codes call for a sealed arrestor near quick-closing valves"): IPC 604.9: "A water-hammer arrestor shall be installed where quick-closing valves are utilized", arrestors to conform to ASSE 1010, installed per the manufacturer (as close as possible to the quick-acting valve)
+- IPC 604.9 as adopted, Philadelphia https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-270807
+- ICC IPC 2012 chapter 6 https://codes.iccsafe.org/content/IPC2012/chapter-6-water-supply-and-distribution
+- ASSE 1010-2021 (ANSI webstore) https://webstore.ansi.org/standards/asse-sanitary/asse10102021
+- City of Dublin CA guidance (as close as possible to quick-acting valves) https://dublin.ca.gov/DocumentCenter/View/106
+Note: codes differ by place; "plumbing codes call for" is the model-code wording, the video does not claim every home must retrofit one.
+
+Claim ("a piston with air locked behind it; the surge pushes the piston up, the air squeezes"): ASSE 1010 piston arresters have an O-ring piston separating a sealed, pressurised air cushion from the water; the surge pushes the piston up the chamber and the air cushion absorbs it
+- Sioux Chief arrester FAQ / engineer report https://siouxchief.com/docs/default-source/technical-documents/other/supply/water-hammer-arrester---minirester-hydrarester-and-megarester---faq
+- J.R. Smith water hammer arrestor handbook / 5201SC spec sheet https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Smith_5201SC_Specification_Sheet.pdf
+- PM Engineer "Water hammer arrestor: simply install one" https://www.pmmag.com/articles/105721-water-hammer-arrestor-simply-install-one-and-be-done-with-it
+
+Background only (not in the VO, used in the pinned comment / description): IPC 604.8 limits static pressure in the building to 80 psi, with a pressure-reducing valve where the supply is higher; washer arrestors go on both the hot and cold connection
+- ecode360 IPC 604.8 text https://www.ecode360.com/37664664
+- Consumer Reports (above)

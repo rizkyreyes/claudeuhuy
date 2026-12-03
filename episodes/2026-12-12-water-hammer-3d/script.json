@@ -1,0 +1,13 @@
+{
+ "slug": "water-hammer-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "When your washer stops filling, the water inside your wall hits a closed valve like a hammer. That bang is a shock wave, and every one of them shakes your pipes. A copper line runs up between the studs to the washer valve. When the machine fills, a whole column of water rushes through it. Then a valve inside the washer snaps shut in a split second. Water barely compresses, so that column can't stop gently. It piles up against the valve, and the pressure spikes. The shock races back down the pipe at thousands of feet per second, hits the next elbow, and bounces back and forth until it fades. If the pipe isn't strapped tight, it jumps and slams into the wood. That's the bang. And every surge strains the joints and fittings. Over the years, that can end in a leak inside the wall. Older homes fought it with a capped stub of pipe full of air. The air cushions the shock, but it slowly dissolves into the water, and the stub fills up. Today, plumbing codes call for a sealed arrestor near quick-closing valves: a piston with air locked behind it. The surge pushes the piston up, the air squeezes, and the wave dies without a bang. Do your pipes bang when the washer stops? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}
