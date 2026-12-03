@@ -38,3 +38,8 @@
 ## 2026-12-03 (cloud ~00:56 UTC) frost-free-spigot-3d (3d-53), packaging (Step 1a item 4, owed from the 2 Dec run)
 - vidIQ balance 2,106 at start. vidiq_score_title (short, our channel): "Why Your Outdoor Faucet Bursts" 85, "How a Frost-Free Faucet Works" 82.
 - vidiq_keyword_research "outdoor faucet freeze": < 750/mo (comp 26); related "outdoor faucet" < 750/mo, "how to replace an outdoor faucet" < 750/mo; broad "home improvement" ~449K/mo (US 27 %). Low search, as in the 2 Dec scan: the views come from the feed, so the title leads with the stake. ~2,091 credits left.
+
+## 2026-12-03 (cloud ~01:15 UTC) outlet-ground-pin-3d (3d-56)
+- vidIQ balance 2,091 at start. vidiq_outliers Shorts "third hole in outlet ground wire how it works" (Electrical Tricks 6.9M 930x, Jolt Lists 3D outlet 180K 6.7x, Homestead Hideaway "Is Your Outlet Wired Backwards?" 235K 155x, Stevenj120volts ground-neutral bond 342K 25x). vidiq_instagram_tiktok_outlier_search (REF @wire_you_mad third prong 1.9M 101x IG / 186K TikTok; @chimachiadi 3D neutral 237K 112x; @hussainamaar8 3D backfeed 257K). vidiq_keyword_research "what is the third hole in an outlet for" (all variants < 750/mo; "how it works" ~1.96M/mo). vidiq_get_images (gyU1wPL-eCk, DgGGKz1keTc).
+- Nexlev faceless_outliers_videos (Kilowatt Nation "Where Grounded Electricity Goes" 280K 42x, Field Manual wire colors 843K 21x, Así Se Explica outlet holes 564K 364x); Nexlev search_videos "outlet ground" returned unrelated ads (index noise). Nexlev watch_instagram_video_and_ask (REF DgGGKz1keTc) + watch_youtube_video_and_ask (gyU1wPL-eCk, does not explain the ground).
+- Web: WebFetch to en.wikipedia.org blocked; ESFI, CPSC 513, OSHA eTool, OpenStax, HyperPhysics via search extracts.

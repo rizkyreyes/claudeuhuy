@@ -1,0 +1,42 @@
+Sources: outlet-ground-pin-3d (3d-56), checked 3 Dec 2026 (cloud). Wikipedia and Physics pages could not be opened directly (WebFetch: en.wikipedia.org not reachable from this session); claims are taken from search-result extracts of the pages below (the laptop can re-open them).
+
+Claim: the round (third) hole is the equipment ground; on a grounded appliance plug the third prong connects the appliance's metal case to it; it is there to reduce the risk of electric shock
+- ESFI (Electrical Safety Foundation International), "Outlets: The Ins and Outs" (grounding prong reduces the risk of electric shock) https://www.esfi.org/outlets-the-ins-and-outs/  https://www.esfi.org/wp-content/uploads/2021/06/Outlets-The-Ins-and-Outs-Final-EA40.pdf
+- OSHA eTool, electrical hazards / grounding (never use equipment whose grounding prong was removed) https://osha.gov/etools/poultry-processing/plant-wide-hazards/electrical-hazards
+- OpenStax College Physics 23.8 "Electrical Safety: Systems and Devices" (three-wire system, case grounded) https://openstax.org/books/college-physics/pages/23-8-electrical-safety-systems-and-devices
+
+Claim: hot brings the current in, neutral (the wider slot) carries it back to the panel; the ground wire is not part of the normal circuit (carries no current in normal operation)
+- HyperPhysics "Household Wiring" (neutral carries the current back to the panel; ground wire "not a part of the electrical circuit, but is desirable for prevention of electric shock") https://hyperphysics.gsu.edu/hbase/electric/hsehld.html
+- Wikipedia "Ground and neutral" (ground conductor not intended to carry current in normal operation; connects exposed metal parts) https://en.wikipedia.org/wiki/Ground_and_neutral
+- OpenStax University Physics Vol. 2, 10.6 "Household Wiring and Electrical Safety" https://openstax.org/books/university-physics-volume-2/pages/10-6-household-wiring-and-electrical-safety
+- Wider neutral slot (polarized plug): Wikipedia "NEMA connector" https://en.wikipedia.org/wiki/NEMA_connector
+
+Claim: behind the wall the ground hole connects to a bare (or green) copper wire that runs back to the breaker panel, where ground and neutral are joined (bonded at the main panel)
+- HyperPhysics "Fuses and Breakers / ground" (the ground wire must tie back to the neutral at the panel to get enough current to trip; a ground rod alone generally is not enough) https://hyperphysics.gsu.edu/hbase/electric/bregnd.html
+- Stevenj120volts outlier "why do we connect grounds and neutrals at the service" (topic only, not used as a fact source)
+- Kuphaldt, Lessons in Electric Circuits 3.08 "Safe Circuit Design" (third wire gives fault current a path back to the service entrance) https://workforce.libretexts.org/Bookshelves/Electronics_Technology/Electric_Circuits_I_-_Direct_Current_(Kuphaldt)/03%3A_Electrical_Safety/3.08%3A_Safe_Circuit_Design
+
+Claim: if a loose hot wire touches the metal case, the case becomes live at line voltage (US household outlet: 120 V)
+- OpenStax College Physics 23.8 (short circuit to the case); HyperPhysics household wiring (120 V household circuits)
+
+Claim: with the ground intact, the fault current has a low-resistance path, the current becomes very large and the breaker trips (power off); "before anyone touches it" = the trip happens as soon as the fault occurs
+- OpenStax College Physics 23.8 ("With the earth/ground connection intact, the circuit breaker will trip, forcing repair of the appliance")
+- HyperPhysics bregnd (low-resistance path back to the panel, large current trips the breaker)
+- REF explanation (format only): wire_you_mad reel
+
+Claim: without a ground, nothing trips; the case stays live; a person touching it becomes the path (shock hazard)
+- HyperPhysics bregnd ("in the absence of the ground wire, shock hazard conditions will often not cause the breaker to trip unless the circuit has a ground fault interrupter")
+- OSHA / training extracts (without the pin the path to ground does not exist and your body can become part of the circuit)
+
+Claim: never snap off / remove the third (ground) prong
+- CPSC publication 513 (never defeat the grounding feature or break the ground pin from a 3-prong plug) https://www.cpsc.gov/s3fs-public/513.pdf
+- OSHA eTool above
+
+Claim: in some older homes a three-hole outlet was installed with no ground wire behind it (open ground); a plug-in outlet tester shows "open ground"
+- inspectandtest.net receptacle / two-prong outlet guides (three-prong receptacles in older two-wire homes often installed without a true ground) https://inspectandtest.net/guides/receptacle-tester/  https://inspectandtest.net/guides/two-prong-outlet/
+- JLC "Plug-In Electrical Testers" (open ground = equipment grounding conductor not connected) https://www.jlconline.com/how-to/electrical/plug-in-electrical-testers_o/
+- Klein Tools receptacle tester (flags open ground) https://www.kleintools.com/catalog/electrical-testers/receptacle-tester-0
+- Fairfax VA guidance (a 3-prong receptacle on a circuit without a ground needs a GFCI + "No Equipment Ground" label) https://fairfaxva.gov/home/showdocument?id=532
+- "Cheap" / "in seconds": basic three-light plug-in testers are low-cost hardware-store items and read instantly; no price said.
+
+Not said (dropped): the NEC year (sources disagree: 1962 for new branch circuits vs. 1975/1978 for all receptacles), trip times, fault-current amps, GFCI trip thresholds, double insulation (kept out to stay on one story), brand names.
