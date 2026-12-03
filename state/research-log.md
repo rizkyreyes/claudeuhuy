@@ -85,3 +85,8 @@
 - Nexlev youtube_search shorts by views "heat pump steaming defrost mode" (63K top; many tiny "not smoking" shorts), Nexlev watch_youtube_video_and_ask (REF: question hook, blue/red code, no defrost, no reversing valve).
 - Web: search extracts only (DOE, ENERGY STAR, Carrier, Trane, Lennox, American Standard, Energy Vanguard, ACHR News, MassCEC, HowStuffWorks, InterNACHI, Green Building Advisor).
 - 3d-71 packaging: vidIQ score_title (short, our channel): "How Heat Pumps Work in Winter" 94, "Why Your Heat Pump Steams" 85, "Heat From Freezing Air?" 80. vidIQ ~1,806 credits left.
+
+## 2026-12-03 (cloud ~09:30 UTC) water-softener-3d (3d-72)
+- vidIQ (~1,806 credits). vidiq_outliers Shorts "how a water softener works resin beads salt brine" (no on-topic 5x+; Rygy anode rod 52K 19x, History Rebuilt water heater 92K). vidiq_instagram_tiktok_outlier_search (since Dec 2025): IG @getinsideo radiator myth 455.5K 279.5x, hard-water cleaning reels 161.8K-44.9M, TikTok @theshortcutlab1 3D tankless 184K 176x. vidiq_keyword_research US "how does a water softener work" (all < 750; "water softener installation" ~14.9K). vidiq_get_images (ZFILA1oirqA, dGwmX6lNh5I).
+- Nexlev youtube_search shorts by views "how water softener works" (REF ZFILA1oirqA 712K; WASCA 711K; 3D cutaway 258K; brine fill 114K), Nexlev watch_youtube_video_and_ask (REF: live install, ion exchange only in VO, "14 days" single-source claim not used).
+- Web: search extracts only (USGS, Penn State, UNL, NDSU, Illinois State Water Survey, EPA WaterSense, Pentair, GE Appliances, HomeServe).
