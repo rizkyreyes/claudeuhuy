@@ -1,0 +1,56 @@
+Sources: radon-mitigation-3d (3d-57), checked 3 Dec 2026 (cloud). www.epa.gov could not be opened from this session (WebFetch/curl: host not resolvable); claims are taken from search-result extracts of the EPA / CDC / state pages below (the laptop can re-open them). Only claims that two or more extracts agree on are used.
+
+Claim: radon is a radioactive gas you can't see or smell; it comes from the natural breakdown (decay) of uranium in soil and rock
+- EPA "Radionuclide Basics: Radon" ("odorless, colorless, radioactive gas. It comes from the natural decay of uranium and radium found in nearly all rocks and soils") https://www.epa.gov/radiation/radionuclide-basics-radon
+- CDC/ATSDR clinician brief on radon https://www.atsdr.cdc.gov/environmental-medicine/hcp/clinician-briefs/radon.html
+- NIEHS radon page https://www.niehs.nih.gov/health/topics/agents/radon
+
+Claim (HEALTH, exact): EPA: radon is the number one / leading cause of lung cancer among non-smokers, and the second leading cause of lung cancer overall (after smoking); EPA estimates about 21,000 lung cancer deaths per year in the US
+- EPA "Health Risk of Radon" https://www.epa.gov/radon/health-risk-radon (snapshot: https://19january2025snapshot.epa.gov/radon/health-risk-radon)
+- EPA 2003 "Assessment of Risks from Radon in Homes" (EPA 402-R-03-003) = the source of the ~21,000 estimate (cited on the health-risk page and by the American Cancer Society https://www.cancer.org/cancer/risk-prevention/radiation-exposure/radon.html)
+- PNNL Building America Solution Center "vertical radon ventilation pipe" (repeats ~21,000/yr) https://basc.pnnl.gov/resource-guides/vertical-radon-ventilation-pipe
+Spoken: "the leading cause of lung cancer in people who've never smoked" + "about twenty-one thousand deaths a year, by the EPA's estimate" (both EPA). Not said: the 2,900 never-smoker split, the Iowa 15,000 figure, any symptoms, any risk per pCi/L.
+
+Claim: it seeps out of the ground under the house and gets in through cracks in the slab, construction joints, gaps around pipes, (sump)
+- EPA "A Citizen's Guide to Radon" (2016) entry list: cracks in solid floors, construction joints, cracks in walls, gaps in suspended floors, gaps around service pipes, cavities inside walls, the water supply https://www.epa.gov/system/files/documents/2024-11/2016-a-citizens-guide-to-radon.pdf  and "How Does Radon Get Into Your Home?" https://www.epa.gov/radon/how-does-radon-get-your-home
+- ORNL Foundation Handbook Fig. 1-6 "Points of radon entry into buildings" https://foundationhandbook.ornl.gov/handbook/section1-4.shtml
+
+Claim: the house sits at slightly lower air pressure than the soil, so it pulls soil gas in (warm air rising = stack effect)
+- EPA "Physician's Guide to Radon" ("Normal pressure differences between the house and the soil can create a slight vacuum in the home that can draw radon gas from the soil into the building") https://archive.epa.gov/epa/radon/physicians-guide-radon.html
+- USDA Forest Service research (Madison WI house: stack effect, ASD reduced radon) https://research.fs.usda.gov/treesearch/47394 ; OSTI/LBNL entry studies (pressure-driven flow dominates; basement pressure lower than soil gas) https://www.osti.gov/servlets/purl/5100673
+Spoken without numbers ("slightly lower pressure", "warm air rising").
+
+Claim: nearly 1 in 15 US homes is estimated to have elevated radon; any home can (new, old, with or without basement); testing is the only way to know
+- EPA Citizen's Guide (above); not spoken as a number (kept "any home can have it")
+
+Claim: EPA says fix the home at 4 picocuries per liter (pCi/L) or more
+- EPA Citizen's Guide / Consumer's Guide (action level 4 pCi/L) https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf
+- CDC "Reducing Radon Levels in Your Home" https://www.cdc.gov/radon/prevention ; Mass.gov "Fixing Radon in Your Home" https://www.mass.gov/info-details/fixing-radon-in-your-home
+
+Claim: the fix (active sub-slab depressurization / soil suction): a hole through the slab, a small pit dug in the gravel/soil below (suction pit), a PVC pipe from it, an inline fan that pulls the soil gas out and vents it above the roof; cracks and openings get sealed
+- EPA Consumer's Guide to Radon Reduction (vent pipe system and fan pull radon from beneath the house and vent it outside; sealing is part of the system) (above)
+- EPA "Radon Reduction Techniques for Existing Detached Houses: Technical Guidance for Active Soil Depressurization" https://archive.epa.gov/epa/sites/production/files/2019-07/documents/radon_reduction_techniques_for_existing_detached_houses-_technical_guidance_for_active_soil_depressurization_systems.pdf
+- Mass.gov (sub-slab depressurization = most common, usually most reliable); NY DOH radon mitigation https://healthweb-back.health.ny.gov/environmental/radon/mitigation.htm
+- Minnesota Dept of Health radon mitigation system diagram (pipe, fan, manometer, exhaust) https://www.health.state.mn.us/communities/environment/air/docs/radon/rmsdiagram.pdf
+
+Claim: the fan sits outside the living space (attic, garage or outside wall), never below living space, so a leak on its pushing side can't blow gas into the house; the exhaust ends above the roof (about a foot above it), away from windows
+- ORNL Foundation Handbook "Radon control techniques" (stack "extend twelve inches above the roof"; "fan should be located outside, and ideally above, the conditioned space") https://foundationhandbook.ornl.gov/handbook/section4-1-radon.shtml
+- NC DHHS radon mitigation standards (exhaust above the roof, fan not in or below a livable area) https://ncdhhs.gov/divisions/health-service-regulation/north-carolina-radon-program/radon-mitigation
+- EPA tech bulletin "Activating a passive radon system" (at least 1 foot above the roof; fan if >= 4 pCi/L) https://19january2021snapshot.epa.gov/sites/static/files/2020-06/documents/2020.02_tech_bulletin_activating_a_passive_radon_system.pdf
+- PNNL BASC "Radon fan" https://basc.pnnl.gov/resource-guides/radon-fan
+
+Claim: the fan keeps the air under the slab at lower pressure than the house, so the gas flows into the pipe instead of up through the cracks (reverses the pull)
+- EPA ASD technical guidance (above); Mass.gov; ORNL handbook section 4-1
+
+Claim: it can cut radon levels by up to 99 %
+- CDC/ATSDR CSEM radon Annex I ("can reduce indoor radon levels by as much as 99%") https://archive.cdc.gov/www_atsdr_cdc_gov/csem/radon/annex_I.html ; Camp Lejeune table 50-99 % ; spoken as "up to ninety-nine percent"
+
+Claim: the U-tube manometer on the pipe shows the suction: liquid levels uneven = the fan is pulling; levels even = the fan is off / not working
+- Minnesota Dept of Health ("The U-tube manometer is a device that visually indicates if the radon fan is working") (diagram above)
+- Health Canada radon guide figure 7 (equal levels = fan not working properly) https://hc-sc.gc.ca/ewh-semt/pubs/radiation/radon_canadians-canadiens/index_longdesc_figure7-eng.php
+- inspectandtest.net U-tube manometer guide (shows suction, not radon level; a follow-up test proves the system works) https://inspectandtest.net/guides/u-tube-manometer/
+
+Claim: only a test tells you (test kits are cheap / sold at hardware stores; state radon programs)
+- EPA Citizen's Guide ("Testing is the only way to know"); CDC prevention page. No price spoken.
+
+Not said (dropped): the 21,100 / 2,900 split, the 15,000 Iowa figure, the 1-in-15 number, install cost, fan watts / yearly electricity cost (one source only), any symptom or medical advice beyond "test your home", radon in well water, crawl-space/membrane systems (kept on one slab story), brand names (RadonAway etc.).
