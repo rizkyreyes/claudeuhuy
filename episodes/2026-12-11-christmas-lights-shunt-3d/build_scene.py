@@ -976,8 +976,8 @@ SHOTS = [  # (t, cam loc, target, lens[, "cut"])
     (C["each"], *near(TINY, 30, 2, 4), 50, "cut"),                                    # one tiny bulb, 2.5 V
     (C["so"], *near(TINY, 42, 3, 6), 50),
     (C["thats"], (0, -455, 108), (0, 0, 108), 50),                                    # fifty share 120 V in one loop
-    (C["the4"], (-10, -205, 64), (0, 0, 68), 50, "cut"),                              # one path, break it
-    (C["inside"] - 0.01, (15, -195, 66), (0, 0, 68), 50),
+    (C["the4"], (-10, -205, 56), (0, 0, 58), 50, "cut"),                              # one path, break it
+    (C["inside"] - 0.01, (15, -195, 58), (0, 0, 58), 50),
     (C["inside"], gp(0, 34, -150), gp(0, 34, 0), 50, "cut"),                          # inside each bulb
     (C["wrapped"] - 0.01, gp(-6, 33, -105), gp(-1.5, 32, 0), 50),
     (C["wrapped"], gp(3, 39, -70), gp(0, 36.5, 0), 50, "cut"),                        # the shunt + coating
