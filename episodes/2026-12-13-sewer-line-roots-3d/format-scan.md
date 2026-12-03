@@ -1,0 +1,15 @@
+# Format scan: sewer-line-roots-3d (3d-70) — vidIQ (~1,881 credits at start) + Nexlev
+
+**REF (picked this run, no REF in the queue row):** Civil Studyline "How Tree Roots Can Damage Building Foundations" (2i7tZoDmhc8), 39.1K views, 9.5x the channel's median, 0:11, 1 Dec 2026 (vidIQ `vidiq_outliers` Shorts "tree roots in sewer line pipe"); the same clip on TikTok @civilstudyline did 703K (45.5x) on 1 Dec (vidIQ IG/TikTok search). Watched with Nexlev `watch_youtube_video_and_ask`; thumbnail pulled with vidIQ `vidiq_get_images` (3D cross-section: house wall + footing on the left, a tree with its roots spreading in brown soil on the right, yellow down-arrows, a diagonal crack up the wall, no text).
+- Hook pattern: no voice, the cross-section itself is the hook (house + tree + roots underground) in frame 0.
+- Structure: healthy state -> roots dry the soil -> soil shrinks/cracks -> footing settles -> wall cracks. Ends on the damage and loops.
+- Pacing: 10 s, 2 zooms, ambient SFX only.
+- Gaps we fill: it is about foundations, not the sewer; no narration or labels. We use its yard cross-section (house on one side, tree in the middle, soil section with roots) for the sewer lateral, with the roots actually growing toward the leak, entering a joint and filling the pipe (a moment only a cutaway shows).
+
+**Other outliers / coverage:**
+1. YouTube: Precision plumbing "Send help!" 8.7M 113x (live sewer job); Cheddars Plumbing broken underground sewer 890K 5.6x; TheFixItDad whole-house backup 29.9K 13x (2 days old); Plumbing Services USA "Massive Tree Roots Clogging a Sewer Line!" 31.4K 11x (11 s camera clip).
+2. TikTok: @singlefatherx2 root pull from a 6 in pipe 770K 161x; @reedss8 wipes + roots 461.8K 661x; @trophyhusband1 sewer pit reaction 20.5M. IG: @kencoplumbingnh root clog + camera 1.2M 7.6x, @cheddarsplumbingco mystery sewer smell 1.2M 9.7x, @visionplumbingheatingcooling CIPP lining 792K 225x (the liner fix is a hot topic).
+3. Nexlev youtube_search shorts by views "tree roots in sewer pipe": "Roots in Sewer Repair!" 1.9M; "The longest tree ROOTS ever found in the drain" 125K; "Satisfying tree root removal" 92K; "Tree Roots Growing Under Toilet?" 76K; "How to deal with tree roots inside your sewer lines" 76K (product pitch); "How Tree Roots Get Into Your Sewer Line" 1.4K. All live action or camera footage: no 3D explainer of HOW roots get in.
+Keywords (vidIQ, US): "sewer line" ~30.4K/mo (+91 %), "tree roots" ~73K/mo worldwide; every "tree roots in sewer line" variant < 750/mo (competition 9-19).
+
+**Applied element:** the REF's yard cross-section register (house, tree, soil, roots, frame 0 = the hook), then the moment no outlier shows: a thin root following the moisture plume to a cracked clay joint, slipping in, branching into a mat inside the pipe and prying the joint wider; then the backup out of the basement floor drain (the stake the live-action outliers prove people react to). Fix beat short (liner / new plastic section) because lining reels are trending. Length 74.5 s (> 60 s rule).

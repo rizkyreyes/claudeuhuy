@@ -73,3 +73,8 @@
 - Nexlev youtube_search shorts by views "how fire hydrants work dry barrel" (25 shorts: 3.0M countries, 91K how it works, 18K empty inside, rest < 30K), Nexlev watch_youtube_video_and_ask (REF: claim hook, car snap, main valve 4-6 ft (unsourced), no drain valve shown, loop).
 - Web: search extracts only (AWWA/M17, Austin + Tucson standards, Fire Engineering, Firehouse, WVU/NDWC, patents, Mueller).
 - 3d-69 packaging: vidIQ score_title (short, our channel): "Why Fire Hydrants Don't Freeze" 92, "This Fire Hydrant Is Empty Inside" 92, "How Fire Hydrants Work" 80. vidIQ ~1,881 credits left.
+
+## 2026-12-03 (cloud ~08:10 UTC) sewer-line-roots-3d (3d-70)
+- vidIQ (~1,881 credits). vidiq_outliers Shorts "tree roots in sewer line pipe" (REF Civil Studyline 2i7tZoDmhc8 39.1K 9.5x; Precision plumbing 8.7M 113x; Cheddars 890K 5.6x; TheFixItDad backup 29.9K 13x; Plumbing Services USA roots 31.4K 11x). vidiq_instagram_tiktok_outlier_search (since Dec 2025): @civilstudyline 3D tree roots 703K 45.5x, @singlefatherx2 root pull 770K, @kencoplumbingnh root clog 1.2M, @visionplumbingheatingcooling CIPP 792K 225x. vidiq_keyword_research US "tree roots in sewer line" (all variants < 750; "sewer line" ~30.4K/mo +91 %). vidiq_get_images (2i7tZoDmhc8, I_Xs24lk8pU, 7IqouGp6y8A).
+- Nexlev youtube_search shorts by views "tree roots in sewer pipe" (1.9M repair, 125K, 92K, 76K x2; no 3D how-they-get-in explainer), Nexlev watch_youtube_video_and_ask (REF: silent 10 s 3D foundation/roots loop).
+- Web: search extracts only (Traverse City, Cleveland, Winnipeg, Madera, Seattle, Onondaga, Morton Grove, NC State Extension, USDA FS, Erie, Bob Vila, HomeTips, Roto-Rooter, EPCOR, This Old House).
