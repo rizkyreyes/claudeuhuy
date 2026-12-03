@@ -1188,11 +1188,11 @@ if FLUID_BAKE: fx.bake_fluid(FL_DOM)
 
 
 # ================= export cues, events and projected anchors for the typography =================
-AP = {"barrel": (RB_OUT, 0, 30.0), "barrelLow": (RB_OUT, 0, -70.0), "air": (0, 0, 20.0), "frost": (-120.0, -0.5, ZFROST), "frostR": (150.0, -0.5, ZFROST),
+AP = {"barrel": lambda t: (RB_OUT, 0, max(-140.0, min(70.0, cam_tgt[min(FRAMES - 1, int(round(t * FPS)))].z))), "barrelLow": (RB_OUT, 0, -70.0), "air": (0, 0, 20.0), "frost": (-60.0, -0.5, ZFROST), "frostR": (150.0, -0.5, ZFROST),
       "main": (XMAIN + RMAIN, 0, ZMAIN), "branch": lambda t: (max(20.0, min(XMAIN - 20, cam_tgt[min(FRAMES - 1, int(round(t * FPS)))].x)), 0, ZMAIN + RBR),
       "valve": lambda t: (RB_IN, 0, ZSEAT - 2 + stem_dz(t)), "seat": (RB_IN + 0.4, 0, ZSEAT + 1.2), "stem": lambda t: (1.4, 0, -60 + stem_dz(t)),
-      "nut": (0, 0, ZTOP + 18.0), "outlet": (-(RB_OUT + 10.0), 0, 56.0), "drain": (-RB_OUT - 2.0, 0, ZDRAIN), "gravel": (-32.0, -0.3, -175.0),
-      "flange": (RB_OUT + 4.5, 0, -1.0), "car": lambda t: (car_x(t) + 60, -98, 60), "hydrant": (0, 0, ZTOP + 14)}
+      "nut": (0, 0, ZTOP + 18.0), "outlet": (-(RB_OUT + 10.0), 0, 56.0), "drain": (-RB_OUT - 2.0, 0, ZDRAIN), "gravel": (-34.0, -0.3, -150.0),
+      "flange": (RB_OUT + 4.5, 0, -1.0), "car": lambda t: (car_x(t) + 60, -98, 60), "hydrant": (RB_OUT + 2.0, 0, 40.0)}
 anchors = {k: [] for k in AP}
 for fr in range(1, FRAMES + 1):
     scene.frame_set(fr); t = (fr - 1) / FPS
