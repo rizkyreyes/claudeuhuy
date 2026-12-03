@@ -1,0 +1,47 @@
+Sources: heat-pump-winter-3d (3d-71), checked 3 Dec 2026 (cloud). Claims come from search-result extracts of the pages below (DOE, ENERGY STAR, manufacturers, HVAC trade press, building-science writers). Only claims two or more sources agree on are used. No temperatures, no efficiency numbers and no defrost durations in minutes are spoken (sources give 5-15 min and 10-30 F coil gaps, but vary); the VO says "a few minutes", the wording of Trane and Lennox.
+
+Claim (hook): an air-source heat pump heats the house by extracting heat from cold outdoor air and moving it inside; even cold air contains heat energy
+- U.S. DOE Energy Saver "Air-Source Heat Pumps" https://www.energy.gov/energysaver/air-source-heat-pumps
+- Carrier "What is a heat pump and how does it work?" https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/what-is-a-heat-pump-how-does-it-work.html
+- ENERGY STAR "How does a heat pump work?" https://www.energystar.gov/products/ask-the-experts/how-does-heat-pump-work
+- National Grid "How do heat pumps work?" https://www.nationalgrid.com/stories/energy-explained/how-do-heat-pumps-work
+
+Claim (stake): in cold, humid weather frost builds on the outdoor coil and the heat pump periodically runs a defrost cycle; the white cloud is water vapor (steam), normal, not smoke
+- Trane "What is a heat pump defrost cycle?" https://www.trane.com/residential/en/resources/blog/what-is-a-heat-pump-defrost-cycle/
+- Lennox "Defrost cycle on my heat pump" https://www.lennox.com/residential/lennox-life/consumer/heat-pump-defrost-cycle
+- American Standard "What is a heat pump defrost cycle" https://www.americanstandardair.com/resources/blog/what-is-heat-pump-defrost-cycle/
+- Filterbuy "Mini split defrost mode" (white steam that fades within a few feet vs gray smoke) https://filterbuy.com/resources/mini-splits/mini-split-defrost-mode
+- Energy Vanguard "Why does my heat pump frost over?" (frost most likely below ~40 F with high humidity) https://energyvanguard.com/blog/74058/Why-Does-My-Heat-Pump-Frost-Over
+
+Claim ("a loop of refrigerant runs between the box outside and a coil inside"; parts: compressor, coils, expansion device, reversing valve)
+- HowStuffWorks "How does a heat pump work?" (compressor, reversing valve, coils) https://home.howstuffworks.com/home-improvement/heating-and-cooling/heat-pump.htm
+- ENERGY STAR (above); Penn State Extension "Heat pump basics" https://extension.psu.edu/heat-pump-basics
+
+Claim ("it squeezes through a tiny valve that drops its pressure, and it gets colder than the winter air"): the expansion device lowers the refrigerant pressure so it evaporates in the outdoor coil; in heating mode the outdoor coil runs colder than the outdoor air
+- ACHR News "Why air conditioning systems freeze" / patents on expansion devices (expansion device reduces pressure so the liquid evaporates and absorbs heat) https://www.achrnews.com/articles/142476-why-air-conditioning-systems-freeze-and-how-to-fix-them
+- Energy Vanguard (outdoor coil 20-30 F colder than outdoor air) (above)
+- ACHR News "Identifying and solving insufficient evaporator heat loading problems" (refrigerant 10-20 F colder than outdoor air) https://achrnews.com/articles/137170-identifying-and-solving-insufficient-evaporator-heat-loading-problems
+
+Claim ("heat always flows toward something colder"; "the refrigerant soaks that heat up and boils into a gas"): heat moves from warmer to colder; the cold refrigerant evaporates in the outdoor coil, absorbing heat
+- Carrier (above); ACHR News expansion-device text (evaporates within the evaporator to absorb its heat of vaporization) (above); Penn State Extension (above)
+
+Claim ("the compressor squeezes the gas, and squeezing makes it hot")
+- MassCEC "How do air-source heat pumps work?" (the compressor pressurizes the refrigerant, causing it to heat up) https://goclean.masscec.com/article/homeowners/how-air-source-heat-pumps-work/
+- Carrier (above); HowStuffWorks (above)
+
+Claim ("it flows inside, through the indoor coil, and a blower pushes that heat into your rooms")
+- ENERGY STAR (above); DOE Energy Saver (above); Carrier (above)
+
+Claim ("the outdoor coil is colder than the air, so moisture freezes on its fins; frost builds up and blocks the airflow")
+- Energy Vanguard (moisture condenses on a surface below its dew point and freezes below 32 F) (above)
+- Demand-defrost patent US4882908 (frost accumulates, blocks airflow, prevents heat transfer) https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4882908
+- Green Building Advisor "Frost on heat pump outdoor units" https://greenbuildingadvisor.com/article/frost-on-heat-pump-outdoor-units
+
+Claim ("it flips a reversing valve; for a few minutes it runs like an air conditioner and sends the hot gas outside; the fan stops, the ice melts")
+- Trane (the reversing valve reverses the refrigerant flow, essentially putting the heat pump into the cooling cycle for a few minutes) (above)
+- Lennox (outdoor fan stops during defrost until the ice has melted) (above)
+- InterNACHI "Defrost cycle heat pump" https://nachi.org/defrost-cycle-heat-pump.htm
+- ACHR News "Understanding heat pump sequence of operation" https://www.achrnews.com/articles/92891-understanding-heat-pump-sequence-of-operation
+
+Claim ("then it flips back and keeps heating")
+- Trane, Lennox, American Standard (above)

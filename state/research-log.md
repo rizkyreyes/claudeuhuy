@@ -79,3 +79,8 @@
 - Nexlev youtube_search shorts by views "tree roots in sewer pipe" (1.9M repair, 125K, 92K, 76K x2; no 3D how-they-get-in explainer), Nexlev watch_youtube_video_and_ask (REF: silent 10 s 3D foundation/roots loop).
 - Web: search extracts only (Traverse City, Cleveland, Winnipeg, Madera, Seattle, Onondaga, Morton Grove, NC State Extension, USDA FS, Erie, Bob Vila, HomeTips, Roto-Rooter, EPCOR, This Old House).
 - 3d-70 packaging: vidIQ score_title (short, our channel): "Why Roots Love Your Sewer Line" 92, "How Tree Roots Get Into Sewer Pipes" 83, "Your Tree Is Hunting Your Sewer" 80. vidIQ ~1,841 credits left.
+
+## 2026-12-03 (cloud ~08:50 UTC) heat-pump-winter-3d (3d-71)
+- vidIQ (~1,841 credits). vidiq_outliers Shorts "heat pump defrost steam winter..." (REF Past Explained CZ_RsLz6a2Y 16.1K 19x; AC Service Tech accumulator 46.6K 9x; Snowstead 304.9K 33x). vidiq_instagram_tiktok_outlier_search (since Dec 2025): TikTok @everydaymechanics3 "Heat from freezing air" 64.4K 121.7x, @ecobuild.hvac frozen unit 1.5M 335x; IG @coxdigitalllc 3D HVAC 68.5K 318x. vidiq_keyword_research US "how does a heat pump work" (~16.1K/mo; "heat pump" ~61K US; "how heat pumps work" ~18.8K). vidiq_get_images (CZ_RsLz6a2Y, 02jhfRXll7k).
+- Nexlev youtube_search shorts by views "heat pump steaming defrost mode" (63K top; many tiny "not smoking" shorts), Nexlev watch_youtube_video_and_ask (REF: question hook, blue/red code, no defrost, no reversing valve).
+- Web: search extracts only (DOE, ENERGY STAR, Carrier, Trane, Lennox, American Standard, Energy Vanguard, ACHR News, MassCEC, HowStuffWorks, InterNACHI, Green Building Advisor).

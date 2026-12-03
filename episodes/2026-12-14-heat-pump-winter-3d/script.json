@@ -1,0 +1,13 @@
+{
+ "slug": "heat-pump-winter-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Your heat pump warms your house with heat it pulls out of freezing air. And on cold, damp days, it has to stop now and then and melt its own ice. That's the cloud you see pouring off it. It isn't smoke. A loop of refrigerant runs between the box outside and a coil inside your house. First, it squeezes through a tiny valve that drops its pressure, and it gets colder than the winter air. Even freezing air still holds heat, and heat always flows toward something colder. So as the fan pulls air across the outdoor coil, the refrigerant soaks that heat up and boils into a gas. The compressor squeezes the gas, and squeezing makes it hot. It flows inside, through the indoor coil, and a blower pushes that heat into your rooms. Then the refrigerant heads back out, and the loop repeats. But the outdoor coil is colder than the air, so moisture freezes on its fins. Frost builds up and starts to block the airflow. So the heat pump flips a reversing valve. For a few minutes, it runs like an air conditioner and sends the hot gas outside. The fan stops, the ice melts, and the warm water steams in the cold air. Then it flips back and keeps heating. Have you ever seen your heat pump steaming? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}
