@@ -1071,8 +1071,8 @@ if FLUID_BAKE: fx.bake_fluid(FL_DOM)
 
 
 # ================= export cues, events and projected anchors for the typography =================
-AP = {"unit": (UX1, UY0, 95.0), "coil": (150.0, 34.0, 88.0), "ev": (158.0, -4.0, 36.0), "rv": (138.0, -4.0, 68.0), "comp": (102.0, 0.0, 48.0),
-      "fan": (FANC[0] + 42.0, 0.0, UZ1 + 9.0), "icoil": (-122.0, -4.0, 148.0), "blower": (AH_X0 + 52.0, -2.0, 50.0), "register": (-50.0, 0.0, 257.0),
+AP = {"unit": (UX0 + 8.0, UY0, 95.0), "coil": (150.0, 34.0, 88.0), "ev": (158.0, -4.0, 36.0), "rv": (138.0, -4.0, 68.0), "comp": (102.0, 0.0, 48.0),
+      "fan": (FANC[0] + 42.0, 0.0, UZ1 + 9.0), "icoil": (-122.0, -4.0, 148.0), "blower": (AH_X0 + 52.0, -2.0, 80.0), "register": (-50.0, 0.0, 257.0),
       "lines": (20.0, -4.0, 92.0), "frost": (100.0, 34.0, 60.0), "steam": (115.0, 0.0, UZ1 + 45.0), "house": (-200.0, 0.0, 200.0), "outair": (180.0, -40.0, 68.0)}
 anchors = {k: [] for k in AP}
 for fr in range(1, FRAMES + 1):
