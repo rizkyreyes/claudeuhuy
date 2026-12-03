@@ -28,7 +28,7 @@ One garden hose can split this faucet inside your wall 🥶 Is your garden hose 
 #outdoorfaucet #frostfree #plumbing #howitworks #3danimation
 
 ## Pinned comment
-Quick check before the first freeze: unscrew the hose, open the outdoor faucet for a second and see that it drains 👍 (frost-free faucets need the hose off to drain)
+Quick check before the first freeze: unscrew the hose so the tube can drain 👍 (frost-free faucets only drain with the hose off)
 
 Add to the "How It's Built" playlist.
 
