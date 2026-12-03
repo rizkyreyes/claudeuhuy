@@ -1,0 +1,36 @@
+Sources: christmas-lights-shunt-3d (3d-58), checked 3 Dec 2026 (cloud). www.canr.msu.edu, people.howstuffworks.com, webarchive.library.unt.edu (DOE archive) and patents.google.com could not be opened from this session (WebFetch: host not resolvable); claims are taken from search-result extracts of the pages below (the laptop can re-open them). Only claims that two or more extracts agree on are used.
+
+Claim: classic incandescent mini lights are wired in series: one loop, the current goes through every bulb in turn, so one break opens the loop and the whole run goes dark
+- HowStuffWorks "How Christmas Lights Work" (2.5-volt mini-lights run on 120-volt household current because they are connected in series; one burned-out bulb breaks the circuit) https://people.howstuffworks.com/culture-traditions/holidays-christmas/christmas-lights1.htm
+- MSU Extension "Why did my string of holiday lights go out?" (the answer is in the wiring) https://www.canr.msu.edu/news/why_did_my_string_of_holiday_lights_go_out
+- US DOE "How Do Holiday Lights Work?" (several series of lights connected together in parallel) https://www.energy.gov/articles/how-do-holiday-lights-work (archive: https://webarchive.library.unt.edu/web/20170108153145/https://www.energy.gov/articles/how-do-holiday-lights-work)
+- US5453664 "Light string with improved shunt system" (failure of a single bulb opens the circuit and all the other bulbs fail) https://patents.google.com/patent/US5453664
+
+Claim: each mini bulb runs on only about two and a half volts; dozens (often around fifty) share the 120 V outlet in one series loop; a 100-light set = 2.5 V bulbs on 120 V (two series sections)
+- HowStuffWorks (above): 2.5-volt mini-lights on 120 V in series
+- Patent extract (US7342327 / related): bulbs operate at about 2.0-3.5 V, wired in series with approximately 35 to 50 lights per string https://patents.google.com/patent/US7342327
+- Lowe's Brite Star 100-count mini set listing (2.5-volt bulbs, 120 V, 0.34 A) https://www.lowes.com/pd/Brite-Star-Mini-Christmas-Light-Set-49-5ft-Green-White-Wire-100ct/7920484 ; doitbest replacement bulbs 2.5 V / 170 mA
+- Arithmetic: 120 V / 50 = 2.4 V ("about two and a half volts"). Spoken: "about two and a half volts", "around fifty bulbs share the outlet's 120 volts".
+
+Claim: inside each bulb, below the filament, a second wire (the shunt) is wound around the two lead wires/filament supports; it has an insulating oxide coating, so while the filament works the current goes through the filament
+- DOE (above): shunts are small wires wrapped beneath the filament; the coating gives the shunt more resistance until the filament fails
+- US4233543 "Internal shunt for series connected lamps" (one to three turns of anodized, oxide-covered aluminum wire wound around the inner lead wires) https://patents.google.com/patent/US4233543 ; US7279809 (several turns of oxidized aluminum wire around the filament electrodes) https://patents.google.com/patent/US7279809
+- US5453664 (shunt material non-conductive while the filament works, conductive when it fails)
+
+Claim: when the filament breaks, the loop is open, so the full line voltage appears across that one bulb (about 120 V instead of ~2.5 V); that breaks down the coating (arc), the shunt welds the two leads together and carries the current past the dead filament; the rest of the string stays lit
+- US4340841 / US4233543 "Internal shunt for series connected lamps" extracts (oxide layer breaks down at a minimum of about 40 V; peak line voltage ~170 V; arc melts the insulation and shorts the two leads) https://patents.google.com/patent/US4340841
+- DOE (above): heat from the burnout melts the coating, exposing the low-resistance wire beneath
+- HowStuffWorks (above); REF video says the same (full voltage jumps across, coating breaks)
+- Spoken without the 40 V / 170 V numbers: "the whole 120 volts lands on that one dead bulb", "the coating burns through", "the wire welds shut".
+
+Claim: with a shunted (bypassed) bulb, the other bulbs each get a little more voltage, glow a bit brighter and wear out sooner; each new failure makes it worse
+- US7342327 / US6765313 "Series connected light string with filament shunting" background (higher voltage applied to all remaining bulbs -> higher current -> decreased life expectancy) https://patents.google.com/patent/US6765313
+- allaboutcircuits / sci.electronics.repair extracts (rest stay lit with higher voltage across each, shortening bulb life) — backup only
+- Spoken: "each of the others gets a little more voltage, glows a bit brighter, and burns out sooner". No percentages.
+
+Claim: a MISSING, loose or broken bulb still kills the section, because the shunt is inside the bulb and leaves with it (or a crushed bulb's shunt is broken); the shunt also doesn't always work
+- US5453664 ("String failure will also occur if a single bulb, and its associated shunt, falls out of or is otherwise removed from its socket"; crushed bulb -> shunt damaged; shunts do not function with a high degree of reliability)
+- Home Depot "How to Fix Holiday Lights" (check for missing/loose bulbs, broken sockets) https://www.homedepot.com/c/ah/how-to-fix-christmas-lights/9ba683603be9fa5395fab9016011eac0 ; Ace Hardware tips https://www.acehardware.com/tips/?p=787 ; iFixit https://www.ifixit.com/WIKI/Christmas_String_Lights_Not_Working
+- Spoken: "pull a bulb out, or let one work loose, and its shunt leaves with it. The loop opens, and that whole section goes dark." (section = one series run; a 100-light set has two)
+
+Not said (dropped): LEDs (DOE says a failed LED usually shorts, acting as its own shunt, but one extract only), fuses in the plug, the 40 V breakdown / 170 V peak numbers, aluminum/alumina composition on screen, brand names, any history (Edison/Johnson), light-tester "pulse" repair gadgets (brand products).
