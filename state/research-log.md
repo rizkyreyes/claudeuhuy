@@ -100,3 +100,4 @@
 - vidIQ (~1,690 credits). vidiq_outliers Shorts "garage door torsion spring lifts the door dangerous" (Aron Jones spring tip 2.7M 1002x; Torque Tek 4M 4.1x). vidiq_instagram_tiktok_outlier_search: REF TikTok @josephmartinengineer 3D snap 467.5K 474x; @youbuiltit 3D garage 1.7M; IG @moedoesgaragedoors winding 2.9M 18.3x. Keyword data from the batch research (garage door spring ~24.8K US).
 - Nexlev youtube_search shorts "garage door torsion spring how it works" (live 600K+, 3D < 17K), Nexlev watch_tiktok_video_and_ask (REF: 200 lb / 10 lb / 8 turns / 10,000 cycles claims; we keep only the cycle rating, multi-sourced).
 - Web: search extracts (DASMA, Clopay, Garaga, Precision Door, Angi, WRAL, Networx, Raynor, Inspect & Test, Bob Vila).
+- 3d-73 packaging: vidIQ score_title (short, our channel): "The Spring That Can Hurt You" 89, "What Really Lifts Your Garage Door" 87, "How Garage Door Springs Work" 81. vidIQ ~1,640 credits left.

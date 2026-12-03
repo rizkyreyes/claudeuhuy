@@ -1138,3 +1138,11 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Covers: 3 fal.ai heroes first try; A suggested. vidIQ titles: "How a Water Softener Works" 93 (main), "The Salt Doesn't Soften Your Water" 89 (backup). "How It's Built #62".
 - Queue ran out after this row: researched a new 14-topic batch (3d-73 garage-door-spring .. 3d-86 water-meter-leak, Tue 15 - Mon 21 Dec) with vidIQ keyword research + Nexlev; see docs/topic-bank-3d.md and state/research-log.md. The NEXT tease points at 3d-73.
 - Open for the laptop: rigid + fluid bake (pellets 45.6-47 s; drain 53.7-56.7 s); on GPU check: the macro reads (gold vs white vs green ions, 22.9-32 s and 58.4-62.8 s), the bed lift in the backwash (53.7-56.3 s), the bead colours in the big tank (hard amber / soft cyan / brine yellow / drain brown).
+
+## 2026-12-03 (cloud, ~08:20-09:00 UTC by the container clock) garage-door-spring-3d (3d-73) prepped
+- Take 1 = 72.64 s (229 words), video 74.02 s, no re-record.
+- build_scene.py (new set: garage interior, 4-panel sectional door riding the tracks by arc length, torsion spring as a helix curve on a pivot (rotation + glow = stored energy), drums, per-frame stretched cables, opener rail/trolley/arm). fx: hdri courtyard (sky), glare, particles (rain, dust puff), rigid (3 boxes topple; bake on the laptop), Mantaflow (door-edge drip, res 64, laptop bake), scatter (leaves), Cycles.
+- 2 rounds of CPU stills: the open door's panels hid the spring (shaft raised to z 270 above the track, spring cameras moved above the panels), CTA camera sat inside the back wall (garage lengthened), spring/opener/crack glows toned down. 8 stills in checks/.
+- timeline.js: all cues exist, 0 text layers outside the safe box, 0 labels skipped (drum shot held before the cable pan; bottom-bracket label dropped: the bracket is up by the ceiling while the door is open).
+- Covers: 3 fal.ai heroes first try; B suggested. vidIQ: "The Spring That Can Hurt You" 89 (main), "What Really Lifts Your Garage Door" 87 (backup). "How It's Built #63".
+- Open for the laptop: rigid + fluid bake; on GPU check: panel hinge gaps in the curve (the panels are rigid boxes; small overlaps in the curve), cable lines stay attached to the bottom brackets, the spring split reads (50.6 s).

@@ -969,7 +969,8 @@ SHOTS = [  # (t, cam loc, target, lens[, "cut"])
     (cue("a") - 0.1, (70, -120, 288), SP, 45, "cut"),                              # the spring above the door
     (cue("a2"), (-160, -110, 289), (0, SHY, SHZ), 40, "cut"),                      # the shaft across, spring in the middle
     (cue("at"), (DRX + 30, -70, SHZ - 6), (DRX, SHY, SHZ), 50, "cut"),            # the drum
-    (cue("and2"), (DRX + 50, -150, 200), (DRX, -8, 150), 45),                       # cable down to the bottom corner
+    (cue("and2") - 0.05, (DRX + 30, -70, SHZ - 6), (DRX, SHY, SHZ), 50),
+    (cue("runs2"), (DRX + 50, -150, 200), (DRX, -8, 150), 45),                       # cable down to the bottom corner
     (cue("door4") + 0.2, (DRX + 60, -170, 60), (DRX, -6, 30), 45),
     (cue("when"), (40, -560, 150), (0, 0, 150), 32, "cut"),                        # the door comes down, spring winds
     (cue("and4") - 0.1, (60, -110, 286), SP, 45, "cut"),
@@ -1054,7 +1055,7 @@ if FLUID_BAKE: fx.bake_fluid(FL_DOM)
 
 
 # ================= export cues, events and projected anchors for the typography =================
-AP = {"spring": (40.0, SHY, SHZ + 4.0), "shaft": (-100.0, SHY, SHZ + 1.5), "drum": (DRX, SHY, SHZ + 7.0), "cable": lambda t: tuple((CABLES[1].matrix_world.translation)),
+AP = {"spring": (6.0, SHY, SHZ + 4.0), "shaft": (-60.0, SHY, SHZ + 1.5), "drum": (DRX, SHY, SHZ + 7.0), "cable": lambda t: tuple((CABLES[1].matrix_world.translation)),
       "bottom": lambda t: tuple(local_pt(0, t, (DRX - 1.0, -3.0, -PH / 2 + 3.0))), "door": lambda t: tuple(local_pt(1, t, (60.0, -3.0, 0.0))), "opener": (22.0, -380.0, 266.0),
       "gap": (0.0, SHY, SHZ + 5.0), "boxes": (DW / 2 + 52, -40, 60)}
 anchors = {k: [] for k in AP}
