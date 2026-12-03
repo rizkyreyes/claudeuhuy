@@ -1060,8 +1060,8 @@ SHOTS = [  # (t, cam loc, target, lens[, "cut"])
     (cue("fails"), (28, -135, 6), (8, 0, -4), 50, "cut"),                             # what-if: every flush soaks the wood
     (cue("tile") - 0.1, (36, -118, 22), (12, 0, -2), 50),
     (cue("drop") + 0.6, (34, -112, 26), (12, 0, -2), 50),
-    (cue("drainpipe"), (0, -100, -16), (0, 0, -14), 50, "cut"),                       # the drainpipe between the joists
-    (cue("collar") - 0.05, (0, -84, -4), (0, 0, -6), 50),
+    (cue("drainpipe"), (0, -140, -16), (0, 0, -14), 50, "cut"),                       # the drainpipe between the joists
+    (cue("collar") - 0.05, (0, -118, -6), (0, 0, -7), 50),
     (cue("collar"), (10, -60, 22), (0, 6, 0), 50, "cut"),                             # flange, screws
     (cue("two") - 0.1, (6, -62, 19), (0, 5, 1), 50),
     (cue("wax2") - 0.1, (0, -64, 17), (0, 4, 2), 50),                                 # bolts, the ring drops on top
