@@ -778,7 +778,7 @@ fx.scatter(PEBF2, PEBI2, density=0.10, scale_min=0.5, scale_max=1.5, seed=4)
 # foundation walls + footings + back wall
 for nm, (x0, x1) in {"FoundL": (-425, XW0), "FoundR": (XW1, 425)}.items():
     box(nm, x0, x1, 0, YB + 15, ZGRAV, ZDECK0, M_CONC)
-box("FootL", -445, -380, 0, YB + 15, ZGRAV - 25, ZGRAV, M_CONC); box("FootR", 380, 445, 0, YB + 15, ZGRAV - 25, ZGRAV, M_CONC)
+box("FootL", -445, -380, -0.3, YB + 15, ZGRAV - 25, ZGRAV, M_CONC); box("FootR", 380, 445, -0.3, YB + 15, ZGRAV - 25, ZGRAV, M_CONC)
 box("BackFound", XW0, XW1, YB, YB + 15, ZGRAV, ZDECK0, M_CONC)
 # slab: solid / with the core hole
 SLAB_SOLID = box("SlabSolid", XW0 + 1.5, XW1, 0, YB, ZSLAB0, ZSLAB1, M_SLAB)
