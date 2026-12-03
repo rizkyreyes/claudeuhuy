@@ -67,3 +67,8 @@
 - Nexlev youtube_search shorts by views (25 small shorts, top 22K), faceless_outliers_videos (no faceless water-hammer outlier), watch_youtube_video_and_ask (REF: claim hook, gauge "170 PSI" unsourced, air cushion -> piston, loop cut).
 - Web: siouxchief.com, www.bobvila.com not reachable (DNS); claims from search extracts.
 - 3d-60 packaging: vidIQ score_title (short, our channel): "How Water Hammer Works" 92, "The Hammer Hiding in Your Wall" 88, "Why Your Pipes Bang" 87. vidIQ ~1,921 credits left.
+
+## 2026-12-03 (cloud ~07:25 UTC) fire-hydrant-3d (3d-69)
+- vidIQ (~1,921 credits). vidiq_outliers Shorts "how fire hydrants work why they don't freeze dry barrel" (REF Jeff "A Hit Hydrant Snaps Off but Water Stays In" UHISauzMTOQ 29.3K 18x; Work_Insight hard to open 604.8K 4.9x; NINE DONG five sides 62.2K 8.9x; Cathy Pedrayes colors 19.8K 61x). vidiq_instagram_tiktok_outlier_search (since Dec 2025): TikTok @engineer.edmind 3D hydrant 730.4K 20.6x, @whybuiltlab nut 409.6K; IG @mildly.elsewhere 3D basement 12.6M. vidiq_keyword_research US "how do fire hydrants work" ("fire hydrant" ~37.5K US/mo +97 %, "how fire hydrants work" ~4.5K/mo). vidiq_get_images (UHISauzMTOQ, ar14dwfgPhw, zSd8GZWQaqc).
+- Nexlev youtube_search shorts by views "how fire hydrants work dry barrel" (25 shorts: 3.0M countries, 91K how it works, 18K empty inside, rest < 30K), Nexlev watch_youtube_video_and_ask (REF: claim hook, car snap, main valve 4-6 ft (unsourced), no drain valve shown, loop).
+- Web: search extracts only (AWWA/M17, Austin + Tucson standards, Fire Engineering, Firehouse, WVU/NDWC, patents, Mueller).
