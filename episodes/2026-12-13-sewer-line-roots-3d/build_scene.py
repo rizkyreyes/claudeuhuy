@@ -1120,7 +1120,7 @@ SHOTS = [  # (t, cam loc, target, lens[, "cut"])
     (cue("grow") - 0.1, (JX + 14, -75, JZ + 4), (JX, 0, JZ - 1), 50, "cut"),          # roots grow back
     (cue("the20"), (40, -600, -100), (40, 0, -180), 34, "cut"),                       # liner slides in
     (cue("new"), (JX + 25, -120, JZ + 18), JP, 50, "cut"),                            # new plastic section
-    (cue("has"), (30, -760, 40), (40, 0, -70), 32, "cut"),                            # CTA
+    (cue("has2"), (30, -760, 40), (40, 0, -70), 32, "cut"),                            # CTA
     (DUR, (20, -860, 60), (40, 0, -70), 32),
 ]
 SHOTS.sort(key=lambda s: s[0])
@@ -1190,9 +1190,9 @@ if FLUID_BAKE: fx.bake_fluid(FL_DOM)
 
 # ================= export cues, events and projected anchors for the typography =================
 AP = {"tree": (TREE_X + 14, 0, 120.0), "roots": (-60, -3, -60), "pipe": lambda t: (max(XA + 20, min(XB_ - 20, cam_tgt[min(FRAMES - 1, int(round(t * FPS)))].x)), 0, pz(max(XA + 20, min(XB_ - 20, cam_tgt[min(FRAMES - 1, int(round(t * FPS)))].x))) + PR_OUT),
-      "joint": (JX, 0, JZ + BELL_R), "jointN": (-80.0, 0, pz(-80.0) + BELL_R), "crack": (JX, -0.2, JZ - BELL_R), "plume": (JX + 30, 0, JZ + 30), "thin": lambda t: (90, -1.8, -238),
+      "joint": (JX, 0, JZ + BELL_R), "jointN": (-20.0, 0, pz(-20.0) + BELL_R), "crack": (JX, -0.2, JZ - BELL_R), "plume": (JX + 30, 0, JZ + 30), "thin": (84, -2.0, -156),
       "mat": (JX - 4, 0, JZ + 2), "paper": (JX - 14, 0, pz(JX - 14) - 3), "drain": (XA, 0, -126.0), "basement": (XA + 40, 0, -90.0), "main": (XM + RM, 0, ZM),
-      "house": (-330, 0, 160.0), "liner": lambda t: (max(XA + 20, min(XB_ - 20, liner_x(t) - 30)), 0, pz(max(XA + 20, min(XB_ - 20, liner_x(t) - 30))) + PR_OUT), "pvc": (JX + 30, 0, pz(JX + 30) + PR_OUT + 1)}
+      "house": (-330, 0, 160.0), "liner": (-60.0, 0, pz(-60.0) + PR_OUT), "pvc": (JX - 20, 0, pz(JX - 20) + PR_OUT + 1)}
 anchors = {k: [] for k in AP}
 for fr in range(1, FRAMES + 1):
     scene.frame_set(fr); t = (fr - 1) / FPS
