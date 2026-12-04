@@ -1,0 +1,48 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Sheathing": {
+   "tex": "plywood",
+   "scale": 1.0,
+   "dirt": 0.2
+  },
+  "Foundation": {
+   "tex": "concrete",
+   "scale": 0.7,
+   "dirt": 0.4
+  },
+  "Soil": {
+   "tex": "brown_mud_dry",
+   "scale": 0.7,
+   "dirt": 0.2
+  },
+  "WoodFloor": {
+   "tex": "wood_floor_worn",
+   "scale": 1.0,
+   "dirt": 0.1
+  }
+ },
+ "dispersion": {
+  "Ice": 0.6
+ },
+ "shake": [
+  [
+   0.0,
+   7.9,
+   0.2,
+   "THE_CLOSEUP"
+  ],
+  [
+   22.5,
+   23.6,
+   0.55,
+   "THE_CLOSEUP"
+  ],
+  [
+   56.8,
+   58.0,
+   0.5,
+   "THE_CLOSEUP"
+  ]
+ ]
+}
