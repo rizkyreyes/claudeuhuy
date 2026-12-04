@@ -114,3 +114,9 @@
 - Nexlev youtube_search shorts by views "how a circuit breaker works" (US): REF qGu4BNJWe3w 396K (3D); MCB slow-motion clips 2.7M / 2.4M / 708K; 3D MCB animation 143K. Nexlev watch_youtube_video_and_ask on the REF (16 s, bimetal + solenoid only, no numbers). vidIQ get_images: REF + 2 cover patterns.
 - Web: search extracts (thermal-magnetic patents, Schneider QO handle + trip-free FAQs, NEC 240.4(D) via EC&M / EEPower, U.S. Army + Lasko space heater amps).
 - Packaging: vidiq_score_title (short, our channel): "What's Inside a Tripped Breaker" 92, "How a Circuit Breaker Works" 83, "Why Your Breaker Trips" 83. vidIQ ~1,665 credits left.
+
+## 3d-76 well-pressure-tank-3d (4 Dec 2026, cloud ~04:25 UTC)
+- Nexlev youtube_search shorts by views "how a well pressure tank works" (US): REF p0ZuFqbFFHc 163K (transcript via Nexlev get_video_transcript); "bad well pressure tank" 768K; "Pressure Tank Is Bad" 225K; Kocher's bladder 276K; air-pressure check 259K.
+- vidIQ vidiq_outliers Shorts "well pressure tank bladder pump short cycling": no on-topic US outlier (pump controllers IN 357x, shower air vent 50x). vidiq_instagram_tiktok_outlier_search (since Jun 2026): TikTok @theshortcutlab1 3D well system 421K (402x); IG @modernarchitect68 3D wrong-vs-right vent pipe 6.8M (18.8x); TikTok @pestcontrollahore same format 680K (323x).
+- Web: search extracts (InspectAPedia precharge + short cycling, HomeServe, Tractor Supply, FreshWater Systems).
+- Packaging: vidiq_score_title (short, our channel): "What's Inside a Well Tank" 93, "The Tank That's a Spring of Air" 88, "How a Well Pressure Tank Works" 85. vidIQ ~1,635 credits left.
