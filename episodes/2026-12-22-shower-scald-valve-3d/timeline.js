@@ -151,7 +151,7 @@ show(text("COLD PRESSURE\nDROPS", 540, H, 980, 300, 108, CYAN), C.cold3 - 0.05, 
 tracked("TANK", "tank", C.tank, C.hot2 - 0.1, -110, -170, WHITE, null);
 // B5 hot full -> mix swings hot
 show(text("HOT: FULL\nPRESSURE", 540, H, 980, 300, 116, RED), C.full - 0.1, C.so - 0.1, "pop", "pop");
-tracked("HOT", "hotline", C.hot2, C.so - 0.1, 110, -170, RED, "tick");
+tracked("HOT", "hotline", C.hot2 + 0.1, C.so - 0.1, 110, -170, RED, "tick");
 show(text("THE MIX\nSWINGS HOT", 540, H, 980, 300, 120, RED), C.mix - 0.05, C.so2 - 0.1, "slam", "deny");
 // B6 the valve
 show(text("BEHIND\nTHE HANDLE", 540, H, 980, 300, 120, WHITE), C.behind - 0.05, C.pressurebalancing - 0.1, "pop", "whoosh");

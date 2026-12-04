@@ -986,6 +986,24 @@ bead_line("ToiB", TOI_PTS, 10, 1.1, M_CB, [(a, b) for a, b in REFILLS], lambda t
 glow(B_COLD, [(cue("same") - 0.1, 0.0), (cue("same") + 0.2, 1.5), (cue("line") + 0.6, 1.5), (cue("when"), 0.0)])
 glow(B_HOT, [(cue("full") - 0.1, 0.0), (cue("full") + 0.2, 1.5), (cue("so2") - 0.2, 1.5), (cue("so2"), 0.0)])
 glow(B_BRASS, [(cue("valve") - 0.3, 0.0), (cue("valve"), 1.2), (cue("hot4"), 0.0)])
+
+# condensation droplets on the tile (scatter) + a few drops falling from the head onto the tray (rigid)
+DRP = obj_from("Droplet", sphere_mesh("DropletMe", 0.35, 1), mat("DropletM", (0.75, 0.85, 0.95), rough=0.02)[0], loc=(0, 0, -900))
+for nm in ("TileL", "TileR", "TileTop"): fx.scatter(bpy.data.objects[nm], DRP, density=0.02, scale_min=0.5, scale_max=1.4, seed=len(nm))
+RDROPS = []
+rdm = sphere_mesh("RDropMe", 0.9, 2); rdm.materials.append(M_SPRAY)
+DT_ = [0.35 + 0.28 * k for k in range(9)]
+for k, td in enumerate(DT_):
+    o = obj_from(f"RDrop{k}", rdm, loc=(random.uniform(-5, 5), -24 + random.uniform(-4, 2), 180)); RDROPS.append(o)
+    windows_r(o, [(td, cue("because") - 0.05)])
+TRAYC = bpy.data.objects["ShowerTray"]
+fx.rigid(RDROPS, passive=[TRAYC], mass=0.001, friction=0.3, bounce=0.25)
+for o, td in zip(RDROPS, DT_):
+    try:
+        o.rigid_body.kinematic = True; o.keyframe_insert("rigid_body.kinematic", frame=1)
+        o.rigid_body.kinematic = False; o.keyframe_insert("rigid_body.kinematic", frame=F(td))
+        linearize(o)
+    except Exception as e: print("[fx] drop kinematic key skipped", e)
 # bathroom extras: mirror/vanity hint + towel bar (life)
 box("Vanity", -250, -140, -40, 18, ZF, 85, mat("VanityWood", (0.45, 0.30, 0.18), rough=0.5)[0])
 lathe("Basin", [(0, 0), (16, 0), (18, 10), (14, 10), (0, 3)], M_PORC, ang=math.pi, seg=32, loc=(-195, -10, 85))
@@ -1174,7 +1192,7 @@ prefs.keyframe_new_interpolation_type = "BEZIER"
 linearize_all()
 # ================= simulations =================
 if "--no-rigid-bake" in ARGS: print("[fx] bake_rigid deferred")
-else: fx.bake_rigid(max(1, F(cue("without")) - 3), min(FRAMES, F(cue("heres") + 0.5)))
+else: fx.bake_rigid(1, min(FRAMES, F(cue("because") + 0.2)))
 print("[fx] fluid not used: the story is pressure + temperature inside closed pipes and a valve; beads (speed = pressure), slot widths, arrows and spray colour show it, a sim cannot")
 
 # ================= export =================
