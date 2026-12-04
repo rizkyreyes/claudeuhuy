@@ -898,7 +898,7 @@ M_RB = emat("ReliefGas", RED, 4.0)[0]
 M_ARROW, B_ARROW = emat("PressureArrow", LPC, 3.0)
 M_SARROW, B_SARROW = emat("SpringArrow", GOLD, 0.0)
 M_FLAME, B_FLAME = emat("Flame", FLAMEB, 6.0)
-M_TORCH, B_TORCH = emat("Torch", TORCH, 8.0)
+M_TORCH, B_TORCH = emat("Torch", (1.0, 0.30, 0.05), 2.6)
 M_WIN, B_WIN = emat("SchoolWindow", (1.0, 0.75, 0.40), 1.2)
 M_LELR, B_LELR = emat("BurnLine", RED, 2.0)
 M_LELG, B_LELG = emat("SmellLine", ODC, 1.0)
@@ -919,14 +919,14 @@ def theta(t): return VALVE_THMAX * OPEN(t)
 def dz_stem(t): return -ARM_B * math.sin(theta(t))
 def dz_dia(t): return dz_stem(t) + 6.0 * RELIEF(t)
 
+rnd0 = random.Random(11)
 # ================= (Y) yard + house section =================
 ZG, ZB, ZS = 0.0, -260.0, -70.0
 XCURB, XHOUSE, XEND = -470.0, 120.0, 900.0
 box("Street", -1400, XCURB, 0, 900, -40, ZG - 2, M_STREET)
-box("StreetNear", -1400, XCURB, -900, 0, -40, ZG - 2, M_STREET)
 box("Curb", XCURB, XCURB + 30, 0, 900, -40, ZG + 12, M_CURB)
 LAWN = box("Lawn", XCURB + 30, XHOUSE, 0, 900, ZG - 6, ZG, M_LAWN)
-box("SoilFront", -1400, XHOUSE, 0, 900, -420, -40, M_SOIL)
+box("SoilFront", -556, XHOUSE, 0, 900, -420, -40, M_SOIL); box("SoilFrontA", -1400, -556, 0, 900, -420, -125.2, M_SOIL); box("SoilFrontB", -1400, -556, 0, 900, -94.8, -40, M_SOIL)
 box("SoilUpper", XCURB, XHOUSE, 0, 900, -40, ZG - 6, M_SOIL)
 box("SoilUnder", XHOUSE, XEND, 0, 900, -420, ZB - 40, M_SOIL)
 box("SoilBehind", XEND, XEND + 400, 0, 900, -420, -40, M_SOIL)
@@ -939,6 +939,8 @@ cyl("MainCap", 16, 6, "X", (-557, 0, -110), M_MAIN, seg=32)
 XR = 30.0                                                    # riser x (outside the front wall at x = 120)
 SVC = [(-600, 0, -110), (-600, 0, -95), (-585, 0, ZS), (XR - 30, 0, ZS), (XR, 0, ZS + 25), (XR, 0, -12)]
 pipe("Service", SVC, 4.2, M_PE, smooth=1)
+_svp = chaikin([Vector(p) for p in SVC], 1); _cs = cutter("SvcCutter", _svp, [4.4] * len(_svp))
+for _o in ("SoilFront", "SoilFrontB", "SoilUpper", "Lawn"): boolean(bpy.data.objects[_o], _cs, "Cut" + _cs.name)
 tube("Riser", [(XR, 0, -14), (XR, 0, 56), (XR + 2, 0, 62)], 3.6, M_STEEL, seg=16)
 # regulator on the riser: body, dome (bonnet) on top, adjusting cap, vent elbow pointing down with a screen
 REG_C = Vector((XR + 14, 0, 62))
@@ -975,7 +977,7 @@ box("WallBack", XHOUSE, XEND, 400, 420, ZG + 40, ZG + 300, M_WALLIN)
 box("WallEnd", XEND - 18, XEND, 0, 420, ZG + 40, ZG + 300, M_SIDING)
 box("Ceiling", XHOUSE, XEND, 0, 420, ZG + 300, ZG + 312, M_WALLIN)
 prism("Roof", [(XHOUSE - 50, ZG + 312), (XEND + 50, ZG + 312), ((XHOUSE + XEND) / 2, ZG + 470)], 0, 420, M_ROOF)
-box("KitchenWindow", 420, 520, 398, 401, ZG + 150, ZG + 240, M_GLASS)
+box("KitchenWindow", 420, 520, 398, 401, ZG + 150, ZG + 240, emat("Daylight", (0.75, 0.88, 1.0), 2.0)[0])
 # house line (black iron, cut open): through the wall, down to the basement ceiling, to the furnace + up to the stove
 XS, XF = 338.0, 560.0
 HL = [(122, 0, 172), (160, 0, 172), (160, 0, -20), (XF, 0, -20), (XF, 0, ZB + 160)]
@@ -999,13 +1001,11 @@ for k, (bx, by) in enumerate(BURN):
     for i in range(14):
         a = 2 * math.pi * i / 14; px, py = bx + 6.3 * math.cos(a), by + 6.3 * math.sin(a)
         add_cyl(fb, 0.9, 3.2, "Z", (px, py, ZG + 135.6), seg=6, r2=0.05)
-        add_cyl(tb, 2.2, 38, "Z", (bx + 4.5 * math.cos(a), by + 4.5 * math.sin(a), ZG + 152), seg=6, r2=0.3)
+        add_cyl(tb, 1.8, 30 + 10 * (i % 3), "Z", (bx + (5 + 3 * (i % 2)) * math.cos(a), by + (5 + 3 * (i % 2)) * math.sin(a), ZG + 150 + 5 * (i % 3)), seg=6, r2=0.2)
     FLAMES.append(mesh_obj(f"Flames{k}", fb, M_FLAME)); TORCHES.append(mesh_obj(f"Torch{k}", tb, M_TORCH))
 T_TORCH = (cue("without") - 0.05, cue("gas3") - 0.25)
 for o in FLAMES: windows(o, [(0, T_TORCH[0]), (T_TORCH[1], T_SHUT + 0.15), (cue("did"), DUR + 1)])
 for o in TORCHES: windows(o, [T_TORCH])
-bake_scale(TORCHES[0], lambda t: (1.0, 1.0, 0.8 + 0.25 * math.sin(31 * t)))
-bake_scale(TORCHES[1], lambda t: (1.0, 1.0, 0.85 + 0.2 * math.sin(27 * t + 1)))
 # basement furnace with a burner window (flames on from "furnace" to "shut")
 rbox("FurnaceBox", XF - 50, XF + 50, 40, 120, ZB, ZB + 150, 2.0, M_FURN)
 box("FurnaceWin", XF - 30, XF + 30, 38.5, 40, ZB + 30, ZB + 60, M_BLACK)
@@ -1039,8 +1039,15 @@ VE = cyl("VentEmitter", 1.6, 0.6, "Z", tuple(VENT_PT), M_SCREEN, seg=8)
 VE.rotation_euler = (DEG(180), 0, 0)
 pm_vent = fx.particles(VE, "dust", F(cue("through2") - 0.6), F(T_HOLE + 0.9), count=300)
 if pm_vent:
-    ps = pm_vent.particle_system.settings; ps.normal_factor = 30; ps.lifetime = 18; ps.particle_size = 0.7; ps.effector_weights.gravity = -0.02
+    ps = pm_vent.particle_system.settings; ps.normal_factor = 40; ps.lifetime = 16; ps.particle_size = 1.5; ps.count = 500; ps.effector_weights.gravity = -0.02
     ps.instance_object.data.materials[0] = M_RB
+pu_me = sphere_mesh("PuffMe", 0.9, 1); pu_me.materials.append(M_RB)
+for i in range(16):
+    o = obj_from(f"VentPuff{i}", pu_me); a = rnd0.uniform(0, 6.28); sp = rnd0.uniform(4, 10); ph = rnd0.uniform(0, 1)
+    def puf(t, a=a, sp=sp, ph=ph):
+        u = ((t - cue("vents")) * 0.9 + ph) % 1.0
+        return (VENT_PT.x + sp * u * math.cos(a), VENT_PT.y - 3 + sp * u * math.sin(a) * 0.5, VENT_PT.z - 1 - 14 * u)
+    bake_loc(o, puf); windows(o, [(cue("vents") - 0.05, T_HOLE + 0.8)])
 glow(B_PAINT, [(cue("dome") - 0.15, 0.0), (cue("dome") + 0.15, 1.6), (cue("without") - 0.2, 1.6), (cue("without"), 0.0),
                (cue("regulator") - 0.15, 0.0), (cue("regulator") + 0.15, 1.6), (cue("inside") + 0.2, 0.0)])
 glow(B_METER, [(cue("meter3") - 0.15, 0.0), (cue("meter3") + 0.1, 1.0), (cue("sits"), 1.0), (cue("sits") + 0.3, 0.0)])
@@ -1050,6 +1057,8 @@ glow(B_FURN, [(T_FUR - 0.1, 0.0), (T_FUR + 0.15, 0.6), (T_FUR + 0.8, 0.0)])
 
 # ================= (R) giant service regulator cut in half at x = RX =================
 studio("RStudio", RX, ztab=-40.0, w=700)
+box("RBack2", RX - 1500, RX + 1500, 600, 604, -40, 1500, M_BACK)
+box("RTable2", RX - 1500, RX + 1500, -900, 600, -43, -40, M_TABLE)
 R_ = lambda x, z, y=0.0: (RX + x, y, z)
 # lower body (outlet chamber), flange, bonnet dome + neck, cap
 half_rev("RLower", [(70, -14), (82, -14), (82, 52), (92, 52), (92, 62), (70, 62), (70, -6), (0, -6), (0, -14)], M_BODY, sec=M_BODYC, loc=R_(0, 0), seg=72)
@@ -1136,6 +1145,8 @@ glow(B_ARROW, [(cue("house") - 0.1, 0.0), (cue("house") + 0.15, 3.0), (T_HOLE + 
 
 # ================= (M) giant diaphragm gas meter cut open at x = MX =================
 studio("MStudio", MX, ztab=-112.0, w=760)
+box("MBack2", MX - 1500, MX + 1500, 600, 604, -112, 1500, M_BACK)
+box("MTable2", MX - 1500, MX + 1500, -900, 600, -115, -112, M_TABLE)
 M_ = lambda x, z, y=0.0: (MX + x, y, z)
 open_box("MCase", MX - 120, MX + 120, 0, 100, -110, 120, 5, M_METER, open_=("front",))
 box("MDeck", MX - 115, MX + 115, 0, 95, 36, 42, M_METER)                       # valve deck between chambers and the top
@@ -1154,7 +1165,8 @@ for nm, root in (("L", PL), ("R", PRt)):
 bake_loc(PL, lambda t: M_(-95 + 80 * fillL(t), -35))
 bake_loc(PRt, lambda t: M_(95 - 80 * fillR(t), -35))
 GL, GR = empty("MGasL", M_(-112, -35)), empty("MGasR", M_(112, -35))
-box("MGasVolL", 0, 1, 8, 86, -64, 64, M_GB, parent=GL); box("MGasVolR", -1, 0, 8, 86, -64, 64, M_GB, parent=GR)
+M_GVOL = ghost_mat("GasVolume", GASC, 0.35)[0]
+box("MGasVolL", 0, 1, 8, 86, -64, 64, M_GVOL, parent=GL); box("MGasVolR", -1, 0, 8, 86, -64, 64, M_GVOL, parent=GR)
 bake_scale(GL, lambda t: (max(0.5, 15 + 80 * fillL(t) - 3), 1, 1)); bake_scale(GR, lambda t: (max(0.5, 15 + 80 * fillR(t) - 3), 1, 1))
 for o in (GL, GR): windows(o, [(cue("gas4") - 0.2, cue("and6") + 0.3)])
 M_GB_B = bsdf_of(M_GB)
@@ -1226,7 +1238,7 @@ for i in range(10):
     o = obj_from(f"OdB{i}", od_me); y0, z0 = rnd.uniform(-10, 10), rnd.uniform(30, 50)
     bake_loc(o, lambda t, i=i, y0=y0, z0=z0: (ODX + 20 + 70 * max(0.0, t - cue("add") - 0.2) + 18 * i, y0, z0))
     windows(o, [(cue("add") + 0.3 + 0.12 * i, cue("which") - 0.1)])
-ONE = obj_from("OneInABillion", sphere_mesh("OneMe", 3.2, 2), M_OD)
+ONE = obj_from("OneInABillion", sphere_mesh("OneMe", 5.5, 2), emat("OneGlow", ODC, 12.0)[0])
 bake_loc(ONE, lambda t: (OX + 1400 + 70 * (t - cue("which")), 2, 42)); windows(ONE, [(cue("which") - 0.1, cue("by") - 0.1)])
 # gas-in-air column: glass tube, fill rises to the 1/5 line (green, smell it), red line at the top (can burn)
 GX = OX + 5000
@@ -1241,14 +1253,16 @@ glow(B_LELR, [(cue("burn") - 0.15, 2.0), (cue("burn") + 0.1, 7.0), (cue("that3")
 
 # ================= (S) a 1930s brick school at dusk at x = SX (no people, no fireball) =================
 box("SGround", SX - 2000, SX + 2000, 0, 3000, -6, 0, M_LAWN)
-box("SGroundNear", SX - 2000, SX + 2000, -2000, 0, -6, 0, M_LAWN)
-box("SSoil", SX - 2000, SX + 2000, 0, 3000, -300, -6, M_DIRT)
+box("SGroundNear", SX - 2000, SX + 2000, -2000, -300, -6, 0, M_LAWN); box("SSoilNear", SX - 2000, SX + 2000, -2000, -300, -300, -6, M_DIRT)
+box("SGroundSide", SX - 2000, SX - 420, -300, 0, -6, 0, M_LAWN); box("SGroundSideR", SX + 420, SX + 2000, -300, 0, -6, 0, M_LAWN)
+box("SSoilL", SX - 2000, SX - 320, 0, 3000, -300, -6, M_DIRT); box("SSoilR", SX + 320, SX + 2000, 0, 3000, -300, -6, M_DIRT)
+box("SSoilB", SX - 320, SX + 320, 340, 3000, -300, -6, M_DIRT); box("SSoilD", SX - 320, SX + 320, 0, 340, -300, -74, M_DIRT)
 SC0, SC1 = SX - 320, SX + 320
 box("SCrawlBack", SC0, SC1, 330, 340, -70, 0, M_BRICK); box("SCrawlFloor", SC0, SC1, 0, 340, -74, -70, M_DIRT)
 box("SFloor", SC0, SC1, 0, 340, 0, 12, M_FLOOR)
 box("SFront", SC0, SC1, 0, 14, 12, 380, M_BRICK)
 box("SSideL", SC0, SC0 + 14, 0, 340, -70, 380, M_BRICK); box("SSideR", SC1 - 14, SC1, 0, 340, -70, 380, M_BRICK)
-box("SFrontBase", SC0, SC1, -2, 14, -10, 12, M_TRIM)
+box("SFrontBase", SC0, SC1, -2, 14, 0, 12, M_TRIM)
 box("SCornice", SC0 - 8, SC1 + 8, -8, 20, 380, 396, M_TRIM); box("SRoof", SC0, SC1, 0, 340, 380, 386, M_ROOF)
 box("SEntry", SX - 70, SX + 70, -40, 14, 12, 420, M_BRICK); prism("SPediment", [(SX - 80, 420), (SX + 80, 420), (SX, 470)], -44, 14, M_TRIM)
 box("SDoor", SX - 30, SX + 30, -41, -40, 12, 130, M_CAB)
@@ -1287,6 +1301,7 @@ for k_ in range(7):                                              # neighbour hou
     box(f"NHouse{k_}", hx, hx + 360, 2600, 2900, 0, 260, M_SIDING); prism(f"NRoof{k_}", [(hx - 30, 260), (hx + 390, 260), (hx + 180, 380)], 2580, 2920, M_ROOF)
 sun_d = bpy.data.lights.new("Sun", "SUN"); sun_d.energy = 3.0; sun_d.angle = DEG(2.5); sun_d.color = (1.0, 0.90, 0.78)
 sun = bpy.data.objects.new("Sun", sun_d); scene.collection.objects.link(sun); sun.rotation_euler = (DEG(55), DEG(15), DEG(-30))
+area("MainKey", (-820, -420, 40), 300, 1.2e5, (1.0, 0.92, 0.85), (-820, 0, -100))
 area("YFill", (300, -900, 300), 900, 6.0e6, (0.85, 0.90, 1.0), (300, 0, -40))
 area("KitchenKey", (XS - 60, -200, 260), 200, 2.4e5, (1.0, 0.95, 0.88), (XS, 60, 130))
 area("BaseKey", (XF - 60, -250, -120), 220, 2.4e5, (1.0, 0.95, 0.88), (XF, 60, ZB + 60))
@@ -1296,10 +1311,12 @@ area("RFill", (RX + 320, -300, 60), 260, 2.5e5, (0.75, 0.85, 1.0), (RX, 0, 60))
 area("RRim", (RX + 60, 320, 260), 240, 1.6e5, (0.6, 0.8, 1.0), (RX, 0, 100))
 area("MKey", (MX - 280, -380, 220), 320, 5.5e5, (1.0, 0.95, 0.9), (MX, 0, 20))
 area("MFill", (MX + 300, -300, 0), 260, 2.2e5, (0.75, 0.85, 1.0), (MX, 0, 0))
-area("OKey", (OX + 200, -400, 300), 500, 4.0e5, (0.9, 0.95, 1.0), (OX + 200, 0, 40))
+area("OKey", (OX + 200, -400, 300), 500, 7.0e5, (0.9, 0.95, 1.0), (OX + 200, 0, 40))
+area("ORim", (OX, 300, 200), 500, 3.0e5, (0.6, 0.8, 1.0), (OX, 0, 40))
 area("OKey2", (OX + 1400, -500, 400), 900, 9.0e5, (0.9, 0.95, 1.0), (OX + 1400, 0, 40))
 area("GKey", (GX - 200, -300, 220), 260, 2.5e5, (1.0, 0.95, 0.9), (GX, 0, 80))
 area("GRim", (GX + 100, 250, 200), 200, 1.2e5, (0.6, 0.8, 1.0), (GX, 0, 80))
+area("SCrawl", (SX - 150, -300, 40), 300, 6.0e4, (0.75, 0.80, 1.0), (SX - 120, 150, -40))
 area("SMoon", (SX - 500, -900, 900), 900, 9.0e5, (0.55, 0.62, 0.95), (SX, 100, 150))
 fx.glare(threshold=1.0, strength=0.35, size=7)
 
@@ -1310,8 +1327,8 @@ tc_ = cam.constraints.new("TRACK_TO"); tc_.target = TGT; tc_.track_axis = "TRACK
 cam_d.clip_start = 0.5; cam_d.clip_end = 60000
 MS = (60, 0, 110)                                                  # meter set centre
 SHOTS = [
-    (0.0, (-820, -150, -60), (-860, 0, -110), 30),                                         # hook: packed gas racing through the main
-    (cue("your2") - 0.36, (-900, -300, -10), (-900, 0, -110), 26),
+    (0.0, (-760, -330, 10), (-820, 0, -95), 28),                                         # hook: packed gas racing through the main
+    (cue("your2") - 0.36, (-880, -460, 40), (-880, 0, -80), 26),
     (cue("your2") - 0.35, (XS - 30, -150, 230), (XS, 60, 136), 32, "cut"),                # the stove's small blue flames
     (cue("a2") - 0.31, (XS - 20, -125, 215), (XS, 60, 136), 32),
     (cue("a2") - 0.3, (-190, -260, 170), (55, 0, 85), 30, "cut"),                         # the small dome by the meter
@@ -1322,34 +1339,34 @@ SHOTS = [
     (cue("comes") - 0.2, (-120, -1100, 70), (-60, 0, -10), 24),
     (cue("right") - 0.3, (-170, -230, 160), (MS[0], 0, 100), 30, "cut"),                  # meter set: regulator before the meter
     (cue("inside") - 0.31, (-120, -170, 130), (45, 0, 75), 34),
-    (cue("inside") - 0.3, (RX + 20, -760, 120), (RX, 0, 80), 26, "cut"),                  # the giant regulator cut in half
-    (cue("diaphragm") - 0.2, (RX + 10, -640, 110), (RX, 0, 75), 26),
-    (cue("house") - 0.1, (RX - 10, -520, 60), (RX - 5, 0, 50), 28),
+    (cue("inside") - 0.3, (RX + 10, -470, 110), (RX, 0, 80), 28, "cut"),                  # the giant regulator cut in half
+    (cue("diaphragm") - 0.2, (RX + 5, -400, 100), (RX - 5, 0, 70), 28),
+    (cue("house") - 0.1, (RX - 10, -340, 60), (RX - 10, 0, 45), 30),
     (cue("turn") - 0.25, (XF - 40, -260, ZB + 80), (XF, 40, ZB + 45), 30, "cut"),        # the furnace lights
     (cue("house2") - 0.31, (XF - 30, -240, ZB + 80), (XF, 40, ZB + 45), 30),
-    (cue("house2") - 0.3, (RX - 30, -520, 70), (RX - 10, 0, 45), 28, "cut"),               # pressure dips, spring wins, valve opens
-    (cue("shut") - 0.31, (RX - 40, -420, 50), (RX - 25, 0, 30), 30),
+    (cue("house2") - 0.3, (RX - 20, -360, 70), (RX - 10, 0, 45), 30, "cut"),               # pressure dips, spring wins, valve opens
+    (cue("shut") - 0.31, (RX - 30, -280, 40), (RX - 20, 0, 30), 32),
     (cue("shut") - 0.3, (XS - 20, -140, 220), (XS, 60, 136), 32, "cut"),                  # burners off
     (cue("pressure4") - 0.31, (XS - 10, -130, 215), (XS, 60, 136), 32),
-    (cue("pressure4") - 0.3, (RX - 20, -560, 90), (RX - 10, 0, 60), 28, "cut"),            # pressure builds, valve closes
-    (cue("if") - 0.31, (RX - 40, -430, 40), (RX - 30, 0, 25), 30),
-    (cue("if") - 0.3, (RX + 40, -600, 130), (RX + 30, 0, 100), 28, "cut"),                 # relief: up through the plate, out the vent
-    (cue("vents") - 0.31, (RX + 90, -520, 110), (RX + 70, 0, 80), 28),
-    (cue("vents") - 0.3, (XR - 40, -90, 70), (XR + 34, 0, 63), 40, "cut"),                 # the real vent: screened hole (shake 0.3)
-    (cue("then") - 0.31, (XR - 30, -80, 66), (XR + 34, 0, 62), 40),
-    (cue("then") - 0.3, (MX, -820, 50), (MX, 0, 30), 26, "cut"),                           # giant meter: chambers fill and empty
-    (cue("every2") - 0.2, (MX - 20, -700, 60), (MX, 0, 40), 26),
+    (cue("pressure4") - 0.3, (RX - 10, -380, 90), (RX - 10, 0, 60), 30, "cut"),            # pressure builds, valve closes
+    (cue("if") - 0.31, (RX - 30, -290, 40), (RX - 25, 0, 28), 32),
+    (cue("if") - 0.3, (RX + 30, -420, 120), (RX + 30, 0, 90), 28, "cut"),                 # relief: up through the plate, out the vent
+    (cue("vents") - 0.31, (RX + 80, -330, 100), (RX + 75, 0, 75), 30),
+    (cue("vents") - 0.3, (XR + 5, -150, 40), (XR + 30, 0, 64), 42, "cut"),                 # the real vent: screened hole (shake 0.3)
+    (cue("then") - 0.31, (XR + 10, -135, 44), (XR + 32, 0, 63), 44),
+    (cue("then") - 0.3, (MX, -560, 40), (MX, 0, 25), 28, "cut"),                           # giant meter: chambers fill and empty
+    (cue("every2") - 0.2, (MX - 15, -500, 60), (MX, 0, 35), 28),
     (cue("turns") - 0.2, (MX, -330, 155), (MX, 0, 150), 30),                                # the dials turn
     (cue("and6") - 0.3, (OX - 60, -260, 70), (OX - 40, 0, 40), 30, "cut"),                # clear pipe: gas with no smell
     (cue("utilities") - 0.2, (OX - 70, -280, 110), (ODX, 0, 80), 30),
     (cue("which") - 0.2, (OX + 1400, -260, 60), (OX + 1400, 0, 42), 30, "cut"),           # one green bead among many
-    (cue("by") - 0.31, (OX + 1400, -1400, 160), (OX + 1400, 0, 42), 24),
+    (cue("by") - 0.31, (OX + 1400, -700, 110), (OX + 1400, 0, 42), 24),
     (cue("by") - 0.3, (GX, -420, 90), (GX, 0, 70), 30, "cut"),                             # the column: 1/5 of the burn level
     (cue("that3") - 0.31, (GX - 20, -380, 100), (GX, 0, 80), 30),
     (cue("that3") - 0.3, (SX - 150, -1350, 120), (SX, 100, 170), 26, "cut"),               # 1937: the school at dusk
     (cue("caused") - 0.31, (SX - 60, -1000, 40), (SX, 100, 60), 26),
-    (cue("caused") - 0.3, (SX - 180, -420, -20), (SX - 120, 150, -40), 26, "cut"),         # the crawlspace: gas with no smell
-    (cue("did") - 0.31, (SX - 140, -380, -20), (SX - 120, 150, -40), 26),
+    (cue("caused") - 0.3, (SX - 200, -460, 90), (SX - 120, 120, -35), 26, "cut"),         # the crawlspace: gas with no smell
+    (cue("did") - 0.31, (SX - 160, -400, 70), (SX - 120, 120, -35), 26),
     (cue("did") - 0.3, (250, -1300, 140), (250, 0, 0), 24, "cut"),                         # CTA: the whole path, pull back
     (DUR, (250, -1550, 180), (250, 0, 0), 24),
 ]
