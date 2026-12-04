@@ -1,0 +1,14 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Soil": {"tex": "excavated_soil_wall", "scale": 1.0, "dirt": 0.2},
+  "Street": {"tex": "asphalt_02", "scale": 1.0, "dirt": 0.3},
+  "Curb": {"tex": "concrete", "scale": 1.0, "dirt": 0.4},
+  "BasementWall": {"tex": "concrete_block_wall", "scale": 1.0, "dirt": 0.3},
+  "Slab": {"tex": "brushed_concrete", "scale": 1.0, "dirt": 0.3},
+  "Floor": {"tex": "wood_floor_worn", "scale": 1.0, "dirt": 0.2},
+  "Lawn": {"tex": "leafy_grass", "scale": 1.0, "dirt": 0.1},
+  "Siding": {"tex": "weathered_plank_siding", "scale": 1.0, "dirt": 0.2}
+ },
+ "shake": [[69.8, 70.8, 0.55, "THE_CLOSEUP"]]
+}
