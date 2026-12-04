@@ -22,8 +22,10 @@ case "$MODE" in
     "$FFMPEG" -v error -y "${IN[@]}" -filter_complex "${FL}${A}hstack=$H[a];${B}hstack=$H[b];[a][b]vstack" -frames:v 1 sheet.png
     echo "sheet: $EP/checks_local/sheet.png" ;;
   final)
-    mkdir -p frames_final
-    blend --anim --pct 100 --samples 24 --out "$(cygpath -w "$EP/frames_final")" > render_final.log 2>&1
+    mkdir -p frames_final; RANGE=()
+    N=$(ls frames_final 2>/dev/null | wc -l); TOT=$(node -e 'console.log(require("./timeline.json").frames)')
+    if [ "$N" -gt 1 ] && grep -q -- '"--range"' build_scene.py; then RANGE=(--range "$N,$TOT"); echo "resume from frame $N of $TOT"; fi   # crash-safe resume (5 Dec 2026)
+    blend --anim --pct 100 --samples 24 --out "$(cygpath -w "$EP/frames_final")" "${RANGE[@]}" > render_final.log 2>&1
     "$FFMPEG" -v error -y -framerate 30 -i frames_final/f_%04d.png -c:v libx264 -preset slow -crf 14 -pix_fmt yuv420p render.mp4
     echo "render.mp4 $(dur_ms render.mp4) ms, $(ls frames_final | wc -l) frames" ;;
   cover)
