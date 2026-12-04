@@ -907,8 +907,11 @@ XT0 = -95.0                                                        # trench oute
 def ground_z(x): return 0.0 if x > -450 else -330.0 * ease((-450 - x) / 850.0)    # yard slopes down to a low spot
 YD = 900
 # soil outside (left of the trench), as vertical slices following the ground slope
-for k in range(26):
-    xa, xb = -1300 + 47.0 * k, -1300 + 47.0 * (k + 1)
+box("SoilFar", -2600, -1300, 0, YD, -700, ground_z(-1300) - 6, M_SOIL)
+box("LawnFar", -2600, -1300, 0, YD, ground_z(-1300) - 6, ground_z(-1300), M_LAWN)
+box("SoilDeepAll", -2600, 700, 0, YD, -1600, -700, M_SOIL)
+for k in range(64):
+    xa, xb = -1300 + 19.0 * k, -1300 + 19.0 * (k + 1)
     if xb > XT0: xb = XT0
     if xa >= XT0: break
     zt = min(ground_z(xa), ground_z(xb))
@@ -964,8 +967,9 @@ for k in range(6):
     windows(a, [(cue("press") + 0.05 * k, cue("so") - 0.1)])
     bake_scale(a, lambda t, k=k: (1.0 + 0.10 * math.sin(2 * math.pi * 1.2 * t + k), 1.0, 1.0))
 # wet front in the soil (ghost overlay, y = -0.6), grows down from the surface
-for k in range(26):
-    xa, xb = -1300 + 47.0 * k, min(XT0, -1300 + 47.0 * (k + 1))
+box("WetFrontFar", -2600, -1300, -0.9, -0.6, -700, ground_z(-1300) - 6, M_WET)
+for k in range(64):
+    xa, xb = -1300 + 19.0 * k, min(XT0, -1300 + 19.0 * (k + 1))
     if xa >= XT0: break
     box(f"WetFront{k}", xa, xb + 0.5, -0.9, -0.6, -700, min(ground_z(xa), ground_z(xb)) - 6, M_WET)
 def wet_depth(t):
@@ -1108,7 +1112,7 @@ gr = bmesh.new()
 for k in range(5):
     a = k * 1.25; add_seg(gr, (0, 0, 0), (1.5 * math.cos(a), 1.5 * math.sin(a), 7), 0.3, seg=4)
 GRASS = mesh_obj("GrassTuft", gr, M_GRASS); GRASS.location = (0, 0, -3000)
-for k in range(0, 26, 3):
+for k in range(0, 64, 6):
     o = bpy.data.objects.get(f"Lawn{k}")
     if o: fx.scatter(o, GRASS, density=0.01, scale_min=0.6, scale_max=1.4, seed=k)
 # ================= (P) macro: a perforated pipe cut in half, holes down, water rising in from below =================
@@ -1203,7 +1207,7 @@ SHOTS = [
     (cue("thats"), (PX + 170, -120, 35), (PX + 10, 10, -12), 32, "cut"),                      # holes down: water rises in from below
     (cue("the12") - 0.01, (PX + 150, -100, 28), (PX + 10, 10, -12), 34),
     (cue("the12"), (-560, -1250, -150), (-600, 0, -280), 26, "cut"),                     # outlet pipe downhill to daylight
-    (cue("or") - 0.01, (-760, -1100, -160), (-800, 0, -300), 26),
+    (cue("or") - 0.01, (-1000, -1000, -200), (-1060, 0, -320), 26),
     (cue("or"), (420, -420, -210), (450, 0, -260), 28, "cut"),                          # or a sump pit + pump
     (cue("the15") - 0.01, (440, -390, -200), (470, 0, -250), 28),
     (cue("the15"), (XT0 - 6, -95, -195), (XT0, 0, -200), 38, "cut"),                    # the fabric: water through, soil kept out
