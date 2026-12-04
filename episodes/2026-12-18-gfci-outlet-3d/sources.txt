@@ -1,0 +1,23 @@
+gfci-outlet-3d (3d-80): claim -> source. Generic US GFCI receptacle (Class A), illustration not to scale.
+Note: WebFetch is blocked in this cloud session; claims were checked against the search-result excerpts of the pages below.
+
+A GFCI compares the current going out on the hot with the current returning on the neutral; normally they are equal; a leak to ground means less comes back
+  https://www.ecmweb.com/basics/how-gfcis-work ; https://home.howstuffworks.com/question117.htm ; https://hyperphysics.gsu.edu/hbase/electric/gfi.html
+  https://www.ocwr.gov/publications/fast-facts/ground-fault-circuit-interrupters/
+Both conductors pass through a differential current sense transformer (a ring / sensing coil); balanced currents -> net magnetic flux zero -> no signal; an imbalance -> signal to the trip circuit
+  https://patents.google.com/patent/US7990663 ; https://patents.google.com/patent/US8183869 ; https://hyperphysics.gsu.edu/hbase/electric/gfi2.html
+Trip level: Class A GFCIs trip at 6 mA or more and must not trip below 4 mA -> "about five thousandths of an amp"
+  https://www.mikeholt.com/files/PDF/22_Theory_26.2.pdf ; https://iaeimagazine.org/magazine/features/gfci-and-afci-basics/ ; https://www.ecmag.com/magazine/articles/article-detail/gfci-mythbusting-a-quick-review-of-the-basic-concepts
+"Cuts the power in a fraction of a second": sources give 1/30 s (HowStuffWorks), < 1/25 s, "milliseconds" -> no exact time in the script or on screen
+  https://home.howstuffworks.com/question117.htm
+The trip circuit energizes a solenoid that releases the (spring-loaded) contacts
+  https://patents.google.com/patent/US7990663 (solenoid trip, contacts) ; https://patents.justia.com/patent/20100259347
+TEST creates an artificial leak (current through a test resistor around the sense transformer) so the device trips through its normal path; RESET re-closes the contacts
+  https://patents.google.com/patent/US7990663 ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7538993
+Test GFCIs monthly (manufacturer instructions)
+  https://leviton.com/support/resources/product-support/protection-devices-and-receptacles/gfci/do-i-need-to-test-my-gfcis-monthly ; https://iaeimagazine.org/2000/2000january/check-and-be-sure-of-gfci-safety-protection/
+One GFCI protects the outlets wired after it (LOAD side); a tripped GFCI cuts power to those outlets too
+  https://www.LEVITON.COM/content/dam/leviton/residential/product_documents/none/GFCI_Buyers_Guide.pdf ; https://www.familyhandyman.com/project/how-to-test-gfci-outlets/
+Hair dryer in water -> current leaks through the water toward ground -> GFCI trips (the standard example)
+  https://www.ecmweb.com/basics/how-gfcis-work ; https://home.howstuffworks.com/question117.htm
+Not used: shock-injury thresholds and statistics (medical claims), exact trip times, NEC location rules.
