@@ -1,0 +1,30 @@
+# microwave-magnetron-3d (3d-90) — claim -> source (verified 4 Dec 2026, cloud, web search summaries; WebFetch blocked for most hosts)
+
+"The tiny holes in your microwave door ... too small for the waves to squeeze through": door window = perforated metal shield that bars microwave transmission; holes substantially smaller than one-tenth of the 2450 MHz wavelength (US3544751A); "wave-guide below cutoff" (U of Illinois Physics Van):
+  https://patents.google.com/patent/US3544751A/en
+  https://van.physics.illinois.edu/ask/listing/12217
+  https://www.fda.gov/radiation-emittingproducts/resourcesforyouradiationemittingproducts/ucm252762.htm
+"a transformer pushes thousands of volts into the magnetron": HV transformer secondary ~2,000 V RMS, doubled by the capacitor/diode; service manuals warn of ~4,000 V on the capacitor (repairfaq, Amana service manual):
+  https://repairfaq.org/REPAIR/F_micfaq2.html
+  https://www.manualslib.com/manual/681963/Amana-Crc21t2.html?page=8
+Magnetron: heated central cathode emits electrons; crossed electric + magnetic (permanent magnets) fields curve them; they sweep past cavity resonators in the anode block and drive oscillation at the cavities' resonant frequency; an antenna couples the energy out (HyperPhysics, Wikipedia cavity magnetron, explainthatstuff, USC Illumin):
+  https://hyperphysics.gsu.edu/hbase/Waves/magnetron.html
+  https://en.wikipedia.org/wiki/Cavity_magnetron
+  https://www.explainthatstuff.com/how-magnetrons-work.html
+"like blowing across a bottle": analogy for a resonant cavity (illustrative, no claim).
+"two point four five billion waves a second": ovens run at about 2.45 GHz (FDA, Illinois Physics Van, 21 CFR 1030 context).
+"a metal tunnel, the waveguide": waveguide delivers the energy from the magnetron to the cavity (USC Illumin "The engineering behind the microwave oven"; Edison Tech Center):
+  https://illumin.usc.edu/the-engineering-behind-the-microwave-oven/
+"hot spots and cold spots a couple of inches apart": standing-wave modes give hot (antinode) and cold (node) spots (TU Delft demo; mode-stirrer patents); spacing = half a wavelength = ~6 cm (~2.4 in) from the 12.24 cm wavelength:
+  https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo49/demo49.html
+  https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4636605
+"That's why your plate spins": a turntable moves food through the pattern to average it out; a mode stirrer changes the pattern (patents 4636605, 4434343).
+"water molecules try to flip with the wave ... billions of times a second. All that jostling is heat": 2.45 GHz energy causes dielectric heating mainly by absorption in water (21 CFR 1030 / patent summary); molecules rotate to follow the oscillating field (Wikipedia microwave oven, dielectric heating). Not "friction" (we avoid that oversimplification).
+  https://en.wikipedia.org/wiki/Dielectric_heating
+"Each wave is about twelve centimeters long, almost five inches": 12.24 cm (Illinois Physics Van); "about 12 centimeters, just under five inches" (Mental Floss / Tasting Table summaries):
+  https://www.mentalfloss.com/science/physics/mesh-grate-microwave-purpose
+"light, with much tinier waves, passes right through": visible light 380-700 nm (same sources).
+"at least two safety switches cut the power the moment the door opens": 21 CFR 1030.10: minimum two operative safety interlocks + a monitoring system (FDA page):
+  https://www.law.cornell.edu/cfr/text/21/1030.10
+
+Dropped: the melted-candy-bar invention story (details disputed, names a real person), exact hole size in mm, penetration depth (not confirmed), any leakage-limit number.

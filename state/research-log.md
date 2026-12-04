@@ -196,3 +196,8 @@
 - Nexlev `youtube_search` shorts US by views "how a gas regulator works": DUOE9rK4QzA 412K (REF), LPG/fuel regulators 300-193K, 3D LPG regulator 3.2K.
 - REF DUOE9rK4QzA watched (Nexlev `watch_youtube_video_and_ask`), cover via vidIQ `vidiq_get_images`.
 - Run outliers reused from state/outliers-2026-12-04-run.md (< 12 h).
+
+## 2026-12-04 ~22:30 UTC (cloud) microwave-magnetron-3d (3d-90)
+- Nexlev `youtube_search` shorts US by views "how a microwave oven works magnetron": KEpp0pyeG64 2.4M (REF), j4GLPy7r6tE 890K, LwdwSq3TKqU 1.3M (danger), 3D explainers <= 13K.
+- REF watched (Nexlev `watch_youtube_video_and_ask`), cover via vidIQ `vidiq_get_images`.
+- vidIQ `vidiq_keyword_research` "how does a microwave work" US: 17.3K/mo; "how microwaves work" 18.8K (+90 %).
