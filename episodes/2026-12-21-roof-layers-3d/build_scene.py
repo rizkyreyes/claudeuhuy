@@ -1212,7 +1212,7 @@ y_n2 = EXPO * 2 + 0.175
 AP = {"rafters": W(-1.95, 1.0, -0.12), "deck": W(-2.0, 1.25, 0.009), "deckseam": W(0.0, 1.0, 0.02), "attic": (0.0, L2W(0, 0.45, 0).y, H + 0.05),
       "ice": W(-1.0, 0.5, 0.022), "nailseal": W(NX, NY, 0.025), "ul": W(-1.0, 2.0, 0.026), "lap": W(-2.0, 1.58, 0.024),
       "shingle": W(-1.5, 0.45, top_sh(0.45)), "nails": W(-1.2, y_n2, zsurf(2, y_n2) + 0.003), "sealant": W(PX_, EXPO * 5 + 0.155, zsurf(5, EXPO * 5 + 0.155)),
-      "flash": W(1.99, 1.3, 0.09), "wall": W(2.0, 2.2, 0.8), "seam": W(-0.6, EXPO * 9 + 0.07, zsurf(9, EXPO * 9 + 0.07)),
+      "flash": W(1.99, 1.3, 0.09), "wall": W(2.0, 0.7, 0.35), "seam": W(-0.6, EXPO * 9 + 0.07, zsurf(9, EXPO * 9 + 0.07)),
       "stackS": W(-2.0, 1.2, 0.06), "stackU": W(-2.0, 1.2, 0.03), "stackI": W(-2.0, 0.6, 0.02),
       "boardTop": lambda t: tuple(D2W(t, -0.45, 0.9, 0.05)), "boardLow": lambda t: tuple(D2W(t, -0.45, 0.3, 0.025)),
       "lapD": lambda t: tuple(D2W(t, -0.45, 0.6, 0.03)), "tri": (DX - BW - 0.06, 0.72, 0.96), "house": (0.0, 0.4, 1.4)}

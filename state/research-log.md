@@ -176,3 +176,10 @@
 - Nexlev `youtube_search` shorts US by views "how power gets to your house service drop meter panel": zO0g51xeLWQ 9.1M (meter/disconnect install), ri1NnW5aAuw 1.3M, ZTfWGbjNJJ4 658K; fvsFUXz0AOY drip loop only 98 views.
 - Nexlev `watch_youtube_video_and_ask` 97GrrHIkxq8; vidIQ `vidiq_get_images` x2; vidIQ `vidiq_keyword_research` "how electricity gets to your house" US: < 750/mo, "how electricity works" 117K (+132 %), "circuit breaker" 188K; vidIQ `vidiq_score_title` x3 (90 / 87 / 84).
 - Web: WebSearch summaries (utility ownership pages PPL / PSEG LI / Evergy / Huntsville, Southwire triplex specs, split-phase refs, NEC 250.53 EC&M).
+
+## 2026-12-04 (cloud, ~16:20 UTC) roof-layers-3d (3d-85)
+- vidIQ `vidiq_outliers` (Shorts) "roof layers shingles underlayment how a roof keeps water out": HiddenByDesign bn17bKppvB8 870K (3x, REF), Ruy 5lqEx-w4PK8 106K (31x), You Built It Uf0KA6n6Ni0 3.5M (1.3x), SciNardu hf4KLPqi82w 558K (6.1x), FanFusion qRB-PtRXHPk 69K (9.8x).
+- vidIQ `vidiq_instagram_tiktok_outlier_search` (US homeowners): IG @iamlesliextrada 3D roof 996K (81.9x), @bithousedigital 3D shower layers 237K (438.7x), @yoursites.co 3D floor layers 98K (61.4x); TikTok @1hidden_by_design 5.2M (5.4x), @usa.handyman 3D wall 218K.
+- Nexlev `youtube_search` shorts US by views "roof layers explained shingles underlayment flashing": a1PpvkcLEJU ice & water shield 1.1M, LWfyC7Z6PH8 underlayment 257K, most "every roof layer" shorts < 10K.
+- Nexlev `watch_youtube_video_and_ask` bn17bKppvB8; vidIQ `vidiq_get_images` x2; vidIQ `vidiq_score_title` x3 (93 / 92 / 86).
+- Web: WebSearch summaries (IRC R905 city reroof guides, JLC nailing + field guide, Owens Corning / GAF / IKO instructions, Fine Homebuilding + PNNL step flashing, InterNACHI underlayment, IKO ice and water protector).
