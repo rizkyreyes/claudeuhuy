@@ -1,0 +1,13 @@
+{
+ "slug": "expansion-tank-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "That little tank next to your water heater is there because hot water has nowhere to go. Without it, the pressure in your pipes can spike every time the heater fires. When water gets hot, it expands. Normally, the extra water just pushes back into the water main. But many homes now have a check valve or a pressure regulator on the supply line, and it lets water in, never back out. That makes your plumbing a closed system. Now the burner fires up. The water expands, but it's trapped, and water barely compresses at all. So the pressure climbs fast. In one maker's example, heating the water just ten degrees pushed the pressure from fifty to about two hundred fifty psi. That's where the little tank comes in. Inside, a rubber diaphragm splits it in two: water on one side, a cushion of pressurized air on the other. As the water heats and expands, the extra water squeezes into the tank and squeezes the air. The air compresses, so the pressure only rises a little. When the water cools, the air pushes it back out. Without the tank, the relief valve on your heater may drip on every heating cycle, and faucets, toilet valves and washer hoses take the hit. The air side should be set to match your home's water pressure. Does your water heater have one of these little tanks? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}
