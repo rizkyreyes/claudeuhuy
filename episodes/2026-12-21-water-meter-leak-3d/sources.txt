@@ -1,0 +1,35 @@
+# water-meter-leak-3d (3d-86) — claim -> source (verified 4 Dec 2026, cloud)
+
+Tiny triangle (low-flow / leak indicator) on the meter register turns when water passes; with all water off it should not move; if it keeps turning, water is leaving the system:
+  https://www.portland.gov/water/water-efficiency-programs/find-leak
+  https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-conservation/leaks
+  https://daytonohio.gov/389/Leaks
+  https://www.winchester-nh.gov/node/2633
+  https://blogs.ifas.ufl.edu/brevardco/2018/05/29/how-to-check-your-water-meter-to-find-hidden-leaks
+"Geared so fast that even a slow trickle makes it turn": low-flow indicator described by utilities as the part that shows small flows the main dial hardly moves for (Sioux Falls, Bay County, Burlington register sheet):
+  https://www.baycountyfl.gov/201/Checking-for-Leaks
+  https://www.burlingtonvt.gov/sites/default/files/tiles/Water%20Meter%20Register_2.pdf
+Leaks in an average home can waste nearly 10,000 gallons a year (EPA WaterSense, Fix a Leak Week):
+  https://www.epa.gov/watersense/fix-leak-week
+  https://www.epa.gov/newsreleases/watersense-and-its-partners-encourage-homeowners-fight-water-waste-15th-fix-leak-week
+Meter sits on the service line where it feeds the house: in a pit near the curb (warm areas) or in the basement where the line enters (cold areas):
+  https://water.phila.gov/blog/?p=62
+  https://waterfordmi.gov/245/Inside-Water-Meters
+  https://www.stpaul.gov/sites/default/files/Media%20Root/Water%20Services/PreventFrozenPipes.pdf
+Residential meter = positive displacement, nutating disc in a measuring chamber of known volume; the disc wobbles (nutates) on a ball/spindle, not spins; each cycle passes a fixed volume, so the meter counts cycles:
+  https://en.wikipedia.org/wiki/Water_metering
+  https://webarchive.library.unt.edu/eot2008/20090305023122/http:/www.nesc.wvu.edu/ndwc/articles/OT/SU04/TechBrief_WaterMeters.pdf
+  https://www.globalspec.com/ds/163/areaspec/meter_type_displace_nutate
+  https://www.instrumart.com/products/48933/badger-meter-recordall-compound-series-meter  (Badger Recordall: "Measuring element: nutating disc, positive displacement")
+Register is permanently sealed (dry); a drive magnet on the disc moves a follower magnet inside the sealed register through the case wall, which turns the register gear train:
+  https://www.instrumart.com/products/48933/badger-meter-recordall-compound-series-meter
+  https://patents.google.com/patent/US8381586B2/en
+Usual suspect = toilet with a worn flapper, can leak silently (EPA: most toilet leaks are worn flappers; "silently leak thousands of gallons a year"; dye test):
+  https://www.epa.gov/watersense/residential-toilets
+  https://www.epa.gov/system/files/documents/2024-05/ws-products-factsheet-tank-type-toilets.pdf
+  https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-conservation/leaks  (toilets most common source)
+Close the house shutoff; if the indicator still moves, the leak is likely between the meter and the shutoff, possibly underground:
+  https://www.portland.gov/water/water-efficiency-programs/find-leak
+
+Dropped (not stated): gallons per wobble (varies by model), "200 gallons/day toilet" (only archived EPA + utilities), who pays for the line (varies by utility).
+Note: epa.gov could not be fetched from the cloud session (DNS blocked); EPA figures come from search snippets of the pages listed, confirmed by several utility pages repeating them.

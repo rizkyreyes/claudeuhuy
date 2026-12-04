@@ -1,0 +1,13 @@
+{
+ "slug": "water-meter-leak-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "A tiny triangle on your water meter can catch a leak hiding inside your walls. Leaks in an average home can waste nearly ten thousand gallons a year, and the meter bills you for every one. The meter sits on the one pipe that feeds your whole house, out by the curb or down in the basement. Inside, the water has to squeeze through a small chamber with a disc in the middle. The disc doesn't spin. It wobbles, like a coin settling on a table. Every wobble lets the exact same tiny amount of water through. So the meter never measures water directly. It just counts wobbles. Here's the clever part: the dial on top is sealed and bone dry. A magnet on the disc drags a second magnet through the solid wall, and that turns the gears. Every wobble nudges the numbers on your bill. Now the triangle. It's geared so fast that even a slow trickle makes it turn. So shut off every tap and every appliance. Then watch it. If the triangle still moves, water is leaving your house somewhere. The usual suspect is a toilet with a worn flapper, leaking silently into the bowl. Close your main shutoff, and if it still turns, the leak may be underground, between the meter and your house. Have you ever checked your water meter? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}
