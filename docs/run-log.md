@@ -1240,3 +1240,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Covers: 3 fal.ai heroes first try; C suggested (heater + tank). vidIQ titles: "How an Expansion Tank Works" 91 (main), "What's This Tank on My Water Heater?" 91 (backup). "How It's Built #73".
 - Open for the laptop: rigid bake (drips 63.2-67.3 s); on GPU check: the heater reads as a round tank (cut shell, not a flat box) in the wide shots, the flame cones read as a blue gas flame, the blocked beads stop right at the check valve (20.9-22 s and 27-30.6 s), the diaphragm and the water top move together (51-60 s), the faucet drops (65.4-67 s) are visible.
 - Run stop (cloud ~13:50 UTC, 4 Dec): 2 episodes this run (3d-82, 3d-83). Stopped before 3d-84 to keep quality: the session context is long. Next run continues with 3d-84 power-into-house-3d. ElevenLabs ~16.8K characters left, vidIQ ~1,415 credits. Step 9: no carousel due (c28 slot Mon 7 Dec 9 AM ET = 14:00 UTC is ~72 h away; the run after ~02:00 UTC 5 Dec makes it).
+
+## 2026-12-04 (laptop) potholes-come-back-3d
+- Approved cover undefined, scheduled for Sat 5 Dec 2026 PM: TikTok undefined, YT undefined, IG undefined. 
