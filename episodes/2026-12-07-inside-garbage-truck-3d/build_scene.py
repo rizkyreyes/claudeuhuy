@@ -1012,6 +1012,7 @@ if "--hide" in ARGS:                            # debug: hide objects by name pr
                 for fc in o_.animation_data.action.fcurves:
                     if fc.data_path == "hide_render": o_.animation_data.action.fcurves.remove(fc)
             except Exception: pass
+fx.upgrade(os.path.join(os.path.dirname(os.path.abspath(__file__)), "upgrade.json"))   # Rizky 5 Dec 2026 retrofit
 if "--stills" in ARGS:
     os.makedirs(out, exist_ok=True)
     r.resolution_percentage = int(arg("--pct", "25"))

@@ -1,0 +1,56 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Asphalt": {
+   "tex": "asphalt_02",
+   "scale": 0.5,
+   "dirt": 0.2
+  },
+  "Sidewalk": {
+   "tex": "brushed_concrete",
+   "scale": 1.0,
+   "dirt": 0.3
+  },
+  "Grass": {
+   "tex": "leafy_grass",
+   "scale": 1.0,
+   "dirt": 0.0
+  },
+  "HouseRoof": {
+   "tex": "grey_roof_01",
+   "scale": 1.0,
+   "dirt": 0.2
+  },
+  "LandfillDirt": {
+   "tex": "brown_mud_dry",
+   "scale": 0.5,
+   "dirt": 0.2
+  }
+ },
+ "dispersion": {
+  "CabGlass": 0.4
+ },
+ "sun": {
+  "lat": 39.96,
+  "lon": -83.0,
+  "utc": -5,
+  "month": 12,
+  "day": 7,
+  "hour": 8.3,
+  "energy": 2.0
+ },
+ "shake": [
+  [
+   0.0,
+   6.6,
+   0.25,
+   "THE_CLOSEUP"
+  ],
+  [
+   61.9,
+   63.3,
+   0.6,
+   "THE_CLOSEUP"
+  ]
+ ]
+}

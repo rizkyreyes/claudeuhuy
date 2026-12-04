@@ -379,7 +379,7 @@ def upgrade(cfg_path):
         try:
             sun = next((o for o in obs if o.type == "LIGHT" and o.data.type == "SUN"), None)
             if not sun:
-                d = bpy.data.lights.new("UpSun", "SUN"); d.energy = 3.0; sun = obs.new("UpSun", d); sc.collection.objects.link(sun)
+                d = bpy.data.lights.new("UpSun", "SUN"); d.energy = S.get("energy", 3.0); d.color = S.get("color", (1.0, 0.85, 0.7)); sun = obs.new("UpSun", d); sc.collection.objects.link(sun)
             p = sc.sun_pos_properties; p.usage_mode = "NORMAL"; p.sun_object = sun
             p.latitude, p.longitude, p.UTC_zone = S.get("lat", 40.0), S.get("lon", -83.0), S.get("utc", -5)
             p.month, p.day, p.time = S.get("month", 12), S.get("day", 15), S.get("hour", 15.5)
