@@ -1128,8 +1128,8 @@ SHOTS = [
     (cue("it") - 0.01, D(4, -160, 48), D(4, 0, 28), 35),
     (cue("it"), D(4, -125, -28), D(4, 0, -38), 35, "cut"),                            # contacts snap: cut the power
     (cue("power2") - 0.01, D(4, -115, -28), D(4, 0, -38), 36),
-    (cue("power2"), (-25, -215, 128), (-25, 0, 118), 28, "cut"),                       # the bathroom wall x-ray: supply, GFCI, load
-    (cue("runs") - 0.01, (-25, -200, 126), (-25, 0, 118), 28),
+    (cue("power2"), (-8, -215, 128), (-8, 0, 118), 28, "cut"),                       # the bathroom wall x-ray: supply, GFCI, load
+    (cue("runs") - 0.01, (-8, -200, 126), (-8, 0, 118), 28),
     (cue("runs"), (-66, -82, 108), (-34, -24, 95), 32, "cut"),                         # the dryer running
     (cue("and2") - 0.01, (-62, -76, 106), (-34, -24, 95), 32),
     (cue("and2"), D(10, -225, 10), D(10, 0, 10), 35, "cut"),                           # back on the neutral
@@ -1152,8 +1152,8 @@ SHOTS = [
     (cue("thats"), (54, -27, 114), (44, 0, 112), 35, "cut"),                           # the two buttons
     (cue("test") - 0.01, (52, -24, 113), (44, 0, 112), 36),
     (cue("test"), D(-8, -215, 52), D(-6, 0, 48), 35, "cut"),                           # TEST: a fake leak around the ring
-    (cue("reset"), D(0, -265, 15), D(0, 0, 12), 35, "cut"),                            # RESET: contacts close
-    (cue("press") - 0.01, D(0, -250, 15), D(0, 0, 12), 35),
+    (cue("reset"), D(0, -265, 34), D(0, 0, 30), 35, "cut"),                            # RESET: contacts close
+    (cue("press") - 0.01, D(0, -250, 32), D(0, 0, 28), 35),
     (cue("press"), (54, -27, 114), (44, 0, 112), 35, "cut"),                           # press test once a month
     (cue("and5") - 0.01, (52, -24, 113), (44, 0, 112), 36),
     (cue("and5"), (-30, -205, 132), (-30, 0, 124), 26, "cut"),                         # the other outlet is dead: LOAD
@@ -1247,8 +1247,8 @@ else: print("[fx] bake_fluid deferred to the laptop (--bake-fluid), cloud stills
 # ================= export cues, events and projected anchors =================
 AP = {"gfci": (GF.x + 3.8, -1, GF.z + 2), "testbtn": (GF.x - 1.2, -1.5, GF.z + 0.55), "resetbtn": (GF.x - 1.2, -1.5, GF.z - 0.55), "led": (GF.x + 2.6, -1, GF.z),
       "dryer": lambda t: tuple(dryer_loc(t) + Vector((0, 0, 4))), "water": (12, -30, 84), "drain": (0, -20, 52), "outlet2": (O2.x + 3.6, -1, O2.z + 2),
-      "loadcable": (-30, 5, 168), "supply": (GF.x + 1.5, 5, 200),
-      "hot": tuple(G(HX, 92, -3)), "neutral": tuple(G(NX, 92, -3)), "ring": tuple(G(-21, ZR, -3)), "fields": tuple(G(HX, 62, -3)), "chip": tuple(G(36, 46, -3)),
+      "loadcable": (-30, 5, 168), "supply": (GF.x + 1.5, 5, 160),
+      "hot": tuple(G(HX, 70, -3)), "neutral": tuple(G(NX, 72, -3)), "ring": tuple(G(-21, ZR, -3)), "fields": tuple(G(HX, 62, -3)), "chip": tuple(G(36, 46, -3)),
       "solenoid": tuple(G(36, 6, -6)), "latch": tuple(G(18, -28, -3)), "contacts": tuple(G(HX, ZC, -3)), "springs": tuple(G(-16, -62, -3)),
       "testG": tuple(G(-30, 108, -4)), "resetG": tuple(G(30, 108, -4)), "testwire": tuple(G(-34, 60, -3)), "load": tuple(G(0, -100, -3))}
 anchors = {k: [] for k in AP}
