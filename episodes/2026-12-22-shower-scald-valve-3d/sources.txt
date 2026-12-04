@@ -1,0 +1,21 @@
+# shower-scald-valve-3d (3d-88) — claim -> source (verified 4 Dec 2026, cloud)
+
+A flush draws cold water and drops the cold pressure at the shower; hot keeps full pressure, so without compensation the mix turns hot, possibly dangerously (scald):
+  https://en.wikipedia.org/wiki/Pressure-balanced_valve
+  https://fr.americanstandard.ca/Learn/about-showers/what-does-pressure-balance-mean
+  https://safeplumbing.org/health-safety/managing-water-temperature
+Pressure-balancing valve: an internal piston (spool) or diaphragm with hot pressure on one side and cold on the other; when one supply drops, it reduces the other to match; flow at the head drops but temperature stays about the same:
+  https://en.wikipedia.org/wiki/Pressure-balanced_valve
+  https://www.csemag.com/mixing-valves-what-are-they-and-how-do-they-work/
+  https://inspectapedia.com/plumbing/Anti-Scald-Mixing-Valve-Types.php
+"The standard these valves are tested to gives them one second to react": ASSE 1016 (types P, T, T/P) — valves must react within one second to a pressure change (CSE Magazine summary: within 1 s, temperature held within 3.6 °F):
+  https://www.csemag.com/mixing-valves-what-are-they-and-how-do-they-work/
+  https://webstore.ansi.org/Standards/ASSE-Sanitary/ASSE10162005
+  https://iapmo.org/media/pbfltxqk/asse_guidelines_for_temp_control_devices.pdf
+Code: shower and tub-shower valves shall be balanced-pressure, thermostatic or combination valves (ASSE 1016 / ASME A112.1016 / CSA B125.16), max setting limited to 120 °F (IPC 2021 412.3; older editions 424.3; UPC similar) -> "most US plumbing codes":
+  https://www.iccsafe.org/wp-content/uploads/2021_SigChanges_IPC_412.3.pdf
+  https://inspectapedia.com/plumbing/Anti-Scald-Mixing-Valve-Types.php
+  https://www.pmmag.com/articles/85874-scald-protection-by-the-numbers
+Toilet + shower share the cold branch (typical house supply): implied by the Wikipedia flush example; "the same cold water line" = the same cold supply.
+
+Dropped (not stated): burn times at given temperatures (not confirmed this run), the "shuts off hot if cold fails" claim (not confirmed), brand names.
