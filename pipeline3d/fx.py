@@ -289,7 +289,7 @@ def pbr(tex_id, scale=1.0, dirt=0.0, displace=0.0, name=None):
 
 
 # 9. Extensions (Rizky 5 Dec 2026): BoltFactory, Extra Mesh Objects, Sun Position ------------------
-EXT = ("boltfactory", "extra_mesh_objects", "sun_position")
+EXT = ("boltfactory", "extra_mesh_objects", "sun_position", "camera_shakify", "archimesh", "antlandscape", "Bagapie")
 def extensions():
     """Call right AFTER read_factory_settings (which switches user extensions off). Returns the set enabled.
     Then: bpy.ops.mesh.bolt_add(...), bpy.ops.mesh.primitive_gear(...), scene.sun_pos_properties (Sun Position)."""
@@ -301,3 +301,16 @@ def extensions():
             _warn(f"extension {e}", ex)
     print(f"[fx] extensions {sorted(ok)}")
     return ok
+
+
+def shake(cam, kind="THE_CLOSEUP", influence=0.35, scale=1.0):
+    """Real captured handheld shake (Camera Shakify). Keep influence 0.2-0.5: phone viewers, no nausea.
+    kinds: THE_CLOSEUP (default, subtle), INVESTIGATION (slow handheld), WALK_TO_THE_STORE (walking)."""
+    try:
+        bpy.context.view_layer.objects.active = cam; cam.select_set(True)
+        bpy.ops.object.camera_shake_add(); s = cam.camera_shakes[-1]
+        s.shake_type = kind; s.influence = influence; s.scale = scale
+        print(f"[fx] shake {kind} {influence}")
+        return s
+    except Exception as e:
+        _warn("shake", e)
