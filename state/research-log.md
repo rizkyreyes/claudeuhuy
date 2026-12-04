@@ -138,3 +138,11 @@
 - vidIQ `vidiq_keyword_research` "3 way switch" US: all variants < 750/mo (feed topic, DIY wiring intent).
 - Nexlev `watch_youtube_video_and_ask` _4rEwUx6LG0; vidIQ `vidiq_get_images` x2 thumbnails; vidIQ `vidiq_score_title` x3 (87 / 86 / 83).
 - Web: WebFetch blocked (en.wikipedia.org, thisoldhouse.com not in the sandbox allow list); WebSearch summaries of This Old House, Angi, Bob Vila, Home Depot, Leviton, HowStuffWorks, Wikipedia (multiway switching), EC&M / Mike Holt (NEC 210.70, not used).
+
+## 2026-12-04 (cloud ~10:10 UTC) gfci-outlet-3d (3d-80)
+- Nexlev `youtube_search` "how a GFCI outlet works" (shorts, views, US): "Basic Electricity | GFCI Receptacles" 940K, "Install GFCI Outlets" 726K, "Something For Nothing How GFCI Works" 342K, "how does a gfci work" 140K; new "counts electricity" / 3D explainers all < 1K.
+- vidIQ `vidiq_outliers` (Shorts) "how a GFCI outlet works": The Instinct That Kills You "green light on your bathroom outlet ... Explained in 3D" 167K (REF), Trial & Eureka "Why Plugging In a Hair Dryer Used to Be Deadly" 938K, Homestead Hideaway "Is Your Outlet Wired Backwards?" 246K (164x).
+- vidIQ `vidiq_instagram_tiktok_outlier_search`: outlet/breaker tool demos (@thecurrentdad6 3.6M, @thetooldad87 2.9M, @memourax 2M, "customer said ... toaster" hooks), @olivia.saad3 6.2M outlet replacement.
+- vidIQ `vidiq_keyword_research` "gfci outlet" US: "how to wire a gfci outlet" ~9.1K/mo, "gfci outlet keeps tripping" ~4.5K/mo.
+- Nexlev `watch_youtube_video_and_ask` n9DpBhcJTOE; vidIQ `vidiq_get_images` thumbnail; vidIQ `vidiq_score_title` x3 (89 / 82 / 82).
+- Web: WebSearch summaries of EC&M, HowStuffWorks, HyperPhysics, OCWR, IAEI, Mike Holt, Leviton, Family Handyman, GFCI patents.

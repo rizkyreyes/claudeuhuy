@@ -1068,9 +1068,13 @@ for nm, x, m_, sgn in (("FH", HX, M_FH, 1), ("FN", NX, M_FN, -1)):
 glow(B_FH, keys_from(powered, 3.0))
 glow(B_FN, [(t, 3.0 * float(powered(t)) * (1 - 0.85 * max(leak(t), testleak(t)))) for t in TS[::3]])
 # the circuit board + the solenoid + the latch
-box("PCB", GX + 26, GX + 46, -1.0, 1.0, 22, 58, M_PCB)
+PCBO = box("PCB", GX + 26, GX + 46, -1.0, 1.0, 22, 58, M_PCB)
+M_SMD = mat("SmdPart", (0.12, 0.11, 0.10), rough=0.4)[0]
+SMD = box("Smd", -0.6, 0.6, -0.4, 0.0, -0.3, 0.3, M_SMD)
+PCBF = box("PCBFace", GX + 27, GX + 45, -1.05, -1.0, 23, 57, M_PCB)
+fx.scatter(PCBF, SMD, density=0.15, scale_min=0.7, scale_max=1.6, seed=5)     # small parts on the circuit board
 CHIP = box("ChipU", GX + 30, GX + 42, -2.4, -1.0, 34, 46, M_CHIP)
-glow(B_CHIP, [(t, 2.5 * imbalance(t)) for t in TS[::3]])
+glow(B_CHIP, [(t, 1.4 * imbalance(t)) for t in TS[::3]])
 tube("SenseLead", [(GX + 20, -2.5, ZR + 2), (GX + 24, -2.5, ZR + 2), (GX + 28, -2.5, 40)], 0.5, M_CU)
 SOL = cyl("Solenoid", 6.0, 16.0, "X", (GX + 36, 0, 0), M_SOLC, seg=32)
 glow(B_SOLC, keys_from(sol_glow, 4.0))
