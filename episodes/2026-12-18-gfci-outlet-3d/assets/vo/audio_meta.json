@@ -4,7 +4,7 @@
  "scenes": [
   {
    "id": "vo",
-   "text": "The outlet by your sink counts the electricity going out and coming back. If even a tiny bit goes missing, maybe through you, it cuts the power in a fraction of a second. Power leaves on the hot wire, runs through your hair dryer, and returns on the neutral. Normally, what goes out is exactly what comes back. Inside the outlet, both wires pass through a small ring a sensing coil. The two currents flow in opposite directions, so their magnetic fields cancel out. The coil feels nothing. Now the dryer slips into a full sink. Some current takes a shortcut, through the water, toward ground. It never comes back on the neutral. the two currents don't match. The fields stop cancelling, and the coil picks up the difference. About five thousandths of an amp is enough. It fires a small electromagnet, which yanks a latch, and spring-loaded contacts snap open. The power is gone. That's why the outlet has two buttons. Test makes a fake leak on purpose, so the outlet should trip. Reset closes the contacts again. Press test once a month. And if an outlet in your bathroom is dead, check the others: one of these can guard every outlet wired after it. Has a dead outlet ever turned out to be a tripped one? Tell me in the comments.",
+   "text": "The outlet by your sink counts the electricity going out and coming back. If even a tiny bit goes missing, maybe through you, it cuts the power in a fraction of a second. Power leaves on the hot wire, runs through your hair dryer, and returns on the neutral. Normally, what goes out is exactly what comes back. Inside the outlet, both wires pass through a small ring, a sensing coil. The two currents flow in opposite directions, so their magnetic fields cancel out. The coil feels nothing. Now the dryer slips into a full sink. Some current takes a shortcut, through the water, toward ground. It never comes back on the neutral. The two currents don't match. The fields stop cancelling, and the coil picks up the difference. About five thousandths of an amp is enough. It fires a small electromagnet, which yanks a latch, and spring-loaded contacts snap open. The power is gone. That's why the outlet has two buttons. Test makes a fake leak on purpose, so the outlet should trip. Reset closes the contacts again. Press test once a month. And if an outlet in your bathroom is dead, check the others: one of these can guard every outlet wired after it. Has a dead outlet ever turned out to be a tripped one? Tell me in the comments.",
    "wav": "vo.wav",
    "duration": 73.8,
    "speechStart": 0,
@@ -414,7 +414,7 @@
     },
     {
      "id": "w67",
-     "text": "ring",
+     "text": "ring,",
      "start": 21.68,
      "end": 21.92
     },
@@ -690,7 +690,7 @@
     },
     {
      "id": "w113",
-     "text": "the",
+     "text": "The",
      "start": 38.76,
      "end": 38.84
     },
