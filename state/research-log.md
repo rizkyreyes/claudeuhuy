@@ -169,3 +169,10 @@
 - Nexlev `youtube_search` shorts US by views "water heater expansion tank explained": dVw1KMjAzcc 7.6M (REF), YLXnESqnHX8 618K, CkEVlwBjiLU 86K, Ayn6ReaEW4A 64K.
 - Nexlev `watch_youtube_video_and_ask` dVw1KMjAzcc; vidIQ `vidiq_get_images` x2; vidIQ `vidiq_keyword_research` "expansion tank" US: all variants < 750/mo; vidIQ `vidiq_score_title` x3 (91 / 91 / 87).
 - Web: WebSearch summaries of A.O. Smith / State bulletin 45, hotwater.com guide, American Water, Amtrol, Zurn, Rheem, InspectAPedia, Structure Tech, Star Tribune, Moen, Bob Vila, Hunker.
+
+## 2026-12-04 (cloud, ~16:00 UTC) power-into-house-3d (3d-84)
+- vidIQ `vidiq_outliers` (Shorts) "how electricity gets into your house": ArS 97GrrHIkxq8 "How a Wire From the Street Becomes Electricity" 432K (6x, REF), Mundanology yfL49R6eyDM 15.5K (5.5x), WittyWhy p0ilNpZD01A 118K (13x), Explain It If You Can XO8yaxmyGrg 36.7K (5.1x).
+- vidIQ `vidiq_instagram_tiktok_outlier_search` (US homeowners): IG @josephmartinengineer_ 3D backfeed 109K (4.2x), @wire_you_mad 422K (22.5x), @promes_construction 1.3M (25x), @visionaryelectricinc 620K (89x); TikTok @wire_you_mad 139K (11.5x), @memourax 2M (55.6x).
+- Nexlev `youtube_search` shorts US by views "how power gets to your house service drop meter panel": zO0g51xeLWQ 9.1M (meter/disconnect install), ri1NnW5aAuw 1.3M, ZTfWGbjNJJ4 658K; fvsFUXz0AOY drip loop only 98 views.
+- Nexlev `watch_youtube_video_and_ask` 97GrrHIkxq8; vidIQ `vidiq_get_images` x2; vidIQ `vidiq_keyword_research` "how electricity gets to your house" US: < 750/mo, "how electricity works" 117K (+132 %), "circuit breaker" 188K; vidIQ `vidiq_score_title` x3 (90 / 87 / 84).
+- Web: WebSearch summaries (utility ownership pages PPL / PSEG LI / Evergy / Huntsville, Southwire triplex specs, split-phase refs, NEC 250.53 EC&M).

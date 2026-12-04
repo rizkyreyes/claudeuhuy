@@ -1243,3 +1243,13 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 
 ## 2026-12-04 (laptop) potholes-come-back-3d
 - Approved cover undefined, scheduled for Sat 5 Dec 2026 PM: TikTok undefined, YT undefined, IG undefined. 
+
+## 2026-12-04 (cloud, ~15:52-16:15 UTC) power-into-house-3d (3d-84) prepped
+- Resumed a stale claim (12:54Z, last commit 13:03Z): script, VO take 1 (74.40 s, 236 words) and a build_scene.py draft were already there; no new VO recorded.
+- Fact fix: the hook's ", and everything before it belongs to the power company." is not true for most utilities (homeowners usually own the weatherhead, mast, meter base and entrance cable). Cut 6.80-9.40 s out of take 1 (10 ms fades, 0.36 s pause left) -> 71.80 s VO, video 73.18 s; words + script.json updated, original kept as assets/vo/take1_original.mp3. Numbered cues remapped (the24 -> the23), "everything" shots/glows moved to "heres". Laptop: listen once around 6.5-7.5 s.
+- 3 rounds of CPU stills: the wide "here's the path" shot cut off the pole (camera moved to the house side, pole + drop + weatherhead + meter now in frame), a dark neighbour roof filled the twisted-wire macro (camera lowered to look up at the sky), roofs near-black (shingles lighter), the drop too small in the "weight" shot (35 -> 40 mm); label anchors fixed (service wires above the frame, center tap off screen). 8 stills in checks/.
+- fx: hdri sunset, glare, particles (rain at the weatherhead, dust at the rod), rigid (dirt clods at the rod, baked), scatter (pebbles, trees, neighbour houses), Cycles; Mantaflow not used (only rain, particles read better). No "[fx] skipped" lines.
+- timeline.js: all cues exist, 48 duplicate captions dropped, 0 text layers outside the safe box, 0 labels skipped. synth_sfx.js: 12 WAVs (studio-hum, street-evening, line-hum, breaker-clack, breaker-snap, current-zap, rain-patter, rod-hammer, power-down, power-up, meter-whir, deny-thud).
+- Covers: 3 fal.ai heroes first try; B suggested (whole path pole -> drop -> meter -> panel). vidIQ titles: "How Power Gets Into Your House" 90 (main, 30 chars), "How Electricity Gets to Your House" 87 (backup). "How It's Built #74".
+- Open for the laptop: rigid bake (clods ~62.3-65 s); on GPU check: the service wires read as live red, not as pink hoses (0-4.5 s), the drip-loop drops fall off before the weatherhead (30-34 s), the lamps go dark at 66.0 s while the drop stays lit, the breaker clip-ins land on the right bar (49.1 and 53.5 s).
+- ElevenLabs left: 16676 characters (no characters used this episode).

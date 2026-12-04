@@ -1,0 +1,21 @@
+power-into-house-3d (3d-84): claim -> source. Generic US overhead residential service, illustration not to scale.
+Note: claims checked against search-result excerpts of the pages below (cloud run 4 Dec 2026).
+
+The main breaker only de-energises what is after it (load side); the service conductors feeding its line side stay live
+  https://www.psegliny.com/myaccount/serviceandrates/Equipment ; https://lge-ku.com/newsletters/42941/42931 (service entrance cable stays energised until the utility disconnects)
+  general electrical practice: line-side lugs of a main breaker remain energised with the main OFF
+A pole transformer steps distribution voltage down to 240 V; its secondary is center-tapped, and the center tap is the grounded neutral; each end is 120 V to neutral (split phase, 120/240 V)
+  https://en.wikipedia.org/wiki/Split-phase_electric_power ; https://www.allaboutcircuits.com/textbook/alternating-current/chpt-1/single-phase-power-systems/ ; https://wzy.ece.iastate.edu/Courses/EE455/11%20EE455%20Center-Tapped%20Transformers%20and%20Secondaries.pdf
+Service drop = triplex: two insulated hot conductors twisted around a bare neutral messenger, which supports the span (messenger rated breaking strength)
+  https://cabletechsupport.southwire.com/tile/16/spec/83305/?country=US ; https://www.buyawg.com/compare/triplex-service-drop-br-aluminum-conductor/aluminum-conductors-br-acsr-messenger
+Drip loop below the weatherhead so water runs off instead of following the conductors in; service heads above the point of attachment
+  https://www.familyhandyman.com/list/what-you-need-to-know-about-electrical-service-masts/ ; NEC 230.54 (service heads, drip loops) via https://www.youtube.com/shorts/aZCSOvODIfY (title cites the rule)
+Power passes the meter first (meter base), which records kilowatt-hours, then the panel's main breaker
+  https://pplelectric.com/reliability/delivering-electricity/yours-ours ; https://www.entergynewsroom.com/userfiles/docs/meteronhouse.pdf
+Two bus bars (one per hot leg); single-pole breaker = one bar = 120 V for lights/outlets; double-pole = both bars = 240 V for dryer, range/oven, AC
+  https://en.wikipedia.org/wiki/Split-phase_electric_power (240 V loads: ranges, dryers, water heaters) ; https://www.leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/technical_articles/Technical-Article-Electrical-Service-Types-US.pdf
+Current returns on the neutral; grounding electrode conductor to a ground rod with at least 8 ft in contact with the soil (NEC 250.53)
+  https://www.ecmag.com/magazine/articles/article-detail/codes-standards-driven-grounding-electrodes-understanding-what-they-are-and-requirements ; https://www.ecmweb.com/qampa/code-qa-ground-rod-electrodes
+Cut from the take (not true for most utilities): ", and everything before it belongs to the power company." Most utilities own the drop (and usually the meter); the weatherhead, mast, meter base and service entrance cable are usually the homeowner's.
+  https://pplelectric.com/site/More/About-Us/Reliability/Whats-yours-whats-ours ; https://www.psegliny.com/Outages/StormPrepandRestoration/Equipment ; https://evergy.com/help-center/outages/who-is-responsible-for-the-repairs-if-my-meter-is-damaged
+Not used: amperage (100/200 A), primary voltage figures, ownership boundary, underground service, prices. Only spoken numbers on screen (240 V, 120 V, 8 ft).
