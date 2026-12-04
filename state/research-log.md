@@ -162,3 +162,10 @@
 - Nexlev `faceless_outliers_videos` (shorts) window/condensation: windshield wiper 561K (9.8x), chimney parts 708K (24.9x), Rygy3D dog door 740K (125x).
 - Nexlev `watch_youtube_video_and_ask` Nt_FAw8aFkA; vidIQ `vidiq_get_images` x3; vidIQ `vidiq_keyword_research` "foggy double pane windows" US: all variants < 750/mo; vidIQ `vidiq_score_title` x5 (89 / 84 / 83 / 82 / 82).
 - Web: WebSearch summaries of ORNL (Ambrose 2007), Construction Specifier, IIBEC, USPTO patents, InterNACHI, This Old House, Glass Doctor, Inman, Tom's Guide.
+
+## 2026-12-04 (cloud ~13:15 UTC) expansion-tank-3d (3d-83)
+- vidIQ `vidiq_outliers` (Shorts) "water heater expansion tank how it works": theplumberlorian 923K (34x), Engineer's Study Zone 934K (50x), History Rebuilt 3D water tank 759K (69x), Build It US 129K (7.9x).
+- vidIQ `vidiq_instagram_tiktok_outlier_search` (US homeowners): IG @vinragroupofficial 3D split 18.7M (6,907x), @theplumberlorian 785K, @bcbuilders.ca 3.6M; TikTok @theshortcutlab1 3D tankless 184K (176x), @pestcontrollahore 3D split 680K (323x).
+- Nexlev `youtube_search` shorts US by views "water heater expansion tank explained": dVw1KMjAzcc 7.6M (REF), YLXnESqnHX8 618K, CkEVlwBjiLU 86K, Ayn6ReaEW4A 64K.
+- Nexlev `watch_youtube_video_and_ask` dVw1KMjAzcc; vidIQ `vidiq_get_images` x2; vidIQ `vidiq_keyword_research` "expansion tank" US: all variants < 750/mo; vidIQ `vidiq_score_title` x3 (91 / 91 / 87).
+- Web: WebSearch summaries of A.O. Smith / State bulletin 45, hotwater.com guide, American Water, Amtrol, Zurn, Rheem, InspectAPedia, Structure Tech, Star Tribune, Moen, Bob Vila, Hunker.

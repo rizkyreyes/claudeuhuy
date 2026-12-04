@@ -1,0 +1,21 @@
+expansion-tank-3d (3d-83): claim -> source. Generic tank water heater + thermal expansion tank, illustration not to scale.
+Note: WebFetch is blocked in this cloud session; claims were checked against the search-result excerpts of the pages below.
+
+Water expands when heated; a check valve / backflow preventer / pressure regulator with a check on the supply line blocks it from flowing back to the main = closed system
+  https://www.hotwater.com/info-center/guide-to-expansion-tanks.html ; https://structuretech.com/thermal-expansion-tank/ ; https://www.startribune.com/thermal-expansion-of-water-and-the-role-of-an-expansion-tank/447906933
+  https://solutions.moen.com/Moen_Flo_Shutoff/Get_to_know_your_Product/Thermal_Expansion ; https://www.bcutah.gov/page/thermal-expansion
+Without a check valve the expanded water can flow back toward the main (the check valve is what blocks this)
+  https://www.hotwater.com/info-center/guide-to-expansion-tanks.html ; https://jvwcd.gov/file/5a8c3088-6dd8-4f35-a73d-5a4568126b04/Protection-for-Thermal-Expansion.pdf
+In a closed system heating raises pressure fast; manufacturer example: 50 psi -> about 250 psi with a 10°F rise
+  https://www.hotwater.com/info-center/technical-bulletins/bulletin-45.html ; https://www.StateWaterHeaters.com/lit/bulletin/bulletin45.pdf
+Water is (nearly) incompressible: general physics, also stated by the plumbing sources (expanded water has nowhere to go)
+The tank absorbs the extra volume: water on one side of a rubber diaphragm/bladder, pre-pressurised air on the other (works like a well pressure tank)
+  https://www.bobvila.com/articles/expansion-tank/ ; https://www.hunker.com/13769735/what-is-a-water-heater-expansion-tank/ ; https://www.amtrol.com/plumbingandhotwatersupport/
+  Reference video showing the bladder inside a cut tank: https://www.youtube.com/shorts/dVw1KMjAzcc
+Without it the T&P relief valve may discharge (drip) during heating cycles
+  https://www.hotwater.com/info-center/technical-bulletins/bulletin-45.html ; https://inspectapedia.com/plumbing/Water-Thermal-Expansion-Leaks.php ; https://www.startribune.com/article/137948313
+Thermal expansion can also show up as dripping faucets, leaking toilet tank fill valves and burst washing machine hoses
+  https://nuance.amwater.com/wvaw/resources/PDF/water-quality/Thermal%20Expansion.pdf
+Air precharge should match the home's incoming water pressure (set before installation, with the water pressure off)
+  https://www.amtrol.com/faqs/ ; https://res.cloudinary.com/dzhpkjoqj/Zurn/ISWXTP-pdf.pdf ; https://media.rheem.com/site/rheemdotcom/resources/tech-bulletins/Installation%20of%20an%20Expansion%20Tank-2.pdf
+Not used: "water expands 2-4 %" (only in a video title, no reputable source here), tank sizing, the warm-top/cool-bottom check (orientation dependent), code wording, prices. The dial in the video has no numbers; 50 -> 250 PSI is only the spoken counter.
