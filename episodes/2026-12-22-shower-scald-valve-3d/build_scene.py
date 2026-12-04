@@ -1178,7 +1178,7 @@ else: fx.bake_rigid(max(1, F(cue("without")) - 3), min(FRAMES, F(cue("heres") + 
 print("[fx] fluid not used: the story is pressure + temperature inside closed pipes and a valve; beads (speed = pressure), slot widths, arrows and spray colour show it, a sim cannot")
 
 # ================= export =================
-AP = {"valve": (0, 2, VZ + 8), "handle": (0, -6, VZ + 10), "stop": (-8.5, -3.5, VZ + 8.5), "hotline": (-25, 6, 40), "coldline": (25, 9, 40), "branch": (130, 9, -68),
+AP = {"valve": (0, 2, VZ + 8), "handle": (0, -6, VZ + 10), "stop": (-8.5, -3.5, VZ + 8.5), "hotline": (-90, 6, -55), "coldline": (25, 9, 40), "branch": (130, 9, -68),
       "toilet": (TX_, -12, TZ + 70), "tank": (TX_ - 10, -11, TZ + 60), "spray": (0, -30, 140), "head": (0, -24, 200),
       "spool": lambda t: (VX + 24 * spool_x(t), -24, 18), "hotslot": (VX - 21, -3, 31), "coldslot": (VX + 21, -3, 31), "hotin": (VX - 82, -13, -90), "coldin": (VX + 82, -13, -90),
       "hotarrow": (VX - 85, -31, 14), "coldarrow": (VX + 85, 29, 14), "out": (VX, -13, 100)}
