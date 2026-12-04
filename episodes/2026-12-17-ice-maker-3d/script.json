@@ -1,0 +1,13 @@
+{
+ "slug": "ice-maker-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Your freezer's ice maker has a heater in it, and it switches it on for every batch. And one thin wire arm decides if you get any ice at all. Here's the cycle. A valve opens for a few seconds and sends water up a little tube into a curved metal tray. The freezer air freezes it solid. A thermostat waits until it's cold enough. But ice sticks to cold metal. So a heater under the tray switches on, warming it a few degrees, just until the cubes come loose. Now a small motor turns a row of plastic fingers. They push each cube up, over the edge, and into the bin. That curved tray is why most fridge ice comes out shaped like a crescent. Meanwhile, the wire arm lifts, then drops back down to feel for ice. If it falls all the way, the bin isn't full, and the cycle starts over. If it lands on a pile of ice, it stays up, and the ice maker stops. That's also how it fails. Knock that arm up while you scoop ice, or let a cube jam under it, and the ice maker just quits. It looks broken, but the fix can be just lowering the arm gently. Does your freezer have a wire arm like this, or a switch? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}
