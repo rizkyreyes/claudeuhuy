@@ -1063,11 +1063,11 @@ SHOTS = [
     (cue("without") - 0.01, (-18, -150, 78), (0, 0, 66), 34),
     (cue("without"), W_(40, -120, -360), W_(0, 0, -380), 34, "cut"),                     # the pump down the well, start-stop
     (cue("the3") - 0.01, W_(30, -220, -260), W_(0, 0, -250), 30),
-    (cue("the3"), (25, -135, 60), (0, 0, 56), 34, "cut"),                                # steel tank + rubber bladder (empty)
-    (cue("around") - 0.01, (18, -120, 62), (0, 0, 58), 34),
+    (cue("the3"), (25, -140, 46), (0, 0, 44), 34, "cut"),                                # steel tank + rubber bladder (empty)
+    (cue("around") - 0.01, (18, -125, 48), (0, 0, 46), 34),
     (cue("around"), (14, -85, 112), (0, 0, 104), 38, "cut"),                             # air pumped in through the valve
     (cue("when") - 0.01, (10, -130, 96), (0, 0, 86), 34),
-    (cue("when"), W_(45, -150, -330), W_(0, 0, -330), 32, "cut"),                        # the pump runs
+    (cue("when"), W_(45, -150, -360), W_(0, 0, -368), 32, "cut"),                        # the pump runs
     (cue("water2"), (-24, -175, 72), (0, 0, 64), 32, "cut"),                             # water fills the bladder, air squeezes
     (cue("a5") - 0.01, (-14, -155, 70), (0, 0, 64), 32),
     (cue("a5"), (gxA + 12, -48, 36), (gxA, 0, 33), 40, "cut"),                           # pressure switch + gauge
