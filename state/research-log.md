@@ -107,3 +107,10 @@
 - vidIQ IG/TikTok outlier search: @pickbangers "This invisible gas..." 215.3K (255.7x).
 - Nexlev youtube_search shorts by views: REF XoUYdwwlxKE 50K (watched with Nexlev); end-of-life beep 391K; alarm test 161K; 3D how-it-works shorts all <1.2K.
 - Titles (vidiq_score_title, short): "What's Inside a CO Detector" 92, "How a CO Alarm Works" 92, "How Carbon Monoxide Detectors Work" 91.
+
+## 3d-75 circuit-breaker-3d (4 Dec 2026, cloud ~03:55 UTC)
+- vidIQ (1,695 credits at start). vidiq_outliers Shorts "how a circuit breaker trips inside": Chris Boden transparent breaker 900K; Milestone dryer breaker 98K (7.6x); ArS street wire 432K (6x). vidiq_instagram_tiktok_outlier_search (30 days, US homeowners): @thecurrentdad6 1.8M (422x) + @memourax 2M (56x) "toaster trips the breaker" hook; @lnwcda spark 1.2M (502x); IG @promes_construction overheating panel 684K.
+- vidIQ keyword_research US "how does a circuit breaker work": "circuit breaker" ~190K/mo (US 39.6K), "breaker keeps tripping" ~14.4K (-53 %), "circuit breaker explained" ~4.8K, "why does a space heater trip the breaker" (<750).
+- Nexlev youtube_search shorts by views "how a circuit breaker works" (US): REF qGu4BNJWe3w 396K (3D); MCB slow-motion clips 2.7M / 2.4M / 708K; 3D MCB animation 143K. Nexlev watch_youtube_video_and_ask on the REF (16 s, bimetal + solenoid only, no numbers). vidIQ get_images: REF + 2 cover patterns.
+- Web: search extracts (thermal-magnetic patents, Schneider QO handle + trip-free FAQs, NEC 240.4(D) via EC&M / EEPower, U.S. Army + Lasko space heater amps).
+- Packaging: vidiq_score_title (short, our channel): "What's Inside a Tripped Breaker" 92, "How a Circuit Breaker Works" 83, "Why Your Breaker Trips" 83. vidIQ ~1,665 credits left.
