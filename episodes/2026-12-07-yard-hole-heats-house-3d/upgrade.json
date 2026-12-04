@@ -1,0 +1,106 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Concrete": {
+   "tex": "concrete",
+   "scale": 0.7,
+   "dirt": 0.35
+  },
+  "WoodFloor": {
+   "tex": "wood_floor_worn",
+   "scale": 1.0,
+   "dirt": 0.1
+  },
+  "Roof": {
+   "tex": "grey_roof_01",
+   "scale": 1.0,
+   "dirt": 0.2
+  },
+  "Dirt": {
+   "tex": "brown_mud_dry",
+   "scale": 1.0,
+   "dirt": 0.2
+  },
+  "TrenchWall": {
+   "tex": "excavated_soil_wall",
+   "scale": 0.8,
+   "dirt": 0.1
+  },
+  "HouseWall": {
+   "tex": "painted_plaster_wall",
+   "scale": 1.0,
+   "dirt": 0.1
+  }
+ },
+ "dispersion": {
+  "Glass": 0.4
+ },
+ "bolts": [
+  {
+   "at": [
+    156,
+    20,
+    -294
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "len": 4
+  },
+  {
+   "at": [
+    156,
+    20,
+    -126
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "len": 4
+  },
+  {
+   "at": [
+    324,
+    20,
+    -294
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "len": 4
+  },
+  {
+   "at": [
+    324,
+    20,
+    -126
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "len": 4
+  }
+ ],
+ "shake": [
+  [
+   0.0,
+   4.6,
+   0.25,
+   "THE_CLOSEUP"
+  ],
+  [
+   12.2,
+   14.5,
+   0.4,
+   "THE_CLOSEUP"
+  ]
+ ]
+}

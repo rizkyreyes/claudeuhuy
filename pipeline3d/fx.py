@@ -360,7 +360,7 @@ def upgrade(cfg_path):
             k = bt.get("len", 3.0) / max(o.dimensions); o.scale = (k, k, k)
             o.location = bt["at"]; o.rotation_euler = [math.radians(a) for a in bt.get("rot", (0, 0, 0))]
             o.data.materials.append(steel)
-            if bt.get("parent") in obs:
+            if bt.get("parent") and bt["parent"] in obs:
                 p = obs[bt["parent"]]; mw = o.matrix_world.copy(); o.parent = p; o.matrix_world = mw
         except Exception as e: _warn("bolt", e)
     L = c.get("landscape")
