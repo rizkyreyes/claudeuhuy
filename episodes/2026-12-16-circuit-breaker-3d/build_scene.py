@@ -1265,7 +1265,7 @@ print("[fx] fluid not used: no liquid in this story (a fake splash would be deco
 # ================= export cues, events and projected anchors for the typography =================
 WP = lambda o: (lambda t: tuple(o.matrix_world.translation))
 AP = {"panel": (146, -2, 160), "ours": (156, -3, 150), "heater": (HX, HY - 10, 40), "microwave": (MW.x, MW.y - 17, MW.z + 22), "cable": (-20, 5, 78),
-      "line": tuple(BV(-30, 8, -1)), "contacts": tuple(BV(-19, 38.5, 0)), "bimetal": tuple(BV(28, 40, 0)), "tripbar": tuple(BV(14, 57.3, 0)),
+      "line": tuple(BV(-29, 22, -1)), "contacts": tuple(BV(-19, 38.5, 0)), "bimetal": tuple(BV(28, 40, 0)), "tripbar": tuple(BV(14, 57.3, 0)),
       "latch": tuple(BV(1, 60, 0)), "spring": tuple(BV(-10, 70, 0)), "coil": tuple(BV(19, 32, 0)), "plunger": WP(PLG), "chute": tuple(BV(-33, 44, 0)),
       "handle": tuple(BV(-6, 104, 0)), "load": tuple(BV(32, 8, 0)), "arc": tuple(BV(-22, 44, 0)),
       "hot": tuple(OV(1.5, 1.0, 0)), "ground": tuple(OV(-1.6, -3.2, 0)), "neutral": tuple(OV(-2.2, 0.5, 1.0))}
