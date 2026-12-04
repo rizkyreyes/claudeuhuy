@@ -10,6 +10,7 @@ Use in build_scene.py:
     fx.fluid_domain(dom, flow_obj, eff=[pipe], res=96)        # 5. Mantaflow water for 1-2 short shots
     fx.scatter(surface, instance_obj, density=20)  # 6. Geometry Nodes scatter (rocks, trees, houses)
     fx.engine("eevee") / fx.engine("cycles")     # 7. EEVEE Next for simple shots (5-10x faster)
+    obj.data.materials.append(fx.pbr("concrete_floor_02", scale=0.5, dirt=0.4))  # 8. real scanned material
 Every function is defensive: if the Blender API differs it prints a warning and the scene still renders.
 """
 import bpy, os, glob
@@ -236,3 +237,52 @@ def engine(which="cycles"):
         print(f"[fx] engine {sc.render.engine}")
     except Exception as e:
         _warn("engine", e)
+
+# 8. Real scanned PBR material (Poly Haven, Rizky 4 Dec 2026: "render seperti asli") ----------
+def pbr(tex_id, scale=1.0, dirt=0.0, displace=0.0, name=None):
+    """Material from pipeline3d/assets/polyhaven/<tex_id>/ (bin/ph-fetch.mjs; render.sh fetches the ids in
+    <episode>/polyhaven.txt). scale = repeats per metre (box-projected on object coords, no UV needed).
+    dirt 0-1 darkens + roughens crevices/low areas with noise (wear). displace = metres of real relief
+    (needs subdivided mesh; 0 = bump only). Falls back to a grey Principled if the files are missing."""
+    d = os.path.join(HERE, "assets", "polyhaven", tex_id)
+    m = bpy.data.materials.new(name or tex_id); m.use_nodes = True
+    nt = m.node_tree; N = nt.nodes; L = nt.links.new
+    bsdf = N.get("Principled BSDF"); out = N.get("Material Output")
+    def img(stem, color):
+        hits = glob.glob(os.path.join(d, stem + ".*"))
+        if not hits: return None
+        t = N.new("ShaderNodeTexImage"); t.image = bpy.data.images.load(hits[0], check_existing=True)
+        t.projection = "BOX"; t.projection_blend = 0.2
+        if not color: t.image.colorspace_settings.name = "Non-Color"
+        L(mp.outputs["Vector"], t.inputs["Vector"]); return t
+    try:
+        tc = N.new("ShaderNodeTexCoord"); mp = N.new("ShaderNodeMapping")
+        mp.inputs["Scale"].default_value = (scale, scale, scale); L(tc.outputs["Object"], mp.inputs["Vector"])
+        col, rough, nor, disp, ao = img("Diffuse", 1), img("Rough", 0), img("nor_gl", 0), img("Displacement", 0), img("AO", 0)
+        if not col: raise FileNotFoundError(d)
+        c = col.outputs["Color"]
+        if ao:
+            mx = N.new("ShaderNodeMix"); mx.data_type = "RGBA"; mx.blend_type = "MULTIPLY"; mx.inputs["Factor"].default_value = 0.6
+            L(c, mx.inputs["A"]); L(ao.outputs["Color"], mx.inputs["B"]); c = mx.outputs["Result"]
+        r = rough.outputs["Color"] if rough else None
+        if dirt > 0:
+            nz = N.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 3.0; L(mp.outputs["Vector"], nz.inputs["Vector"])
+            ramp = N.new("ShaderNodeValToRGB"); ramp.color_ramp.elements[0].position = 0.45; ramp.color_ramp.elements[1].position = 0.75
+            L(nz.outputs["Fac"], ramp.inputs["Fac"])
+            dk = N.new("ShaderNodeMix"); dk.data_type = "RGBA"; dk.blend_type = "MULTIPLY"
+            dk.inputs["B"].default_value = (0.35, 0.3, 0.25, 1); L(c, dk.inputs["A"])
+            fm = N.new("ShaderNodeMath"); fm.operation = "MULTIPLY"; fm.inputs[1].default_value = dirt
+            L(ramp.outputs["Color"], fm.inputs[0]); L(fm.outputs[0], dk.inputs["Factor"]); c = dk.outputs["Result"]
+        L(c, bsdf.inputs["Base Color"])
+        if r: L(r, bsdf.inputs["Roughness"])
+        if nor:
+            nm = N.new("ShaderNodeNormalMap"); L(nor.outputs["Color"], nm.inputs["Color"]); L(nm.outputs["Normal"], bsdf.inputs["Normal"])
+        if disp:
+            dn = N.new("ShaderNodeDisplacement"); dn.inputs["Scale"].default_value = displace or 0.02
+            L(disp.outputs["Color"], dn.inputs["Height"]); L(dn.outputs["Displacement"], out.inputs["Displacement"])
+            try: m.displacement_method = "BOTH" if displace else "BUMP"
+            except Exception: pass
+        print(f"[fx] pbr {tex_id}")
+    except Exception as e:
+        _warn(f"pbr {tex_id}", e); bsdf.inputs["Base Color"].default_value = (0.5, 0.5, 0.5, 1)
+    return m

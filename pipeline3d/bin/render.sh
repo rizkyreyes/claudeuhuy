@@ -7,6 +7,7 @@
 set -euo pipefail
 . "$(dirname "$0")/env.sh"
 EP="$(ep_dir "$1")"; MODE="$2"; cd "$EP"
+[ -f polyhaven.txt ] && { node "$REPO/pipeline3d/bin/ph-fetch.mjs" --list polyhaven.txt || echo "WARN some Poly Haven assets missing (fallback grey)"; }
 blend() { "$BLENDER" -b -y -P build_scene.py -- "$@" --cycles-device OPTIX; }
 case "$MODE" in
   stills)

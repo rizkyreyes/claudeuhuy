@@ -123,3 +123,10 @@ One 8-12 min 16:9 video every 2 weeks, stitched from winning Shorts topics of on
 - Principled BSDF: Transmission Weight 1, IOR 1.31 ice / 1.33 water / 1.5 glass, `Dispersion` 0.02-0.05 (higher = stronger rainbow edges). Set `scene.cycles.transmission_bounces >= 8` and `glossy_bounces >= 6`, or the effect does not show.
 - Keep it only if a bright light passes through the part (backlight, sun, rim light): rainbow edges need light behind the object.
 - In checks_local stills, render the hero frame with and without dispersion. Keep it only when the edges look clearly nicer AND there is no extra noise or slowdown over 15 %. Otherwise set Dispersion 0. Write the choice in render-notes.md.
+
+## Photoreal materials (Rizky 4 Dec 2026: "hasil render seperti asli")
+- **Scanned textures for every hero surface** the camera sees up close (concrete, wood, metal, asphalt, brick, soil, plaster, rust): `fx.pbr("<polyhaven id>", scale=<repeats per m>, dirt=0.2-0.5)`. Pick ids on polyhaven.com/textures (CC0) and list them, one per line, in `<episode>/polyhaven.txt`; render.sh downloads them on the laptop (`bin/ph-fetch.mjs`, cached, not committed). In the cloud run `node pipeline3d/bin/ph-fetch.mjs --list <episode>/polyhaven.txt` before the check stills. Procedural materials only for cutaway/x-ray colour-coding, labels, water, glass and tiny parts.
+- **Wear, never factory-new:** dirt 0.2-0.5 on outdoor/old parts, water stains near pipes and drains, rust at joints, scratches on handles and edges. A spotless object is the strongest "CGI" tell.
+- **Real scale + imperfections:** model at real metre size, bevel every hard edge (2-5 mm), add seams, screws, gaps, sealant lines, slightly uneven tiles or bricks (random 1-2 mm offset / 0.5 degree rotation).
+- **Light like a photo:** Poly Haven HDRI matching the place (overcast outdoors, interior for in-home), one key light, AgX, depth of field on close-ups, motion blur on.
+- Check stills at 50 %: if a surface still looks plastic, swap the texture or raise dirt before the final render. Note in render-notes.md which ids were used. Render time may rise 10-30 %; that is accepted.
