@@ -119,6 +119,7 @@ One 8-12 min 16:9 video every 2 weeks, stitched from winning Shorts topics of on
 - YouTube title (Rizky, 21 Nov 2026, replaces every older title rule): **short, max ~30 characters, NO hashtags in the title** (no "#shorts", no topic hashtag), the search phrase or the hook only, e.g. "How Pipe Lining Works", "Taipei 101's Giant Steel Ball". Hashtags: exactly 5, only in the caption. YouTube tags: 5 only.
 
 ## Dispersion on glass, water, ice (Blender 5.3, Rizky 4 Dec 2026: only if it makes the video look better)
+- **Tested 5 Dec 2026: at our 24 render samples dispersion adds rainbow speckle noise inside glass/ice. Only use it on a shot rendered with 128+ samples (e.g. a separate hero close-up / cover); otherwise leave it off.**
 - Use it only on HERO transparent materials the camera sees up close (glass, water, ice, clear plastic, a lens). Never on background parts or opaque materials.
 - Principled BSDF: Transmission Weight 1, IOR 1.31 ice / 1.33 water / 1.5 glass, `Transmission Dispersion Scale` 0.3-1 (Blender 5.3 name; `Transmission Dispersion Abbe Number` lower = stronger rainbow edges, ~30 water/ice, ~40-60 glass). Set `scene.cycles.transmission_bounces >= 8` and `glossy_bounces >= 6`, or the effect does not show.
 - Keep it only if a bright light passes through the part (backlight, sun, rim light): rainbow edges need light behind the object.

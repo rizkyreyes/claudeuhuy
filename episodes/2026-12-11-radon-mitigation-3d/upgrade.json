@@ -1,0 +1,35 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Soil": {
+   "tex": "excavated_soil_wall",
+   "scale": 0.6,
+   "dirt": 0.1
+  },
+  "Topsoil": {
+   "tex": "brown_mud_dry",
+   "scale": 0.6,
+   "dirt": 0.1
+  },
+  "Gravel": {
+   "tex": "gravel",
+   "scale": 1.0,
+   "dirt": 0.0
+  },
+  "Slab": {
+   "tex": "concrete",
+   "scale": 0.6,
+   "dirt": 0.35
+  },
+  "Shingles": {
+   "tex": "grey_roof_01",
+   "scale": 1.0,
+   "dirt": 0.2
+  },
+  "Grass": {
+   "tex": "sparse_grass",
+   "scale": 1.0,
+   "dirt": 0.0
+  }
+ }
+}

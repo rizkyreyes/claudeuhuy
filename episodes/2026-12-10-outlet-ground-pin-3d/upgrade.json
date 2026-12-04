@@ -1,0 +1,15 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Sheathing": {
+   "tex": "plywood",
+   "scale": 1.0,
+   "dirt": 0.2
+  },
+  "OldPlaster": {
+   "tex": "damaged_plaster",
+   "scale": 1.0,
+   "dirt": 0.3
+  }
+ }
+}
