@@ -1220,3 +1220,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 
 ## 2026-12-04 (laptop) inside-your-chimney-3d
 - Approved cover A, scheduled for Fri 4 Dec 2026 PM: TikTok 6b12b08b04d377759a79c264, YT 6b12b08e56edb1c1ee3de3c9, IG manual. FB 6b12b091de3aca96b11d4186
+
+## 2026-12-04 (laptop) basement-becomes-pool-3d
+- Approved cover B, scheduled for Sat 5 Dec 2026 AM: TikTok 6b12b124a92ecef4d70a0083, YT 6b12b127de3aca96b11d83ca, IG manual. FB 6b12b12a56edb1c1ee3e383f
