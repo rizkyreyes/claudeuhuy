@@ -1,0 +1,13 @@
+{
+ "slug": "three-way-switch-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "A three-way light switch has no on and no off. Each switch picks one of two wires, and the light only comes on when both switches pick the same one. That's also why the wires in that box can still be live with the light off. Power comes from the panel into the first switch, on one dark screw called the common. Inside, a small metal lever connects that common to one of two brass screws. From those two screws, two wires run through the wall to the second switch. Electricians call them travelers. The second switch has the same lever, and its common screw feeds the light. The white neutral wire skips both switches and goes straight to the light. Now flip them. Both levers on the same traveler: the path is complete, and the light turns on. Flip either one, and its lever jumps to the other traveler. The path breaks, the light goes dark. Any flip, at either end, changes the light. That's why the toggle can't say on or off: up can mean either. Need a third switch? A four-way switch sits on the travelers in the middle and crosses them over. And with the light off, one traveler can still carry power. So before you open that box, shut off the breaker. Does your house have a light you can switch from two places? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}
