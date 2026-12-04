@@ -1,0 +1,13 @@
+{
+ "slug": "circuit-breaker-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "When your breaker trips, nothing broke. A strip of metal inside it got hot and bent, to save the wire in your wall from that same heat. Power comes in, runs through a pair of contacts, then through a strip of two metals bonded together. A fifteen-hundred-watt space heater pulls about twelve and a half amps. Add a microwave on the same fifteen-amp circuit, and it's too much. The strip warms up. One metal expands faster, so it curls. It pushes a trip bar, the bar releases a latch, and a spring snaps the contacts apart. That's the slow side: a small overload takes a while, a big one trips faster. The fast side is for a short circuit: a hot wire touches neutral or ground, and the current shoots way past the limit. It runs through a small coil that becomes a magnet. It yanks a plunger, hits the same latch, and the contacts fly open instantly. But an arc jumps the gap. It's driven into a stack of metal plates, the arc chute, which splits it up and snuffs it out. On many breakers, the handle then stops in the middle. Push it fully off, then back on. You can't cheat it: hold the handle on, and it still trips. So never swap in a bigger breaker. It protects the wire, not your heater. Has a space heater ever tripped yours? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}

@@ -1,0 +1,31 @@
+circuit-breaker-3d (3d-75): claim -> source. Generic US residential thermal-magnetic breaker, illustration not to scale.
+
+Trip on overload = bimetal strip heated by the current bends and unlatches a spring-operated mechanism; time delay (inverse time: bigger overload, faster trip)
+  https://patents.google.com/patent/US2842635A  (circuit breaker with thermal and magnetic trip means: bimetal deflects under overload, time interval before opening; instantaneous trip under short circuit)
+  https://patents.google.com/patent/US5870008  (residential circuit breaker, thermal-magnetic trip unit: bimetal heats up and bends to unlatch a spring operated trip mechanism)
+  https://www.ecmweb.com/national-electrical-code/code-basics/article/20885916/article-240-overcurrent-protection (NEC Article 240, inverse-time breakers)
+Two metals bonded, one expands faster -> the strip curls
+  https://patents.google.com/patent/US5519561 (bimetal of a thermal-magnetic trip)  + general bimetal principle in the same patents
+Short circuit = coil/electromagnet pulls an armature/plunger, releases the same latch, instantaneous
+  https://patents.google.com/patent/US2842635A ; https://patents.google.com/patent/US2588497A
+Arc forms when contacts open; driven into the arc chute's metal plates, which split and extinguish it
+  https://patents.google.com/patent/US4405847A (arc driven to the metallic plates of the arc chute, extinguished by the plates)
+  https://patents.google.com/patent/US4217472 (arc chute of stacked metal plates, compact breaker)
+  https://patents.justia.com/patents-by-us-classification/218/15 (arc splitter plates move, split and hold the arc)
+Tripped handle sits midway between ON and OFF (Square D QO; "on many breakers"); reset = push fully OFF, then ON
+  https://www.se.com/us/en/faqs/FA353467/
+  https://inspectapedia.com/electric/How-to-Reset-a-Circuit-Breaker.php
+Trip-free: it still trips if the handle is held ON (UL 489 / NEC requirement)
+  https://www.se.com/us/en/faqs/FA115241/
+  https://www.se.com/uk/en/faqs/FA52394
+1,500 W space heater ~12.5 A (1500/120); a 15 A breaker can handle one heater and very little else
+  https://www.army.mil/article/69664/electrical_space_heaters
+  https://www.lasko.com/learn-about-your-homes-circuits-to-run-space-heaters-safely/
+Breaker size is set to protect the wire (NEC 240.4(D): 14 AWG copper max 15 A, 12 AWG max 20 A); never replace with a larger breaker
+  https://ecmweb.com/national-electrical-code/qa/article/20903615/stumped-by-the-code-code-requirement-for-sizing-the-overcurrent-protection-of-conductors
+  https://eepower.com/technical-articles/national-electrical-code-basics-sizing-and-protecting-branch-circuit-conductors/
+  https://www.army.mil/article/69664/electrical_space_heaters ("should never be bypassed or replaced with a higher rated fuse or breaker")
+Overloaded wires overheat (stake)
+  https://www.estesair.com/blog/overloaded-circuit-panel-signs ; https://mrelectric.com/blog/dangers-overloaded-circuit
+
+Dropped / not said: any short-circuit amp figure, any trip time in ms, fire statistics, microwave wattage (no single source; "it's too much" only follows from 12.5 A + any microwave on 15 A), the 80 % continuous-load nuance (sources differ on whether a 1,500 W heater alone is OK on 15 A).
