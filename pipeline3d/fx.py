@@ -304,7 +304,7 @@ def extensions():
 
 
 def shake(cam, kind="THE_CLOSEUP", influence=0.35, scale=1.0):
-    """Real captured handheld shake (Camera Shakify). Keep influence 0.2-0.5: phone viewers, no nausea.
+    """Real captured handheld shake (Camera Shakify). ONLY real-world opener, failure moments, POV (playbook); never x-ray/labels. influence 0.2-0.5.
     kinds: THE_CLOSEUP (default, subtle), INVESTIGATION (slow handheld), WALK_TO_THE_STORE (walking)."""
     try:
         bpy.context.view_layer.objects.active = cam; cam.select_set(True)
