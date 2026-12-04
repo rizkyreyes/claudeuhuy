@@ -1184,8 +1184,8 @@ SHOTS = [  # (t, cam loc, target, lens[, "cut"])
     (cue("run") - 0.01, D(30, -200, 0), D(28, 0, 0), 35),
     (cue("run"), (-215, -165, 225), (-40, 6, 225), 24, "cut"),                          # in the real wall: the 3-wire cable across
     (cue("second") - 0.01, (-150, -165, 222), (60, 6, 222), 24),
-    (cue("second"), D(10, -125, -50), D(10, 0, -54), 35, "cut"),                        # switch 2: same lever
-    (cue("feeds") - 0.01, D(8, -110, -50), D(8, 0, -52), 36),
+    (cue("second"), D(0, -128, -50), D(-2, 0, -54), 35, "cut"),                        # switch 2: same lever
+    (cue("feeds") - 0.01, D(-2, -114, -50), D(-4, 0, -52), 36),
     (cue("feeds"), D(-22, -150, -28), D(-22, 0, -24), 35, "cut"),                       # common 2 -> the bulb
     (cue("the13"), D(-40, -175, 30), D(-40, 0, 26), 35, "cut"),                          # the white neutral skips both
     (cue("now") - 0.01, D(-36, -190, 36), D(-36, 0, 30), 35),
@@ -1279,7 +1279,7 @@ print("[fx] fluid not used: no liquid in this story (a fake splash would be deco
 
 # ================= export cues, events and projected anchors for the typography =================
 FOURA = lambda t: tuple(P(0, 44, -4) + Vector((slide(t), 0, 0)))
-AP = {"hs1": (-150, -1, 115), "hs2": (150, -1, 115), "hlight": (0, -12, 206), "hcable": (-205, 5, 236), "tcable": (-20, 5, 244), "lcable": (60, 5, 222),
+AP = {"hs1": (-150, -1, 115), "hs2": (150, -1, 115), "hlight": (0, -12, 206), "hcable": (-151.5, 5, 140), "tcable": (-20, 5, 244), "lcable": (60, 5, 222),
       "htog1": (-150, -2.5, 116), "hplate2": (150, -1, 112), "panel": (PX, -6, 172), "pbrk": (PX + 8, -7, 104 + 4 * 8.2 + 3.7),
       "d_s1": tuple(P(U1, 20, -4)), "d_s2": tuple(P(U2, 20, -4)), "common1": tuple(P(U1, VC - 6, -4)), "common2": tuple(P(U2, VC - 6, -4)),
       "lever1": tuple(P(U1, VC + 9, -2)), "lever2": tuple(P(U2, VC + 9, -2)), "brassA1": tuple(P(*sA1, -4)), "brassB1": tuple(P(*sB1, -4)),
