@@ -1,0 +1,10 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Street": {"tex": "asphalt_02", "scale": 1.0, "dirt": 0.3},
+  "Siding": {"tex": "weathered_plank_siding", "scale": 1.0, "dirt": 0.25},
+  "Brick": {"tex": "red_brick_03", "scale": 1.5, "dirt": 0.4},
+  "Soil": {"tex": "excavated_soil_wall", "scale": 0.8, "dirt": 0.2}
+ },
+ "shake": [[12.0, 13.2, 0.55, "THE_CLOSEUP"], [45.1, 47.0, 0.3, "THE_CLOSEUP"]]
+}
