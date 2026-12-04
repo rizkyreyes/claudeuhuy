@@ -1287,3 +1287,13 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Covers: 3 fal.ai heroes first try; A suggested; all show glowing water streaks going DOWN out of the pipe (noted in cover.md). vidIQ titles: "How a French Drain Works" 85 (main, accuracy), "Why French Drain Holes Face Down" 93 (backup). "How It's Built #77".
 - Open for the laptop: rigid bake (stones 23.0-24.3 s); on GPU check the wet front reads as darker wet soil (5-17 s, 33-49 s), the stones on the gravel faces don't look like popcorn, the pipe cut end is visible through the stone window (27-32 s), the macro holes glow and the beads go up into the pipe (46.5-49.3 s).
 - ElevenLabs left: 16268 characters. vidIQ this episode: keyword 5 + 2 title scores 10.
+
+## 2026-12-04 (cloud, same run) shower-scald-valve-3d (3d-88) prepped
+- Take 1 = 75.04 s (218 words, 1,266 characters), in range first try; video 76.42 s. REF fJg6Z8G1Dx0 watched (Nexlev); vidIQ keyword "shower valve" ("shower valve installation" ~13.7K/mo).
+- Fact care: burn-time numbers and "shuts off hot if cold fails" not confirmed -> not used; code line says "most US plumbing codes" (IPC 412.3 / older 424.3, UPC similar); ASSE 1016 "within one second" from the CSE Magazine summary.
+- build_scene.py (new): bathroom with an x-ray window in the shower tile and the floor cut as a section (lines under the floor visible), shared cold line + toilet branch, tank level drops/refills, spray beads coloured by temperature + steam in the what-if, handle with a gold limit stop; giant valve: hot/cold chambers, spool sliding (two lands), hot slot narrowing, pressure arrows sized by pressure, ghost diaphragm flash; rigid drops + condensation scatter added after the first pass.
+- 3 rounds of CPU stills: floor slab hid the lines under it (joists only behind the cut, red cut edge, basement backdrop), wide shot too far (closer), lever too thin (bigger + hot/cold dots), hot-line shot looked at the wrong height. 8 stills in checks/.
+- timeline.js: all cues exist, 55 duplicate captions dropped, 0 text layers outside the safe box, 0 labels skipped. synth_sfx.js: 12 WAVs.
+- Covers: 3 fal.ai heroes first try; A suggested. vidIQ titles: "Why Your Shower Doesn't Scald You" 89 (main), "How a Shower Valve Works" 85. "How It's Built #78".
+- Open for the laptop: rigid bake (drops 0.3-3.6 s); on GPU check the spray colour change reads (6.5-10 s, 22-24.5 s), the spool slide and the narrowing hot slot are clear (44-50 s), the handle stops at the gold pin (63-65 s).
+- ElevenLabs left: 16129 characters. vidIQ this episode: keyword 5 + 2 title scores 10.
