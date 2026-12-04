@@ -183,3 +183,9 @@
 - Nexlev `youtube_search` shorts US by views "roof layers explained shingles underlayment flashing": a1PpvkcLEJU ice & water shield 1.1M, LWfyC7Z6PH8 underlayment 257K, most "every roof layer" shorts < 10K.
 - Nexlev `watch_youtube_video_and_ask` bn17bKppvB8; vidIQ `vidiq_get_images` x2; vidIQ `vidiq_score_title` x3 (93 / 92 / 86).
 - Web: WebSearch summaries (IRC R905 city reroof guides, JLC nailing + field guide, Owens Corning / GAF / IKO instructions, Fine Homebuilding + PNNL step flashing, InterNACHI underlayment, IKO ice and water protector).
+
+## 2026-12-04 (cloud, ~19:00 UTC) batch research 3d-87..3d-100
+- vidIQ `vidiq_outliers` (Shorts, this month) + `vidiq_instagram_tiktok_outlier_search` (US homeowners): saved in state/outliers-2026-12-04-run.md (10 credits; balance 1,399 before).
+- Nexlev `faceless_outliers_videos` (3D home systems, shorts since Aug): French drain 601K, bathroom vent 809K, chimney 708K (Structure Unknown).
+- Nexlev `video_lab_idea_engine` shorts "how house works hidden inside wall": 0 results.
+- Nexlev `youtube_search` (US shorts by views) x13: post-tension slab (weak: < 20K, dropped), French drain, microwave magnetron, shower scald valve, squeaky floor, gas meter/regulator, surge protector, radiant floor, faucet cartridge, tree roots + clay foundation, garage door sensor, buried downspout, sewer cleanout. Top views per topic in docs/topic-bank-3d.md (4 Dec batch).
