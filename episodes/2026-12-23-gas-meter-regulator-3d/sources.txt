@@ -1,0 +1,32 @@
+# gas-meter-regulator-3d (3d-89) — claim -> source (verified 4 Dec 2026, cloud, web search; WebFetch blocked for most hosts this run)
+
+"The gas main under your street can run at up to sixty psi": distribution mains commonly 25-60 psi (InspectApedia gas regulators); residential service regulators rated for inlets up to 60 psig (Itron B42 spec, Fisher HSR/S402Y manuals). Pressures vary by utility -> "can run at up to":
+  https://inspectapedia.com/plumbing/Gas_Regulators.php
+  https://cdn11.bigcommerce.com/s-h7xitcpvze/content/products/specifications/B42 REGULATOR.pdf
+  https://www.emerson.com/is/content/emerson/en/final-control/pressure-management/documents/fisher-hsr-pressure-reducing-regulatorr-residential-commercial-industrial-applications-instruction-manual.pdf
+"Your stove needs about a quarter of one psi": appliances run at ~7 in. water column = ~0.25 psi; service regulator delivers utilization pressure typically under 1 psig:
+  https://inspectapedia.com/plumbing/Gas_Regulators.php
+  https://opentextbc.ca/plumbing4b/chapter/describe-pressure-regulators/
+  https://www.aga.org/wp-content/uploads/2022/12/consumer-natural-gas-service-schematics.pdf
+"hundreds of times the pressure": 60 psi / 0.25 psi = 240 (derived from the two numbers above, worst case).
+Regulator sits at the meter set, before the meter; service line from the main to the meter: AGA consumer service schematics; BC plumbing text (service regulator installed by the utility on the meter set).
+Regulator mechanism: downstream pressure under the diaphragm vs a spring; demand rises -> pressure under the diaphragm falls -> spring pushes the valve disc open; demand falls -> pressure rises -> diaphragm lifts and closes the disc toward the orifice (Fisher HSR / S402Y manuals; Fisher "Regulator sizing theory": restricting element, measuring element = diaphragm, loading element = spring):
+  https://emerson.com/documents/automation/manuals-s402y-pressure-reducing-regulator-instruction-manual-fisher-en-en-6108362.pdf
+  https://www.emerson.com/documents/automation/manual-principles-of-operations-regulator-sizing-theory-fisher-en-140668.pdf
+Relief valve: if outlet pressure rises above the relief spring setting, the diaphragm lifts off the relief seat and gas bleeds out through the screened spring-case vent (Fisher S402Y / HSR manuals, links above).
+Meter: residential meters are mostly diaphragm (positive displacement) meters; chambers fill and empty alternately, the linkage turns the index dials (cubic feet in the US):
+  https://en.wikipedia.org/wiki/Gas_meter
+"Natural gas has none [no smell]. Utilities add mercaptan": natural gas is odorless and colorless; utilities add mercaptan (blends incl. tert-butyl mercaptan):
+  https://www.nephi.utah.gov/251/Gas-and-Odor
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC10504204/
+"people can smell at less than one part per billion": tert-butyl mercaptan odor threshold < 0.33 ppb (NOAA CAMEO Chemicals):
+  https://cameochemicals.noaa.gov/chemical/30059
+"By federal rule, you must smell it at one fifth of the level where it can burn": 49 CFR 192.625(a), readily detectable at 1/5 of the lower explosive limit:
+  https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-192/subpart-L/section-192.625
+  https://www.law.cornell.edu/cfr/text/49/192.625
+"Odorizing took off after a 1937 Texas school explosion, from gas with no smell": New London School explosion, 18 Mar 1937, unodorized gas; Texas then required malodorants, other states followed:
+  https://en.wikipedia.org/wiki/New_London_School_explosion
+  https://response.restoration.noaa.gov/node/1319
+  https://www.history.com/this-day-in-history/march-18/natural-gas-explosion-kills-schoolchildren-in-texas
+
+Dropped (not stated): death toll (sources range ~300 to 425+), exact main pressure for any utility, "rotten egg" smell (subjective, kept only in the cover/caption as common wording? -> NOT used), excess-flow valve, odorant at the city gate (single source).

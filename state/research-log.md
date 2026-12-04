@@ -189,3 +189,10 @@
 - Nexlev `faceless_outliers_videos` (3D home systems, shorts since Aug): French drain 601K, bathroom vent 809K, chimney 708K (Structure Unknown).
 - Nexlev `video_lab_idea_engine` shorts "how house works hidden inside wall": 0 results.
 - Nexlev `youtube_search` (US shorts by views) x13: post-tension slab (weak: < 20K, dropped), French drain, microwave magnetron, shower scald valve, squeaky floor, gas meter/regulator, surge protector, radiant floor, faucet cartridge, tree roots + clay foundation, garage door sensor, buried downspout, sewer cleanout. Top views per topic in docs/topic-bank-3d.md (4 Dec batch).
+
+## 2026-12-04 ~22:10 UTC (cloud) gas-meter-regulator-3d (3d-89)
+- vidIQ `vidiq_balance`: 1,344 credits. `vidiq_keyword_research` "gas meter" US: all variants < 750/mo, competition 5-31.
+- Nexlev `faceless_outliers_videos` "how natural gas gets into your house...": long-form energy/bill videos only (Arthur the Lineman 121K 406x, Kilowatt Nation 127K 18.6x); no house-path Shorts.
+- Nexlev `youtube_search` shorts US by views "how a gas regulator works": DUOE9rK4QzA 412K (REF), LPG/fuel regulators 300-193K, 3D LPG regulator 3.2K.
+- REF DUOE9rK4QzA watched (Nexlev `watch_youtube_video_and_ask`), cover via vidIQ `vidiq_get_images`.
+- Run outliers reused from state/outliers-2026-12-04-run.md (< 12 h).
