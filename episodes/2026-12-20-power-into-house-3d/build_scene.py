@@ -1355,10 +1355,10 @@ else: fx.bake_rigid(max(1, F(T_CLOD) - 3), min(FRAMES, F(T_CLOD + 3.0)))
 print("[fx] fluid not used: the only liquid is rain on the weatherhead (particles + drops baked along the drip loop), see run-log")
 
 # ================= export =================
-AP = {"main": P_(0.0, 0.05, 2.45), "service": P_(0.18, 0.17, 3.05), "busA": P_(-0.12, 0.30, 1.0), "busB": P_(0.12, 0.30, 1.2),
+AP = {"main": P_(0.0, 0.05, 2.45), "service": P_(0.18, 0.17, 2.80), "busA": P_(-0.12, 0.30, 1.0), "busB": P_(0.12, 0.30, 1.2),
       "small": P_(-0.40, 0.02, ROWZ[2]), "double": P_(0.40, 0.02, (ROWZ[4] + ROWZ[5]) / 2), "neutralbar": P_(-0.69, 0.25, 1.4), "groundP": P_(-0.6, 0.3, 0.1),
       "pole": (PX, PY, 9.0), "can": tuple(CANC + Vector((0.0, -0.28, 0.2))), "primary": tuple(CANC + Vector((0.0, 0.05, 0.22))),
-      "secA": tuple(CANC + Vector((-0.21, 0.05, -0.04))), "secB": tuple(CANC + Vector((-0.21, 0.05, -0.22))), "tap": TAP_PATH[-1],
+      "secA": tuple(CANC + Vector((-0.21, 0.05, -0.04))), "secB": tuple(CANC + Vector((-0.21, 0.05, -0.22))), "tap": TAP_PATH[0], "tapmid": tuple(CANC + Vector((-0.21, 0.05, -0.13))),
       "hotA": tuple(HA_PTS[300]), "hotB": tuple(HB_PTS[330]), "neutral": tuple(DROP_PTS[315]), "drop": tuple(DROP_PTS[200]),
       "driploop": (MXH - 0.02, MYH - 0.05, 3.62), "weatherhead": tuple(WH + Vector((0, 0, 0.08))), "meter": tuple(MCEN + Vector((0, -0.1, 0.0))),
       "mast": (MXH, MYH, 2.6), "rod": (RX, YC, -1.4), "groundwire": (MXH + 0.16, -0.16, 0.6), "ipanel": (IPX, 0.33, IPZ), "imain": (IPX, 0.36, IPZ + 0.31),
