@@ -1,0 +1,8 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Countertop": {"tex": "granite_tile", "scale": 1.0, "dirt": 0.1},
+  "Cabinet": {"tex": "painted_plaster_wall", "scale": 1.0, "dirt": 0.1}
+ },
+ "shake": []
+}
