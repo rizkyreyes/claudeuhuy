@@ -1,0 +1,13 @@
+{
+ "slug": "well-pressure-tank-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "The big tank next to a well pump is a spring made of air. Without it, the pump would switch on every time you open a faucet, and that wears it out fast. The steel tank holds a rubber bladder. Around it, air is pumped in before any water goes in. When the pump runs, water fills the bladder and squeezes that air tighter. A pressure switch watches. On a common setting, the pump stops at sixty psi. Now open a faucet. The squeezed air pushes back like a spring and shoves the water out to your house, with no pump running. The pressure slowly drops. At forty psi, the switch clicks, and the pump starts again to refill the bladder. So the pump gets a few long runs, and that's what a pump motor likes. Now the failure. If the bladder tears, or the air leaks out, the tank fills with water. With nothing to squeeze, the pressure crashes the moment you open a tap. The pump clicks on, off, on, off, every few seconds. That's called short cycling, and it can burn out the pump. Quick test: press the air valve on the tank. Air is good. Water means the bladder is gone. Is there a big tank like this in your basement? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}

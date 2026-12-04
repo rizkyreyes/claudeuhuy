@@ -1,0 +1,1337 @@
+{
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "modelId": "eleven_v4_turbo",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "The big tank next to a well pump is a spring made of air. Without it, the pump would switch on every time you open a faucet, and that wears it out fast. The steel tank holds a rubber bladder. Around it, air is pumped in before any water goes in. When the pump runs, water fills the bladder and squeezes that air tighter. A pressure switch watches. On a common setting, the pump stops at sixty psi. Now open a faucet. The squeezed air pushes back like a spring and shoves the water out to your house, with no pump running. The pressure slowly drops. At forty psi, the switch clicks, and the pump starts again to refill the bladder. So the pump gets a few long runs, and that's what a pump motor likes. Now the failure. If the bladder tears, or the air leaks out, the tank fills with water. With nothing to squeeze, the pressure crashes the moment you open a tap. The pump clicks on, off, on, off, every few seconds. That's called short cycling, and it can burn out the pump. Quick test: press the air valve on the tank. Air is good. Water means the bladder is gone. Is there a big tank like this in your basement? Tell me in the comments.",
+   "wav": "vo.wav",
+   "duration": 72.55,
+   "speechStart": 0,
+   "speechEnd": 72.63,
+   "words": [
+    {
+     "id": "w0",
+     "text": "The",
+     "start": 0.0,
+     "end": 0.133
+    },
+    {
+     "id": "w1",
+     "text": "big",
+     "start": 0.16,
+     "end": 0.36
+    },
+    {
+     "id": "w2",
+     "text": "tank",
+     "start": 0.4,
+     "end": 0.72
+    },
+    {
+     "id": "w3",
+     "text": "next",
+     "start": 0.8,
+     "end": 0.96
+    },
+    {
+     "id": "w4",
+     "text": "to",
+     "start": 1.04,
+     "end": 1.12
+    },
+    {
+     "id": "w5",
+     "text": "a",
+     "start": 1.16,
+     "end": 1.2
+    },
+    {
+     "id": "w6",
+     "text": "well",
+     "start": 1.28,
+     "end": 1.44
+    },
+    {
+     "id": "w7",
+     "text": "pump",
+     "start": 1.52,
+     "end": 1.84
+    },
+    {
+     "id": "w8",
+     "text": "is",
+     "start": 1.92,
+     "end": 2.0
+    },
+    {
+     "id": "w9",
+     "text": "a",
+     "start": 2.08,
+     "end": 2.16
+    },
+    {
+     "id": "w10",
+     "text": "spring",
+     "start": 2.36,
+     "end": 2.56
+    },
+    {
+     "id": "w11",
+     "text": "made",
+     "start": 2.64,
+     "end": 2.72
+    },
+    {
+     "id": "w12",
+     "text": "of",
+     "start": 2.8,
+     "end": 2.96
+    },
+    {
+     "id": "w13",
+     "text": "air.",
+     "start": 3.12,
+     "end": 3.76
+    },
+    {
+     "id": "w14",
+     "text": "Without",
+     "start": 3.92,
+     "end": 4.08
+    },
+    {
+     "id": "w15",
+     "text": "it,",
+     "start": 4.16,
+     "end": 4.48
+    },
+    {
+     "id": "w16",
+     "text": "the",
+     "start": 4.56,
+     "end": 4.64
+    },
+    {
+     "id": "w17",
+     "text": "pump",
+     "start": 4.68,
+     "end": 4.88
+    },
+    {
+     "id": "w18",
+     "text": "would",
+     "start": 4.96,
+     "end": 5.04
+    },
+    {
+     "id": "w19",
+     "text": "switch",
+     "start": 5.16,
+     "end": 5.28
+    },
+    {
+     "id": "w20",
+     "text": "on",
+     "start": 5.36,
+     "end": 5.6
+    },
+    {
+     "id": "w21",
+     "text": "every",
+     "start": 5.68,
+     "end": 6.0
+    },
+    {
+     "id": "w22",
+     "text": "time",
+     "start": 6.12,
+     "end": 6.24
+    },
+    {
+     "id": "w23",
+     "text": "you",
+     "start": 6.32,
+     "end": 6.4
+    },
+    {
+     "id": "w24",
+     "text": "open",
+     "start": 6.48,
+     "end": 6.56
+    },
+    {
+     "id": "w25",
+     "text": "a",
+     "start": 6.64,
+     "end": 6.72
+    },
+    {
+     "id": "w26",
+     "text": "faucet,",
+     "start": 6.8,
+     "end": 7.44
+    },
+    {
+     "id": "w27",
+     "text": "and",
+     "start": 7.52,
+     "end": 7.6
+    },
+    {
+     "id": "w28",
+     "text": "that",
+     "start": 7.68,
+     "end": 7.76
+    },
+    {
+     "id": "w29",
+     "text": "wears",
+     "start": 7.8,
+     "end": 8.0
+    },
+    {
+     "id": "w30",
+     "text": "it",
+     "start": 8.04,
+     "end": 8.08
+    },
+    {
+     "id": "w31",
+     "text": "out",
+     "start": 8.2,
+     "end": 8.32
+    },
+    {
+     "id": "w32",
+     "text": "fast.",
+     "start": 8.4,
+     "end": 9.36
+    },
+    {
+     "id": "w33",
+     "text": "The",
+     "start": 9.44,
+     "end": 9.52
+    },
+    {
+     "id": "w34",
+     "text": "steel",
+     "start": 9.64,
+     "end": 9.76
+    },
+    {
+     "id": "w35",
+     "text": "tank",
+     "start": 9.92,
+     "end": 10.16
+    },
+    {
+     "id": "w36",
+     "text": "holds",
+     "start": 10.24,
+     "end": 10.4
+    },
+    {
+     "id": "w37",
+     "text": "a",
+     "start": 10.48,
+     "end": 10.56
+    },
+    {
+     "id": "w38",
+     "text": "rubber",
+     "start": 10.64,
+     "end": 10.8
+    },
+    {
+     "id": "w39",
+     "text": "bladder.",
+     "start": 10.88,
+     "end": 11.76
+    },
+    {
+     "id": "w40",
+     "text": "Around",
+     "start": 11.96,
+     "end": 12.16
+    },
+    {
+     "id": "w41",
+     "text": "it,",
+     "start": 12.2,
+     "end": 12.56
+    },
+    {
+     "id": "w42",
+     "text": "air",
+     "start": 12.68,
+     "end": 12.8
+    },
+    {
+     "id": "w43",
+     "text": "is",
+     "start": 12.88,
+     "end": 12.96
+    },
+    {
+     "id": "w44",
+     "text": "pumped",
+     "start": 13.0,
+     "end": 13.2
+    },
+    {
+     "id": "w45",
+     "text": "in",
+     "start": 13.28,
+     "end": 13.44
+    },
+    {
+     "id": "w46",
+     "text": "before",
+     "start": 13.64,
+     "end": 13.84
+    },
+    {
+     "id": "w47",
+     "text": "any",
+     "start": 13.96,
+     "end": 14.08
+    },
+    {
+     "id": "w48",
+     "text": "water",
+     "start": 14.16,
+     "end": 14.4
+    },
+    {
+     "id": "w49",
+     "text": "goes",
+     "start": 14.48,
+     "end": 14.64
+    },
+    {
+     "id": "w50",
+     "text": "in.",
+     "start": 14.72,
+     "end": 15.2
+    },
+    {
+     "id": "w51",
+     "text": "When",
+     "start": 15.26,
+     "end": 15.34
+    },
+    {
+     "id": "w52",
+     "text": "the",
+     "start": 15.38,
+     "end": 15.42
+    },
+    {
+     "id": "w53",
+     "text": "pump",
+     "start": 15.5,
+     "end": 15.66
+    },
+    {
+     "id": "w54",
+     "text": "runs,",
+     "start": 15.74,
+     "end": 16.46
+    },
+    {
+     "id": "w55",
+     "text": "water",
+     "start": 16.54,
+     "end": 16.86
+    },
+    {
+     "id": "w56",
+     "text": "fills",
+     "start": 16.94,
+     "end": 17.18
+    },
+    {
+     "id": "w57",
+     "text": "the",
+     "start": 17.22,
+     "end": 17.26
+    },
+    {
+     "id": "w58",
+     "text": "bladder",
+     "start": 17.34,
+     "end": 17.66
+    },
+    {
+     "id": "w59",
+     "text": "and",
+     "start": 17.78,
+     "end": 17.9
+    },
+    {
+     "id": "w60",
+     "text": "squeezes",
+     "start": 17.98,
+     "end": 18.46
+    },
+    {
+     "id": "w61",
+     "text": "that",
+     "start": 18.54,
+     "end": 18.7
+    },
+    {
+     "id": "w62",
+     "text": "air",
+     "start": 18.82,
+     "end": 18.94
+    },
+    {
+     "id": "w63",
+     "text": "tighter.",
+     "start": 19.03,
+     "end": 19.83
+    },
+    {
+     "id": "w64",
+     "text": "A",
+     "start": 19.91,
+     "end": 19.99
+    },
+    {
+     "id": "w65",
+     "text": "pressure",
+     "start": 20.15,
+     "end": 20.31
+    },
+    {
+     "id": "w66",
+     "text": "switch",
+     "start": 20.39,
+     "end": 20.63
+    },
+    {
+     "id": "w67",
+     "text": "watches.",
+     "start": 20.71,
+     "end": 21.59
+    },
+    {
+     "id": "w68",
+     "text": "On",
+     "start": 21.67,
+     "end": 21.75
+    },
+    {
+     "id": "w69",
+     "text": "a",
+     "start": 21.79,
+     "end": 21.83
+    },
+    {
+     "id": "w70",
+     "text": "common",
+     "start": 21.91,
+     "end": 22.15
+    },
+    {
+     "id": "w71",
+     "text": "setting,",
+     "start": 22.23,
+     "end": 22.79
+    },
+    {
+     "id": "w72",
+     "text": "the",
+     "start": 22.87,
+     "end": 22.95
+    },
+    {
+     "id": "w73",
+     "text": "pump",
+     "start": 23.003,
+     "end": 23.11
+    },
+    {
+     "id": "w74",
+     "text": "stops",
+     "start": 23.19,
+     "end": 23.51
+    },
+    {
+     "id": "w75",
+     "text": "at",
+     "start": 23.59,
+     "end": 23.75
+    },
+    {
+     "id": "w76",
+     "text": "sixty",
+     "start": 23.83,
+     "end": 24.07
+    },
+    {
+     "id": "w77",
+     "text": "psi.",
+     "start": 24.15,
+     "end": 25.67
+    },
+    {
+     "id": "w78",
+     "text": "Now",
+     "start": 25.75,
+     "end": 25.91
+    },
+    {
+     "id": "w79",
+     "text": "open",
+     "start": 26.03,
+     "end": 26.15
+    },
+    {
+     "id": "w80",
+     "text": "a",
+     "start": 26.19,
+     "end": 26.23
+    },
+    {
+     "id": "w81",
+     "text": "faucet.",
+     "start": 26.31,
+     "end": 27.19
+    },
+    {
+     "id": "w82",
+     "text": "The",
+     "start": 27.27,
+     "end": 27.35
+    },
+    {
+     "id": "w83",
+     "text": "squeezed",
+     "start": 27.43,
+     "end": 27.83
+    },
+    {
+     "id": "w84",
+     "text": "air",
+     "start": 27.91,
+     "end": 28.15
+    },
+    {
+     "id": "w85",
+     "text": "pushes",
+     "start": 28.23,
+     "end": 28.63
+    },
+    {
+     "id": "w86",
+     "text": "back",
+     "start": 28.75,
+     "end": 28.87
+    },
+    {
+     "id": "w87",
+     "text": "like",
+     "start": 28.91,
+     "end": 28.95
+    },
+    {
+     "id": "w88",
+     "text": "a",
+     "start": 29.03,
+     "end": 29.19
+    },
+    {
+     "id": "w89",
+     "text": "spring",
+     "start": 29.43,
+     "end": 29.67
+    },
+    {
+     "id": "w90",
+     "text": "and",
+     "start": 29.79,
+     "end": 29.91
+    },
+    {
+     "id": "w91",
+     "text": "shoves",
+     "start": 29.99,
+     "end": 30.23
+    },
+    {
+     "id": "w92",
+     "text": "the",
+     "start": 30.31,
+     "end": 30.39
+    },
+    {
+     "id": "w93",
+     "text": "water",
+     "start": 30.51,
+     "end": 30.63
+    },
+    {
+     "id": "w94",
+     "text": "out",
+     "start": 30.71,
+     "end": 30.79
+    },
+    {
+     "id": "w95",
+     "text": "to",
+     "start": 30.87,
+     "end": 30.91
+    },
+    {
+     "id": "w96",
+     "text": "your",
+     "start": 30.95,
+     "end": 31.03
+    },
+    {
+     "id": "w97",
+     "text": "house,",
+     "start": 31.11,
+     "end": 31.59
+    },
+    {
+     "id": "w98",
+     "text": "with",
+     "start": 31.71,
+     "end": 31.83
+    },
+    {
+     "id": "w99",
+     "text": "no",
+     "start": 31.91,
+     "end": 32.07
+    },
+    {
+     "id": "w100",
+     "text": "pump",
+     "start": 32.15,
+     "end": 32.31
+    },
+    {
+     "id": "w101",
+     "text": "running.",
+     "start": 32.39,
+     "end": 33.11
+    },
+    {
+     "id": "w102",
+     "text": "The",
+     "start": 33.19,
+     "end": 33.27
+    },
+    {
+     "id": "w103",
+     "text": "pressure",
+     "start": 33.51,
+     "end": 33.75
+    },
+    {
+     "id": "w104",
+     "text": "slowly",
+     "start": 33.91,
+     "end": 34.15
+    },
+    {
+     "id": "w105",
+     "text": "drops.",
+     "start": 34.23,
+     "end": 35.11
+    },
+    {
+     "id": "w106",
+     "text": "At",
+     "start": 35.23,
+     "end": 35.35
+    },
+    {
+     "id": "w107",
+     "text": "forty",
+     "start": 35.43,
+     "end": 35.63
+    },
+    {
+     "id": "w108",
+     "text": "psi,",
+     "start": 35.67,
+     "end": 36.87
+    },
+    {
+     "id": "w109",
+     "text": "the",
+     "start": 36.91,
+     "end": 36.95
+    },
+    {
+     "id": "w110",
+     "text": "switch",
+     "start": 37.03,
+     "end": 37.27
+    },
+    {
+     "id": "w111",
+     "text": "clicks,",
+     "start": 37.35,
+     "end": 37.91
+    },
+    {
+     "id": "w112",
+     "text": "and",
+     "start": 37.95,
+     "end": 37.99
+    },
+    {
+     "id": "w113",
+     "text": "the",
+     "start": 38.07,
+     "end": 38.15
+    },
+    {
+     "id": "w114",
+     "text": "pump",
+     "start": 38.19,
+     "end": 38.39
+    },
+    {
+     "id": "w115",
+     "text": "starts",
+     "start": 38.55,
+     "end": 38.71
+    },
+    {
+     "id": "w116",
+     "text": "again",
+     "start": 38.87,
+     "end": 39.03
+    },
+    {
+     "id": "w117",
+     "text": "to",
+     "start": 39.11,
+     "end": 39.19
+    },
+    {
+     "id": "w118",
+     "text": "refill",
+     "start": 39.31,
+     "end": 39.59
+    },
+    {
+     "id": "w119",
+     "text": "the",
+     "start": 39.63,
+     "end": 39.67
+    },
+    {
+     "id": "w120",
+     "text": "bladder.",
+     "start": 39.71,
+     "end": 40.55
+    },
+    {
+     "id": "w121",
+     "text": "So",
+     "start": 40.67,
+     "end": 40.79
+    },
+    {
+     "id": "w122",
+     "text": "the",
+     "start": 40.87,
+     "end": 40.95
+    },
+    {
+     "id": "w123",
+     "text": "pump",
+     "start": 41.003,
+     "end": 41.11
+    },
+    {
+     "id": "w124",
+     "text": "gets",
+     "start": 41.19,
+     "end": 41.35
+    },
+    {
+     "id": "w125",
+     "text": "a",
+     "start": 41.43,
+     "end": 41.51
+    },
+    {
+     "id": "w126",
+     "text": "few",
+     "start": 41.59,
+     "end": 41.75
+    },
+    {
+     "id": "w127",
+     "text": "long",
+     "start": 41.91,
+     "end": 42.15
+    },
+    {
+     "id": "w128",
+     "text": "runs,",
+     "start": 42.23,
+     "end": 42.87
+    },
+    {
+     "id": "w129",
+     "text": "and",
+     "start": 42.95,
+     "end": 43.03
+    },
+    {
+     "id": "w130",
+     "text": "that's",
+     "start": 43.11,
+     "end": 43.243
+    },
+    {
+     "id": "w131",
+     "text": "what",
+     "start": 43.297,
+     "end": 43.35
+    },
+    {
+     "id": "w132",
+     "text": "a",
+     "start": 43.39,
+     "end": 43.43
+    },
+    {
+     "id": "w133",
+     "text": "pump",
+     "start": 43.51,
+     "end": 43.67
+    },
+    {
+     "id": "w134",
+     "text": "motor",
+     "start": 43.79,
+     "end": 43.91
+    },
+    {
+     "id": "w135",
+     "text": "likes.",
+     "start": 43.99,
+     "end": 44.95
+    },
+    {
+     "id": "w136",
+     "text": "Now",
+     "start": 45.03,
+     "end": 45.19
+    },
+    {
+     "id": "w137",
+     "text": "the",
+     "start": 45.23,
+     "end": 45.27
+    },
+    {
+     "id": "w138",
+     "text": "failure.",
+     "start": 45.35,
+     "end": 46.03
+    },
+    {
+     "id": "w139",
+     "text": "If",
+     "start": 46.31,
+     "end": 46.39
+    },
+    {
+     "id": "w140",
+     "text": "the",
+     "start": 46.47,
+     "end": 46.51
+    },
+    {
+     "id": "w141",
+     "text": "bladder",
+     "start": 46.55,
+     "end": 46.87
+    },
+    {
+     "id": "w142",
+     "text": "tears,",
+     "start": 46.95,
+     "end": 47.51
+    },
+    {
+     "id": "w143",
+     "text": "or",
+     "start": 47.59,
+     "end": 47.67
+    },
+    {
+     "id": "w144",
+     "text": "the",
+     "start": 47.71,
+     "end": 47.75
+    },
+    {
+     "id": "w145",
+     "text": "air",
+     "start": 47.83,
+     "end": 47.99
+    },
+    {
+     "id": "w146",
+     "text": "leaks",
+     "start": 48.03,
+     "end": 48.23
+    },
+    {
+     "id": "w147",
+     "text": "out,",
+     "start": 48.31,
+     "end": 48.79
+    },
+    {
+     "id": "w148",
+     "text": "the",
+     "start": 48.87,
+     "end": 48.95
+    },
+    {
+     "id": "w149",
+     "text": "tank",
+     "start": 49.03,
+     "end": 49.27
+    },
+    {
+     "id": "w150",
+     "text": "fills",
+     "start": 49.43,
+     "end": 49.67
+    },
+    {
+     "id": "w151",
+     "text": "with",
+     "start": 49.75,
+     "end": 49.83
+    },
+    {
+     "id": "w152",
+     "text": "water.",
+     "start": 49.91,
+     "end": 50.63
+    },
+    {
+     "id": "w153",
+     "text": "With",
+     "start": 50.71,
+     "end": 50.79
+    },
+    {
+     "id": "w154",
+     "text": "nothing",
+     "start": 50.87,
+     "end": 51.11
+    },
+    {
+     "id": "w155",
+     "text": "to",
+     "start": 51.15,
+     "end": 51.19
+    },
+    {
+     "id": "w156",
+     "text": "squeeze,",
+     "start": 51.27,
+     "end": 51.91
+    },
+    {
+     "id": "w157",
+     "text": "the",
+     "start": 51.99,
+     "end": 52.07
+    },
+    {
+     "id": "w158",
+     "text": "pressure",
+     "start": 52.27,
+     "end": 52.47
+    },
+    {
+     "id": "w159",
+     "text": "crashes",
+     "start": 52.55,
+     "end": 53.03
+    },
+    {
+     "id": "w160",
+     "text": "the",
+     "start": 53.11,
+     "end": 53.27
+    },
+    {
+     "id": "w161",
+     "text": "moment",
+     "start": 53.35,
+     "end": 53.59
+    },
+    {
+     "id": "w162",
+     "text": "you",
+     "start": 53.67,
+     "end": 53.75
+    },
+    {
+     "id": "w163",
+     "text": "open",
+     "start": 53.83,
+     "end": 53.99
+    },
+    {
+     "id": "w164",
+     "text": "a",
+     "start": 54.03,
+     "end": 54.07
+    },
+    {
+     "id": "w165",
+     "text": "tap.",
+     "start": 54.15,
+     "end": 54.79
+    },
+    {
+     "id": "w166",
+     "text": "The",
+     "start": 54.87,
+     "end": 54.95
+    },
+    {
+     "id": "w167",
+     "text": "pump",
+     "start": 54.99,
+     "end": 55.19
+    },
+    {
+     "id": "w168",
+     "text": "clicks",
+     "start": 55.31,
+     "end": 55.51
+    },
+    {
+     "id": "w169",
+     "text": "on,",
+     "start": 55.59,
+     "end": 56.15
+    },
+    {
+     "id": "w170",
+     "text": "off,",
+     "start": 56.23,
+     "end": 56.79
+    },
+    {
+     "id": "w171",
+     "text": "on,",
+     "start": 56.87,
+     "end": 57.35
+    },
+    {
+     "id": "w172",
+     "text": "off,",
+     "start": 57.43,
+     "end": 57.91
+    },
+    {
+     "id": "w173",
+     "text": "every",
+     "start": 57.99,
+     "end": 58.31
+    },
+    {
+     "id": "w174",
+     "text": "few",
+     "start": 58.39,
+     "end": 58.47
+    },
+    {
+     "id": "w175",
+     "text": "seconds.",
+     "start": 58.55,
+     "end": 59.43
+    },
+    {
+     "id": "w176",
+     "text": "That's",
+     "start": 59.51,
+     "end": 59.67
+    },
+    {
+     "id": "w177",
+     "text": "called",
+     "start": 59.79,
+     "end": 59.91
+    },
+    {
+     "id": "w178",
+     "text": "short",
+     "start": 59.99,
+     "end": 60.23
+    },
+    {
+     "id": "w179",
+     "text": "cycling,",
+     "start": 60.31,
+     "end": 60.87
+    },
+    {
+     "id": "w180",
+     "text": "and",
+     "start": 60.91,
+     "end": 60.95
+    },
+    {
+     "id": "w181",
+     "text": "it",
+     "start": 60.99,
+     "end": 61.03
+    },
+    {
+     "id": "w182",
+     "text": "can",
+     "start": 61.15,
+     "end": 61.27
+    },
+    {
+     "id": "w183",
+     "text": "burn",
+     "start": 61.35,
+     "end": 61.43
+    },
+    {
+     "id": "w184",
+     "text": "out",
+     "start": 61.51,
+     "end": 61.59
+    },
+    {
+     "id": "w185",
+     "text": "the",
+     "start": 61.67,
+     "end": 61.75
+    },
+    {
+     "id": "w186",
+     "text": "pump.",
+     "start": 61.83,
+     "end": 62.63
+    },
+    {
+     "id": "w187",
+     "text": "Quick",
+     "start": 62.71,
+     "end": 62.87
+    },
+    {
+     "id": "w188",
+     "text": "test:",
+     "start": 62.95,
+     "end": 63.67
+    },
+    {
+     "id": "w189",
+     "text": "press",
+     "start": 63.79,
+     "end": 63.91
+    },
+    {
+     "id": "w190",
+     "text": "the",
+     "start": 63.99,
+     "end": 64.07
+    },
+    {
+     "id": "w191",
+     "text": "air",
+     "start": 64.15,
+     "end": 64.23
+    },
+    {
+     "id": "w192",
+     "text": "valve",
+     "start": 64.31,
+     "end": 64.55
+    },
+    {
+     "id": "w193",
+     "text": "on",
+     "start": 64.59,
+     "end": 64.63
+    },
+    {
+     "id": "w194",
+     "text": "the",
+     "start": 64.71,
+     "end": 64.79
+    },
+    {
+     "id": "w195",
+     "text": "tank.",
+     "start": 64.95,
+     "end": 65.59
+    },
+    {
+     "id": "w196",
+     "text": "Air",
+     "start": 65.67,
+     "end": 65.83
+    },
+    {
+     "id": "w197",
+     "text": "is",
+     "start": 65.91,
+     "end": 65.99
+    },
+    {
+     "id": "w198",
+     "text": "good.",
+     "start": 66.11,
+     "end": 66.71
+    },
+    {
+     "id": "w199",
+     "text": "Water",
+     "start": 66.79,
+     "end": 67.27
+    },
+    {
+     "id": "w200",
+     "text": "means",
+     "start": 67.35,
+     "end": 67.43
+    },
+    {
+     "id": "w201",
+     "text": "the",
+     "start": 67.51,
+     "end": 67.59
+    },
+    {
+     "id": "w202",
+     "text": "bladder",
+     "start": 67.67,
+     "end": 67.99
+    },
+    {
+     "id": "w203",
+     "text": "is",
+     "start": 68.07,
+     "end": 68.23
+    },
+    {
+     "id": "w204",
+     "text": "gone.",
+     "start": 68.31,
+     "end": 69.19
+    },
+    {
+     "id": "w205",
+     "text": "Is",
+     "start": 69.27,
+     "end": 69.35
+    },
+    {
+     "id": "w206",
+     "text": "there",
+     "start": 69.39,
+     "end": 69.43
+    },
+    {
+     "id": "w207",
+     "text": "a",
+     "start": 69.51,
+     "end": 69.67
+    },
+    {
+     "id": "w208",
+     "text": "big",
+     "start": 69.75,
+     "end": 69.83
+    },
+    {
+     "id": "w209",
+     "text": "tank",
+     "start": 69.91,
+     "end": 70.07
+    },
+    {
+     "id": "w210",
+     "text": "like",
+     "start": 70.15,
+     "end": 70.31
+    },
+    {
+     "id": "w211",
+     "text": "this",
+     "start": 70.39,
+     "end": 70.47
+    },
+    {
+     "id": "w212",
+     "text": "in",
+     "start": 70.51,
+     "end": 70.55
+    },
+    {
+     "id": "w213",
+     "text": "your",
+     "start": 70.63,
+     "end": 70.79
+    },
+    {
+     "id": "w214",
+     "text": "basement?",
+     "start": 70.87,
+     "end": 71.51
+    },
+    {
+     "id": "w215",
+     "text": "Tell",
+     "start": 71.59,
+     "end": 71.67
+    },
+    {
+     "id": "w216",
+     "text": "me",
+     "start": 71.71,
+     "end": 71.75
+    },
+    {
+     "id": "w217",
+     "text": "in",
+     "start": 71.79,
+     "end": 71.83
+    },
+    {
+     "id": "w218",
+     "text": "the",
+     "start": 71.87,
+     "end": 71.91
+    },
+    {
+     "id": "w219",
+     "text": "comments.",
+     "start": 71.99,
+     "end": 72.63
+    }
+   ],
+   "edit": "take 1 trimmed at word boundaries (cuts [(15.22, 19.4), (23.17, 23.8), (45.64, 48.2)] s), no re-record"
+  }
+ ]
+}

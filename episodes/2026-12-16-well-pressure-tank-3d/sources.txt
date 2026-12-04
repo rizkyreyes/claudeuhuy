@@ -1,0 +1,24 @@
+well-pressure-tank-3d (3d-76): claim -> source. Generic bladder-type well pressure tank, illustration not to scale.
+
+Tank = steel shell with a rubber bladder; air on the outside of the bladder, water inside it; water coming in pushes against the air, which gives the water pressure
+  https://www.youtube.com/watch?v=p0ZuFqbFFHc (Allison's Plumbing, cut-open tank: "air ... on the exterior", "the bladder in the middle is where your water is", "as your water comes in, the bladder pushes against the air pressure")
+  https://inspectapedia.com/water/Water-Tank-Bladders.php
+  https://www.homeserve.com/blog/home-improvement/well-pressure-tank
+Air precharge is set with the tank empty, about 2 psi below the pump switch's cut-in (we say "just below the turn-on pressure"; no number spoken)
+  https://inspectapedia.com/water/Water_Tank_Bladder_Adjust.htm ; https://inspectapedia.com/water/Water_Tank_Air_Quantity.php
+  https://www.youtube.com/watch?v=p0ZuFqbFFHc ("2 and 5 PSI below cut-in")
+Pressure switch turns the pump on at cut-in and off at cut-out; a common setting is 40/60 psi
+  https://www.youtube.com/watch?v=p0ZuFqbFFHc ("Typically on a submersible pump, we'll set these to fluctuate between 40 and 60 PSI. 40 PSI would be the cut in ... 60 is when the pump would kick off")
+  https://inspectapedia.com/water/Water_Pump_Short_Cycle_Table.php (cut-in / cut-out, 15-20 psi differential)
+Purpose: stored pressurized water lets the pump run fewer, longer cycles instead of starting on every small draw (easier on the pump)
+  https://www.homeserve.com/blog/home-improvement/well-pressure-tank ; https://www.tractorsupply.com/a/well-pump-pressure-tanks
+  https://freshwatersystems.com/blogs/blog/well-pressure-tank-problems-and-how-to-fix-them
+Failure: lost air charge or a torn bladder -> waterlogged tank -> pump turns on and off every few seconds = short cycling, which shortens / can burn out the pump
+  https://inspectapedia.com/water/Short_Cycling_Pump.php ("most common cause of a short cycling water or well pump is loss of air pre-charge")
+  https://www.homeserve.com/blog/home-improvement/well-pressure-tank ("turning on and off every few seconds ... lost its air charge or the bladder has ruptured")
+  https://www.youtube.com/watch?v=p0ZuFqbFFHc ("pumps constantly kicking on and off very fast. Click, click, click")
+Test: press the Schrader (air) valve; water coming out means the bladder has failed
+  https://www.youtube.com/watch?v=eXSW5iY9zFA (Wells, Septic & More: "if your pressure tank shoots water out when you press the Schrader valve, it likely means the bladder inside has ...")
+  https://www.youtube.com/watch?v=MxGZhYcFL7c
+
+Dropped / not said: the exact precharge number (2 vs 2-5 psi differ by source; cut in the VO edit), drawdown gallons, tank sizes, pump depth, pump replacement cost, pump life in years.
