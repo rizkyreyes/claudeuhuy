@@ -1,5 +1,5 @@
 # Shared tool paths for the laptop scripts (Git Bash on Windows). Source it: . pipeline3d/bin/env.sh
-BLENDER="/c/Program Files/Blender Foundation/Blender 5.2/blender.exe"
+BLENDER="/c/Program Files/Blender Foundation/Blender 5.3/blender.exe"
 FFBIN="$(cygpath -u "$LOCALAPPDATA")/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-9.0.2-full_build/bin"
 FFMPEG="$FFBIN/ffmpeg.exe"; FFPROBE="$FFBIN/ffprobe.exe"
 TSRCT="$(cygpath -u "$LOCALAPPDATA")/Tesseract/bin/tsrct.cmd"
