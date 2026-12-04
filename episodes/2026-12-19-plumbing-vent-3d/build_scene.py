@@ -1098,7 +1098,7 @@ print("[fx] fluid not used: Mantaflow does not siphon a trap by itself (no press
 # ================= export =================
 AP = {"venttop": (VX - RD - 1, -2, VTOP - 2), "cap": (VX, -6, VTOP + 3), "htrap": (SKX + 6, -4, 41), "walldrain": (-60, -6, 20), "stack": (VX, -6, 140),
       "branch": (0, -5, 217), "toiletdrain": (TLX, -6, -18), "bdrain": (60, -6, -40), "sink": (SKX + 20, 20, SKZ + 8),
-      "tseal": (TX - 19, -10, -2), "tU": (TX - 19, -10, -19), "tarm": (TX + 32, -10, 23), "triser": (TX + 70, -12, 70), "ttail": (TX - 36, -10, 80), "tgas": (TX + 70, -12, -60)}
+      "tseal": (TX - 19, -10, -2), "tU": (TX - 19, -10, -19), "tarm": (TX + 32, -10, 23), "triser": (TX + 70, -12, 70), "ttail": (TX - 36, -10, 80), "tgas": (TX + 28, -12, 23)}
 anchors = {k: [] for k in AP}
 for fr in range(1, FRAMES + 1):
     scene.frame_set(fr); t = (fr - 1) / FPS
