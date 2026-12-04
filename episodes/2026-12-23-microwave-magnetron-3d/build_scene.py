@@ -849,7 +849,7 @@ def mesh_mat(name, metal_rgb, scale, light_behind=0.0):
     sep = N.new("ShaderNodeSeparateXYZ"); L.new(mp.outputs[0], sep.inputs[0])
     def holes(a, b_):
         sa = MATH(nt, "SINE", MATH(nt, "MULTIPLY", a, 2 * math.pi)); sb = MATH(nt, "SINE", MATH(nt, "MULTIPLY", b_, 2 * math.pi))
-        return MATH(nt, "GREATER_THAN", MATH(nt, "MULTIPLY", MATH(nt, "ABSOLUTE", sa), MATH(nt, "ABSOLUTE", sb)), 0.42)
+        return MATH(nt, "GREATER_THAN", MATH(nt, "MULTIPLY", MATH(nt, "ABSOLUTE", sa), MATH(nt, "ABSOLUTE", sb)), 0.30)
     hole = holes(sep.outputs["X"], sep.outputs["Z"])
     tr = N.new("ShaderNodeBsdfTransparent"); mx = N.new("ShaderNodeMixShader")
     L.new(hole, mx.inputs[0]); L.new(b.outputs[0], mx.inputs[1]); L.new(tr.outputs[0], mx.inputs[2]); L.new(mx.outputs[0], out.inputs["Surface"])
@@ -866,7 +866,7 @@ M_PANEL = mat("ControlPanel", (0.06, 0.06, 0.07), rough=0.15)[0]
 M_BUTTON = mat("Button", (0.25, 0.26, 0.28), rough=0.4)[0]
 M_DISPLAY, B_DISPLAY = emat("Display", (0.35, 1.0, 0.55), 1.2)
 M_MESH, B_MESH = mesh_mat("DoorMesh", (0.10, 0.10, 0.11), 1.6)
-M_MESHBIG, B_MESHBIG = mesh_mat("DoorMeshMacro", (0.35, 0.36, 0.38), 0.10)
+M_MESHBIG, B_MESHBIG = mesh_mat("DoorMeshMacro", (0.55, 0.56, 0.58), 0.10)
 M_PLATE = glass_mat("GlassPlate", (0.92, 0.97, 0.95), 0.05)[0]
 M_BOWL = mat("Bowl", (0.92, 0.90, 0.85), rough=0.2)[0]
 M_SOUP, B_SOUP = mat("Soup", (0.75, 0.32, 0.08), rough=0.25, emit_rgb=HOTC)
@@ -942,7 +942,8 @@ box("KDisplay", 14.5, 26, 4.4, 4.7, 25, 28.5, M_DISPLAY)
 for r_ in range(4):
     for c_ in range(3): rbox(f"KBtn{r_}{c_}", 14.5 + 4 * c_, 17.5 + 4 * c_, 4.2, 4.8, 8 + 4.2 * r_, 11 + 4.2 * r_, 0.4, M_BUTTON)
 KLIGHT = point("KCavityLight", (-7, 26, 27), 0.0, (1.0, 0.85, 0.6), radius=4)[1]
-light_keys(KLIGHT, [(0.0, 900.0), (T_OPEN, 900.0)])
+light_keys(KLIGHT, [(0.0, 6000.0), (T_OPEN, 6000.0)])
+area("KCavFill", (-7, 20, 27.5), 20, 900.0, (1.0, 0.85, 0.6), (-7, 22, 5))
 # steam from the bowl (particles) + condensation drips from the cavity ceiling at the end (rigid)
 STE = cyl("SteamEmitter", 4.0, 0.3, "Z", (-4.5, 26, 8.5), M_SOUP, seg=12)
 pm_st = fx.particles(STE, "dust", 1, FRAMES, count=260)
@@ -966,7 +967,7 @@ fx.scatter(CTR, CRUMB, density=0.002, scale_min=0.5, scale_max=1.3, seed=5)
 
 # ================= (X) the microwave cut open, 5x, at x = XX =================
 S5 = 5.0
-studio("XStudio", XX, ztab=-3.0, w=900)
+box("XStudioTop", XX - 450, XX + 450, -450, 450, -6, -3, M_TABLE)
 box("XBack2", XX - 1500, XX + 1500, 700, 704, -3, 1500, M_BACK); box("XTable2", XX - 1500, XX + 1500, -900, 700, -6, -3, M_TABLE)
 XM = microwave("X", S5, (XX, 0, 0), cut=True)
 X_ = lambda x, y, z: (XX + x * S5, y * S5, z * S5)                   # microwave cm -> X station units
@@ -1114,7 +1115,7 @@ for k, zz in enumerate((150, -70)):
     windows(a_, [(cue("wave") - 0.1, cue("jostling"))])
 
 # ================= (D) the door mesh macro at x = DX =================
-studio("DStudio", DX, ztab=-150.0, w=900)
+box("DStudioTop", DX - 450, DX + 450, -450, 450, -153, -150, M_TABLE)
 box("DBack2", DX - 1500, DX + 1500, 900, 904, -150, 1500, M_BACK); box("DTable2", DX - 1500, DX + 1500, -900, 900, -153, -150, M_TABLE)
 MESHP = box("DMeshPlate", DX - 160, DX + 160, -1.2, 1.2, -120, 200, M_MESHBIG)
 box("DFrameT", DX - 172, DX + 172, -4, 4, 200, 212, M_CASE); box("DFrameB", DX - 172, DX + 172, -4, 4, -132, -120, M_CASE)
@@ -1147,12 +1148,14 @@ area("KFill", (120, -120, 60), 100, 1.0e4, (0.8, 0.88, 1.0), (0, 20, 15))
 area("KTop", (0, 20, 220), 200, 3.0e4, (1.0, 0.97, 0.92), (0, 20, 0))
 area("XKey", (XX - 300, -500, 350), 400, 7.0e5, (1.0, 0.95, 0.9), (XX, 100, 70))
 area("XFill", (XX + 400, -300, 120), 300, 3.0e5, (0.75, 0.85, 1.0), (XX, 100, 70))
+area("XComp", (XX + 150, -250, 100), 200, 1.5e5, (1.0, 0.95, 0.9), (XX + 95, 100, 60))
 area("XTop", (XX, 100, 450), 400, 3.0e5, (1.0, 0.97, 0.92), (XX, 100, 0))
 area("MKey", (MX - 250, -350, 300), 350, 5.0e5, (1.0, 0.95, 0.9), (MX, 0, 0))
 area("MFill", (MX + 300, -250, 50), 260, 2.0e5, (0.75, 0.85, 1.0), (MX, 0, 0))
 area("WKey", (WX - 200, -400, 250), 350, 4.0e5, (1.0, 0.95, 0.9), (WX, 0, 50))
 area("DKey", (DX + 400, -300, 350), 500, 6.0e5, (1.0, 0.95, 0.9), (DX, 100, 60))
 area("DRim", (DX - 400, 400, 200), 400, 2.5e5, (0.6, 0.8, 1.0), (DX, 100, 60))
+area("DBackKey", (DX + 250, 520, 320), 450, 5.0e5, (1.0, 0.95, 0.9), (DX, 0, 60))
 fx.glare(threshold=1.0, strength=0.35, size=7)
 
 # ================= camera =================
@@ -1163,17 +1166,17 @@ cam_d.clip_start = 0.5; cam_d.clip_end = 60000
 SHOTS = [
     (0.0, (-4, -52, 19), (-8, 20, 15), 40),                                               # hook: the door holes, the lit bowl behind
     (cue("theyre") - 0.31, (-5, -70, 20), (-8, 20, 15), 36),
-    (cue("theyre") - 0.3, (DX + 560, 150, 110), (DX, 150, 60), 30, "cut"),               # the wave bounces off the mesh
-    (cue("so") - 0.31, (DX + 520, 130, 100), (DX, 130, 60), 30),
-    (cue("so") - 0.3, (XX - 30, -640, 150), (XX - 30, 100, 75), 28, "cut"),               # the cut-open microwave, waves trapped in the box
-    (cue("behind") - 0.31, (XX - 10, -700, 170), (XX - 10, 100, 75), 28),
-    (cue("behind") - 0.3, (XX + 120, -430, 80), (XX + 95, 120, 55), 30, "cut"),           # control compartment: transformer
-    (cue("magnetron") - 0.3, (XX + 110, -380, 150), (XX + 90, 60, 105), 30),
+    (cue("theyre") - 0.3, (DX + 430, 470, 160), (DX, 120, 60), 30, "cut"),               # the wave bounces off the mesh
+    (cue("so") - 0.31, (DX + 400, 440, 150), (DX, 120, 60), 30),
+    (cue("so") - 0.3, (XX - 20, -470, 130), (XX - 30, 100, 75), 30, "cut"),               # the cut-open microwave, waves trapped in the box
+    (cue("behind") - 0.31, (XX - 10, -520, 150), (XX - 10, 100, 75), 30),
+    (cue("behind") - 0.3, (XX + 160, -300, 100), (XX + 95, 110, 55), 30, "cut"),           # control compartment: transformer
+    (cue("magnetron") - 0.3, (XX + 150, -280, 160), (XX + 90, 60, 105), 32),
     (cue("inside") - 0.3, (MX, -250, 250), (MX, 15, 0), 30, "cut"),                       # giant magnetron from above-front
     (cue("bend"), (MX, -215, 215), (MX, 15, 0), 30),
     (cue("that2") - 0.2, (MX + 40, -430, 170), (MX + 30, 0, 50), 28),
-    (cue("an") - 0.3, (XX + 70, -500, 210), (XX + 40, 60, 125), 30, "cut"),               # antenna -> waveguide -> box
-    (cue("the10") - 0.31, (XX + 20, -470, 200), (XX, 60, 115), 30),
+    (cue("an") - 0.3, (XX + 90, -400, 270), (XX + 60, 60, 128), 30, "cut"),               # antenna -> waveguide -> box
+    (cue("the10") - 0.31, (XX + 30, -420, 250), (XX + 10, 60, 120), 30),
     (cue("the10") - 0.3, (XX - 40, -340, 175), (XX - 40, 100, 35), 28, "cut"),            # waves bounce, hot and cold spots
     (cue("thats") - 0.31, (XX - 40, -300, 200), (XX - 40, 100, 30), 28),
     (cue("thats") - 0.3, (XX - 38, -120, 270), (XX - 38, 100, 22), 30, "cut"),            # the plate spins through the spots
@@ -1182,16 +1185,16 @@ SHOTS = [
     (cue("now") - 0.31, (WX, -330, 50), (WX, 0, 50), 30),
     (cue("now") - 0.3, (-6, -80, 18), (-8, 6, 16), 34, "cut"),                             # back to the door
     (cue("each2") - 0.31, (-7, -62, 17), (-8, 6, 16), 36),
-    (cue("each2") - 0.3, (DX + 600, 180, 95), (DX, 180, 60), 30, "cut"),                  # one wave = 12 cm (ruler)
-    (cue("the15") - 0.31, (DX + 560, 170, 90), (DX, 170, 60), 30),
+    (cue("each2") - 0.3, (DX + 330, 380, 120), (DX - 40, 180, 70), 30, "cut"),                  # one wave = 12 cm (ruler)
+    (cue("the15") - 0.31, (DX + 300, 360, 115), (DX - 40, 180, 70), 30),
     (cue("the15") - 0.3, (DX - 40, -170, 75), (DX - 40, 0, 72), 40, "cut"),               # the holes, far smaller
     (cue("so2") - 0.31, (DX - 40, -140, 74), (DX - 40, 0, 72), 42),
-    (cue("so2") - 0.3, (DX + 560, 60, 120), (DX, 60, 80), 30, "cut"),                     # waves bounce back, light passes
-    (cue("and5") - 0.31, (DX + 520, 40, 120), (DX, 40, 85), 30),
-    (cue("and5") - 0.3, (XX + 30, -360, 150), (XX + 60, 10, 80), 30, "cut"),              # two switches, the door opens
-    (cue("do") - 0.31, (XX + 10, -420, 160), (XX + 40, 10, 80), 30),
-    (cue("do") - 0.3, (35, -150, 45), (0, 20, 15), 30, "cut"),                            # CTA: the kitchen, food spinning
-    (DUR, (55, -215, 62), (0, 20, 15), 30),
+    (cue("so2") - 0.3, (DX + 430, 470, 170), (DX, 100, 80), 30, "cut"),                     # waves bounce back, light passes
+    (cue("and5") - 0.31, (DX + 400, 440, 160), (DX, 90, 85), 30),
+    (cue("and5") - 0.3, (XX + 120, -260, 130), (XX + 75, 15, 80), 32, "cut"),              # two switches, the door opens
+    (cue("do") - 0.31, (XX + 100, -300, 140), (XX + 60, 15, 80), 32),
+    (cue("do") - 0.3, (22, -105, 34), (0, 20, 15), 30, "cut"),                            # CTA: the kitchen, food spinning
+    (DUR, (35, -150, 45), (0, 20, 15), 30),
 ]
 SHOTS.sort(key=lambda s: s[0])
 def ev(p, t): return Vector(p(t)) if callable(p) else Vector(p)
