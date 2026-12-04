@@ -239,7 +239,7 @@ def engine(which="cycles"):
         _warn("engine", e)
 
 # 8. Real scanned PBR material (Poly Haven, Rizky 4 Dec 2026: "render seperti asli") ----------
-def pbr(tex_id, scale=1.0, dirt=0.0, displace=0.0, name=None):
+def pbr(tex_id, scale=1.0, dirt=0.0, displace=0.0, name=None, bright=1.0):
     """Material from pipeline3d/assets/polyhaven/<tex_id>/ (bin/ph-fetch.mjs; render.sh fetches the ids in
     <episode>/polyhaven.txt). scale = repeats per metre (box-projected on object coords, no UV needed).
     dirt 0-1 darkens + roughens crevices/low areas with noise (wear). displace = metres of real relief
@@ -273,6 +273,8 @@ def pbr(tex_id, scale=1.0, dirt=0.0, displace=0.0, name=None):
             dk.inputs["B"].default_value = (0.35, 0.3, 0.25, 1); L(c, dk.inputs["A"])
             fm = N.new("ShaderNodeMath"); fm.operation = "MULTIPLY"; fm.inputs[1].default_value = dirt
             L(ramp.outputs["Color"], fm.inputs[0]); L(fm.outputs[0], dk.inputs["Factor"]); c = dk.outputs["Result"]
+        if bright != 1.0:   # brighten/darken a scan that reads too dark (e.g. pale framing lumber)
+            hs = N.new("ShaderNodeHueSaturation"); hs.inputs["Value"].default_value = bright; L(c, hs.inputs["Color"]); c = hs.outputs["Color"]
         L(c, bsdf.inputs["Base Color"])
         if r: L(r, bsdf.inputs["Roughness"])
         if nor:
@@ -314,3 +316,89 @@ def shake(cam, kind="THE_CLOSEUP", influence=0.35, scale=1.0):
         return s
     except Exception as e:
         _warn("shake", e)
+
+
+# 10. Retrofit an already-prepped episode (Rizky 5 Dec 2026) ---------------------------------------------
+def upgrade(cfg_path):
+    """Apply <episode>/upgrade.json just before rendering (build_scene.py calls fx.upgrade(...) before --stills/--anim).
+    Never touches VO, timing, labels or animated materials. Keys (all optional):
+      unit_m: metres per scene unit (0.01 for cm scenes)
+      materials: {"<existing material name>": {"tex": "<polyhaven id | acg_Id>", "scale": repeats per metre, "dirt": 0-1, "bright": 1.0}}
+      dispersion: {"<material name>": 0.5}   (Transmission Dispersion Scale 0.3-1)
+      bolts: [{"at": [x,y,z], "rot": [deg,deg,deg], "len": length in scene units, "parent": "<obj>"}]
+      landscape: {"at": [x,y,z], "size": [sx, sy], "height": h, "tex": id, "scale": r/m, "hide": ["<flat ground obj>"]}
+      sun: {"lat": 40.0, "lon": -83.0, "utc": -5, "month": 12, "day": 15, "hour": 15.5}  (drives the first SUN light)
+      ivy: ["<object name>", ...]   (Bagapie ivy on old walls/fences)
+      shake: [[t0, t1, influence, "THE_CLOSEUP"], ...]  seconds of video time; 0 elsewhere
+    """
+    import json, math
+    if not os.path.isfile(cfg_path):
+        return
+    c = json.load(open(cfg_path, encoding="utf-8")); sc = bpy.context.scene; u = c.get("unit_m", 1.0)
+    extensions(); obs = bpy.data.objects
+    for name, s in c.get("materials", {}).items():
+        old = bpy.data.materials.get(name)
+        if not old: _warn("upgrade mat", name); continue
+        new = pbr(s["tex"], scale=s.get("scale", 1.0) * u, dirt=s.get("dirt", 0.3), name=name + "_pbr", bright=s.get("bright", 1.0))
+        for o in obs:
+            for sl in getattr(o, "material_slots", []):
+                if sl.material == old: sl.material = new
+    for name, v in c.get("dispersion", {}).items():
+        m = bpy.data.materials.get(name)
+        try:
+            b = next(n for n in m.node_tree.nodes if n.type == "BSDF_PRINCIPLED"); b.inputs["Transmission Dispersion Scale"].default_value = v   # Blender 5.3 name; Abbe number left at default
+            sc.cycles.transmission_bounces = max(sc.cycles.transmission_bounces, 8)
+        except Exception as e: _warn("dispersion " + name, e)
+    steel = bpy.data.materials.get("Steel") or bpy.data.materials.new("BoltSteel")
+    if steel.name == "BoltSteel":
+        steel.use_nodes = True; b = steel.node_tree.nodes.get("Principled BSDF")
+        b.inputs["Metallic"].default_value = 1.0; b.inputs["Roughness"].default_value = 0.3
+    for i, bt in enumerate(c.get("bolts", [])):
+        try:
+            bpy.ops.mesh.bolt_add(bf_Model_Type="bf_Model_Bolt", bf_Head_Type="bf_Head_Hex")
+            o = bpy.context.active_object; o.name = f"UpBolt{i}"
+            k = bt.get("len", 3.0) / max(o.dimensions); o.scale = (k, k, k)
+            o.location = bt["at"]; o.rotation_euler = [math.radians(a) for a in bt.get("rot", (0, 0, 0))]
+            o.data.materials.append(steel)
+            if bt.get("parent") in obs:
+                p = obs[bt["parent"]]; mw = o.matrix_world.copy(); o.parent = p; o.matrix_world = mw
+        except Exception as e: _warn("bolt", e)
+    L = c.get("landscape")
+    if L:
+        try:
+            sx, sy = L.get("size", (20, 20))
+            bpy.ops.mesh.landscape_add(mesh_size_x=sx, mesh_size_y=sy, subdivision_x=256, subdivision_y=256,
+                                       height=L.get("height", 0.5), noise_size=L.get("noise", 1.0) * min(sx, sy) / 4)
+            o = bpy.context.active_object; o.name = "UpLandscape"; o.location = L["at"]
+            o.data.materials.clear(); o.data.materials.append(pbr(L.get("tex", "brown_mud_dry"), scale=L.get("scale", 1.0) * u, dirt=0.3))
+            for h in L.get("hide", []):
+                if h in obs: obs[h].hide_render = True; obs[h].hide_viewport = True
+        except Exception as e: _warn("landscape", e)
+    S = c.get("sun")
+    if S:
+        try:
+            sun = next((o for o in obs if o.type == "LIGHT" and o.data.type == "SUN"), None)
+            if not sun:
+                d = bpy.data.lights.new("UpSun", "SUN"); d.energy = 3.0; sun = obs.new("UpSun", d); sc.collection.objects.link(sun)
+            p = sc.sun_pos_properties; p.usage_mode = "NORMAL"; p.sun_object = sun
+            p.latitude, p.longitude, p.UTC_zone = S.get("lat", 40.0), S.get("lon", -83.0), S.get("utc", -5)
+            p.month, p.day, p.time = S.get("month", 12), S.get("day", 15), S.get("hour", 15.5)
+            print(f"[fx] sun elev {math.degrees(p.sun_elevation):.1f}")
+        except Exception as e: _warn("sun", e)
+    for name in c.get("ivy", []):
+        try:
+            o = obs[name]; bpy.ops.object.select_all(action="DESELECT"); o.select_set(True)
+            bpy.context.view_layer.objects.active = o; bpy.ops.bagapie.ivy()
+        except Exception as e: _warn("ivy " + name, e)
+    W = c.get("shake")
+    if W and sc.camera:
+        s = shake(sc.camera, W[0][3] if len(W[0]) > 3 else "THE_CLOSEUP", 0.0)
+        if s:
+            fps = sc.render.fps; sc.camera.camera_shakes[-1].influence = 0.0
+            idx = len(sc.camera.camera_shakes) - 1; path = f"camera_shakes[{idx}].influence"
+            def k(t, v): sc.camera.camera_shakes[idx].influence = v; sc.camera.keyframe_insert(path, frame=round(t * fps) + 1)
+            k(0, 0.0)
+            for w in W:
+                t0, t1, inf = w[0], w[1], w[2]
+                k(max(0, t0 - 0.2), 0.0); k(t0, inf); k(t1, inf); k(t1 + 0.2, 0.0)
+    print("[fx] upgrade done", os.path.basename(os.path.dirname(cfg_path)))

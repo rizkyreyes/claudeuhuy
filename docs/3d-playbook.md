@@ -120,7 +120,7 @@ One 8-12 min 16:9 video every 2 weeks, stitched from winning Shorts topics of on
 
 ## Dispersion on glass, water, ice (Blender 5.3, Rizky 4 Dec 2026: only if it makes the video look better)
 - Use it only on HERO transparent materials the camera sees up close (glass, water, ice, clear plastic, a lens). Never on background parts or opaque materials.
-- Principled BSDF: Transmission Weight 1, IOR 1.31 ice / 1.33 water / 1.5 glass, `Dispersion` 0.02-0.05 (higher = stronger rainbow edges). Set `scene.cycles.transmission_bounces >= 8` and `glossy_bounces >= 6`, or the effect does not show.
+- Principled BSDF: Transmission Weight 1, IOR 1.31 ice / 1.33 water / 1.5 glass, `Transmission Dispersion Scale` 0.3-1 (Blender 5.3 name; `Transmission Dispersion Abbe Number` lower = stronger rainbow edges, ~30 water/ice, ~40-60 glass). Set `scene.cycles.transmission_bounces >= 8` and `glossy_bounces >= 6`, or the effect does not show.
 - Keep it only if a bright light passes through the part (backlight, sun, rim light): rainbow edges need light behind the object.
 - In checks_local stills, render the hero frame with and without dispersion. Keep it only when the edges look clearly nicer AND there is no extra noise or slowdown over 15 %. Otherwise set Dispersion 0. Write the choice in render-notes.md.
 

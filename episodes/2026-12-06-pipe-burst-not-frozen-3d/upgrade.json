@@ -1,0 +1,54 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Sheathing": {
+   "tex": "plywood",
+   "scale": 1.0,
+   "dirt": 0.3
+  },
+  "Floor": {
+   "tex": "wood_floor_worn",
+   "scale": 1.0,
+   "dirt": 0.15
+  },
+  "FoundationC": {
+   "tex": "concrete",
+   "scale": 0.7,
+   "dirt": 0.4
+  },
+  "Counter": {
+   "tex": "granite_tile",
+   "scale": 1.0,
+   "dirt": 0.05
+  },
+  "Siding": {
+   "tex": "weathered_plank_siding",
+   "scale": 1.0,
+   "dirt": 0.3
+  }
+ },
+ "dispersion": {
+  "Ice": 0.6,
+  "WindowGlass": 0.4
+ },
+ "shake": [
+  [
+   0.0,
+   4.6,
+   0.25,
+   "THE_CLOSEUP"
+  ],
+  [
+   43.8,
+   45.0,
+   0.6,
+   "THE_CLOSEUP"
+  ],
+  [
+   57.3,
+   59.5,
+   0.45,
+   "THE_CLOSEUP"
+  ]
+ ]
+}
