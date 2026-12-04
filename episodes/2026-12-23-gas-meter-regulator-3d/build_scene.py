@@ -1434,8 +1434,8 @@ else: fx.bake_rigid(max(1, F(DT[0]) - 3), min(FRAMES, F(cue("which") + 0.5)))
 print("[fx] fluid not used: natural gas in closed pipes and a sealed regulator/meter; beads (speed = flow), arrows (= pressure) and the moving diaphragm show it, a liquid sim cannot; vent puff = particles")
 
 # ================= export =================
-AP = {"main": (-700, -2, -110), "service": (-250, -2, ZS), "riser": (XR, 0, 20), "dome": (XR + 13, 0, 76), "regulator": (XR + 13, 0, 62),
-      "meter": (94, -20, 130), "vent": (XR + 34, 0, 62), "stove": (XS, 60, 140), "burner": (XS - 18, 58, 138), "furnace": (XF, 40, ZB + 110),
+AP = {"main": (-840, -2, -110), "main2": (-600, -2, -110), "service": (-250, -2, ZS), "riser": (XR, 0, 20), "dome": (XR + 13, 0, 76), "regulator": (XR + 13, 0, 62),
+      "meter": (94, -20, 130), "vent": (XR + 34, 0, 62), "stove": (XS, 60, 140), "burner": (XS - 18, 58, 138), "furnace": (XF - 30, 38, ZB + 60),
       "houseline": (160, -2, 100), "r_inlet": R_(-200, 20), "r_outlet": R_(200, 20), "r_valve": (lambda t: R_(-37 + 20 * math.sin(theta(t)), 20)),
       "r_diaphragm": (lambda t: R_(-62, 63 + dz_dia(t) * 0.4)), "r_spring": (lambda t: R_(-15, 130 + dz_dia(t) * 0.5)), "r_vent": R_(128, 50),
       "r_relief": (lambda t: R_(0, 66 + dz_dia(t))), "r_nozzle": R_(NOZ_X - 10, 20), "m_chamber_l": M_(-60, -35), "m_chamber_r": M_(60, -35),
