@@ -1243,8 +1243,8 @@ SHOTS = [
     (cue("now") - 0.01, M_(-10, -26, ZF + 70), (MX - 4, 28, ZF + 4), 40),
     (cue("now"), M_(28, -30, ZF + 60), (MX + 26, 8, ZF + 2), 42, "cut"),                 # the triangle: geared fast
     (cue("so3") - 0.01, M_(27, -22, ZF + 52), (MX + 26, 8, ZF + 2), 42),
-    (cue("so3"), (700, -420, -10), (690, 0, -60), 26, "cut"),                            # every tap and appliance off
-    (cue("then") - 0.01, (700, -400, -20), (690, 0, -60), 26),
+    (cue("so3"), (700, -440, 20), (690, 0, -30), 26, "cut"),                            # every tap and appliance off
+    (cue("then") - 0.01, (700, -420, 10), (690, 0, -35), 26),
     (cue("then"), M_(28, -32, ZF + 62), (MX + 26, 8, ZF + 2), 42, "cut"),                # watch it: it still creeps
     (cue("water5") - 0.01, M_(27, -24, ZF + 55), (MX + 26, 8, ZF + 2), 42),
     (cue("water5"), (480, -1000, 40), (480, 0, -30), 26, "cut"),                         # water is leaving your house somewhere
@@ -1327,7 +1327,7 @@ print("[fx] fluid not used: the water runs inside closed pipes and a sealed mete
 # ================= export =================
 AP = {"triangle": TRIW, "dial": (MX - 10, 25, ZF + 2), "disc": (MX + 30, -2, MZ - 4), "chamber": (MX - 44, -2, MZ + 20), "drivemag": (MX + 12, -2, ZW - 9),
       "followmag": (MX + 12, -2, ZW + 10), "wall": (MX + 50, -2, ZW), "gears": (MX + 16, 2, ZR + 22), "wheels": (MX - 4, 30, ZF + 8),
-      "inlet": (MX - 120, -2, MZ - 20), "outlet": (MX + 120, -2, MZ - 20), "pit": (XPIT + 20, -2, -50), "service": (-150, -2, ZS), "main": (-900, -2, -170),
+      "inlet": (MX - 120, -2, MZ - 20), "outlet": (MX + 120, -2, MZ - 20), "pit": (XPIT + 20, -2, -50), "service": (-150, -2, ZS), "main": (-600, -2, -150),
       "curb": (XCURB + 15, -2, ZG + 12), "basement": (XHOUSE + 60, -2, ZS + 30), "wallleak": tuple(LEAKP), "shutoff": (VX, -2, ZS + 8),
       "flapper": (TX_ + 18, 10, TZ + 49), "toilet": (TX_ + 20, 10, TZ + 60), "faucet": (SX_, 30, ZG + 145), "washer": (780, 59, ZB + 80),
       "leak": (XLK, -2, ZS + 8), "house": (XHOUSE + 300, -2, ZG + 200), "coin": (KX, 0, 2)}
