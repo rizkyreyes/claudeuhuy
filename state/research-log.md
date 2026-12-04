@@ -154,3 +154,11 @@
 - vidIQ `vidiq_keyword_research` "plumbing vent" US: all variants < 750/mo.
 - Nexlev `watch_youtube_video_and_ask` eJ7AP7aA9_I; vidIQ `vidiq_get_images` (YouTube thumb + IG cover); vidIQ `vidiq_score_title` x3 (95 / 84 / 81).
 - Web: WebSearch summaries of Hunker, HomeTips, InspectAPedia, Liberty Home Guard, This Old House, Star Tribune, ICC venting brochure, IRC 2024 (Jaspector).
+
+## 2026-12-04 (cloud ~12:30 UTC) double-pane-window-3d (3d-82)
+- vidIQ `vidiq_instagram_tiktok_outlier_search` "window fogging between panes / seal failure" (US homeowners): IG @boswindor sealant 5.3M (98x), @insta.krishnasharma2 rotten frame 867K (27x), @mike.johnsoncleans mold 538K; TikTok @ahmad.yasin329 weather strip 2.8M (670x), @brohomefindz 1.2M (430x), @claretiktokfinds animated humidity explainer 433K (131x).
+- vidIQ `vidiq_outliers` (Shorts) "double pane window fogging between glass": handyman_horsens 1.1M (316x), Dofind Here 1.4M (46x), LEODAN window replacement 659K (3.4x); no explainer outliers.
+- Nexlev `youtube_search` shorts US by views "why double pane window fog between glass": Nt_FAw8aFkA 165K, z_U5J9qwuZw 118K, A6_4HrwhAaw 33K, 0mj1O7xUBDQ 31K (REF, cutaway cover); explainers < 2.7K.
+- Nexlev `faceless_outliers_videos` (shorts) window/condensation: windshield wiper 561K (9.8x), chimney parts 708K (24.9x), Rygy3D dog door 740K (125x).
+- Nexlev `watch_youtube_video_and_ask` Nt_FAw8aFkA; vidIQ `vidiq_get_images` x3; vidIQ `vidiq_keyword_research` "foggy double pane windows" US: all variants < 750/mo; vidIQ `vidiq_score_title` x5 (89 / 84 / 83 / 82 / 82).
+- Web: WebSearch summaries of ORNL (Ambrose 2007), Construction Specifier, IIBEC, USPTO patents, InterNACHI, This Old House, Glass Doctor, Inman, Tom's Guide.
