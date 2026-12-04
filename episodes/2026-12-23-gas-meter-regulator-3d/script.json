@@ -1,0 +1,13 @@
+{
+ "slug": "gas-meter-regulator-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "The gas main under your street can run at up to sixty psi. Your stove needs about a quarter of one psi. A small dome next to your gas meter closes that gap. Without it, every burner would get hundreds of times the pressure it was built for. Gas leaves the main through a service line, a small pipe buried under your yard, and comes up at the meter. Right before the meter sits the regulator. Inside: a rubber diaphragm, a spring pushing down on it, and a valve. House pressure pushes up on the diaphragm. Turn on the furnace, house pressure dips, the spring wins, and the valve opens wider. Shut everything off, pressure builds, the diaphragm lifts, and the valve closes. If pressure ever spikes, a relief valve vents it outside through that little screened hole. Then the meter. Gas fills one chamber while another empties, and every stroke turns the dials. And the smell? Natural gas has none. Utilities add mercaptan, which people can smell at less than one part per billion. By federal rule, you must smell it at one fifth of the level where it can burn. That idea took off after a 1937 school explosion in Texas, caused by gas with no smell. Did you know your gas had no smell of its own? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}
