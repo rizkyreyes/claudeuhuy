@@ -129,3 +129,12 @@
 - vidIQ `vidiq_keyword_research` "how does a dishwasher work" US: "how dishwasher works" 42.2K (+58 %), "dishwasher inside" 32K, "how a dishwasher works" 14.2K.
 - Nexlev `get_video_transcript` x3 (NKG0pRwTC5A, Zi351aMKW2E, Cxg7r-ic8D0); vidIQ `vidiq_get_images` x3 thumbnails.
 - Web (WebFetch blocked for howstuffworks/explainthatstuff in this sandbox; WebSearch summaries used): Whirlpool, Maytag, Reviewed, Sears, Consumer Reports, ENERGY STAR, Novonesis, patents.
+
+## 2026-12-04 (cloud ~10:00 UTC) three-way-switch-3d (3d-79)
+- vidIQ `vidiq_balance`: 1,580 credits at start.
+- Nexlev `youtube_search` "how 3 way switch works" (shorts, views, US): Starving Electrician 16M (7 s board), GD ELECTRICAL 688K, Sabi malik 573K, Stevenj120volts "how 3way and 4way switches work" 218K (REF), Electrician Nikhil 3D-ish animation 106K; many new 2D explainers this month with < 1.5K views.
+- vidIQ `vidiq_outliers` (Shorts) "3 way switch how two switches control one light": Elecrafts staircase wiring 1.6M (17x), Đam Mê DIY Việt 567K (390x) + 280K (183x), Dharmveer 116K (159x).
+- vidIQ `vidiq_instagram_tiktok_outlier_search`: TikTok @howitworkssss 938K (31x), @oliviawilliams1992 396K (304x); IG @unnaoelectric 2.8M (37.6x, animated colour-coded path diagram), @diy_techh 1.5M, @sekerelektrik_23 2.2M.
+- vidIQ `vidiq_keyword_research` "3 way switch" US: all variants < 750/mo (feed topic, DIY wiring intent).
+- Nexlev `watch_youtube_video_and_ask` _4rEwUx6LG0; vidIQ `vidiq_get_images` x2 thumbnails; vidIQ `vidiq_score_title` x3 (87 / 86 / 83).
+- Web: WebFetch blocked (en.wikipedia.org, thisoldhouse.com not in the sandbox allow list); WebSearch summaries of This Old House, Angi, Bob Vila, Home Depot, Leviton, HowStuffWorks, Wikipedia (multiway switching), EC&M / Mike Holt (NEC 210.70, not used).
