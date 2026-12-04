@@ -794,7 +794,7 @@ def cue(name):
     return C[name]
 P_ = lambda x, y, z: (MX + x, y, z)
 T_OFF, T_ON = cue("off") + 0.05, cue("through") + 0.1
-T_OUT, T_SMALL, T_DBL, T_BACK = cue("behind"), cue("grabs"), cue("grabs2"), cue("the24") - 0.2
+T_OUT, T_SMALL, T_DBL, T_BACK = cue("behind"), cue("grabs"), cue("grabs2"), cue("the23") - 0.2
 T_ROD0, T_ROD1 = cue("driven"), cue("into3") + 0.1
 T_DARK, T_LIGHT = cue("shuts") + 0.1, cue("do") - 0.05
 EMITTERS = []
@@ -856,7 +856,7 @@ M_SEG, B_SEG = emit_mat("MeterSeg", (0.35, 1.0, 0.75), 6.0)
 M_GLASS, B_GLASS = glass2("MeterGlass", (0.95, 0.97, 1.0), CYAN)
 M_SIDING = mat("Siding", (0.78, 0.74, 0.66), rough=0.6, noise=2.0)[0]
 M_TRIM = mat("Trim", (0.92, 0.92, 0.90), rough=0.5)[0]
-M_SHINGLE = mat("Shingles", (0.16, 0.15, 0.16), rough=0.9, noise=25.0)[0]
+M_SHINGLE = mat("Shingles", (0.30, 0.27, 0.26), rough=0.9, noise=25.0)[0]
 M_PAINT = mat("InteriorPaint", (0.70, 0.67, 0.60), rough=0.8)[0]
 M_FLOORW = mat("WoodFloor", (0.36, 0.22, 0.12), rough=0.45, noise=10.0)[0]
 M_STUD = mat("Stud", (0.62, 0.48, 0.30), rough=0.7, noise=14.0)[0]
@@ -950,7 +950,7 @@ for key_, o in BRK:
     if key_ == DBL_K: windows(tw2, [(0, T_OUT + 0.05), (T_DBL + 0.05, DUR)])
 # glows (panel)
 live_keys = [(0, 1.5), (cue("wires") - 0.05, 1.5), (cue("wires") + 0.25, 5.0), (cue("live") - 0.05, 5.0), (cue("live") + 0.2, 9.0), (cue("live") + 0.7, 5.0),
-             (cue("everything"), 5.0), (T_ON - 0.3, 2.5), (T_ON + 0.2, 3.5), (DUR, 3.5)]
+             (cue("heres"), 5.0), (T_ON - 0.3, 2.5), (T_ON + 0.2, 3.5), (DUR, 3.5)]
 glow(B_SVCA, live_keys); glow(B_SVCB, live_keys); glow(B_LUG, live_keys)
 glow(B_BUSA, [(0, 2.5), (T_OFF - 0.01, 2.5), (T_OFF + 0.12, 0.0), (T_ON - 0.01, 0.0), (T_ON + 0.25, 3.0), (cue("one3") - 0.05, 3.0), (cue("one3") + 0.15, 8.0),
               (cue("one3") + 0.7, 3.0), (T_SMALL - 0.01, 3.0), (T_SMALL + 0.1, 8.0), (T_SMALL + 0.6, 3.0), (T_DBL - 0.01, 3.0), (T_DBL + 0.1, 7.0), (T_DBL + 0.6, 3.0), (DUR, 3.0)])
@@ -959,7 +959,7 @@ glow(B_BUSB, [(0, 2.5), (T_OFF - 0.01, 2.5), (T_OFF + 0.12, 0.0), (T_ON - 0.01, 
 glow(B_HANDLE, [(0, 0.0), (cue("main") - 0.3, 0.0), (cue("main") - 0.15, 4.0), (T_OFF + 0.4, 4.0), (T_OFF + 0.8, 0.0), (T_ON - 0.2, 0.0), (T_ON, 4.0), (T_ON + 0.8, 0.0), (DUR, 0.0)])
 glow(B_BRKS, [(0, 0.0), (T_SMALL - 0.01, 0.0), (T_SMALL + 0.1, 2.5), (cue("a4") - 0.3, 2.5), (cue("a4"), 0.0), (DUR, 0.0)])
 glow(B_BLKA, [(0, 0.0), (T_SMALL - 0.01, 0.0), (T_SMALL + 0.15, 5.0), (cue("current") - 0.2, 5.0), (cue("current"), 0.0), (DUR, 0.0)])
-glow(B_BRKD, [(0, 0.0), (T_DBL - 0.01, 0.0), (T_DBL + 0.1, 2.0), (cue("the24") - 0.3, 2.0), (cue("the24"), 0.0), (DUR, 0.0)])
+glow(B_BRKD, [(0, 0.0), (T_DBL - 0.01, 0.0), (T_DBL + 0.1, 2.0), (cue("the23") - 0.3, 2.0), (cue("the23"), 0.0), (DUR, 0.0)])
 glow(B_BLKB, [(0, 0.0), (T_DBL - 0.01, 0.0), (T_DBL + 0.15, 5.0), (cue("current") - 0.2, 5.0), (cue("current"), 0.0), (DUR, 0.0)])
 glow(B_NEUB, [(0, 0.0), (cue("current") - 0.01, 0.0), (cue("current") + 0.3, 1.0), (cue("neutral3") - 0.05, 1.0), (cue("neutral3") + 0.15, 4.0), (cue("ground") + 0.2, 1.0), (DUR, 1.0)])
 glow(B_WHT, [(0, 0.0), (cue("current") - 0.01, 0.0), (cue("current") + 0.3, 3.0), (cue("ground"), 3.0), (cue("ground") + 0.3, 0.0), (DUR, 0.0)])
@@ -971,8 +971,8 @@ for j, sm in enumerate(HOOKW):
 SM_S = next(sm for key_, tw, sm in OUTW if key_ == SMALL_K)
 beads("SmallBead", Path(SM_S), 6, 0.022, M_GOLDG, [(T_SMALL + 0.1, cue("a4"))], speed=1.5)
 SM_D = next(sm for key_, tw, sm in OUTW if key_ == DBL_K); SM_DA = next(sm for key_, tw, sm in OUTW if key_ == "dblA")
-beads("DblBeadB", Path(SM_D), 6, 0.022, M_CYANG, [(T_DBL + 0.1, cue("the24"))], speed=1.5)
-beads("DblBeadA", Path(SM_DA), 6, 0.022, M_GOLDG, [(T_DBL + 0.1, cue("the24"))], speed=1.5)
+beads("DblBeadB", Path(SM_D), 6, 0.022, M_CYANG, [(T_DBL + 0.1, cue("the23"))], speed=1.5)
+beads("DblBeadA", Path(SM_DA), 6, 0.022, M_GOLDG, [(T_DBL + 0.1, cue("the23"))], speed=1.5)
 for j, sm in enumerate(WHITE_P):
     beads(f"NeuBead{j}", Path(sm), 5, 0.018, M_WHTG, [(cue("current") + 0.2, cue("ground") + 0.2)], speed=1.4)
 # lights (P)
@@ -1120,7 +1120,7 @@ for i in range(8):
     t_on = cue("counts") + 0.17 * i
     windows(sg, [(t_on, DUR)])
     SEGS.append(sg)
-glow(B_MBASE, [(0, 0.0), (cue("everything") - 0.01, 0.0), (cue("everything") + 0.3, 0.6), (cue("heres"), 0.6), (cue("heres") + 0.4, 0.0),
+glow(B_MBASE, [(0, 0.0), (cue("heres") - 0.01, 0.0), (cue("heres") + 0.3, 0.6), (cue("on") - 0.3, 0.6), (cue("on") - 0.1, 0.0),
                (cue("so3") - 0.01, 0.0), (cue("so3") + 0.3, 0.6), (DUR, 0.6)])
 # ---------- triplex service drop: two insulated hots twisted around one bare neutral messenger ----------
 S0 = CANC + Vector((0.30, -0.05, -0.12))
@@ -1146,17 +1146,17 @@ for k, (m_, dx) in enumerate(((M_HOTA, -0.035), (M_NEU, 0.0), (M_HOTB, 0.035))):
     LOOP.append(poly_obj(f"DripLoop{k}", pts, 0.012 if k != 1 else 0.010, m_, seg=8)); LOOP.append(pts)
 LOOP_A = LOOP[1]
 # glows on the drop
-glow(B_HOTA, [(0, 0.0), (cue("everything") - 0.01, 0.0), (cue("everything") + 0.3, 2.5), (cue("heres") + 0.4, 2.5), (cue("heres") + 0.8, 0.0),
+glow(B_HOTA, [(0, 0.0), (cue("heres") - 0.01, 0.0), (cue("heres") + 0.3, 2.5), (cue("on") - 0.3, 2.5), (cue("on"), 0.0),
               (cue("two2") - 0.01, 0.0), (cue("two2") + 0.2, 4.0), (cue("that2"), 4.0), (cue("that2") + 0.3, 1.0), (cue("down2"), 1.0), (cue("down2") + 0.5, 0.0),
               (cue("so3") - 0.01, 0.0), (cue("so3") + 0.3, 2.5), (DUR, 2.5)])
-glow(B_HOTB, [(0, 0.0), (cue("everything") - 0.01, 0.0), (cue("everything") + 0.3, 2.5), (cue("heres") + 0.4, 2.5), (cue("heres") + 0.8, 0.0),
+glow(B_HOTB, [(0, 0.0), (cue("heres") - 0.01, 0.0), (cue("heres") + 0.3, 2.5), (cue("on") - 0.3, 2.5), (cue("on"), 0.0),
               (cue("two2") - 0.01, 0.0), (cue("two2") + 0.2, 4.0), (cue("that2"), 4.0), (cue("that2") + 0.3, 1.0), (cue("down2"), 1.0), (cue("down2") + 0.5, 0.0),
               (cue("so3") - 0.01, 0.0), (cue("so3") + 0.3, 2.5), (DUR, 2.5)])
 glow(B_NEU, [(0, 0.0), (cue("bare") - 0.05, 0.0), (cue("bare") + 0.15, 5.0), (cue("bare") + 0.9, 1.5), (cue("bare2") - 0.05, 1.5), (cue("bare2") + 0.15, 6.0),
              (cue("drop") + 0.4, 6.0), (cue("drop") + 0.8, 0.0), (DUR, 0.0)])
 # beads along the drop (A gold, B cyan), the primary into the can, down the mast into the meter
 DA, DB = Path(HA_PTS + LOOP[1]), Path(HB_PTS + LOOP[5])
-W_DROP = [(cue("everything") + 0.2, cue("heres") + 0.8), (cue("two2"), cue("that2") + 0.3), (cue("so3"), cue("do"))]
+W_DROP = [(cue("heres") + 0.05, cue("on")), (cue("two2"), cue("that2") + 0.3), (cue("so3"), cue("do"))]
 beads("DropBeadA", DA, 14, 0.022, M_GOLDG, W_DROP, speed=1.8)
 beads("DropBeadB", DB, 14, 0.022, M_CYANG, W_DROP, speed=1.8)
 PRIM_PATH = Path([(PX, YC + 0.5, 9.9), (PX, PY, 9.9), tuple(CANC + Vector((0.05, 0, CAN_H / 2 + 1.3))), tuple(CANC + Vector((0, 0, CAN_H / 2 + 0.3)))])
@@ -1256,18 +1256,18 @@ SHOTS = [
     (0.0, P_(0.55, -1.75, 2.75), P_(0.0, 0.2, 2.45), 35),                              # hook: main breaker flips OFF, service wires stay live
     (cue("your2") - 0.01, P_(0.30, -1.30, 2.60), P_(0.0, 0.2, 2.42), 35),
     (cue("your2"), P_(0.95, -3.9, 2.1), P_(0.0, 0.2, 1.75), 35, "cut"),               # only cuts what comes after it
-    (cue("everything") - 0.01, P_(0.75, -3.6, 2.2), P_(0.0, 0.2, 1.8), 35),
-    (cue("everything"), (-5.5, -15.5, 4.8), (-8.0, 2.0, 4.2), 26, "cut"),             # everything before it: pole -> drop -> meter
-    (cue("heres"), (-6.5, -13.0, 5.2), (-9.0, 2.0, 4.8), 26),
+    (cue("heres") - 0.01, P_(0.75, -3.6, 2.2), P_(0.0, 0.2, 1.8), 35),
+    (cue("heres"), (1.5, -10.0, 5.0), (-8.5, 1.5, 4.0), 24, "cut"),             # here's the path: pole -> drop -> meter (wide)
+    (cue("heres") + 0.45, (0.8, -9.4, 5.2), (-8.5, 1.5, 4.1), 24),
     (cue("on") - 0.2, (-11.6, -3.4, 7.0), (PX + 0.4, PY, 7.6), 35),                    # the path: fly to the pole
     (cue("on"), (-12.3, -1.2, 7.7), tuple(CANC + Vector((0, 0, 0.35))), 35, "cut"),   # on the pole: the can, cut open
     (cue("its") - 0.01, (-12.8, 0.6, 7.6), tuple(CANC + Vector((0, 0, 0.1))), 40),
     (cue("its"), (CANC.x + 0.35, PY - 1.25, cz + 0.05), (CANC.x, PY + 0.05, cz - 0.04), 45, "cut"),   # center tap = neutral
     (cue("so") - 0.01, (CANC.x + 0.30, PY - 1.05, cz + 0.02), (CANC.x + 0.05, PY + 0.05, cz - 0.08), 45),
-    (cue("so"), DM + Vector((-0.9, -0.9, 0.25)), DM + Vector((0.2, 0.0, 0.0)), 50, "cut"),      # three wires, twisted
-    (cue("that2") - 0.01, DM + Vector((-0.2, -0.75, 0.15)), DM + Vector((0.6, 0.1, -0.05)), 50),
-    (cue("that2"), (-8.2, -7.6, 4.6), (-8.4, 1.5, 5.4), 30, "cut"),                   # the bare neutral carries the weight
-    (cue("at") - 0.01, (-7.8, -7.0, 4.6), (-8.2, 1.5, 5.3), 30),
+    (cue("so"), DM + Vector((-0.9, -0.9, -0.25)), DM + Vector((0.2, 0.0, 0.12)), 50, "cut"),      # three wires, twisted
+    (cue("that2") - 0.01, DM + Vector((-0.2, -0.75, -0.2)), DM + Vector((0.6, 0.1, 0.1)), 50),
+    (cue("that2"), (-8.2, -7.6, 4.6), (-8.4, 1.5, 5.4), 40, "cut"),                   # the bare neutral carries the weight
+    (cue("at") - 0.01, (-7.8, -7.0, 4.6), (-8.2, 1.5, 5.3), 40),
     (cue("at"), (-2.35, -1.75, 4.15), (MXH - 0.05, MYH, 3.95), 35, "cut"),            # drip loop + weatherhead in the rain
     (cue("down2") - 0.01, (-2.45, -1.6, 4.05), (MXH - 0.05, MYH, 3.92), 35),
     (cue("meter") - 0.1, (-2.55, -1.45, 1.75), (MXH, -0.2, 1.5), 38),                 # down the pipe to the meter
@@ -1282,8 +1282,8 @@ SHOTS = [
     (cue("a3"), P_(-0.75, -2.0, 1.85), P_(-0.28, 0.2, ROWZ[2]), 35, "cut"),           # a small breaker grabs one bar
     (cue("a4") - 0.01, P_(-0.6, -1.8, 1.8), P_(-0.25, 0.2, ROWZ[2]), 35),
     (cue("a4"), P_(0.80, -2.0, 1.15), P_(0.28, 0.2, (ROWZ[4] + ROWZ[5]) / 2), 35, "cut"),   # a double grabs both
-    (cue("the24") - 0.01, P_(0.62, -1.8, 1.1), P_(0.26, 0.2, (ROWZ[4] + ROWZ[5]) / 2), 35),
-    (cue("the24"), P_(-1.05, -2.3, 1.5), P_(-0.62, 0.25, 1.05), 35, "cut"),           # neutral bar + ground wire
+    (cue("the23") - 0.01, P_(0.62, -1.8, 1.1), P_(0.26, 0.2, (ROWZ[4] + ROWZ[5]) / 2), 35),
+    (cue("the23"), P_(-1.05, -2.3, 1.5), P_(-0.62, 0.25, 1.05), 35, "cut"),           # neutral bar + ground wire
     (cue("ground") - 0.01, P_(-0.95, -2.0, 1.0), P_(-0.62, 0.25, 0.7), 35),
     (cue("ground"), (RX + 0.55, YC - 3.4, 0.15), (RX, YC, -0.55), 28, "cut"),          # ground wire + rod into the dirt
     (cue("so3") - 0.01, (RX + 0.45, YC - 3.0, 0.0), (RX, YC, -0.7), 28),
