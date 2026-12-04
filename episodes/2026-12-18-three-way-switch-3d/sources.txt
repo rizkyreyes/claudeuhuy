@@ -1,0 +1,23 @@
+three-way-switch-3d (3d-79): claim -> source. Generic US residential 3-way switch circuit (power to switch 1, light after switch 2), illustration not to scale.
+Note: WebFetch was blocked in this cloud session (en.wikipedia.org / thisoldhouse.com not in the allowed domains); claims were checked against the search-result excerpts of the pages below.
+
+A 3-way switch has no ON / OFF marking; whether the light is on depends on the position of both switches
+  https://www.thisoldhouse.com/electrical/how-3-way-switches-work
+  https://www.angi.com/articles/what-is-a-three-way-wall-switch.htm
+  https://home.howstuffworks.com/three-way.htm/printable
+3 terminals: one darker "common" screw and two lighter (brass) traveler screws (+ green ground); SPDT: the switch connects the common to one traveler or the other
+  https://www.thisoldhouse.com/electrical/how-3-way-switches-work ; https://engineerfix.com/how-a-3-way-switch-works-wiring-and-operation/
+  https://en.wikipedia.org/wiki/Multiway_switching (changeover / SPDT switch)
+Two travelers run between the switches (red + black of a 3-wire cable); travelers are interchangeable; the incoming hot lands on switch 1's common; switch 2's common feeds the light
+  https://www.bobvila.com/articles/3-way-switch-wiring ; https://www.homedepot.com/c/ah/how-to-wire-a-3-way-switch/9ba683603be9fa5395fab90dd891cd9
+The neutral is spliced through, never on the switch, and goes to the light
+  https://www.bobvila.com/articles/3-way-switch-wiring ("Splice the two neutrals together. Do not attach to the switch.")
+Light on when both switches connect to the same traveler; flipping either one changes the light (any flip, either end)
+  https://en.wikipedia.org/wiki/Multiway_switching ; https://home.howstuffworks.com/three-way.htm/printable
+Four-way (intermediate) switch sits in the traveler run between the two 3-way switches and passes the travelers straight or crosses them over; a 3rd control point
+  https://leviton.com/support/resources/product-support/dimmers-and-switches/switches/what-is-a-4-way-switch
+  https://www.electricaltechnology.org/2012/11/what-is-intermediate-switch-its.html/amp ; https://en.wikipedia.org/wiki/Multiway_switching
+With the light off, one traveler can still be energized (switch 1 routes power to one traveler or the other, whatever the light is doing); turn off the breaker and test before touching
+  https://www.bobvila.com/articles/3-way-switch-wiring ; https://www.thisoldhouse.com/electrical/how-to-diagnose-and-repair-three-way-switch-problems
+  https://finehomebuilding.com/forum/voltage-on-3-way-switch
+Not used (kept out of the script): the NEC 210.70 stairway rule (six risers -> a switch at each floor level; wording differs by code edition), the 4-way's DPDT internals, wire gauges.
