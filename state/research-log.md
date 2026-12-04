@@ -120,3 +120,12 @@
 - vidIQ vidiq_outliers Shorts "well pressure tank bladder pump short cycling": no on-topic US outlier (pump controllers IN 357x, shower air vent 50x). vidiq_instagram_tiktok_outlier_search (since Jun 2026): TikTok @theshortcutlab1 3D well system 421K (402x); IG @modernarchitect68 3D wrong-vs-right vent pipe 6.8M (18.8x); TikTok @pestcontrollahore same format 680K (323x).
 - Web: search extracts (InspectAPedia precharge + short cycling, HomeServe, Tractor Supply, FreshWater Systems).
 - Packaging: vidiq_score_title (short, our channel): "What's Inside a Well Tank" 93, "The Tank That's a Spring of Air" 88, "How a Well Pressure Tank Works" 85. vidIQ ~1,635 credits left.
+
+## 2026-12-04 (cloud ~07:00 UTC) dishwasher-3d (3d-77)
+- vidIQ `vidiq_balance`: 1,640 credits at start.
+- Nexlev `youtube_search` "how a dishwasher works" (shorts, views, US): camera-inside shorts 33M / 4.8M / 1.9M; real-footage "What Happens Inside A Dishwasher?" 481K; 3D explainers 5-7K.
+- vidIQ `vidiq_outliers` (Shorts) "how a dishwasher works inside spray arm": Cutaway Cxg7r-ic8D0 114K 28x (REF), Hooowl 18.6K 5.8x, Telugu 158K 21x.
+- vidIQ `vidiq_instagram_tiktok_outlier_search` (3D dishwasher): IG X-ray dishwasher 744K 853x, @besidon8 2.6M, @decodedtheworld 2.1M ("never fills up"), TikTok @theworlddcd 309K, @instinctthatkills cutting board 7.4M 331x.
+- vidIQ `vidiq_keyword_research` "how does a dishwasher work" US: "how dishwasher works" 42.2K (+58 %), "dishwasher inside" 32K, "how a dishwasher works" 14.2K.
+- Nexlev `get_video_transcript` x3 (NKG0pRwTC5A, Zi351aMKW2E, Cxg7r-ic8D0); vidIQ `vidiq_get_images` x3 thumbnails.
+- Web (WebFetch blocked for howstuffworks/explainthatstuff in this sandbox; WebSearch summaries used): Whirlpool, Maytag, Reviewed, Sears, Consumer Reports, ENERGY STAR, Novonesis, patents.

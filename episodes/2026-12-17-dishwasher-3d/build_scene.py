@@ -896,8 +896,8 @@ def chain(name, pts, m_, t0, t1, enz_m, rsp=2.4):
              tuple(P.at(P.L) + Vector((60.0 * sst(t, T_WASH, 1.4), 0, 0))))
     windows(enz, [(cue("its") - 0.2, DUR + 1)])
     return objs, enz
-ST = [(EX - 56 + 5.2 * i, 8 + 1.5 * math.sin(i * 0.9), 2.2) for i in range(12)]
-PR = [(EX + 4 + 4.4 * i, 30 + 4.0 * math.sin(i * 1.3), 2.2 + 2.5 * (1 + math.cos(i * 1.3))) for i in range(12)]
+ST = [(EX - 46 + 5.2 * i, 8 + 1.5 * math.sin(i * 0.9), 2.2) for i in range(12)]
+PR = [(EX + 16 + 4.4 * i, 30 + 4.0 * math.sin(i * 1.3), 2.2 + 2.5 * (1 + math.cos(i * 1.3))) for i in range(12)]
 STARCH, AMY = chain("Starch", ST, M_STARCH, T_AMY0, T_AMY1, M_AMY)
 PROT, PROE = chain("Protein", PR, M_PROT, T_PRO0, T_PRO1, M_PROTEASE, rsp=2.6)
 EBEAD = [(EX - 120, -8, 4), (EX + 150, -8, 4)]
@@ -954,7 +954,7 @@ SHOTS = [
     (cue("heres") - 0.01, (20, -26, 33), (13, 12, 28), 36),
     (cue("heres"), (10, -200, 62), (10, 28, 48), 30, "cut"),                       # wide kitchen, machine empty
     (cue("water2") - 0.01, (6, -160, 54), (4, 28, 44), 30),
-    (cue("water2"), (-14, -30, 9), (-10, 24, 6), 34, "cut"),                       # water in only at the bottom
+    (cue("water2"), (-18, -30, 9), (-17, 22, 6), 34, "cut"),                       # water in only at the bottom
     (cue("the3"), (7, -14, 9), (0, 28, 5), 40, "cut"),                            # the sump
     (cue("a2") - 0.01, (5, -10, 9), (0, 28, 5), 42),
     (cue("a2"), (-6, -62, 34), (0, 28, 11), 30, "cut"),                            # heater ring
@@ -968,11 +968,11 @@ SHOTS = [
     (cue("after") - 0.01, (-12, -76, 34), (0, 28, 26), 30),
     (cue("after"), D_(14, -120, 60), D_(-4, 0, 50), 30, "cut"),                     # the soap door
     (cue("the14") - 0.01, D_(6, -80, 56), D_(-8, 0, 48), 32),
-    (cue("the14"), E_(-10, -95, 48), E_(-10, 20, 0), 30, "cut"),                   # enzymes
-    (cue("cut"), E_(-26, -48, 24), E_(-26, 10, 2), 32),
-    (cue("break") - 0.01, E_(-10, -46, 24), E_(-10, 12, 2), 32),
-    (cue("break"), E_(22, -44, 26), E_(22, 30, 4), 32, "cut"),
-    (cue("hot") - 0.01, E_(26, -46, 26), E_(26, 30, 4), 32),
+    (cue("the14"), E_(8, -135, 62), E_(8, 20, 0), 30, "cut"),                   # enzymes
+    (cue("cut"), E_(-18, -80, 30), E_(-18, 8, 2), 30),
+    (cue("break") - 0.01, E_(-10, -78, 30), E_(-10, 10, 2), 30),
+    (cue("break"), E_(40, -75, 32), E_(40, 30, 4), 30, "cut"),
+    (cue("hot") - 0.01, E_(44, -78, 32), E_(44, 30, 4), 30),
     (cue("hot"), E_(30, -100, 50), E_(40, 20, 4), 30, "cut"),
     (cue("then2"), (38, -150, 52), (38, 30, 44), 30, "cut"),                       # drain: hose + high loop
     (cue("fresh"), (-18, -26, 9), (-22, 22, 5), 34, "cut"),                       # fresh water in
@@ -1055,7 +1055,7 @@ if FLUID_BAKE: fx.bake_fluid(FL_DOM)
 WP = lambda o: (lambda t: tuple(o.matrix_world.translation))
 AP = {"pool": (-12, 30, 11), "sump": (0, 24, 4), "heater": (13, 21, 11.5), "pump": (16, 38, 4.6), "arm": (lambda t: (12.0, 24.0, 14.0)),
       "arm2": (14, 28, 47.5), "arm3": (8, 28, 77), "filter": (0, 24, 8), "inlet": (-24, 20, 5), "drain": (44, 46, 62), "loop": (48, 46, 82),
-      "plate": (13, 12, 36), "door": (DX - 9, -1, 64), "tablet": WP(TAB), "starch": (EX - 40, 8, 4), "amylase": WP(AMY), "protein": (EX + 24, 30, 6),
+      "plate": (13, 12, 36), "door": (DX - 9, -1, 64), "tablet": WP(TAB), "starch": (EX - 20, 8, 4), "amylase": WP(AMY), "protein": (EX + 40, 30, 6),
       "protease": WP(PROE), "jugsL": (JX - 72, 0, 56), "jugsR": (JX + 62, 0, 82), "tap": (65, 40, 116), "filterR": (65, 34, 100)}
 anchors = {k: [] for k in AP}
 for fr in range(1, FRAMES + 1):
