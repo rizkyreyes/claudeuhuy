@@ -286,3 +286,18 @@ def pbr(tex_id, scale=1.0, dirt=0.0, displace=0.0, name=None):
     except Exception as e:
         _warn(f"pbr {tex_id}", e); bsdf.inputs["Base Color"].default_value = (0.5, 0.5, 0.5, 1)
     return m
+
+
+# 9. Extensions (Rizky 5 Dec 2026): BoltFactory, Extra Mesh Objects, Sun Position ------------------
+EXT = ("boltfactory", "extra_mesh_objects", "sun_position")
+def extensions():
+    """Call right AFTER read_factory_settings (which switches user extensions off). Returns the set enabled.
+    Then: bpy.ops.mesh.bolt_add(...), bpy.ops.mesh.primitive_gear(...), scene.sun_pos_properties (Sun Position)."""
+    ok = set()
+    for e in EXT:
+        try:
+            bpy.ops.preferences.addon_enable(module="bl_ext.blender_org." + e); ok.add(e)
+        except Exception as ex:
+            _warn(f"extension {e}", ex)
+    print(f"[fx] extensions {sorted(ok)}")
+    return ok

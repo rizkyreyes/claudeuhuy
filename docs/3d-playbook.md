@@ -130,3 +130,9 @@ One 8-12 min 16:9 video every 2 weeks, stitched from winning Shorts topics of on
 - **Real scale + imperfections:** model at real metre size, bevel every hard edge (2-5 mm), add seams, screws, gaps, sealant lines, slightly uneven tiles or bricks (random 1-2 mm offset / 0.5 degree rotation).
 - **Light like a photo:** Poly Haven HDRI matching the place (overcast outdoors, interior for in-home), one key light, AgX, depth of field on close-ups, motion blur on.
 - Check stills at 50 %: if a surface still looks plastic, swap the texture or raise dirt before the final render. Note in render-notes.md which ids were used. Render time may rise 10-30 %; that is accepted.
+- **ambientCG (second CC0 source):** write `acg_<AssetId>` in polyhaven.txt (e.g. `acg_Concrete034`, `acg_Rust004`, `acg_Tiles074`; ids from ambientcg.com) and use `fx.pbr("acg_Concrete034", ...)`. Prefer whichever source has the closer match.
+
+## Blender extensions (Rizky 5 Dec 2026; installed on the laptop, Blender 5.3)
+- Installed: **BoltFactory** (`bpy.ops.mesh.bolt_add`, real threaded bolts/nuts), **Extra Mesh Objects** (`bpy.ops.mesh.primitive_gear`, pipes, gems...), **Sun Position** (`scene.sun_pos_properties`: real sun angle for a US place, date and hour). Real Snow is not offered for 5.3: build snow with a displaced, subdivided white mesh + `fx.particles(kind="dust")` flakes.
+- `read_factory_settings` turns extensions off: call `fx.extensions()` right after it. Use bolts on every visible joint/flange/bracket, Sun Position for outdoor shots (e.g. winter afternoon, 3-4 pm, Ohio).
+- Cloud: before check stills run `blender --online-mode -c extension sync` then `blender --online-mode -c extension install -e boltfactory`, `-e extra_mesh_objects`, `-e sun_position`. If that fails, the scene must still build (fx.extensions only warns): guard calls with `if "boltfactory" in fx.extensions()`.
