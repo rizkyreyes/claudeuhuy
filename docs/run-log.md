@@ -1217,3 +1217,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Covers: 3 fal.ai heroes first try; A suggested (B has a cap on the pipe top: weakest match). vidIQ titles: "Why Is There a Pipe on Your Roof?" 95 (main), "How Plumbing Vents Work" 81 (backup), "The Pipe That Lets Your Drains Breathe" 84. "How It's Built #71".
 - Open for the laptop: rigid bake (ice 64.6-67 s); on GPU check: the half-cut pipes read as open (inside darker than outside), the water slug beads in the drain under the slab (24-28 s), the green gas reads as gas not slime, the pull-back in the hook (2.2-5.1 s) does not pass through the roof deck.
 - Run stop (cloud ~10:35 UTC, 4 Dec): 3 episodes this run (3d-79, 3d-80, 3d-81). Stopped before 3d-82 to keep quality: the session context is very long, and a second ElevenLabs take is still blocked by the session's permission check (VOs can only be trimmed or padded). Next run continues with 3d-82 double-pane-window-3d. vidIQ ~1,490 credits. Step 9: no carousel due (c28 slot Mon 7 Dec 9 AM ET = 14:00 UTC is ~75 h away; the run after ~02:00 UTC 5 Dec makes it).
+
+## 2026-12-04 (laptop) inside-your-chimney-3d
+- Approved cover A, scheduled for Fri 4 Dec 2026 PM: TikTok 6b12b08b04d377759a79c264, YT 6b12b08e56edb1c1ee3de3c9, IG manual. FB 6b12b091de3aca96b11d4186
