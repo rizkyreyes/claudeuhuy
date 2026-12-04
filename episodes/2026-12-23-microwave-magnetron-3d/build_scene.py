@@ -933,6 +933,7 @@ def microwave(name, s, loc, door_root_open=None, cut=False):
     zrot(TT, spin_ang); P["tt"] = TT
     return P
 KM = microwave("K", 1.0, (0, 6, 0), cut=True)
+zrot(KM["tt"], SPIN)                                  # the kitchen plate keeps turning (the CTA asks about it)
 # door on the K microwave: frame + perforated window (light from the lit cavity shows through), control panel on the right
 box("KDoorFrameT", -28, 12, 4.4, 6.0, 26, 32, M_CASE); box("KDoorFrameB", -28, 12, 4.4, 6.0, 0, 6, M_CASE)
 box("KDoorFrameL", -28, -24, 4.4, 6.0, 6, 26, M_CASE); box("KDoorFrameR", 8, 12, 4.4, 6.0, 6, 26, M_CASE)
