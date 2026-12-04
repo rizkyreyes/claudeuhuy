@@ -1,0 +1,9 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Tile": {"tex": "granite_tile", "scale": 1.0, "dirt": 0.15},
+  "Subfloor": {"tex": "plywood", "scale": 1.0, "dirt": 0.2},
+  "Stud": {"tex": "plywood", "scale": 1.0, "dirt": 0.1}
+ },
+ "shake": [[6.6, 7.8, 0.4, "THE_CLOSEUP"]]
+}
