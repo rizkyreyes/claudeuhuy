@@ -146,3 +146,11 @@
 - vidIQ `vidiq_keyword_research` "gfci outlet" US: "how to wire a gfci outlet" ~9.1K/mo, "gfci outlet keeps tripping" ~4.5K/mo.
 - Nexlev `watch_youtube_video_and_ask` n9DpBhcJTOE; vidIQ `vidiq_get_images` thumbnail; vidIQ `vidiq_score_title` x3 (89 / 82 / 82).
 - Web: WebSearch summaries of EC&M, HowStuffWorks, HyperPhysics, OCWR, IAEI, Mike Holt, Leviton, Family Handyman, GFCI patents.
+
+## 2026-12-04 (cloud ~10:25 UTC) plumbing-vent-3d (3d-81)
+- Nexlev `youtube_search` "plumbing vent pipe on roof why" (shorts, views, US): framing-stage vent install 217K, "sinks gurgling, toilets bubbling, faint sewer smell" 205K, "How Plumbing Vents Work" 160K (watched), "Plumbing Vents.." 96K; 3D vent explainers < 3.2K.
+- vidIQ `vidiq_outliers` (Shorts) "plumbing vent stack how it works 3d": BuildWise Academy drainage 1.4M (19x), Engr WASEEM RAJA 853K (163x), HowYouBuild toilet 3D 820K (64x), BlueCollarNerd "Roof Vents" 101K (88x).
+- vidIQ `vidiq_instagram_tiktok_outlier_search`: IG @roomorastudio2 10.6M (3,189x, REF), @modernarchitect68 6.8M, @shagun.gherde 2.7M, @instinctthatkills 1.4M (106x); TikTok @barbara.venegattie sewer line 2M (676x), @1hidden_by_design roof 5.2M.
+- vidIQ `vidiq_keyword_research` "plumbing vent" US: all variants < 750/mo.
+- Nexlev `watch_youtube_video_and_ask` eJ7AP7aA9_I; vidIQ `vidiq_get_images` (YouTube thumb + IG cover); vidIQ `vidiq_score_title` x3 (95 / 84 / 81).
+- Web: WebSearch summaries of Hunker, HomeTips, InspectAPedia, Liberty Home Guard, This Old House, Star Tribune, ICC venting brochure, IRC 2024 (Jaspector).
