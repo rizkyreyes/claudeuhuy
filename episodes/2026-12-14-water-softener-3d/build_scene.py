@@ -1119,6 +1119,7 @@ save = arg("--save")
 if save: bpy.ops.wm.save_as_mainfile(filepath=os.path.abspath(save))
 out = arg("--out", os.path.join(HERE, "checks"))
 if not os.path.isabs(out): out = os.path.join(HERE, out)
+fx.upgrade(os.path.join(os.path.dirname(os.path.abspath(__file__)), "upgrade.json"))   # Rizky 5 Dec 2026 retrofit
 if "--stills" in ARGS:
     os.makedirs(out, exist_ok=True)
     r.resolution_percentage = int(arg("--pct", "25"))

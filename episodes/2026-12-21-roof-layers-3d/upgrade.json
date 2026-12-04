@@ -1,0 +1,20 @@
+{
+ "unit_m": 1.0,
+ "materials": {
+  "Deck": {
+   "tex": "plywood",
+   "scale": 1.0,
+   "dirt": 0.2
+  },
+  "AtticFloor": {
+   "tex": "plywood",
+   "scale": 1.0,
+   "dirt": 0.25
+  },
+  "Bark": {
+   "tex": "bark_brown_01",
+   "scale": 1.0,
+   "dirt": 0.0
+  }
+ }
+}

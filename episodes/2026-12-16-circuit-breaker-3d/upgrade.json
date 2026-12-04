@@ -1,0 +1,18 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Counter": {
+   "tex": "granite_tile",
+   "scale": 1.0,
+   "dirt": 0.05
+  }
+ },
+ "shake": [
+  [
+   0.94,
+   2.2,
+   0.35,
+   "THE_CLOSEUP"
+  ]
+ ]
+}

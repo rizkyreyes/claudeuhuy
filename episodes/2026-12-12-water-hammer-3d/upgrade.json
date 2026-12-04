@@ -1,0 +1,18 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Plywood": {
+   "tex": "plywood",
+   "scale": 1.0,
+   "dirt": 0.2
+  }
+ },
+ "shake": [
+  [
+   6.3,
+   7.6,
+   0.5,
+   "THE_CLOSEUP"
+  ]
+ ]
+}

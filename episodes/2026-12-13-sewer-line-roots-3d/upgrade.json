@@ -1,0 +1,33 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "MainConcrete": {
+   "tex": "concrete",
+   "scale": 0.6,
+   "dirt": 0.4
+  },
+  "Concrete": {
+   "tex": "concrete",
+   "scale": 0.6,
+   "dirt": 0.35
+  },
+  "Asphalt": {
+   "tex": "asphalt_02",
+   "scale": 0.5,
+   "dirt": 0.2
+  },
+  "Bark": {
+   "tex": "bark_brown_01",
+   "scale": 1.0,
+   "dirt": 0.0
+  }
+ },
+ "shake": [
+  [
+   22.94,
+   24.0,
+   0.4,
+   "THE_CLOSEUP"
+  ]
+ ]
+}

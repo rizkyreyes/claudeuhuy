@@ -1,0 +1,25 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Soil": {
+   "tex": "excavated_soil_wall",
+   "scale": 0.6,
+   "dirt": 0.1
+  },
+  "WoodFloor": {
+   "tex": "wood_floor_worn",
+   "scale": 1.0,
+   "dirt": 0.1
+  },
+  "BasementFloor": {
+   "tex": "concrete",
+   "scale": 0.6,
+   "dirt": 0.3
+  },
+  "Roof": {
+   "tex": "grey_roof_01",
+   "scale": 1.0,
+   "dirt": 0.2
+  }
+ }
+}

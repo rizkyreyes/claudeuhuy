@@ -1,0 +1,25 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Soil": {
+   "tex": "excavated_soil_wall",
+   "scale": 0.6,
+   "dirt": 0.1
+  },
+  "Slab": {
+   "tex": "concrete",
+   "scale": 0.6,
+   "dirt": 0.35
+  },
+  "Shingles": {
+   "tex": "grey_roof_01",
+   "scale": 1.0,
+   "dirt": 0.2
+  },
+  "RoofDeck": {
+   "tex": "plywood",
+   "scale": 1.0,
+   "dirt": 0.2
+  }
+ }
+}

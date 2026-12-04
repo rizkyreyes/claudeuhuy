@@ -1,0 +1,23 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "GarageFloor": {
+   "tex": "concrete",
+   "scale": 0.6,
+   "dirt": 0.35
+  },
+  "Driveway": {
+   "tex": "concrete",
+   "scale": 0.6,
+   "dirt": 0.35
+  }
+ },
+ "shake": [
+  [
+   49.3,
+   52.2,
+   0.6,
+   "THE_CLOSEUP"
+  ]
+ ]
+}

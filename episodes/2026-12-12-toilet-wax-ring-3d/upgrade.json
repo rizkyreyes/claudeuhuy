@@ -1,0 +1,15 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Planks": {
+   "tex": "wood_floor_worn",
+   "scale": 1.0,
+   "dirt": 0.1
+  },
+  "Plywood": {
+   "tex": "plywood",
+   "scale": 1.0,
+   "dirt": 0.2
+  }
+ }
+}
