@@ -1405,3 +1405,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 
 ## 2026-12-05 (laptop) outlet-ground-pin-3d
 - Approved cover undefined, scheduled for Thu 10 Dec 2026 PM: TikTok undefined, YT undefined, IG undefined. 
+
+## 2026-12-05 (laptop) radon-mitigation-3d
+- Approved cover undefined, scheduled for Fri 11 Dec 2026 AM: TikTok undefined, YT undefined, IG undefined. 
