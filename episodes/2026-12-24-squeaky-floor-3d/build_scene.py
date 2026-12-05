@@ -656,11 +656,11 @@ else: fx.bake_rigid(max(1, F(T_CHIP) - 3), FRAMES)
 print("[fx] fluid not used: no liquid in the story (moisture and warm air are keyed beads)")
 
 # ================= export =================
-AP = {"h_board": (14, PAD_Y, 0.3), "h_finish": (-20, -100, -0.9 + 7.0), "h_finish0": (-20, -100, -0.9), "h_subfloor": (-30, -100, Z_J + SUB_T / 2), "h_joist": (J_X[4], -100, Z_J - J_H / 2),
+AP = {"h_board": (14, PAD_Y, 0.3), "h_finish": (25, -100, -0.9 + 7.0), "h_finish0": (-20, -100, -0.9), "h_subfloor": (5, -100, Z_J + SUB_T / 2), "h_joist": (J_X[4], -100, Z_J - J_H / 2),
       "h_window": (90, 298, 150), "h_register": (-85, 260, 1),
-      "x_nail": (XX + NAIL_X, -1, -14), "x_gap": (XX + 30, -1, -1.0), "x_sheet": (XX - 80, -1, XST / 2), "x_joist": (XX, -1, -50), "x_nail2": (XX + NAIL2_X, -1, XST + XFT + 6),
+      "x_nail": (XX + NAIL_X, -1, -14), "x_gap": (XX + 6, -1, -1.0), "x_sheet": (XX - 80, -1, XST / 2), "x_joist": (XX, -1, -50), "x_nail2": (XX + NAIL2_X, -1, XST + XFT + 6),
       "x_screw": (XX + NAIL2_X, -1, -12), "x_shim": (XX + 18, -1, -1.6), "x_pad": (XX + 22, -14, XST + XFT + 2),
-      "n_floor": (NX, 200, NZ), "n_clamp": (NX + 18, -101, NZ - 4), "n_nail": (NX + 9.5, -100, 33), "f_shim": (FX_ + 10, -9, FZ - 1.3), "f_gap": (FX_ - 3, -30, FZ - 1.3)}
+      "n_floor": (NX, 200, NZ), "n_clamp": (NX + 8.2, -101, 30), "n_nail": (NX + 9.5, -100, 33), "f_shim": (FX_ + 10, -9, FZ - 1.3), "f_gap": (FX_ - 3, -30, FZ - 1.3)}
 anchors = {k: [] for k in AP}
 for fr in range(1, FRAMES + 1):
     scene.frame_set(fr)
