@@ -1,7 +1,7 @@
 # Publish pack: sewer-line-roots-3d (3d-70), target Sun 13 Dec 2026 PM
 
 Nothing is posted until Rizky says "setuju" on the final video + caption. PM video of Sun 13 Dec (AM = 3d-69 fire-hydrant-3d, which teases this one: "NEXT: ROOTS IN YOUR SEWER PIPE"). Check Buffer first.
-Ends on "NEXT: HEAT FROM FREEZING AIR" = 3d-71 heat-pump-winter-3d (Mon 14 Dec AM): keep it the next episode posted after this one.
+Ends on "NEXT: WELDING UNDER THE SEA" = 3d-101 underwater-welding-3d (Sat 12 Dec PM, inserted 5 Dec; it then teases 3d-71 heat-pump-winter-3d with "NEXT: HEAT FROM FREEZING AIR"): keep it the next episode posted after this one. timeline.js changed 5 Dec: re-run it on the laptop before assembly.
 REF: Civil Studyline "How Tree Roots Can Damage Building Foundations" (2i7tZoDmhc8, 39.1K 9.5x on YouTube, 703K 45.5x on TikTok) for the yard cross-section register (format only, our words, our render).
 
 ## YouTube title (21 Nov rule: ~30 chars, no hashtags)

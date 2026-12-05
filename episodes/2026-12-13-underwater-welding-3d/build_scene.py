@@ -1012,8 +1012,9 @@ except Exception: pass
 PIPE = cyl("Pipeline", PR, 5200, "X", (0, PY, PZ), M_PIPE, seg=64)
 BAND = cyl("JointBand", PR + 0.4, 46, "X", (0, PY, PZ), M_BARE, seg=64)
 BAND2 = cyl("JointBand2", PR + 0.4, 46, "X", (1800, PY, PZ), M_BARE, seg=64)
-GIRTH = torus("GirthWeld", PR + 0.5, 1.4, M_BEAD, (0, PY, PZ)); GIRTH.rotation_euler = (0, DEG(90), 0)
-GIRTH2 = torus("GirthWeld2", PR + 0.5, 1.4, M_BEAD, (1800, PY, PZ)); GIRTH2.rotation_euler = (0, DEG(90), 0)
+M_GIRTH = mat("GirthBead", (0.45, 0.42, 0.40), rough=0.4, metallic=1.0, emit_rgb=MOLT)[0]; bsdf_of(M_GIRTH).inputs["Emission Strength"].default_value = 0.06
+GIRTH = torus("GirthWeld", PR + 0.5, 1.4, M_GIRTH, (0, PY, PZ)); GIRTH.rotation_euler = (0, DEG(90), 0)
+GIRTH2 = torus("GirthWeld2", PR + 0.5, 1.4, M_GIRTH, (1800, PY, PZ)); GIRTH2.rotation_euler = (0, DEG(90), 0)
 for j, sx in enumerate((-600, 600, 1250, 2400, -1500)):
     rbox(f"Sleeper{j}", sx - 40, sx + 40, PY - 70, PY + 70, -6, PZ - PR + 3, 2.0, M_SLEEP)
 # jacket leg + braces behind, with barnacle bumps (scatter)
@@ -1288,7 +1289,7 @@ for k in range(30):
 glowc(B_BEADS, [(0, 0.5, MOLT), (T_IN - 0.01, 0.5, MOLT), (T_IN, 0, MOLT), (T_MELT, 1.0, MOLT), (T_THE14 - 0.3, 0.6, MOLT), (T_THE14, 0, MOLT),
                 (T_BUT, 0.5, MOLT), (T_H2, 0.5, MOLT), (T_COLD - 0.1, 0.5, MOLT), (cue("quenches") + 0.1, 1.2, (0.30, 0.80, 1.0)),
                 (cue("quenches") + 0.9, 0.35, (0.30, 0.80, 1.0)), (T_FOR2, 0, (0.30, 0.80, 1.0))])
-glowc(B_BEAD, [(0, 0, MOLT), (T_MELT, 1.5, MOLT), (T_THE14, 0, MOLT)])
+glowc(B_BEAD, [(0, 0, MOLT), (T_MELT - 0.01, 0, MOLT), (T_MELT, 1.5, MOLT), (T_THE14, 0, MOLT)])
 bm = bmesh.new(); rnd = random.Random(41)
 for k in range(5):
     x_ = rnd.uniform(-18, 18); z_ = rnd.uniform(-30, 0); pts = [(x_, z_)]
@@ -1496,8 +1497,8 @@ SHOTS = [
     (T_ARC2 - 0.01, (104, -165, 92), (-12, 8, 72), 30),
     (T_ARC2, (MX + 45, -235, 42), (MX, 0, 20), 40, "cut"),                                      # macro: the arc inside its gas bubble
     (T_IN - 0.01, (MX + 25, -195, 36), (MX, 0, 20), 40),
-    (T_IN, (70, -170, 98), (-8, -5, 70), 34, "cut"),                                            # the diver's hand, holder, rod
-    (T_ROD - 0.01, (60, -150, 92), (-6, 0, 68), 34),
+    (T_IN, (40, -190, 100), (-24, -10, 80), 34, "cut"),                                            # the diver's hand, holder, rod
+    (T_ROD - 0.01, (34, -172, 96), (-22, -8, 78), 34),
     (T_ROD, (MX + 120, -215, 70), (MX, 0, 36), 40, "cut"),                                       # rod section: core, flux, coat
     (T_TOUCH - 0.01, (MX + 95, -200, 64), (MX, 0, 34), 40),
     (T_TOUCH, (MX + 30, -175, 32), (MX, 0, 16), 40, "cut"),                                     # touch, gap, arc
@@ -1594,7 +1595,7 @@ print("[fx] fluid not used: the sea is a volume everywhere; the gas bubble and t
 # ================= export =================
 W2 = DV2["W"]
 AP = {"arc": tuple(P_ARC + Vector((0, -2, 0))), "diver": tuple(DV["helmet"] + Vector((0, -6, 8))), "holder": tuple(DV["holder"]), "rod_s0": tuple(P_ARC.lerp(DV["holder"], 0.5)),
-      "pipe": (220, PY - PR - 2, PZ + 10), "cable": tuple(Vector((-150, -128, 420))),
+      "pipe": (220, PY - PR - 2, PZ + 10), "cable": (-125, -115, 140),
       "bubble": lambda t: (MX - 0.7 * max(4.0, bub_r(t)), -2, 4 + 0.75 * max(4.0, bub_r(t))), "arc_m": (MX, -2, 6),
       "core": lambda t: (MX - 3, -1, rod_tip(t) + 60), "flux": lambda t: (MX - 8.5, -1, rod_tip(t) + 40), "coat": lambda t: (MX + 11.8, -1, rod_tip(t) + 22),
       "steel": (MX - 120, -1, -25), "gap": (MX - 2, -2, 8), "weld": (MX + 12, -1, -12), "slag": (MX + 24, -1, 12), "pool": (MX + 14, -2, 2),
