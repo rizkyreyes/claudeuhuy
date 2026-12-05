@@ -10,3 +10,5 @@ Note: the AI bulbs are not visibly cut in half (glass shown whole, transparent) 
 pos A: center 440
 pos B: center 440
 pos C: center 440
+
+Redone 5 Dec 2026 (Rizky: the named object must be visible): new heroes from Google Flow, Nano Banana 2.1, 9:16, 0 credits, prompts in make_covers.sh (A/B/C order may differ from the prompt letters). Old fal heroes kept as cover/hero_X_fal.png. New bold title style.
