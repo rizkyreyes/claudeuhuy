@@ -227,3 +227,10 @@
 - Nexlev `watch_youtube_video_and_ask` on REF 361jR5zgkzE (6 s 2D ondol cross-section, heat band = aha). vidIQ `vidiq_get_images` REF + 2 covers (free).
 - vidIQ `vidiq_keyword_research` "how does radiant floor heating work" US: radiant variants < 750/mo; "underfloor heating" 61K, "heated floor" 29.7K (-72 %). 5 credits.
 - Run outliers reused: state/outliers-2026-12-04-run.md.
+
+## 2026-12-05 ~04:00 UTC (cloud) downspout-drain-3d (3d-95)
+- Nexlev `youtube_search` shorts US by views "buried downspout drain pop up emitter": gSCpFfgovkY 2.9M (REF), FSvZRDsuvjM 830K, gutter cleaning underground 185K, pop-up old school 165K, AJ waterproofing 117K, pop-up yard drain 116K; explainers 1.5-2.2K.
+- REF watched (Nexlev `watch_youtube_video_and_ask`), covers via vidIQ `vidiq_get_images` (REF + FSvZRDsuvjM, free).
+- vidIQ `vidiq_keyword_research` "downspout drainage" US: all variants < 750/mo (5 credits). `vidiq_score_title` x2 (10 credits). Balance 1,244 before titles.
+- Run outliers reused from state/outliers-2026-12-04-run.md (< 12 h).
+- Web: WebSearch summaries (USGS rain/roof table, TWDB, PNNL BASC gutters + final grade, DOE BSESC, IRC R801.3 via jaspector, ICC BSJ, InspectAPedia, Ask the Builder, Engineer Fix, MN 4715.2400, NDS, Bob Vila).
