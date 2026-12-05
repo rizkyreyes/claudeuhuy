@@ -1,0 +1,23 @@
+{
+  "slides": [
+    { "type": "cover", "bg": "bg/cover.jpg", "title": "5 dry winter air myths most homes believe", "sub": "Swipe" },
+    { "type": "myth", "bg": "bg/humid.jpg", "myth": "In winter, the more humidity the better.",
+      "fact": "The EPA says keep indoor humidity below 60%, ideally 30 to 50%. Above 60%, moisture starts condensing on surfaces and mold can grow.",
+      "source": "U.S. EPA" },
+    { "type": "myth", "bg": "bg/tap.jpg", "myth": "Tap water is fine in any humidifier.",
+      "fact": "Ultrasonic and impeller humidifiers spray the minerals in tap water into the air. That's the white dust on your furniture. The EPA suggests distilled water.",
+      "source": "U.S. EPA" },
+    { "type": "myth", "bg": "bg/window.jpg", "myth": "Wet, foggy windows in winter mean your windows are bad.",
+      "fact": "Water on the inside of the glass usually means your indoor air is too humid for how cold it is outside. NDSU Extension says keep it under 40% in winter.",
+      "source": "NDSU Extension" },
+    { "type": "myth", "bg": "bg/furnace.jpg", "myth": "Your furnace sucks the moisture out of the air.",
+      "fact": "It doesn't remove any water. Cold outdoor air holds very little moisture, and once it leaks in and warms up, its relative humidity drops way down.",
+      "source": "UW-Madison weather scientists" },
+    { "type": "myth", "bg": "bg/tank.jpg", "myth": "Just top off the humidifier when the tank runs low.",
+      "fact": "The EPA says empty, wipe dry and refill portable humidifiers daily, and scrub the tank every third day so scale and microbes don't build up.",
+      "source": "U.S. EPA" },
+    { "type": "end", "bg": "bg/end.jpg", "title": "Which one did you believe?",
+      "cta": "Follow for the real reason behind everyday stuff",
+      "sources": ["U.S. EPA", "NDSU Extension", "UW-Madison SSEC", "UAF Geophysical Institute"] }
+  ]
+}
