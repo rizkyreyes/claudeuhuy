@@ -961,7 +961,7 @@ box("Fascia", 1.0, HOUSE_X1 + 0.4, -0.47, -0.43, HZ - 0.25, HZ - 0.02, M_TRIM)
 # interior: shower stall against the front wall, right of the section (the moisture source)
 SHX0, SHX1 = WX + 0.25, WX + 1.25
 box("ShowerBase", SHX0, SHX1, Y_DW1, Y_DW1 + 0.9, 0.02, 0.10, M_TILE)
-box("ShowerTileBack", SHX0, SHX1, Y_DW1, Y_DW1 + 0.01, 0.10, 2.0, M_TILE)
+box("ShowerTileBack", SHX0 - 0.3, SHX1 + 0.3, Y_DW1, Y_DW1 + 0.01, 0.10, HZ, M_TILE)
 box("ShowerGlassSide", SHX0 - 0.01, SHX0, Y_DW1, Y_DW1 + 0.9, 0.10, 2.0, M_GLASS)
 box("ShowerHead", SHX0 + 0.45, SHX0 + 0.55, Y_DW1 + 0.01, Y_DW1 + 0.18, 1.85, 1.90, M_NAIL)
 # shrubs + far trees (Geometry Nodes scatter on the lawns)
@@ -1280,8 +1280,8 @@ SHOTS = [
     (T_FIB1 - 0.01, (MX - 0.1, -1.1, 0.08), (MX, 0.0, 0.0), 42),
     (T_FIB1, (0.9, 1.8, 1.2), (1.0, 0.0, 1.1), 30, "cut"),                                   # vapor retarder film unrolls
     (T_NOVR - 0.01, (0.95, 1.7, 1.2), (1.0, 0.0, 1.1), 30),
-    (T_NOVR, (2.7, 2.6, 1.6), (1.75, 0.0, 1.15), 26, "cut"),                                 # film gone, shower vapor drifts in
-    (T_COLD - 0.01, (2.5, 2.3, 1.5), (1.6, 0.0, 1.1), 26),
+    (T_NOVR, (3.7, 2.9, 1.6), (2.0, 0.0, 1.15), 24, "cut"),                                 # film gone, shower vapor drifts in
+    (T_COLD - 0.01, (3.5, 2.6, 1.5), (1.9, 0.0, 1.1), 24),
     (T_COLD, (BAYX + 0.35, 0.65, 1.05), (BAYX, 0.0, 0.9), 35, "cut"),                        # cold sheathing, condensation
     (T_THATS - 0.01, (BAYX + 0.32, 0.58, 0.8), (BAYX, 0.0, 0.6), 35),
     (T_THATS, (BAYX + 0.22, 0.80, 0.80), (BAYX, 0.0, 0.38), 32, "cut"),                      # rot + chips at the plate
@@ -1368,10 +1368,10 @@ AP = {"siding": L(-0.46, 1.55, Y_SD0 - 0.004, 1.75), "wrap": L(-0.30, 0.55, Y_WR
       "dim": (STUDX[1] + OC / 2 + SW / 2, -0.03, 1.25), "nails": L(-0.16, STUDX[2] + SW / 2, Y_SH0 - 0.003, 1.36),
       "rack": lambda t: (KX + WX / 2 + RACK(t), 0.0, HZ), "kframe": (KX + 0.2, 0.0, 1.2), "wallwind": (0.2, -0.05, 1.8),
       "wrapedge": (0.0, Y_WR, 1.25), "osbedge": (0.0, -0.005, 0.85), "studedge": (0.0, SD / 2, 0.6),
-      "shower": (SHX0 + 0.5, Y_DW1 + 0.4, 1.7), "bay": (BAYX, 0.004, 1.1), "cold": (BAYX - 0.05, 0.003, 1.3), "drops": (BAYX, 0.004, 0.7),
-      "rot": (BAYX, SD / 2, SW), "fiber": (MX + 0.15, -0.2, 0.2), "air": (MX - 0.1, -0.2, -0.1), "heat": (MX - 0.6, -0.05, 0.25),
+      "shower": (SHX0 + 0.5, Y_DW1 + 0.4, 1.7), "bay": (BAYX, 0.004, 1.1), "cold": (BAYX - 0.05, 0.003, 0.95), "drops": (BAYX, 0.004, 0.55),
+      "rot": (BAYX, 0.003, 0.25), "fiber": (MX + 0.15, -0.2, 0.2), "air": (MX - 0.1, -0.2, -0.1), "heat": (MX - 0.22, -0.05, 0.25),
       "crystals": (GX - 0.6, 0.0, 0.8), "core": (GX - 0.6, 0.0, 0.45), "flames": (1.0, Y_DW1 + 0.25, 0.5),
-      "hot": (0.0, Y_DW1, 1.05), "cool": (0.0, Y_DW0 - 0.002, 0.85), "house": (2.6, 0.0, 1.5), "wallsec": (1.0, -0.03, 1.3)}
+      "hot": (0.0, Y_DW1, 0.98), "cool": (0.0, Y_DW0 - 0.002, 1.02), "house": (2.6, 0.0, 1.5), "wallsec": (1.0, -0.03, 1.3)}
 anchors = {k: [] for k in AP}
 for fr in range(1, FRAMES + 1):
     scene.frame_set(fr); t = (fr - 1) / FPS
