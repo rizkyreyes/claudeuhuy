@@ -1,0 +1,57 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Clay": {
+   "tex": "excavated_soil_wall",
+   "scale": 0.6,
+   "dirt": 0.3
+  },
+  "FirmSoil": {
+   "tex": "brown_mud_dry",
+   "scale": 0.8,
+   "dirt": 0.4
+  },
+  "FootingR": {
+   "tex": "concrete",
+   "scale": 1.0,
+   "dirt": 0.3
+  },
+  "StemWallR": {
+   "tex": "concrete",
+   "scale": 1.0,
+   "dirt": 0.3
+  },
+  "Lawn": {
+   "tex": "leafy_grass",
+   "scale": 1.0,
+   "dirt": 0.1
+  },
+  "Roof": {
+   "tex": "grey_roof_01",
+   "scale": 1.0,
+   "dirt": 0.3
+  }
+ },
+ "sun": {
+  "lat": 40.0,
+  "lon": -83.0,
+  "utc": -5,
+  "month": 12,
+  "day": 27,
+  "hour": 14.5
+ },
+ "shake": [
+  [
+   0.0,
+   2.0,
+   0.3,
+   "THE_CLOSEUP"
+  ],
+  [
+   7.5,
+   8.7,
+   0.6,
+   "THE_CLOSEUP"
+  ]
+ ]
+}
