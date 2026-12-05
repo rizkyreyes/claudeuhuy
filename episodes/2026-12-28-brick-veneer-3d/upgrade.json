@@ -1,0 +1,13 @@
+{
+ "unit_m": 1.0,
+ "materials": {
+  "Foundation": {"tex": "concrete_floor_worn_001", "scale": 1.0, "dirt": 0.35},
+  "Lawn": {"tex": "leafy_grass", "scale": 1.0, "dirt": 0.1},
+  "Street": {"tex": "asphalt_02", "scale": 1.0, "dirt": 0.3},
+  "Roof": {"tex": "grey_roof_01", "scale": 1.0, "dirt": 0.3},
+  "RoomPaint": {"tex": "painted_plaster_wall", "scale": 1.0, "dirt": 0.15},
+  "SideBrick": {"tex": "red_brick_03", "scale": 0.5, "dirt": 0.3}
+ },
+ "sun": {"lat": 40.0, "lon": -83.0, "utc": -5, "month": 12, "day": 28, "hour": 14.5},
+ "shake": [[0.0, 2.0, 0.3, "THE_CLOSEUP"], [41.3, 42.3, 0.3, "THE_CLOSEUP"]]
+}
