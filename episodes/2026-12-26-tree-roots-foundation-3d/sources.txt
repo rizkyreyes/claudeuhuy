@@ -1,0 +1,63 @@
+# tree-roots-foundation-3d (3d-96) — claims -> sources (checked 5 Dec 2026, cloud)
+# WebFetch/curl were blocked in this session for wikipedia, rhs.org.uk, nhbc-standards.co.uk, hort.ifas.ufl.edu, web.mit.edu, geoinstitute.org:
+# every claim below was checked on WebSearch summaries of these pages and kept only where two or more agree.
+
+Hook "A tree can crack your house without its roots ever touching it" / "It drinks the water out of the clay under your footing" (indirect damage = soil drying, not root pressure)
+- RHS, trees near buildings (trees dry the soil below foundations, soil shrinks -> subsidence + structural cracking; roots unlikely to directly penetrate sound footings): https://www.rhs.org.uk/plants/types/trees/near-buildings
+- Woodland Trust, subsidence and trees (roots take up enough moisture to dry and shrink clay): https://www.woodlandtrust.org.uk/protecting-trees-and-woods/subsidence-and-trees/
+- BRE Digest 298 "Low-rise building foundations: the influence of trees in clay soils" (soil shrinkage from water removal by trees -> subsidence; moisture recovery after removal -> heave): https://www.thenbs.com/publicationindex/documents/details?DocId=247147&Pub=BRE
+- ASCE Geo-Institute, "Living With Shrink/Swell Soils" (roots next to/under the foundation dry the soil -> non-uniform settlement): https://geoinstitute.org/sites/default/files/inline-files/LivingWithShrinkSwellSoils_updated.pdf
+
+"Clay holds water between tiny flat grains. Wet clay swells. Dry clay shrinks, and the ground drops."
+- Arizona Geological Survey, problem soils (smectite clay swells when wetted, shrinks as it dries): https://azgs.arizona.edu/center-natural-hazards/problem-soils
+- NRC Canadian Building Digest 184 (volume-changing clay subsoils = most costly natural hazard to buildings on shallow foundations in Canada and the US): https://web.mit.edu/parmstr/Public/NRCan/CanBldgDigests/cbd184_e.html
+- USDA NRCS soil properties (shrink-swell potential = relative volume change with moisture; high = hazard to structures): https://efotg.sc.egov.usda.gov/references/Delete/2007-12-15/soilpropqual.htm
+- Wikipedia "Shrink-swell capacity" + citations (clay particles are platy, water between them): https://en.wikipedia.org/wiki/Shrink%E2%80%93swell_capacity
+
+"A big tree pulls water through its roots all summer, and those roots can spread far past its branches"
+- Colorado State University Extension, diagnosing root and soil disorders (roots reach well past the drip line): https://extension.colostate.edu/resource/diagnosing-root-and-soil-disorders-on-landscape-trees
+- University of Illinois Extension, where tree roots grow (roots spread beyond the drip line, mostly near the surface): https://extension.illinois.edu/blogs/good-growing/2026-06-05-where-tree-roots-grow
+- Oklahoma State Extension (roots can spread well beyond the canopy, soil dependent): https://extension.okstate.edu/announcements/grow-gardening-columns/2026/august-2-2026
+  (No multiple on screen: CSU says ~1.5x tree height, OSU up to 3x canopy width -> sources differ, so "far past its branches" only.)
+- ASCE paper on Selfridge AFB (tree transpiration in the growing season extracted ground water -> clay shrinkage -> shallow footings near large trees settled differentially): https://ascelibrary.com/doi/10.1061/JSFEAQ.0000914
+
+"In a long dry spell, they dry out the clay under the house. The soil shrinks, and the shallow footing on that side sinks with it. The rest of the house stays put, and that uneven drop tears the wall."
+- RHS (most likely during prolonged drought; older buildings with shallow foundations most at risk): https://www.rhs.org.uk/plants/types/trees/near-buildings
+- UK Financial Ombudsman, subsidence and ground movement (vegetation dries clay, particularly during long, hot summers): https://www.financial-ombudsman.org.uk/consumers/complaints-can-help/insurance/home-insurance/subsidence-types-ground-movement
+- CMHC About Your House CE31 "Understanding and dealing with interactions between trees, sensitive clay soils and foundations" (trees draw moisture especially in droughts -> shrinkage + differential settlement): https://publications.gc.ca/site/eng/405103/publication.html
+- ASCE Geo-Institute (non-uniform foundation settlement): see above
+
+"Cracks show up around doors and windows, often diagonal and wider at the top. In brick, they follow the mortar."
+- RHS (cracks most likely around windows and doors): https://www.rhs.org.uk/plants/types/trees/near-buildings
+- Woodland Trust (subsidence cracks diagonal, wider at the top than the bottom): https://www.woodlandtrust.org.uk/protecting-trees-and-woods/subsidence-and-trees/
+- Howden insurance, subsidence (cracks often appear diagonally after a hot, dry summer as clay under the foundations dries and shrinks): https://www.howdeninsurance.co.uk/private-client/risk-management/subsidence-what-do-you-need-to-look-out-for/
+- InspectAPedia foundation crack types (stair-step cracks along mortar joints; settlement cracks wider at the top): https://inspectapedia.com/structure/Foundation_Crack_Types.php
+
+"When rain returns, the clay swells, and the crack can close, until next summer." (seasonal movement)
+- BRE Digest 298 / NHBC 4.2 (seasonal shrink-swell of clay near trees): https://nhbc-standards.co.uk/2024/4-foundations/4-2-building-near-trees/4-2-4-the-effects-of-trees-on-shrinkable-soils/
+- Financial Ombudsman decision (monitoring through spring and summer to see seasonal movement from trees): https://www.financial-ombudsman.org.uk/decision/DRN-2649445.pdf
+- InspectAPedia vertical movement (crack monitors show whether motion is seasonal): https://inspectapedia.com/structure/Vertical_Movement_in_Foundations.php
+
+"Roots rarely break through a sound footing. They usually grow along it."
+- RHS (roots unlikely to directly penetrate sound footings): https://www.rhs.org.uk/plants/types/trees/near-buildings
+- University of Florida IFAS, roots and buildings (roots grow to the foundation and are deflected to grow along it; houses on clay can crack in dry weather): https://hort.ifas.ufl.edu/woody/roots-buildings.shtml
+
+"The damage comes from the missing water, and mostly on shrinkable clay, not sand."
+- RHS (generally only a problem on shrinkable clay; on chalk or sand very unlikely): https://www.rhs.org.uk/plants/types/trees/near-buildings
+- NHBC Standards 4.2 (trees on shrinkable soils = the hazard): https://nhbc-standards.co.uk/2024/4-foundations/4-2-building-near-trees/
+
+"Cutting the tree down can make it worse. The clay soaks water back up, swells, and can lift the house. Engineers call that heave."
+- NHBC Standards 4.2.10 heave precautions (heave can follow felling of trees on shrinkable soils as the soil reabsorbs moisture and swells): https://nhbc-standards.co.uk/2024/4-foundations/4-2-building-near-trees/4-2-10-heave-precautions
+- BRE Digest 298 (moisture recovery after tree removal -> heave): see above
+- RHS (rare, but tree removal on shrinkable clay can cause heave): see above
+- Howden insurance, trees and your property (removal raises soil moisture, ground "heaves"): https://www.howdeninsurance.co.uk/private-client/resource-hub/trees-and-your-property-insurance-considerations/
+  (VO says "can", not "will": RHS calls it rare.)
+
+"So the fixes are deeper footings, a root barrier, or evenly moist soil all year."
+- NHBC 4.2.7 foundations in shrinkable soils (foundation depth increased near trees by water demand, distance, soil): https://nhbc-standards.co.uk/2020/4-foundations/4-2-building-near-trees/4-2-7-foundations-in-shrinkable-soils/
+- Welsh Government building regs guide (trees on clay can mean significantly deeper foundations): https://www.gov.wales/building-regulations-extensions/foundations
+- ASCE Geo-Institute (deep tree root / vertical moisture barrier; uniform soil moisture next to and under the foundation is the single best thing you can do; plant trees farther away than their mature height): see above
+
+CTA "Is there a big tree closer to your house than it is tall?" (question only; ASCE Geo-Institute advises planting trees farther away than their mature height)
+
+Dropped (sources disagree or weak): gallons per day/year a tree drinks (the 3D competitor's "40,000 gallons a year" not found on a reputable page), root spread multiples (1.5x height vs 3x canopy), exact "zone of influence" distances (mature height vs 1.25x NHBC vs 25 m council guide), clay % / plasticity thresholds, US damage cost per year, crack width thresholds (3 mm), species rankings (kept generic "a big tree"), root depth.

@@ -249,3 +249,11 @@
 - REF watched (Nexlev `watch_youtube_video_and_ask`), covers via vidIQ `vidiq_get_images` (REF + 0VKy1gXbbJQ, free).
 - Run outliers reused from state/outliers-2026-12-04-run.md (< 12 h). docs/refs/: nothing for this topic.
 - Web: WebSearch summaries (Tampa, Engineer Fix, Brantford, San Diego, Fullerton, Minneapolis, Los Altos, IPC 708 study guides, Michigan R 408.30757, Campbell, Richardson, Alameda, Grass Valley, San Mateo 7.38.095, Central San, US4261386, Aberdeen, Lawrence, Cedar Rapids, Inspect & Test, InterNACHI, Madison, Onondaga). WebFetch blocked (cityofgrassvalley.com, campbellca.gov).
+
+## 2026-12-05 ~05:00 UTC (cloud) tree-roots-foundation-3d (3d-96)
+- vidIQ `vidiq_keyword_research` "tree roots foundation" US: < 750/mo, competition 10; "tree roots" 76K/mo, "foundation repair" 33K/mo (5 credits).
+- Nexlev `youtube_search` shorts US by views "tree roots foundation crack house clay": underpinning eQAi3P59NR8 3.7M, crack repair 1.7M, fWZiBFY_MCA 767K, 1-WyLNXx0O8 "What Happens When You Build on Clay Soil!" 104K (REF), sI4i5CSk3sU 3D "How a Tree Cracks a House From Across the Yard" 13K (competitor), tree-crack explainers 22-2.9K.
+- Nexlev `watch_youtube_video_and_ask` on REF 1-WyLNXx0O8 and competitor sI4i5CSk3sU; covers via vidIQ `vidiq_get_images` (free).
+- Run outliers reused from state/outliers-2026-12-04-run.md (TikTok @civilstudyline 851K, 55x).
+- vidIQ `vidiq_score_title` x2: "Why Trees Crack Foundations" 92, "How a Tree Cracks Your House" 88 (10 credits). Episode total 15 credits.
+- Web: WebSearch summaries (RHS trees near buildings, Woodland Trust, NHBC 4.2 / 4.2.7 / 4.2.10, BRE Digest 298 via NBS, ASCE Geo-Institute "Living With Shrink/Swell Soils", CMHC CE31, NRC CBD 184, AZGS problem soils, USDA NRCS, CSU/Illinois/OSU extension, UF IFAS, Financial Ombudsman, Howden, InspectAPedia, Selfridge AFB ASCE paper). WebFetch/curl blocked for wikipedia, rhs.org.uk, nhbc-standards.co.uk, hort.ifas.ufl.edu, web.mit.edu, geoinstitute.org.
