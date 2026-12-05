@@ -1,0 +1,12 @@
+# Format scan: wall-layers-3d (3d-99): Nexlev + vidIQ (5 Dec 2026, cloud)
+
+**REF (picked this run):** YouTube Short jY5DddQIZM4 "Exterior Wall Insulation... #1, #2, or #3...?" 1.3M (Nexlev `youtube_search` "what's inside your wall layers house", US shorts by views); watched with Nexlev `watch_youtube_video_and_ask`; cover via vidIQ `vidiq_get_images`: real display board of three open stud bays (batt / open cell / closed cell), a black text box at the top ("Exterior Wall Insulation...?" white), red arrows to each bay with small black/yellow labels. 8 s, one pan, choice question ends it (comment bait).
+- Keep: the open stud wall as the hero, bays side by side, red arrows / small labels per layer, a comment question the viewer can answer.
+- Change: a full 70-76 s 3D build, layer by layer, of a whole exterior wall a phone can't film (rain running down the wrap behind the siding, vapor reaching cold sheathing and turning to water, steam leaving the gypsum).
+
+**Second pattern:** Z7QLdVw__Fc "Why Don't Your Walls Rot? 7 Hidden Layers Inside Every Wall" 1.2K (small, but the device is good): a "HIDDEN LAYERS 6/7" checkmark tracker at the top of the frame, one big word per layer (FILL). We use a 7-dot layer tracker (no series label, no number of the episode) that fills as each layer lands.
+
+**Other coverage (Nexlev, US shorts by views):** "Wall Insulation Tip" wPGpMVu4Irc 1M (real footage), "behind your walls!! Stud Partitions" H7IIxuER0_Y 87K, "How a Stucco Wall is Built - Layer by Layer" 8K, "How a Wood-Frame Exterior Wall is Built - Layer by Layer" 2.5K, "Your Walls Are Mostly Air" 1.6K, "How a Wood Stud Wall is Built - Layer by Layer" 2K. 3D layer explainers exist but are small; insulation/footage clips are big. Run outliers (state/outliers-2026-12-05-run.md): TikTok @usa.handyman insulated stud wall 218K (5.1x), IG @yoursites.co "Planks on joists isn't a floor..." 98K (61x, layer-by-layer with a labelled mistake), @1hidden_by_design roof 5.2M (77 s voiced 3D breakdown).
+**vidIQ `vidiq_keyword_research` "house wall layers" (US):** < 750/mo, competition 28. Search is thin; the counter-intuitive claim ("siding is supposed to leak") + the rot stake carry it.
+
+**Applied element:** the layer tracker (7 dots filling, from Z7QLdVw__Fc) + the REF's open-bay labels with red arrows, and the @yoursites.co "labelled mistake" beat = the vapor/condensation failure ("that's how walls rot from the inside"). Spaced 6 days from roof-layers-3d (same lapping logic is not repeated; the wall story is about what each layer stops).
