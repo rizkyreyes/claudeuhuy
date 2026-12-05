@@ -1249,7 +1249,7 @@ KCOL = box("KTableCollider", KX - 300, KX + 300, -300, 300, -6, 0, M_TABLE); KCO
 SX = KX + 650.0
 CLAYC = box("ClayColumn", -40, 40, -30, 30, 0, 90, M_CLAYK); CLAYC.location = (SX - 90, 20, 0)
 SANDC = box("SandColumn", -40, 40, -30, 30, 0, 90, M_SAND); SANDC.location = (SX + 90, 20, 0)
-def clay_h(t): return 1.0 - 0.3 * ease((t - cue("shrinkable")) / 0.9)
+def clay_h(t): return 1.0 - 0.35 * ease((t - cue("shrinkable")) / 0.9)
 bake(CLAYC, "scale", 2, [clay_h(t) for t in TS])
 BLK = []
 for nm, xx, col in (("ClayHouse", SX - 90, True), ("SandHouse", SX + 90, False)):
@@ -1263,10 +1263,10 @@ for nm, xx, col in (("ClayHouse", SX - 90, True), ("SandHouse", SX + 90, False))
 for o in [CLAYC, SANDC] + BLK: windows(o, [(T_DMG - 0.1, T_TWIST)])
 # drying: both columns go pale on "missing water"
 nt = M_CLAYK.node_tree; b_ = bsdf_of(M_CLAYK)
-keyval(b_.inputs["Base Color"], [(0, (0.34, 0.22, 0.14, 1)), (cue("missing") - 0.05, (0.34, 0.22, 0.14, 1)), (cue("missing") + 0.6, (0.58, 0.42, 0.28, 1))])
-keyval(B_SAND.inputs["Base Color"], [(0, (0.62, 0.50, 0.32, 1)), (cue("missing") - 0.05, (0.62, 0.50, 0.32, 1)), (cue("missing") + 0.6, (0.86, 0.76, 0.56, 1))])
-glow(B_CLAYK, pulse(cue("shrinkable"), 0.7, hold=1.0)); glow(B_SAND, pulse(cue("sand"), 0.5, hold=0.8))
-area("KKey", (KX + 150, -380, 260), 300, 2.4e5, (1.0, 0.95, 0.9), (KX + 300, 0, 40))
+keyval(b_.inputs["Base Color"], [(0, (0.22, 0.13, 0.08, 1)), (cue("missing") - 0.05, (0.22, 0.13, 0.08, 1)), (cue("missing") + 0.6, (0.40, 0.27, 0.16, 1))])
+keyval(B_SAND.inputs["Base Color"], [(0, (0.55, 0.42, 0.18, 1)), (cue("missing") - 0.05, (0.55, 0.42, 0.18, 1)), (cue("missing") + 0.6, (0.72, 0.58, 0.28, 1))])
+glow(B_CLAYK, pulse(cue("shrinkable"), 0.12, hold=1.0)); glow(B_SAND, pulse(cue("sand"), 0.08, hold=0.8))
+area("KKey", (KX + 150, -380, 260), 300, 1.4e5, (1.0, 0.95, 0.9), (KX + 300, 0, 40))
 area("KRim", (KX + 500, 260, 160), 260, 1.2e5, (0.75, 0.85, 1.0), (KX + 300, 0, 40))
 
 # ================= (R) root meets a sound footing =================

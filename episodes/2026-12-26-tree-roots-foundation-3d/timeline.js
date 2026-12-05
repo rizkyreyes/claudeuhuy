@@ -206,8 +206,8 @@ show(text("DEEPER\nFOOTINGS", 540, H, 980, 300, 124, CYAN), C.deeper - 0.1, C.a5
 show(text("ROOT\nBARRIER", 540, H, 980, 300, 128, GOLD), C.root - 0.05, C.or - 0.1, "slam", null);
 show(text("EVENLY MOIST\nSOIL", 540, H, 980, 300, 116, CYAN), C.evenly - 0.05, C.is - 0.1, "pop", "ping");
 small("THE FIXES", C.fixes - 0.05, C.deeper - 0.15, WHITE);
-tracked("PIERS", "pier", C.footings, C.a5 - 0.1, 110, 140, CYAN, null);
-tracked("BARRIER", "barrier", C.barrier + 0.2, C.or - 0.1, -110, 150, GOLD, null);
+tracked("PIERS", "pier", C.deeper + 0.1, C.or - 0.1, 110, 140, CYAN, null);
+tracked("BARRIER", "barrier", C.barrier, C.evenly + 0.6, -110, 150, GOLD, null);
 // CTA
 show(text("A BIG TREE CLOSER\nTHAN IT IS TALL?", 540, H, 980, 300, 92, WHITE), C.is - 0.05, C.tell - 0.05, "pop", "impact");
 show(text("TELL ME IN\nTHE COMMENTS", 540, H, 980, 300, 100, GOLD), C.tell - 0.05, TL.duration - 0.05, "pop", "ping");
