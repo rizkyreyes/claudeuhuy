@@ -1,0 +1,13 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Seabed": {"tex": "coast_sand_01", "scale": 0.6, "dirt": 0.3},
+  "PipeSteel": {"tex": "rusty_metal_02", "scale": 1.0, "dirt": 0.4},
+  "JacketSteel": {"tex": "rust_coarse_01", "scale": 0.8, "dirt": 0.4},
+  "Sleeper": {"tex": "concrete_floor_worn_001", "scale": 1.0, "dirt": 0.4},
+  "PlateSteel": {"tex": "metal_plate", "scale": 0.5, "dirt": 0.2},
+  "Deck": {"tex": "metal_plate", "scale": 1.0, "dirt": 0.3},
+  "Hull": {"tex": "green_metal_rust", "scale": 0.8, "dirt": 0.3}
+ },
+ "shake": [[0.0, 2.6, 0.3, "THE_CLOSEUP"], [46.2, 47.0, 0.6, "THE_CLOSEUP"]]
+}
