@@ -1,0 +1,47 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Lawn": {
+   "tex": "leafy_grass",
+   "scale": 1.0,
+   "dirt": 0.1
+  },
+  "Roof": {
+   "tex": "roof_tiles_14",
+   "scale": 1.0,
+   "dirt": 0.3
+  },
+  "Mulch": {
+   "tex": "forest_floor",
+   "scale": 1.0,
+   "dirt": 0.2
+  },
+  "Concrete": {
+   "tex": "brushed_concrete",
+   "scale": 1.0,
+   "dirt": 0.3
+  }
+ },
+ "sun": {
+  "lat": 40.0,
+  "lon": -83.0,
+  "utc": -4,
+  "month": 7,
+  "day": 20,
+  "hour": 16.5
+ },
+ "shake": [
+  [
+   0.0,
+   2.5,
+   0.3,
+   "THE_CLOSEUP"
+  ],
+  [
+   32.3,
+   33.3,
+   0.6,
+   "THE_CLOSEUP"
+  ]
+ ]
+}
