@@ -2,7 +2,9 @@
 BLENDER="/c/Program Files/Blender Foundation/Blender 5.3/blender.exe"
 FFBIN="$(cygpath -u "$LOCALAPPDATA")/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-9.0.2-full_build/bin"
 FFMPEG="$FFBIN/ffmpeg.exe"; FFPROBE="$FFBIN/ffprobe.exe"
-TSRCT="$(cygpath -u "$LOCALAPPDATA")/Tesseract/bin/tsrct.cmd"
+# call tsrct.exe directly: the .cmd wrapper needs cmd.exe, which fails ("No such file") in the detached render loop (6 Dec 2026)
+TSRCT="$(ls -d "$(cygpath -u "$LOCALAPPDATA")"/Tesseract/public-cli/*/bin/tsrct.exe 2>/dev/null | sort -V | tail -1)"
+[ -n "$TSRCT" ] || TSRCT="$(cygpath -u "$LOCALAPPDATA")/Tesseract/bin/tsrct.cmd"
 export PATH="/c/Program Files/nodejs:$FFBIN:$PATH"
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 KIT="$REPO/pipeline3d/assets/sfx-kit"     # ui-* accents, pad-bed, deny-thud (laptop only, gitignored)
