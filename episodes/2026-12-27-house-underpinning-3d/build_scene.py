@@ -872,7 +872,7 @@ T_TUBE, T_RAMW, T_PUSHES, T_BUT, T_PUSHQ, T_HOUSE = cue("a5"), cue("ram"), cue("
 T_ITSW, T_GOESIN, T_SECTION, T_PAST, T_FIRM, T_BEDROCK, T_REFUSES = cue("its2"), cue("goes3"), cue("section"), cue("past"), cue("firm"), cue("bedrock"), cue("refuses")
 T_CLEVER, T_EACH, T_MORE, T_USUALLY, T_TIMES, T_EVERY, T_TESTED = cue("heres"), cue("each"), cue("more"), cue("usually"), cue("times"), cue("every"), cue("tested")
 T_THEN, T_HOOKED, T_TOGETHER, T_RISES, T_LEVEL = cue("then"), cue("hooked"), cue("together"), cue("rises"), cue("level")
-T_LOCKED, T_FILLED, T_STANDS, T_SOLID, T_CTA, T_LONGER = cue("locked"), cue("filled"), cue("stands"), cue("solid"), cue("is4"), cue("longer")
+T_LOCKED, T_FILLED, T_STANDS, T_SOLID, T_CTA, T_LONGER = cue("locked"), cue("filled"), cue("stands"), cue("solid"), cue("is5"), cue("longer")
 T_PIT0 = T_CREW                                         # macro station on screen: T_CREW .. T_THEN
 PHMAX = 3.0
 PHI = PW([(0.0, PHMAX), (T_LIFTW - 0.05, PHMAX), (T_LIFTW + 1.1, 0.7), (T_WHEN - 0.01, 0.7), (T_WHEN, 0.0), (T_DROPS - 0.15, 0.0), (T_DROPS + 0.30, PHMAX),
@@ -1384,8 +1384,8 @@ SHOTS = [
     (T_LOCKED - 0.01, (250, -740, 80), (250, 0, 40), 24),
     (T_LOCKED, (100, -300, -80), (100, 0, -95), 26, "cut"),                             # bracket locked, pit filled
     (T_STANDS - 0.01, (100, -330, -70), (100, 0, -95), 26),
-    (T_STANDS, (180, -950, -150), (180, 0, -200), 24, "cut"),                           # steel legs down to solid ground
-    (T_CTA - 0.01, (180, -1150, -120), (180, 0, -190), 24),
+    (T_STANDS, (180, -950, -210), (180, 0, -260), 24, "cut"),                           # steel legs down to solid ground
+    (T_CTA - 0.01, (180, -1150, -190), (180, 0, -250), 24),
     (T_CTA, (WX1 + 30, -330, WZ1 + 30), (WX1 + 30, 0, WZ1 + 25), 30, "cut"),            # CTA: a crack that keeps getting longer
     (T_LONGER + 0.5, (WX1 + 30, -400, WZ1 + 30), (WX1 + 30, 0, WZ1 + 25), 30),
     (DUR, (400, -1100, 120), (400, 0, 60), 24),
@@ -1460,11 +1460,11 @@ def lp(x, z, y=-4):
         return (XP + dx * math.cos(a) + dz * math.sin(a), y, ZP - dx * math.sin(a) + dz * math.cos(a))
     return f
 AP = {"crack": (330, -2, 245), "crack_low": (300, -2, 60), "corner": lp(0, 120, -2), "footing": lp(100, -75, -14), "clay": (110, -2, -280),
-      "fill": lp(170, -120, -3), "leak": (200, -6, -172), "void": lp(90, -115, -3), "bedrock": (300, -2, ZR - 120), "weak": (300, -2, -320),
+      "fill": lp(170, -120, -3), "leak": (200, -6, -172), "void": lp(90, -115, -3), "bedrock": (300, -2, ZR + 15), "bedrock2": (300, -2, ZR - 10), "weak": (300, -2, -320),
       "pit": (PX + 150, -2, -40), "bracket": (PX + 112, -30, ZFB - 6), "tube": lambda t: (PIERX + 6, -4, ZPIT - D(t) + 30),
       "ram": (PIERX - 8, -44, ZCH - 30), "house": (PX - 250, -30, 200), "gauge": (GX + 13, -50, GZ), "tip": lambda t: (PIERX, -4, ZPIT - D(t)),
       "firm": (PIERX - 120, -2, (ZF + ZR) / 2), "rock_p": (PIERX - 120, -2, ZR - 100), "weak_p": (PIERX - 120, -2, -300),
-      "pier": (PIERS[1] + 5, -16, -330), "jacks": lp(PIERS[1] + 6, ZFB + 26, -17), "bracket_s": lp(PIERS[1] + 12, ZFB - 12, -30),
+      "pier": (PIERS[1] + 5, -16, -230), "jacks": lp(PIERS[1] + 6, ZFB + 26, -17), "bracket_s": lp(PIERS[1] + 12, ZFB - 12, -30),
       "hair": (WX1 + 48, -3, WZ1 + 52)}
 anchors = {k: [] for k in AP}
 for fr in range(1, FRAMES + 1):
