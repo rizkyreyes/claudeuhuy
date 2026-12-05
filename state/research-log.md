@@ -240,4 +240,5 @@
 - Nexlev `youtube_search` shorts US by views "how underwater welding works": EQ5x6XOV6BI 28M (REF, 3D), ynSt7kEr46c 29M, 8SRwTXnZZp0 27M, eHKyMTkO5bE 14M (3D), 37twFo35GYw 7.5M, money/danger clips 0.7-2M; science explainers 1-154K.
 - REF watched (Nexlev `watch_youtube_video_and_ask`), covers via vidIQ `vidiq_get_images` (REF + eHKyMTkO5bE, free).
 - Run outliers reused from state/outliers-2026-12-04-run.md (< 12 h).
+- vidIQ `vidiq_score_title` x2: "How Underwater Welding Works" 92, "Why the Sea Can't Put Out This Fire" 96 (10 credits). Episode total 15 credits.
 - Web: WebSearch summaries (TWI FAQs + 2006 paper, US patents 5436428/4517440/4133935/5981896, DTIC ADA456350, OSHA 1910.422 via Cornell LII, Materials 2020 polarity, Wikipedia hyperbaric welding, Offshore Magazine / CSIRO habitats, AWS Welding Digest, National Geographic, CDC/NIOSH maritime + MMWR 1998). WebFetch/curl blocked for wikipedia, aws.org, twi-global, cdc.gov.

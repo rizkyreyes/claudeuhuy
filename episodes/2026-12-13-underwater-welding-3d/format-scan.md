@@ -12,3 +12,4 @@
 5. Run outliers (state/outliers-2026-12-04-run.md, < 12 h): claim-in-title + layered build win; IG @instinctthatkills hypothetical-flaw opener.
 
 **Applied element:** the REF's myth-to-solution chain, opened as a claim instead of the "engineers thought" setup: the arc the sea can't put out (bubble) -> what goes wrong (explosive gas, brittle weld) -> the dry chamber fix, ending on the danger payoff. Fits the weekly focus (claim + stake in the first 2 sentences).
+- Rizky also left `docs/refs/underwater-welding/REF.md` (same video, transcript + frames + notes) — read after the scan: it matches the plan (problem -> fix chain, arc-on-a-pipe opener, habitat cut-away, extra facts: flux, hydrogen, DC + knife switch, pressure, dangers). Captions stay our 1-3 word groups (playbook), not one word at a time.
