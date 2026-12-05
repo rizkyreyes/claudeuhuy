@@ -234,3 +234,10 @@
 - vidIQ `vidiq_keyword_research` "downspout drainage" US: all variants < 750/mo (5 credits). `vidiq_score_title` x2 (10 credits). Balance 1,244 before titles.
 - Run outliers reused from state/outliers-2026-12-04-run.md (< 12 h).
 - Web: WebSearch summaries (USGS rain/roof table, TWDB, PNNL BASC gutters + final grade, DOE BSESC, IRC R801.3 via jaspector, ICC BSJ, InspectAPedia, Ask the Builder, Engineer Fix, MN 4715.2400, NDS, Bob Vila).
+
+## 2026-12-05 ~04:25 UTC (cloud) underwater-welding-3d (3d-101, Rizky request)
+- vidIQ `vidiq_keyword_research` "underwater welding" US: 36,769/mo, competition 43, overall 64; long tails < 750/mo (5 credits).
+- Nexlev `youtube_search` shorts US by views "how underwater welding works": EQ5x6XOV6BI 28M (REF, 3D), ynSt7kEr46c 29M, 8SRwTXnZZp0 27M, eHKyMTkO5bE 14M (3D), 37twFo35GYw 7.5M, money/danger clips 0.7-2M; science explainers 1-154K.
+- REF watched (Nexlev `watch_youtube_video_and_ask`), covers via vidIQ `vidiq_get_images` (REF + eHKyMTkO5bE, free).
+- Run outliers reused from state/outliers-2026-12-04-run.md (< 12 h).
+- Web: WebSearch summaries (TWI FAQs + 2006 paper, US patents 5436428/4517440/4133935/5981896, DTIC ADA456350, OSHA 1910.422 via Cornell LII, Materials 2020 polarity, Wikipedia hyperbaric welding, Offshore Magazine / CSIRO habitats, AWS Welding Digest, National Geographic, CDC/NIOSH maritime + MMWR 1998). WebFetch/curl blocked for wikipedia, aws.org, twi-global, cdc.gov.

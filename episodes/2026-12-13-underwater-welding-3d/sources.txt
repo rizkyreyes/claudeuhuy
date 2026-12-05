@@ -1,0 +1,49 @@
+# underwater-welding-3d (3d-101) — claims -> sources (checked 5 Dec 2026, cloud; WebFetch blocked for wikipedia/aws.org/twi/cdc in this session, so claims checked on WebSearch summaries of the pages below)
+
+"Welders repair steel at the bottom of the sea with an electric arc" (wet arc welding on pipelines, platforms, hulls)
+- TWI, What is underwater welding (wet = arc struck in the water itself; dry = hyperbaric): https://www.twi-global.com/technical-knowledge/faqs/what-is-underwater-welding
+- TWI published paper, wet welding repairs of hulls without drydock (McKeown, Abson, 2006): https://www.twi-global.com/technical-knowledge/published-papers/wet-welding-repairs-may-2006
+- Wikipedia, Hyperbaric welding (underwater welding; pipelines, ships, offshore): https://en.wikipedia.org/wiki/Hyperbaric_welding
+
+"The arc burns inside a bubble of gas it makes itself" / "its heat boils the water, the burning flux adds gas, together they blow a bubble that holds the sea back"
+- TWI FAQ, how is it that arc welding can be carried out in water (heat of the arc vaporises the surrounding water, vapour shield like the gas shield in air): https://www.twi-global.com/technical-knowledge/faqs/faq-how-is-it-that-arc-welding-can-be-carried-out-in-water
+- US patent 5436428 (wet SMAW: the arc is protected from the surrounding water by a bubble of gas produced as the electrode flux decomposes): https://patents.google.com/patent/US5436428
+- TWI 2006 paper (arc protected from the water only by the gas generated in the process).
+
+"that gas can explode" / "the arc also splits water into hydrogen and oxygen; trapped in a pocket, they can explode at the next spark"
+- TWI (arc splits water into gases; precautions to avoid the build-up of pockets of gas that are potentially explosive; hydrogen and oxygen in electrolysis proportions recombine on ignition explosively): https://www.twi-global.com/technical-knowledge/faqs/faq-how-is-it-that-arc-welding-can-be-carried-out-in-water
+- National Geographic, underwater welding dangerous job (hydrogen and oxygen separate; explosions once the ratio reaches a certain level): https://www.nationalgeographic.com/environment/article/underwater-welding-dangerous-job
+
+"the diver holds a metal rod coated in flux and sealed in a waterproof layer"
+- TWI 2006 paper / FAQ (most wet welding uses manual metal arc electrodes with a waterproof coating over the flux coating).
+- US patent 4517440 (underwater electrode with waterproof integrity): https://patents.google.com/patent/US4517440
+- US patent 4133935 (coated electrodes for underwater metal working: coating keeps the operator from the current): https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4133935
+
+"Touch it to the steel, and current jumps the gap as an arc" / "the rod melts into the joint, under a crust of slag from the flux"
+- US patent 5436428 (arc struck between electrode and the surface; protective gas and a slag layer protect the molten weld metal from oxidation).
+
+"The power is direct current, which is safer for the diver"
+- TWI FAQ, power source requirements for underwater welding (direct current rather than alternating current, safer for underwater welders; DC supply + arc voltage limit as precautions): https://twi-global.com/technical-knowledge/faqs/faq-what-are-the-power-source-requirements-for-underwater-welding
+- Materials 2020, polarity in underwater wet welding (most wet welding DC electrode negative): https://pmc.ncbi.nlm.nih.gov/articles/PMC7664291
+
+"Up top, a teammate keeps the current switched off unless the diver is welding"
+- OSHA 29 CFR 1910.422(g)(1): a current supply switch to interrupt the current to the electrode, tended by a dive team member in voice communication with the diver, kept open except when the diver is welding or burning: https://www.law.cornell.edu/cfr/text/29/1910.422
+- TWI: cut power as soon as the arc goes out.
+
+"Hydrogen also gets into the weld, and the cold sea quenches it, leaving the weld more brittle"
+- US patent 5981896 (wet welds: high porosity, increased hydrogen embrittlement, cracking, lower toughness, caused by rapid cooling and entrapment of steam and hydrogen): https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5981896
+- US patent 5412176 / DTIC ADA456350 (wet SMA welds more brittle, more porous, more crack-susceptible than dry): https://apps.dtic.mil/sti/pdfs/ADA456350.pdf
+- TWI (wet welds carry a high risk of hydrogen cracking).
+
+"For stronger repairs, crews go dry, sealing a chamber around the pipe and blowing the water out with gas" / "the gas matches the water pressure, so the welder works dry on the seabed"
+- Wikipedia, Hyperbaric welding (dry: chamber filled with a gas mixture sealed around the structure, at raised pressure): https://en.wikipedia.org/wiki/Hyperbaric_welding
+- Offshore Magazine / CSIRO APPEA paper, subsea pipeline repairs using dry habitats (habitat around the pipeline blown dry): https://publish.csiro.au/AJ/AJ77023 , https://www.offshore-mag.com/subsea/article/16758496/remote-welding-habitat-provides-underwater-welding-solution
+- TWI (dry welds better quality: control over conditions, pre and post weld heat treatment).
+
+"Add electric shock, gas explosions and the bends, and commercial diving has one of the highest death rates of any job"
+- AWS Welding Digest, underwater welding safety (electrical exposure, decompression sickness): https://www.aws.org/magazines-and-media/welding-digest/underwater-welding-safety-what-you-need-to-know-before-you-dive-in/
+- CDC/NIOSH maritime safety (commercial diving fatality rate 158.9 per 100,000 workers, 2011-2017 table): https://www.cdc.gov/niosh/maritime/about/index.html
+- CDC MMWR 1998, deaths associated with occupational diving (180 per 100,000 full-time divers per year, 40x the national average for all workers, 1989-1997): https://www.cdc.gov/mmwr/preview/mmwrhtml/00053331.htm
+  (VO keeps it qualitative: the two CDC figures come from different years/methods and the NIOSH table headings could not be read in full.)
+
+Dropped: the "15 % fatality rate" (law-firm blogs, no primary source); temperatures of the arc; depth records (400 m / 1,000 m, not needed); pay figures; helium mix in the habitat (one weak source); Khrenov history.

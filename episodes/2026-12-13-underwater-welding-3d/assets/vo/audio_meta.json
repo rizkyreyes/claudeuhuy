@@ -1,0 +1,1414 @@
+{
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "modelId": "eleven_v4_turbo",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Welders repair steel at the bottom of the sea with an electric arc, and the water can't put it out. The arc burns inside a bubble of gas it makes itself, and that gas can explode. In wet welding, the diver holds a metal rod coated in flux and sealed in a waterproof layer. Touch it to the steel, and current jumps the gap as an arc. Its heat boils the water, the burning flux adds gas, and together they blow a bubble that holds the sea back. The rod melts into the joint, under a crust of slag from the flux. The power is direct current, which is safer for the diver. Up top, a teammate keeps the current switched off unless the diver is welding. But the arc also splits water into hydrogen and oxygen. Trapped in a pocket, they can explode at the next spark. Hydrogen also gets into the weld, and the cold sea quenches it, leaving the weld more brittle. For stronger repairs, crews go dry, sealing a chamber around the pipe and blowing the water out with gas. The gas matches the water pressure, so the welder works dry on the seabed. Add electric shock, gas explosions and the bends, and commercial diving has one of the highest death rates of any job. Would you weld at the bottom of the sea? Tell me in the comments.",
+   "wav": "vo.wav",
+   "duration": 73.84,
+   "speechStart": 0,
+   "speechEnd": 73.92,
+   "words": [
+    {
+     "id": "w0",
+     "text": "Welders",
+     "start": 0,
+     "end": 0.373
+    },
+    {
+     "id": "w1",
+     "text": "repair",
+     "start": 0.4,
+     "end": 0.747
+    },
+    {
+     "id": "w2",
+     "text": "steel",
+     "start": 0.8,
+     "end": 1.136
+    },
+    {
+     "id": "w3",
+     "text": "at",
+     "start": 1.2,
+     "end": 1.36
+    },
+    {
+     "id": "w4",
+     "text": "the",
+     "start": 1.44,
+     "end": 1.52
+    },
+    {
+     "id": "w5",
+     "text": "bottom",
+     "start": 1.64,
+     "end": 1.76
+    },
+    {
+     "id": "w6",
+     "text": "of",
+     "start": 1.84,
+     "end": 1.92
+    },
+    {
+     "id": "w7",
+     "text": "the",
+     "start": 1.96,
+     "end": 2
+    },
+    {
+     "id": "w8",
+     "text": "sea",
+     "start": 2.08,
+     "end": 2.32
+    },
+    {
+     "id": "w9",
+     "text": "with",
+     "start": 2.4,
+     "end": 2.48
+    },
+    {
+     "id": "w10",
+     "text": "an",
+     "start": 2.56,
+     "end": 2.64
+    },
+    {
+     "id": "w11",
+     "text": "electric",
+     "start": 2.88,
+     "end": 3.12
+    },
+    {
+     "id": "w12",
+     "text": "arc,",
+     "start": 3.2,
+     "end": 3.76
+    },
+    {
+     "id": "w13",
+     "text": "and",
+     "start": 3.8,
+     "end": 3.84
+    },
+    {
+     "id": "w14",
+     "text": "the",
+     "start": 3.88,
+     "end": 3.92
+    },
+    {
+     "id": "w15",
+     "text": "water",
+     "start": 4,
+     "end": 4.32
+    },
+    {
+     "id": "w16",
+     "text": "can't",
+     "start": 4.4,
+     "end": 4.64
+    },
+    {
+     "id": "w17",
+     "text": "put",
+     "start": 4.72,
+     "end": 4.8
+    },
+    {
+     "id": "w18",
+     "text": "it",
+     "start": 4.84,
+     "end": 4.88
+    },
+    {
+     "id": "w19",
+     "text": "out.",
+     "start": 4.96,
+     "end": 5.48
+    },
+    {
+     "id": "w20",
+     "text": "The",
+     "start": 5.76,
+     "end": 5.84
+    },
+    {
+     "id": "w21",
+     "text": "arc",
+     "start": 5.92,
+     "end": 6.16
+    },
+    {
+     "id": "w22",
+     "text": "burns",
+     "start": 6.24,
+     "end": 6.6
+    },
+    {
+     "id": "w23",
+     "text": "inside",
+     "start": 6.64,
+     "end": 6.96
+    },
+    {
+     "id": "w24",
+     "text": "a",
+     "start": 7.04,
+     "end": 7.12
+    },
+    {
+     "id": "w25",
+     "text": "bubble",
+     "start": 7.24,
+     "end": 7.36
+    },
+    {
+     "id": "w26",
+     "text": "of",
+     "start": 7.44,
+     "end": 7.52
+    },
+    {
+     "id": "w27",
+     "text": "gas",
+     "start": 7.6,
+     "end": 7.84
+    },
+    {
+     "id": "w28",
+     "text": "it",
+     "start": 7.92,
+     "end": 8
+    },
+    {
+     "id": "w29",
+     "text": "makes",
+     "start": 8.08,
+     "end": 8.16
+    },
+    {
+     "id": "w30",
+     "text": "itself,",
+     "start": 8.24,
+     "end": 8.88
+    },
+    {
+     "id": "w31",
+     "text": "and",
+     "start": 8.96,
+     "end": 9.04
+    },
+    {
+     "id": "w32",
+     "text": "that",
+     "start": 9.12,
+     "end": 9.2
+    },
+    {
+     "id": "w33",
+     "text": "gas",
+     "start": 9.28,
+     "end": 9.6
+    },
+    {
+     "id": "w34",
+     "text": "can",
+     "start": 9.76,
+     "end": 9.84
+    },
+    {
+     "id": "w35",
+     "text": "explode.",
+     "start": 10.2,
+     "end": 10.88
+    },
+    {
+     "id": "w36",
+     "text": "In",
+     "start": 11.2,
+     "end": 11.28
+    },
+    {
+     "id": "w37",
+     "text": "wet",
+     "start": 11.36,
+     "end": 11.52
+    },
+    {
+     "id": "w38",
+     "text": "welding,",
+     "start": 11.6,
+     "end": 12.16
+    },
+    {
+     "id": "w39",
+     "text": "the",
+     "start": 12.24,
+     "end": 12.32
+    },
+    {
+     "id": "w40",
+     "text": "diver",
+     "start": 12.44,
+     "end": 12.64
+    },
+    {
+     "id": "w41",
+     "text": "holds",
+     "start": 12.72,
+     "end": 12.88
+    },
+    {
+     "id": "w42",
+     "text": "a",
+     "start": 12.96,
+     "end": 13.04
+    },
+    {
+     "id": "w43",
+     "text": "metal",
+     "start": 13.12,
+     "end": 13.28
+    },
+    {
+     "id": "w44",
+     "text": "rod",
+     "start": 13.36,
+     "end": 13.68
+    },
+    {
+     "id": "w45",
+     "text": "coated",
+     "start": 13.76,
+     "end": 14
+    },
+    {
+     "id": "w46",
+     "text": "in",
+     "start": 14.08,
+     "end": 14.16
+    },
+    {
+     "id": "w47",
+     "text": "flux",
+     "start": 14.32,
+     "end": 14.72
+    },
+    {
+     "id": "w48",
+     "text": "and",
+     "start": 14.8,
+     "end": 14.88
+    },
+    {
+     "id": "w49",
+     "text": "sealed",
+     "start": 14.96,
+     "end": 15.28
+    },
+    {
+     "id": "w50",
+     "text": "in",
+     "start": 15.36,
+     "end": 15.4
+    },
+    {
+     "id": "w51",
+     "text": "a",
+     "start": 15.44,
+     "end": 15.52
+    },
+    {
+     "id": "w52",
+     "text": "waterproof",
+     "start": 15.68,
+     "end": 16
+    },
+    {
+     "id": "w53",
+     "text": "layer.",
+     "start": 16.08,
+     "end": 16.48
+    },
+    {
+     "id": "w54",
+     "text": "Touch",
+     "start": 16.96,
+     "end": 17.12
+    },
+    {
+     "id": "w55",
+     "text": "it",
+     "start": 17.16,
+     "end": 17.2
+    },
+    {
+     "id": "w56",
+     "text": "to",
+     "start": 17.24,
+     "end": 17.28
+    },
+    {
+     "id": "w57",
+     "text": "the",
+     "start": 17.36,
+     "end": 17.44
+    },
+    {
+     "id": "w58",
+     "text": "steel,",
+     "start": 17.52,
+     "end": 18
+    },
+    {
+     "id": "w59",
+     "text": "and",
+     "start": 18.04,
+     "end": 18.08
+    },
+    {
+     "id": "w60",
+     "text": "current",
+     "start": 18.24,
+     "end": 18.56
+    },
+    {
+     "id": "w61",
+     "text": "jumps",
+     "start": 18.72,
+     "end": 18.96
+    },
+    {
+     "id": "w62",
+     "text": "the",
+     "start": 19.04,
+     "end": 19.08
+    },
+    {
+     "id": "w63",
+     "text": "gap",
+     "start": 19.12,
+     "end": 19.36
+    },
+    {
+     "id": "w64",
+     "text": "as",
+     "start": 19.44,
+     "end": 19.52
+    },
+    {
+     "id": "w65",
+     "text": "an",
+     "start": 19.6,
+     "end": 19.68
+    },
+    {
+     "id": "w66",
+     "text": "arc.",
+     "start": 19.76,
+     "end": 20.08
+    },
+    {
+     "id": "w67",
+     "text": "Its",
+     "start": 20.56,
+     "end": 20.72
+    },
+    {
+     "id": "w68",
+     "text": "heat",
+     "start": 20.8,
+     "end": 21.04
+    },
+    {
+     "id": "w69",
+     "text": "boils",
+     "start": 21.2,
+     "end": 21.52
+    },
+    {
+     "id": "w70",
+     "text": "the",
+     "start": 21.56,
+     "end": 21.6
+    },
+    {
+     "id": "w71",
+     "text": "water,",
+     "start": 21.68,
+     "end": 22.16
+    },
+    {
+     "id": "w72",
+     "text": "the",
+     "start": 22.24,
+     "end": 22.32
+    },
+    {
+     "id": "w73",
+     "text": "burning",
+     "start": 22.4,
+     "end": 22.56
+    },
+    {
+     "id": "w74",
+     "text": "flux",
+     "start": 22.72,
+     "end": 23.04
+    },
+    {
+     "id": "w75",
+     "text": "adds",
+     "start": 23.16,
+     "end": 23.28
+    },
+    {
+     "id": "w76",
+     "text": "gas,",
+     "start": 23.36,
+     "end": 24
+    },
+    {
+     "id": "w77",
+     "text": "and",
+     "start": 24.08,
+     "end": 24.16
+    },
+    {
+     "id": "w78",
+     "text": "together",
+     "start": 24.24,
+     "end": 24.64
+    },
+    {
+     "id": "w79",
+     "text": "they",
+     "start": 24.8,
+     "end": 24.88
+    },
+    {
+     "id": "w80",
+     "text": "blow",
+     "start": 24.96,
+     "end": 25.2
+    },
+    {
+     "id": "w81",
+     "text": "a",
+     "start": 25.28,
+     "end": 25.32
+    },
+    {
+     "id": "w82",
+     "text": "bubble",
+     "start": 25.36,
+     "end": 25.6
+    },
+    {
+     "id": "w83",
+     "text": "that",
+     "start": 25.68,
+     "end": 25.76
+    },
+    {
+     "id": "w84",
+     "text": "holds",
+     "start": 25.92,
+     "end": 26.16
+    },
+    {
+     "id": "w85",
+     "text": "the",
+     "start": 26.24,
+     "end": 26.32
+    },
+    {
+     "id": "w86",
+     "text": "sea",
+     "start": 26.4,
+     "end": 26.56
+    },
+    {
+     "id": "w87",
+     "text": "back.",
+     "start": 26.64,
+     "end": 27.24
+    },
+    {
+     "id": "w88",
+     "text": "The",
+     "start": 27.52,
+     "end": 27.6
+    },
+    {
+     "id": "w89",
+     "text": "rod",
+     "start": 27.76,
+     "end": 27.92
+    },
+    {
+     "id": "w90",
+     "text": "melts",
+     "start": 28,
+     "end": 28.24
+    },
+    {
+     "id": "w91",
+     "text": "into",
+     "start": 28.32,
+     "end": 28.48
+    },
+    {
+     "id": "w92",
+     "text": "the",
+     "start": 28.52,
+     "end": 28.56
+    },
+    {
+     "id": "w93",
+     "text": "joint,",
+     "start": 28.64,
+     "end": 29.2
+    },
+    {
+     "id": "w94",
+     "text": "under",
+     "start": 29.32,
+     "end": 29.44
+    },
+    {
+     "id": "w95",
+     "text": "a",
+     "start": 29.48,
+     "end": 29.52
+    },
+    {
+     "id": "w96",
+     "text": "crust",
+     "start": 29.6,
+     "end": 29.84
+    },
+    {
+     "id": "w97",
+     "text": "of",
+     "start": 29.88,
+     "end": 29.92
+    },
+    {
+     "id": "w98",
+     "text": "slag",
+     "start": 30,
+     "end": 30.4
+    },
+    {
+     "id": "w99",
+     "text": "from",
+     "start": 30.48,
+     "end": 30.56
+    },
+    {
+     "id": "w100",
+     "text": "the",
+     "start": 30.6,
+     "end": 30.64
+    },
+    {
+     "id": "w101",
+     "text": "flux.",
+     "start": 30.72,
+     "end": 31.36
+    },
+    {
+     "id": "w102",
+     "text": "The",
+     "start": 31.6,
+     "end": 31.68
+    },
+    {
+     "id": "w103",
+     "text": "power",
+     "start": 31.76,
+     "end": 32.08
+    },
+    {
+     "id": "w104",
+     "text": "is",
+     "start": 32.16,
+     "end": 32.24
+    },
+    {
+     "id": "w105",
+     "text": "direct",
+     "start": 32.44,
+     "end": 32.64
+    },
+    {
+     "id": "w106",
+     "text": "current,",
+     "start": 32.72,
+     "end": 33.2
+    },
+    {
+     "id": "w107",
+     "text": "which",
+     "start": 33.28,
+     "end": 33.36
+    },
+    {
+     "id": "w108",
+     "text": "is",
+     "start": 33.4,
+     "end": 33.44
+    },
+    {
+     "id": "w109",
+     "text": "safer",
+     "start": 33.52,
+     "end": 33.76
+    },
+    {
+     "id": "w110",
+     "text": "for",
+     "start": 33.84,
+     "end": 33.92
+    },
+    {
+     "id": "w111",
+     "text": "the",
+     "start": 33.96,
+     "end": 34
+    },
+    {
+     "id": "w112",
+     "text": "diver.",
+     "start": 34.08,
+     "end": 34.56
+    },
+    {
+     "id": "w113",
+     "text": "Up",
+     "start": 34.96,
+     "end": 35.12
+    },
+    {
+     "id": "w114",
+     "text": "top,",
+     "start": 35.2,
+     "end": 35.68
+    },
+    {
+     "id": "w115",
+     "text": "a",
+     "start": 35.76,
+     "end": 35.84
+    },
+    {
+     "id": "w116",
+     "text": "teammate",
+     "start": 35.88,
+     "end": 36.24
+    },
+    {
+     "id": "w117",
+     "text": "keeps",
+     "start": 36.32,
+     "end": 36.56
+    },
+    {
+     "id": "w118",
+     "text": "the",
+     "start": 36.6,
+     "end": 36.64
+    },
+    {
+     "id": "w119",
+     "text": "current",
+     "start": 36.72,
+     "end": 36.88
+    },
+    {
+     "id": "w120",
+     "text": "switched",
+     "start": 36.96,
+     "end": 37.28
+    },
+    {
+     "id": "w121",
+     "text": "off",
+     "start": 37.36,
+     "end": 37.68
+    },
+    {
+     "id": "w122",
+     "text": "unless",
+     "start": 37.76,
+     "end": 38.08
+    },
+    {
+     "id": "w123",
+     "text": "the",
+     "start": 38.16,
+     "end": 38.24
+    },
+    {
+     "id": "w124",
+     "text": "diver",
+     "start": 38.36,
+     "end": 38.56
+    },
+    {
+     "id": "w125",
+     "text": "is",
+     "start": 38.6,
+     "end": 38.64
+    },
+    {
+     "id": "w126",
+     "text": "welding.",
+     "start": 38.72,
+     "end": 39.2
+    },
+    {
+     "id": "w127",
+     "text": "But",
+     "start": 39.68,
+     "end": 39.76
+    },
+    {
+     "id": "w128",
+     "text": "the",
+     "start": 39.8,
+     "end": 39.84
+    },
+    {
+     "id": "w129",
+     "text": "arc",
+     "start": 39.92,
+     "end": 40.16
+    },
+    {
+     "id": "w130",
+     "text": "also",
+     "start": 40.24,
+     "end": 40.56
+    },
+    {
+     "id": "w131",
+     "text": "splits",
+     "start": 40.64,
+     "end": 40.96
+    },
+    {
+     "id": "w132",
+     "text": "water",
+     "start": 41.04,
+     "end": 41.28
+    },
+    {
+     "id": "w133",
+     "text": "into",
+     "start": 41.36,
+     "end": 41.52
+    },
+    {
+     "id": "w134",
+     "text": "hydrogen",
+     "start": 41.68,
+     "end": 42.16
+    },
+    {
+     "id": "w135",
+     "text": "and",
+     "start": 42.2,
+     "end": 42.24
+    },
+    {
+     "id": "w136",
+     "text": "oxygen.",
+     "start": 42.4,
+     "end": 42.96
+    },
+    {
+     "id": "w137",
+     "text": "Trapped",
+     "start": 43.36,
+     "end": 43.6
+    },
+    {
+     "id": "w138",
+     "text": "in",
+     "start": 43.68,
+     "end": 43.72
+    },
+    {
+     "id": "w139",
+     "text": "a",
+     "start": 43.76,
+     "end": 43.8
+    },
+    {
+     "id": "w140",
+     "text": "pocket,",
+     "start": 43.84,
+     "end": 44.4
+    },
+    {
+     "id": "w141",
+     "text": "they",
+     "start": 44.44,
+     "end": 44.48
+    },
+    {
+     "id": "w142",
+     "text": "can",
+     "start": 44.56,
+     "end": 44.64
+    },
+    {
+     "id": "w143",
+     "text": "explode",
+     "start": 44.96,
+     "end": 45.28
+    },
+    {
+     "id": "w144",
+     "text": "at",
+     "start": 45.32,
+     "end": 45.36
+    },
+    {
+     "id": "w145",
+     "text": "the",
+     "start": 45.4,
+     "end": 45.44
+    },
+    {
+     "id": "w146",
+     "text": "next",
+     "start": 45.56,
+     "end": 45.68
+    },
+    {
+     "id": "w147",
+     "text": "spark.",
+     "start": 45.88,
+     "end": 46.16
+    },
+    {
+     "id": "w148",
+     "text": "Hydrogen",
+     "start": 46.64,
+     "end": 47.2
+    },
+    {
+     "id": "w149",
+     "text": "also",
+     "start": 47.28,
+     "end": 47.6
+    },
+    {
+     "id": "w150",
+     "text": "gets",
+     "start": 47.72,
+     "end": 47.84
+    },
+    {
+     "id": "w151",
+     "text": "into",
+     "start": 47.92,
+     "end": 48
+    },
+    {
+     "id": "w152",
+     "text": "the",
+     "start": 48.08,
+     "end": 48.12
+    },
+    {
+     "id": "w153",
+     "text": "weld,",
+     "start": 48.16,
+     "end": 48.64
+    },
+    {
+     "id": "w154",
+     "text": "and",
+     "start": 48.72,
+     "end": 48.76
+    },
+    {
+     "id": "w155",
+     "text": "the",
+     "start": 48.8,
+     "end": 48.88
+    },
+    {
+     "id": "w156",
+     "text": "cold",
+     "start": 48.96,
+     "end": 49.2
+    },
+    {
+     "id": "w157",
+     "text": "sea",
+     "start": 49.36,
+     "end": 49.6
+    },
+    {
+     "id": "w158",
+     "text": "quenches",
+     "start": 49.68,
+     "end": 50
+    },
+    {
+     "id": "w159",
+     "text": "it,",
+     "start": 50.08,
+     "end": 50.4
+    },
+    {
+     "id": "w160",
+     "text": "leaving",
+     "start": 50.48,
+     "end": 50.72
+    },
+    {
+     "id": "w161",
+     "text": "the",
+     "start": 50.76,
+     "end": 50.8
+    },
+    {
+     "id": "w162",
+     "text": "weld",
+     "start": 50.88,
+     "end": 51.12
+    },
+    {
+     "id": "w163",
+     "text": "more",
+     "start": 51.2,
+     "end": 51.36
+    },
+    {
+     "id": "w164",
+     "text": "brittle.",
+     "start": 51.44,
+     "end": 51.84
+    },
+    {
+     "id": "w165",
+     "text": "For",
+     "start": 52.32,
+     "end": 52.48
+    },
+    {
+     "id": "w166",
+     "text": "stronger",
+     "start": 52.64,
+     "end": 52.88
+    },
+    {
+     "id": "w167",
+     "text": "repairs,",
+     "start": 53,
+     "end": 53.6
+    },
+    {
+     "id": "w168",
+     "text": "crews",
+     "start": 53.68,
+     "end": 53.92
+    },
+    {
+     "id": "w169",
+     "text": "go",
+     "start": 54,
+     "end": 54.08
+    },
+    {
+     "id": "w170",
+     "text": "dry,",
+     "start": 54.16,
+     "end": 54.88
+    },
+    {
+     "id": "w171",
+     "text": "sealing",
+     "start": 54.96,
+     "end": 55.2
+    },
+    {
+     "id": "w172",
+     "text": "a",
+     "start": 55.28,
+     "end": 55.36
+    },
+    {
+     "id": "w173",
+     "text": "chamber",
+     "start": 55.4,
+     "end": 55.68
+    },
+    {
+     "id": "w174",
+     "text": "around",
+     "start": 55.76,
+     "end": 56.08
+    },
+    {
+     "id": "w175",
+     "text": "the",
+     "start": 56.12,
+     "end": 56.16
+    },
+    {
+     "id": "w176",
+     "text": "pipe",
+     "start": 56.24,
+     "end": 56.48
+    },
+    {
+     "id": "w177",
+     "text": "and",
+     "start": 56.56,
+     "end": 56.64
+    },
+    {
+     "id": "w178",
+     "text": "blowing",
+     "start": 56.72,
+     "end": 57.04
+    },
+    {
+     "id": "w179",
+     "text": "the",
+     "start": 57.12,
+     "end": 57.16
+    },
+    {
+     "id": "w180",
+     "text": "water",
+     "start": 57.2,
+     "end": 57.44
+    },
+    {
+     "id": "w181",
+     "text": "out",
+     "start": 57.52,
+     "end": 57.68
+    },
+    {
+     "id": "w182",
+     "text": "with",
+     "start": 57.76,
+     "end": 57.84
+    },
+    {
+     "id": "w183",
+     "text": "gas.",
+     "start": 58.08,
+     "end": 58.56
+    },
+    {
+     "id": "w184",
+     "text": "The",
+     "start": 58.8,
+     "end": 58.88
+    },
+    {
+     "id": "w185",
+     "text": "gas",
+     "start": 58.96,
+     "end": 59.2
+    },
+    {
+     "id": "w186",
+     "text": "matches",
+     "start": 59.36,
+     "end": 59.68
+    },
+    {
+     "id": "w187",
+     "text": "the",
+     "start": 59.72,
+     "end": 59.76
+    },
+    {
+     "id": "w188",
+     "text": "water",
+     "start": 59.84,
+     "end": 60
+    },
+    {
+     "id": "w189",
+     "text": "pressure,",
+     "start": 60.08,
+     "end": 60.64
+    },
+    {
+     "id": "w190",
+     "text": "so",
+     "start": 60.68,
+     "end": 60.72
+    },
+    {
+     "id": "w191",
+     "text": "the",
+     "start": 60.8,
+     "end": 60.84
+    },
+    {
+     "id": "w192",
+     "text": "welder",
+     "start": 60.88,
+     "end": 61.2
+    },
+    {
+     "id": "w193",
+     "text": "works",
+     "start": 61.28,
+     "end": 61.52
+    },
+    {
+     "id": "w194",
+     "text": "dry",
+     "start": 61.6,
+     "end": 61.92
+    },
+    {
+     "id": "w195",
+     "text": "on",
+     "start": 61.96,
+     "end": 62
+    },
+    {
+     "id": "w196",
+     "text": "the",
+     "start": 62.08,
+     "end": 62.12
+    },
+    {
+     "id": "w197",
+     "text": "seabed.",
+     "start": 62.16,
+     "end": 62.64
+    },
+    {
+     "id": "w198",
+     "text": "Add",
+     "start": 63.2,
+     "end": 63.36
+    },
+    {
+     "id": "w199",
+     "text": "electric",
+     "start": 63.44,
+     "end": 63.84
+    },
+    {
+     "id": "w200",
+     "text": "shock,",
+     "start": 63.92,
+     "end": 64.48
+    },
+    {
+     "id": "w201",
+     "text": "gas",
+     "start": 64.6,
+     "end": 64.72
+    },
+    {
+     "id": "w202",
+     "text": "explosions",
+     "start": 64.8,
+     "end": 65.44
+    },
+    {
+     "id": "w203",
+     "text": "and",
+     "start": 65.6,
+     "end": 65.76
+    },
+    {
+     "id": "w204",
+     "text": "the",
+     "start": 65.8,
+     "end": 65.84
+    },
+    {
+     "id": "w205",
+     "text": "bends,",
+     "start": 66,
+     "end": 66.72
+    },
+    {
+     "id": "w206",
+     "text": "and",
+     "start": 66.8,
+     "end": 66.88
+    },
+    {
+     "id": "w207",
+     "text": "commercial",
+     "start": 67.08,
+     "end": 67.28
+    },
+    {
+     "id": "w208",
+     "text": "diving",
+     "start": 67.36,
+     "end": 67.76
+    },
+    {
+     "id": "w209",
+     "text": "has",
+     "start": 67.84,
+     "end": 67.92
+    },
+    {
+     "id": "w210",
+     "text": "one",
+     "start": 68,
+     "end": 68.08
+    },
+    {
+     "id": "w211",
+     "text": "of",
+     "start": 68.12,
+     "end": 68.16
+    },
+    {
+     "id": "w212",
+     "text": "the",
+     "start": 68.24,
+     "end": 68.4
+    },
+    {
+     "id": "w213",
+     "text": "highest",
+     "start": 68.6,
+     "end": 68.8
+    },
+    {
+     "id": "w214",
+     "text": "death",
+     "start": 68.88,
+     "end": 69.12
+    },
+    {
+     "id": "w215",
+     "text": "rates",
+     "start": 69.2,
+     "end": 69.36
+    },
+    {
+     "id": "w216",
+     "text": "of",
+     "start": 69.44,
+     "end": 69.6
+    },
+    {
+     "id": "w217",
+     "text": "any",
+     "start": 69.68,
+     "end": 69.84
+    },
+    {
+     "id": "w218",
+     "text": "job.",
+     "start": 70,
+     "end": 70.6
+    },
+    {
+     "id": "w219",
+     "text": "Would",
+     "start": 70.88,
+     "end": 71.04
+    },
+    {
+     "id": "w220",
+     "text": "you",
+     "start": 71.12,
+     "end": 71.2
+    },
+    {
+     "id": "w221",
+     "text": "weld",
+     "start": 71.28,
+     "end": 71.44
+    },
+    {
+     "id": "w222",
+     "text": "at",
+     "start": 71.48,
+     "end": 71.52
+    },
+    {
+     "id": "w223",
+     "text": "the",
+     "start": 71.56,
+     "end": 71.6
+    },
+    {
+     "id": "w224",
+     "text": "bottom",
+     "start": 71.68,
+     "end": 71.84
+    },
+    {
+     "id": "w225",
+     "text": "of",
+     "start": 71.92,
+     "end": 71.96
+    },
+    {
+     "id": "w226",
+     "text": "the",
+     "start": 72,
+     "end": 72.04
+    },
+    {
+     "id": "w227",
+     "text": "sea?",
+     "start": 72.08,
+     "end": 72.72
+    },
+    {
+     "id": "w228",
+     "text": "Tell",
+     "start": 72.8,
+     "end": 72.88
+    },
+    {
+     "id": "w229",
+     "text": "me",
+     "start": 72.96,
+     "end": 73
+    },
+    {
+     "id": "w230",
+     "text": "in",
+     "start": 73.04,
+     "end": 73.08
+    },
+    {
+     "id": "w231",
+     "text": "the",
+     "start": 73.12,
+     "end": 73.2
+    },
+    {
+     "id": "w232",
+     "text": "comments.",
+     "start": 73.44,
+     "end": 73.92
+    }
+   ]
+  }
+ ]
+}
