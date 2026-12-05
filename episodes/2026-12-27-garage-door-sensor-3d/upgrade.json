@@ -1,0 +1,14 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Concrete": {"tex": "concrete_floor_worn_001", "scale": 1.0, "dirt": 0.35},
+  "Driveway": {"tex": "brushed_concrete", "scale": 1.0, "dirt": 0.3},
+  "Lawn": {"tex": "leafy_grass", "scale": 1.0, "dirt": 0.1},
+  "Asphalt": {"tex": "asphalt_02", "scale": 1.0, "dirt": 0.3},
+  "Siding": {"tex": "weathered_plank_siding", "scale": 1.0, "dirt": 0.2},
+  "Roof": {"tex": "grey_roof_01", "scale": 1.0, "dirt": 0.3},
+  "Drywall": {"tex": "painted_plaster_wall", "scale": 1.0, "dirt": 0.2}
+ },
+ "sun": {"lat": 40.0, "lon": -83.0, "utc": -5, "month": 12, "day": 26, "hour": 15.5},
+ "shake": [[0.0, 2.4, 0.3, "THE_CLOSEUP"], [41.2, 42.0, 0.45, "THE_CLOSEUP"]]
+}
