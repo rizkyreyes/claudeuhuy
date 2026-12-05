@@ -659,7 +659,8 @@ SHOTS = [
     (c("loops") - 0.3, (40, -230, 4), (0, -100, -10), 34),
     (c("loops") - 0.3, *OVER, "cut"),                                                          # overhead: the lid slides away, loops draw
     (c("a2") - 0.25, (0, 20, 530), (0, 100, 0), 40),
-    (c("a2") - 0.25, (-80, 90, 150), (-196, 225, 120), 28, "cut"),                             # boiler on the left wall
+    (c("a2") - 0.25, (-80, 90, 150), (-196, 225, 120), 28, "cut"),
+    (c("warms") + 0.2, (-84, 96, 140), (-196, 222, 112), 28),                             # boiler on the left wall
     (c("manifold") - 0.3, (-95, 110, 95), (-192, 185, 55), 28),                                # manifold + valves
     (c("valves") - 0.1, (-125, 140, 72), (-192, 175, 55), 30),
     (c("each") - 0.25, (-125, 140, 72), (-192, 175, 55), 30),
@@ -675,15 +676,16 @@ SHOTS = [
     (c("soaks") - 0.2, (SX, -260, -12), (SX, 0, -16), 40),
     (c("radiates"), (SX, -260, 22), (SX, 0, 14), 40),
     (c("warming") - 0.1, (SX, -270, 24), (SX, 0, 15), 40),
-    (c("warming") - 0.1, (-20, 40, 70), (45, 115, 0), 30, "cut"),                              # R: warm soles on the rug, the sofa
+    (c("warming") - 0.1, (-15, 15, 80), (42, 112, 0), 30, "cut"),
+    (c("feet2") + 0.45, (-12, 18, 82), (42, 114, 0), 30),                              # R: warm soles on the rug, the sofa
     (c("furniture") - 0.1, (10, 60, 95), (80, 245, 40), 30),
     (c("you") - 0.1, (-120, -80, 120), (40, 180, 40), 26),
     (c("vents") - 0.25, (-130, -95, 125), (40, 180, 40), 26),
     (c("vents") - 0.25, (CX, -980, 300), (CX, 0, 295), 30, "cut"),                             # C: both rooms
     (c("blow") - 0.1, (CX - 160, -620, 300), (CX - 160, 0, 300), 30),
     (c("cold") + 0.2, (CX - 160, -620, 250), (CX - 160, 0, 250), 30),
-    (c("in2") - 0.1, (CX + 160, -620, 300), (CX + 160, 0, 300), 30),
-    (c("stayed") - 0.2, (CX + 160, -640, 300), (CX + 160, 0, 300), 30),
+    (c("in2") - 0.1, (CX + 160, -900, 280), (CX + 160, 0, 280), 30),
+    (c("stayed") - 0.2, (CX + 160, -900, 280), (CX + 160, 0, 280), 30),
     (c("one2") - 0.3, (CX, -980, 300), (CX, 0, 295), 30),
     (c("the12") - 0.25, (CX, -1000, 300), (CX, 0, 295), 30),
     (c("the12") - 0.25, (SX + 10, -270, 10), (SX + 10, 0, 6), 40, "cut"),                     # S: cold slab, clock spins
@@ -693,7 +695,8 @@ SHOTS = [
     (c("korean") - 0.3, (OX - 20, -560, 10), (OX - 20, 0, -12), 30, "cut"),                      # O: stone floor over the flues
     (c("kitchen") - 0.5, (OX + 230, -270, -2), (OX + 285, 0, -16), 32),
     (c("fire") + 0.3, (OX + 200, -290, -2), (OX + 250, 0, -16), 32),
-    (c("today") - 0.3, (OX - 190, -330, -2), (OX - 230, 0, -14), 32),
+    (c("centuries") + 0.1, (OX + 20, -430, -2), (OX + 20, 0, -14), 32),
+    (c("today") - 0.3, (OX + 10, -440, -2), (OX + 10, 0, -14), 32),
     (c("today") - 0.3, (SX, -250, 6), (SX, 0, -8), 40, "cut"),                                # S: hot water pipes, same job
     (c("would") - 0.3, (SX, -230, 2), (SX, 0, -10), 40),
     (c("would") - 0.3, (-40, -60, 40), (40, 200, 25), 26, "cut"),                              # CTA: warm living room, slow pull back
@@ -763,14 +766,14 @@ else: fx.bake_rigid(max(1, F(T_LOG) - 3), FRAMES)
 print("[fx] fluid not used: the water stays inside the tubes (keyed beads + core glow)")
 
 # ================= export =================
-AP = {"r_tile": (-150, -100, -0.6), "r_slab": (-120, -100, Z_MID), "r_foam": (-90, -100, Z_SLAB_BOT - FOAM_T / 2), "r_gravel": (-60, -100, -24),
-      "r_pex": (-180 + 90 * 2 + 37.5, 100, TUBE_Z), "r_boiler": (-172, 237, 175), "r_manifold": (-190, 150, 50), "r_valves": (-185, 180, 62),
+AP = {"r_tile": (14, -100, -0.6), "r_slab": (-6, -100, Z_MID), "r_foam": (8, -100, Z_SLAB_BOT - FOAM_T / 2), "r_gravel": (-4, -100, -24),
+      "r_pex": (-180 + 90 * 2 + 37.5, 100, TUBE_Z), "r_boiler": (-172, 237, 150), "r_manifold": (-190, 150, 50), "r_valves": (-185, 180, 62),
       "r_sofa": (90, 260, 60), "r_feet": (42, 112, 1),
       "s_tube": (S_TX[1], -1, TZ), "s_slab": (SX - 45, -1, TZ + 8), "s_foam": (SX - 30, -1, (ZS_SB + ZS_FB) / 2), "s_tile": (SX - 40, -1, ZS_T / 2),
       "s_thermo": (SX + 45, 40, 50 * 0.42 + 3), "rad_thermo": (RX + 55, -5, 70 * 0.92 + 2), "rad": (RX - 20, -10, 60),
       "c_vent": (CX - 240, 135, 2), "c_ceiling": (CX - 160, 150, CH - 20), "c_floorL": (CX - 160, 150, 10),
       "c_low": (CX + 230, 146, 61), "c_high": (CX + 230, 146, 549),
-      "o_fire": (OX + 300, 0, 0), "o_flue": (OX, 0, -28), "o_chimney": (OX - 330, 120, 150), "o_stone": (OX + 60, 0, -10), "s_clock": (SX + 40, -10, 68)}
+      "o_fire": (OX + 300, 0, 0), "o_flue": (OX + 40, 0, -28), "o_chimney": (OX - 330, 120, 150), "o_stone": (OX + 60, 0, -10), "s_clock": (SX + 40, -10, 68)}
 anchors = {k: [] for k in AP}
 for fr in range(1, FRAMES + 1):
     scene.frame_set(fr)
