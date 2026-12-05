@@ -1450,3 +1450,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - vidIQ titles: "Why Trees Crack Foundations" 92 (main), "How a Tree Cracks Your House" 88 (backup). "How It's Built #87". vidIQ this episode: 2 title scores 10 (keyword was done by the earlier run); balance ~1,237.
 - Open for the laptop: covers (Google Flow); rigid bake (clods ~12.4-13.5 s, chips ~32.4-33.5 s); GPU check: crack glow reads at frame 0, the crack closes at ~44 s and reopens a little at 45.5 s, the tree fall (56.8-57.9 s) does not clip the neighbour houses, the dry/soaked zones read as soil not paint.
 - Run stop (cloud ~11:50 UTC, 5 Dec): 1 episode this run (3d-96, resumed). Stopped before 3d-97 sewer-cleanout-3d to keep quality (session context very long); its claim (04:58 UTC) is stale and its script + VO take 2 (75.44 s) are already in the folder, so the next run resumes it without recording again. Carousel: c28 is `ready` (Mon 7 Dec); no `todo` row, next slot (~Wed 9 Dec) is outside the 60 h window. ElevenLabs 14,227 characters left; vidIQ ~1,237 credits; fal.ai balance exhausted + Gemini image quota 0 (covers for 3d-95, 3d-96, 3d-101 wait for the laptop).
+
+## 2026-12-05 (laptop) christmas-lights-shunt-3d
+- Approved cover undefined, scheduled for Wed 9 Dec 2026 PM: TikTok undefined, YT undefined, IG undefined. 
