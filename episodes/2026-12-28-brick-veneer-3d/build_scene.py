@@ -1350,7 +1350,7 @@ SHOTS = [
     (T_WEEP - 0.01, (-0.12, -0.50, 0.0), (0.20, -0.07, -0.17), 32),
     (T_WEEP, (0.85, -0.95, -0.02), (0.75, -0.10, -0.15), 30, "cut"),                           # weep holes from the outside
     (T_PLUG - 0.01, (0.80, -0.82, -0.04), (0.70, -0.10, -0.15), 32),
-    (T_PLUG, (0.75, -0.75, -0.05), (0.65, -0.10, -0.15), 32, "cut"),                           # plugged
+    (T_PLUG, (0.92, -0.75, -0.05), (0.80, -0.10, -0.15), 32, "cut"),                           # plugged
     (T_FILL, (0.02, -0.62, 0.30), (0.28, -0.04, -0.04), 30, "cut"),                           # mortar fills the gap, water trapped
     (T_IS - 0.01, (0.06, -0.55, 0.24), (0.28, -0.04, -0.04), 32),
     (T_IS, (-2.4, -6.0, 1.6), (2.2, 0.0, 1.1), 26, "cut"),                                     # CTA: the house, x-ray on "wood house"
@@ -1425,13 +1425,13 @@ def BR(x, y, z):
     return f
 AP = {"brick": BR(1.1, Y_BR0 - 0.002, 1.55), "brickcut": BR(0.0, (Y_BR0 + Y_BR1) / 2, 1.0), "frame": (STUDX[2] + SW / 2, -0.02, 1.7), "roof": (2.0, -0.4, HZ + 0.5),
       "floor": (1.2, 0.5, 0.02), "ledge": (0.0, (Y_BR0 + Y_WR) / 2 - 0.03, ZL - 0.03), "ledgefar": (2.2, Y_BR0 - 0.02, ZL - 0.05), "dimbrick": (-0.012, (Y_BR0 + Y_BR1) / 2, 1.10),
-      "tie": (0.019, (Y_WR + Y_BR1) / 2, TIE_Z[3]), "ttie": (TX, (Y_WR + Y_BR1) / 2, zbj), "tnail": (TX, Y_WR - 0.003, zbj + 0.05), "tstud": (TX, SD / 2, 0.35),
+      "tie": (0.019, (Y_WR + Y_BR1) / 2, TIE_Z[3]), "ttie": (TX, (Y_WR + Y_BR1) / 2, zbj), "tnail": (TX, Y_WR - 0.003, zbj + 0.05), "tstud": (TX - SW / 2, SD / 2, 0.17),
       "tjoint": (TX - 0.08, Y_BR0 + 0.002, zbj), "gap": (0.0, (Y_BR1 + Y_WR) / 2, 1.30), "dimgap": (-0.012, (Y_BR1 + Y_WR) / 2, 1.30),
-      "wrap": (0.0, Y_WR, 1.45), "sheathing": (0.0, Y_SH0 / 2, 1.55), "stud": (0.0, SD / 2, 1.62), "sponge": (SX, -BD / 2, 0.03), "spongeback": (SX + 0.05, BD / 2, 0.03),
+      "wrap": (0.0, Y_WR, 1.285), "sheathing": (0.0, Y_SH0 / 2, 1.55), "stud": (0.0, SD / 2, 1.62), "sponge": (SX, -BD / 2, 0.03), "spongeback": (SX + 0.05, BD / 2, 0.03),
       "seep": (0.4, Y_BR1 + 0.003, 1.3), "osbin": (0.62, 0.002, 0.30), "rot": (0.62, 0.002, 0.15),
       "flashing": (0.1, (Y_BR1 + Y_WR) / 2, ZL + 0.004), "flashup": (0.0, Y_WR, ZL + 0.15), "weep": (W0, Y_BR0, ZL + MJ + BH / 2), "weep2": (WEEPX[1], Y_BR0, ZL + MJ + BH / 2),
       "plug": (WEEPX[1], Y_BR0 - 0.002, ZL + MJ + BH / 2), "fill": (0.25, (Y_BR1 + Y_WR) / 2, ZL + 0.05), "pool": (0.25, (Y_BR1 + Y_WR) / 2, ZL + 0.3),
-      "house": (2.6, Y_BR0, 1.4), "tip": BR(0.0, Y_BR0, 2.1)}
+      "house": (2.6, Y_BR0, 1.4), "tip": BR(0.0, Y_BR0, 2.1), "brickgap": BR(0.0, Y_BR1 - 0.03, 1.36)}
 anchors = {k: [] for k in AP}
 for fr in range(1, FRAMES + 1):
     scene.frame_set(fr); t = (fr - 1) / FPS
