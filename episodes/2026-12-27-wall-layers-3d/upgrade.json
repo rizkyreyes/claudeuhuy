@@ -1,0 +1,51 @@
+{
+ "unit_m": 1.0,
+ "materials": {
+  "Foundation": {
+   "tex": "concrete_floor_worn_001",
+   "scale": 1.0,
+   "dirt": 0.35
+  },
+  "Lawn": {
+   "tex": "leafy_grass",
+   "scale": 1.0,
+   "dirt": 0.1
+  },
+  "Street": {
+   "tex": "asphalt_02",
+   "scale": 1.0,
+   "dirt": 0.3
+  },
+  "Roof": {
+   "tex": "grey_roof_01",
+   "scale": 1.0,
+   "dirt": 0.3
+  },
+  "RoomPaint": {
+   "tex": "painted_plaster_wall",
+   "scale": 1.0,
+   "dirt": 0.15
+  },
+  "RoomFloor": {
+   "tex": "wood_floor_deck",
+   "scale": 1.0,
+   "dirt": 0.15
+  }
+ },
+ "sun": {
+  "lat": 40.0,
+  "lon": -83.0,
+  "utc": -5,
+  "month": 12,
+  "day": 27,
+  "hour": 11.0
+ },
+ "shake": [
+  [
+   0.0,
+   2.6,
+   0.3,
+   "THE_CLOSEUP"
+  ]
+ ]
+}
