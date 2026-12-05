@@ -565,8 +565,9 @@ SHOTS = [
     (c("where") - 0.3, (XX - 20, -170, 30), (XX - 20, 0, 9), 30),
     (c("where") - 0.3, (HX + 800, -2900, 520), (HX + 800, 0, 720), 24, "cut"),               # H: house, pole, lightning
     (c("but2") - 0.2, (HX + 150, -1700, 1000), (HX + 150, 0, 120), 30),
-    (c("whenever") - 0.2, (HX + 350, -1150, 650), (HX + 420, 80, 100), 30),                    # AC + panel side
-    (c("fridge") - 0.2, (HX - 150, -1150, 650), (HX - 220, 150, 110), 30),                    # across to the fridge
+    (c("whenever") - 0.2, (HX + 470, -1150, 650), (HX + 500, 60, 90), 30),                    # AC + panel side
+    (c("air") + 0.45, (HX + 470, -1100, 620), (HX + 500, 60, 90), 30),
+    (c("fridge") + 0.3, (HX - 150, -1150, 650), (HX - 220, 150, 110), 30),                    # across to the fridge
     (c("heres") - 0.3, (HX, -1500, 900), (HX, 100, 120), 30),
     (c("heres") - 0.3, (DX + 30, -250, 20), (DX + 25, 0, 0), 30, "cut"),                       # D: each spike burns grains, gauge drains
     (c("joule") - 0.3, (DX + 55, -300, 20), (DX + 40, 0, 0), 30),
@@ -647,7 +648,7 @@ print("[fx] fluid not used: no liquid in the story (current, spikes and energy a
 
 # ================= export =================
 AP = {"r_strip": (SX0 + 14, SY0, 3.0), "r_led": (SX0 + 26.5, SY0 + 2.7, 3.6), "r_tv": (0, 126, 100), "r_pc": (90, 100, 30), "r_cord": (146, 120, 1),
-      "x_hot": (XX + 25, 3, 12.7), "x_neutral": (XX + 30, 6.5, 9.5), "x_ground": (XX + 10, 0, 4.9), "x_disc": (XX - 55, -7.2, 8.8), "x_plug": (XX + 15, -2, 25), "x_led": (XX + 64, 4, 17.6),
+      "x_hot": (XX - 25, 3, 12.7), "x_neutral": (XX + 30, 6.5, 9.5), "x_ground": (XX - 38, 0, 4.9), "x_disc": (XX - 55, -7.2, 8.8), "x_plug": (XX + 15, -2, 25), "x_led": (XX + 64, 4, 17.6),
       "xp_strip": (XP + 25, 3, 12.7), "xp_empty": (XP - 55, -6, 8.8),
       "d_grains": (DX - 34, -1.5, 22), "d_path": (DX + path_x[0], -1.5, 0), "d_gauge": (DX + 89, -2.6, 50),
       "h_pole": (HX + 1160, 300, 915), "h_ac": (HX + 545, 40, 95), "h_fridge": (HX - 355, 250, 150), "h_panel": (HX + 395, 330, 170),
