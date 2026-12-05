@@ -1,0 +1,58 @@
+# sewer-cleanout-3d (3d-97) — claims -> sources (checked 5 Dec 2026, cloud)
+# WebFetch is blocked in this session for city domains (cityofgrassvalley.com, campbellca.gov): claims were checked on WebSearch
+# summaries of the pages below. Only claims two or more sources agree on are used; jurisdiction-dependent numbers are dropped.
+
+Hook "That capped pipe in your yard is a door straight into your sewer line" / "It's a sewer cleanout ... the way in when your main line clogs"
+- Inspect & Test guide, sewer cleanout (access fitting on the main drain line with a removable threaded plug or cap; the main cleanout is usually closest to where the building drain leaves the house): https://inspectandtest.net/guides/sewer-cleanout/
+- InterNACHI sewer scope inspection (camera enters through the cleanout; lateral = private pipe from the house to the public main): https://nachi.org/sewer-scope-inspection.htm
+- Angi, sewer cleanout (removable cap that gives you or a plumber access to the sewer line, e.g. during a backup): https://www.angi.com/articles/what-is-sewer-cleanout.htm
+- Minneapolis, sewer cleanouts: https://www2.minneapolismn.gov/government/departments/public-works/surface-water-sewers/home-sewer-maintenance/sewer-cleanouts/
+
+Stake "before sewage comes up your basement drain" (a blocked lateral backs up through the lowest drain / basement floor drain)
+- City of Madison, sewer backups (backwater valve stops backup through the floor drain into the building): https://cityofmadison.com/engineering/sanitary-sewer/education/sewer-backups
+- Onondaga County, preventing backups (floor drains connected to the sanitary sewer are an entry point for backups): https://onondaga.gov/wep/preventing-backups/
+- This Old House, what to do when your sewer backs up (basement floor drains are often the lowest drains): https://www.thisoldhouse.com/plumbing/what-to-do-when-your-sewer-backs-up
+
+"Every drain in your house joins one pipe under the floor; where it leaves the foundation it becomes the sewer lateral, sloping down to the city sewer main"
+- San Diego, Your Sewer Plumbing System / Sewer Laterals (lateral runs from the building to the city main): https://sandiego.gov/mwwd/general/plumbing , https://www.sandiego.gov/sites/default/files/legacy/mwwd/pdf/sewerlateral.pdf
+- IPC 708.1.3 (cleanout at the junction of the building drain and the building sewer) via study guide: https://open-exam-prep.com/study-guides/icc-commercial-plumbing/sanitary-drainage-systems/cleanouts-building-sewers
+
+"In many cities, you own all of it, even under the street"
+- San Diego sewer lateral guidance (entire length incl. the part under the street is private property): https://www.sandiego.gov/sites/default/files/legacy/mwwd/pdf/sewerlateral.pdf
+- Fullerton homeowner responsibility (owner responsible for the ENTIRE LENGTH): https://www.cityoffullerton.com/government/departments/public-works/sewer-system/homeowner-responsibility-slmp
+- Minneapolis private sewer lateral repairs (owner responsible even under the street): https://www.minneapolismn.gov/media/-www-content-assets/documents/Private-sewer-lateral-repairs-and-replacement.pdf
+  ("many cities", not "all": Los Altos and Fresno split at the property line / main: https://losaltosca.gov/publicworks/page/sewer-lateral-responsibility)
+
+"So codes require a cleanout near where the pipe leaves the house"
+- IPC 708.1.3 (at the junction of building drain and building sewer, or within 10 ft developed length upstream; a two-way cleanout may serve both): https://open-exam-prep.com/study-guides/icc-commercial-plumbing/sanitary-drainage-systems/cleanouts-building-sewers
+- Michigan R 408.30757 (same junction rule, two-way cleanout accepted): https://www.law.cornell.edu/regulations/michigan/Mich-Admin-Code-R-408-30757
+  DROPPED: spacing numbers (IPC 100 ft vs Michigan/Illinois/Philadelphia 50 ft for 4 in and smaller) and cleanout size.
+
+"Under the cap, a riser drops to a Y fitting angled toward the street; a snake or camera fed in only goes one way, downstream"
+- Engineer Fix, why do I have 2 sewer cleanouts (the sweep of the fitting guides an auger downstream; an upstream blockage needs another cleanout): https://engineerfix.com/why-do-i-have-2-sewer-cleanouts/
+- Campbell CA cleanout handout (combination wye + 1/8 bend): https://campbellca.gov/DocumentCenter/View/19928/Sewer-Line-Cleanout-Handout
+
+"A two-way cleanout adds a branch facing the house, so clogs can be reached both ways"
+- Campbell CA (two-way = back-to-back combination wye and 1/8 bend): https://campbellca.gov/DocumentCenter/View/19928/Sewer-Line-Cleanout-Handout
+- City of Richardson TX, two-way cleanout installation: https://cor.net/departments/water-customer-service/two-way-cleanout-installation
+- Alameda private sewer lateral (two-way cleanout at the property line): https://alamedaca.gov/Departments/Public-Works/Private-Sewer-Lateral
+
+"Open the cap and look: water standing in the riser = the clog is past the cleanout, toward the street; dry = back in the house"
+- City of Tampa, prevent blocked drains (water visible in the cleanout -> blockage in the line to the main; no water -> blockage in the house plumbing): https://www.tampa.gov/wastewater/programs/Collections/prevent-blocked-drains
+- Engineer Fix (water spills out -> blockage downstream; no water -> upstream): https://engineerfix.com/why-do-i-have-2-sewer-cleanouts/
+- Brantford, sewer lateral blockages: https://www.brantford.ca/living-here/utilities-and-water/wastewater-services-and-reports/sewer-lateral-blockages/
+  (Not said: whose bill it is; cities differ.)
+
+"Some cities even require a relief cap that pops off by itself; when the line backs up, sewage spills in the yard, not inside"
+- City of Grass Valley CA backflow prevention flyer (pop-off relief device in the cap of at least one private cleanout, usually at the property line): https://www.cityofgrassvalley.com/sites/main/files/file-attachments/backflow_prevention_flyer.pdf
+- San Mateo Municipal Code 7.38.095 (backwater valve + approved relief valve): https://law.cityofsanmateo.org/us/ca/cities/san-mateo/code/7.38.095
+- Central San overflow protection device brochure (device on the private lateral cleanout lets the overflow happen outside the building rather than inside): https://centralsan.org/sites/main/files/file-attachments/brochure_opd.pdf
+- US patent 4261386, sewer relief valve (cap forced off by the pressure of sewage backing up): https://patents.google.com/patent/US4261386
+
+"A broken cap is a problem too: mowers crack them; an open riser lets rainwater and dirt in, and sewer gas out"
+- Aberdeen MD sewer clean-out cap info sheet (caps frequently damaged by lawn mowers; debris entering causes backups): https://www.aberdeenmd.gov/sites/g/files/vyhlif4101/f/pages/sewer_clean_out_cap_info_sheet.pdf
+- City of Lawrence KS (a capped cleanout keeps rainwater out of the sanitary sewer): https://www.cityoflawrence.org/sites/default/files/document-group/lift-2023-august.pdf
+- Cedar Rapids FAQ (smell sewer gas -> check the cleanout cap is tight): https://cedar-rapids.org/local_government/departments_g_-_v/public_works/frequently_asked_questions.php
+- Inspect & Test (an open cleanout lets sewer gas out and dirt, rocks, water, small animals in): https://inspectandtest.net/guides/sewer-cleanout/
+
+Dropped: advice to open the cap during a backup (cities say call the utility/plumber; not stated); costs; cleanout spacing/size numbers; brand names.
