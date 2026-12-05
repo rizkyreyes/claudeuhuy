@@ -1356,3 +1356,18 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Open for the laptop: rigid bake (flakes ~51.8 s); GPU check: red beads take the disc path to ground (21.3-28.9 s) while gold keeps flowing, the grain path lights on "collapses" (20.6 s), the gauge steps down 43.6/44.4/45.7 s and drains by 51.3 s, the LED goes dark on "off" (58.1 s), the fan spins from 39.3 s.
 - vidIQ this episode: keyword 5 + 2 title scores 10 (balance ~1,279).
 - 3d-93 radiant-floor-heat-3d was claimed by another run at 00:51 UTC: left to it.
+
+## 2026-12-05 (cloud, ~00:55-01:25 UTC, same run) faucet-cartridge-3d (3d-94) prepped
+- 3d-93 radiant-floor-heat-3d was claimed by another run (00:51 UTC), so this run took 3d-94.
+- Take 1 = 74.72 s (229 words), no second take; longest gap 0.32 s; video 76.1 s.
+- REF DoQtVq2Y7a4 (39M, cartridge strip-down clip) watched with Nexlev, cover via vidIQ. vidIQ keyword "how does a faucet work" < 750/mo, "faucet" ~599K/mo.
+- Fact care: EPA "more than 3,000 gallons a year" for one drip per second (not the newer 3,200); disc geometry from patents (fixed disc with hot/cold ports, upper disc with a channel); no inventor names, no flatness numbers; hot = left per US convention.
+- build_scene.py (new): sink + chrome single-lever faucet (lever lift/swing, cap pops off (rigid), handle + dome off, cartridge out, new one in), glass stream + drips + ripples + splash particles + wet-counter droplets (scatter), 10x cartridge half (discs, seals, ports, beads), top-down discs where the channel water colour/brightness is computed per frame from how much of each hole the channel uncovers, old compression valve with a squashed washer, one Mantaflow shot (stream into the bowl ~41.8-45.4 s, res 96, `--bake-fluid` on the laptop; hidden in the cloud).
+- 5 rounds of CPU stills: hook framing too wide, channel colour washed out, swing left showed MORE cold (holes moved to the rim at 60/120 deg, outlet to the centre: overlap now 0.78 hot / 0.01 cold on "left", the reverse on "right"), grit grain hidden under the milky top disc (top disc goes clear during the grit beat), washer valve + CTA framing. 8 stills in checks/.
+- fx: hdri interior, glare, particles (splashes), rigid (cap, bake on the laptop), Mantaflow (laptop bake), scatter (counter droplets), Cycles. Shake via upgrade.json (0-2.8 s).
+- timeline.js: all cues/EV/anchors exist, 49 duplicate captions dropped, 0 outside the safe box, 0 labels skipped. Counter 0 -> 3,000+ GALLONS. synth_sfx.js: 15 WAVs.
+- Covers: only A. fal.ai 403 "Exhausted balance" on B, Nano Banana 429 quota (retried once). B/C: `bash make_covers.sh B C` after a top-up.
+- vidIQ titles: "Your Faucet Isn't a Valve" 92 (main), "How One Faucet Handle Mixes Water" 92 (backup). "How It's Built #83". YouTube PM slot (Fri 4 PM) is only 4 h after the AM YouTube post: move to 6 PM ET.
+- Open for the laptop: rigid bake (cap ~11.2 s), `--bake-fluid` for the stream shot, check on GPU: the lever lift/swing matches the disc view, the channel glows red on "left" (35.7 s) and blue on "right" (38.7 s), the cartridge rises out (12.7-13.6 s) and a new one drops in (70.3-71 s), the groove grows (61.7-62.9 s).
+- vidIQ this episode: keyword 5 + 2 title scores 10 (balance ~1,259).
+- Run stop: fal.ai balance exhausted + Gemini image quota out (no covers possible for new episodes), and context is long after 3 full episodes. ElevenLabs left ~12K characters (counter lags).
