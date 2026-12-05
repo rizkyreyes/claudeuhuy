@@ -1487,3 +1487,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - vidIQ: keyword 5 + 2 title scores 10. "How It's Built #90". Balance 1,187.
 - Open for the laptop: covers (Google Flow); rigid bake (chips ~52.5-54.4 s); GPU check: water beads read on the wrap behind the ghost siding (2.6-5.9 s, 22.3-26.3 s), rot reads dark from the bottom on the sheathing in the open bay (51.5-54.4 s), flames look like fire not cones (60.3-64.8 s), the exploded payoff layers don't intersect (64.8-71.7 s).
 - Run stop (cloud ~17:35 UTC, 5 Dec): 1 episode this run (3d-99). Stopped before 3d-100 house-underpinning-3d to keep quality (session context very long); 3d-100 is unclaimed (`todo`). It is the LAST `todo` row: the next run must research a new 14-topic batch first (Step 1 / 1a, hidden home systems first) so 3d-100 can tease the next episode. Carousel: none due (no `todo` row; next slot ~Wed 9 Dec outside 60 h; the next run should add c29). ElevenLabs ~13,800 characters left (API may lag); vidIQ 1,187 credits; covers for 3d-95/96/97/98/99/101 wait for the laptop (Google Flow).
+
+## 2026-12-05 (laptop) toilet-wax-ring-3d
+- Approved cover undefined, scheduled for Thu 10 Dec 2026 AM: TikTok undefined, YT undefined, IG undefined. 
