@@ -215,3 +215,10 @@
 - REF watched (Nexlev `watch_youtube_video_and_ask`), cover via vidIQ `vidiq_get_images`.
 - Run outliers reused from state/outliers-2026-12-04-run.md (< 12 h).
 - Web: WebSearch summaries (HowStuffWorks, UL, Wikipedia Varistor, Schneider Electric, Fellowes, Bob Vila, Edison, State Farm, Green Building Advisor, Mike Holt / Leviton NEC 230.67).
+
+## 2026-12-05 ~00:55 UTC (cloud) faucet-cartridge-3d (3d-94)
+- vidIQ `vidiq_keyword_research` "how does a faucet work" US: < 750/mo; "faucet" 599K/mo (5 credits).
+- Nexlev `youtube_search` shorts US by views "how a single handle faucet cartridge works ceramic disc": DoQtVq2Y7a4 39M (REF), 78Psa1NJCl4 8.8M, em8rvtHrgvQ 354K, "How Faucets Work" 35K, disc explainers 1-3.8K.
+- REF watched (Nexlev `watch_youtube_video_and_ask`), cover via vidIQ `vidiq_get_images`.
+- Run outliers reused from state/outliers-2026-12-04-run.md (< 12 h).
+- Web: WebSearch summaries (Fine Homebuilding, EPA WaterSense, patents US4651770/US7980268/US3810602, Chicago Faucet Shoppe, QS Supplies, iFixit, Bob Vila, Engineer Fix, Dummies).
