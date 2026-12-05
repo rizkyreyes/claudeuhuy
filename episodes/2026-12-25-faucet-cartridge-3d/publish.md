@@ -11,7 +11,7 @@ REF: YouTube Short DoQtVq2Y7a4 (39M) for the strip-down reveal of the cartridge 
 Swap to the backup if it under-performs after 48 h. (vidIQ keyword research: "how does a faucet work" variants < 750 US searches/mo; "faucet" ~599K/mo.)
 
 ## YouTube description
-How It's Built #83
+How It's Built #84
 Most single-handle faucets use a ceramic disc cartridge: two very hard, flat ceramic discs that seal against each other without a rubber washer. The bottom disc is fixed and has openings for the hot and cold supply; the top disc has a channel and moves with the handle. Lifting the lever slides the channel over the openings (more overlap, more flow); swinging it left or right changes how much of the hot or cold opening it uncovers, and the water mixes in the channel before it flows to the spout. Older compression faucets squeezed a rubber washer that wore out. Ceramic barely wears, but grit or scale between the discs and worn seals under the cartridge can still cause a drip; the usual fix is a new cartridge. EPA WaterSense: a faucet dripping once per second can waste more than 3,000 gallons a year. Sources: EPA WaterSense, Fine Homebuilding, US patents 4651770 / 7980268 / 3810602, iFixit, Bob Vila. Generic illustration, discs shown at 10x, no brand.
 
 ## YouTube tags (5)
