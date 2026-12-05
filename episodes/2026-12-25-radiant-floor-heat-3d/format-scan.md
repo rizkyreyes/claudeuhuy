@@ -1,0 +1,13 @@
+# Format scan: radiant-floor-heat-3d (3d-93): Nexlev + vidIQ (5 Dec 2026, cloud)
+
+**REF (picked this run, no REF in the queue row):** YouTube Short 361jR5zgkzE "How Ondol Works: Traditional Korean Radiant Floor Heating" (7.2M, ~6 s), the top explainer-type Short in Nexlev `youtube_search` (US shorts by views, "how radiant floor heating works"). Watched with Nexlev `watch_youtube_video_and_ask`; cover via vidIQ `vidiq_get_images`: 2D cross-section diagrams top and bottom, a red-orange heat band surging under the floor from the fire to the chimney, centered black title on white between them.
+- REF structure: sound + instant cross-section, heat wave runs under the floor (the aha), people sitting on the warm floor react, hard loop. No VO.
+- What we keep: the cross-section through the floor as the hero, the warm colour flowing under the floor from the heat source to the room as the "aha", the ondol idea as the twist near the end.
+- What we change: claim-first VO hook (85-degree floor heats the whole house), modern PEX-in-slab, manifold, heat map vs a forced-air room, slab lag + insulation, 72 s instead of 6 s, our 3D render, no people depicted (empty room, ondol shown as a generic stone floor + flues + fire, no figures).
+**Other outliers / coverage (Nexlev `youtube_search`, shorts, US, by views):**
+1. Install clips filmed on phones dominate: "How to install radiant floor heat" 27M, "Apartment floor heating pipes ... downstairs hotter?" 8.6M, "Watch Radiant Floor Heating Installed From Start to Finish" 302K.
+2. Ondol explainers: 7.2M (REF) and "Korean Floor Heating — How Ondol Survived -20°C Winters Without Stoves" 2.4M -> the old-Korea twist pulls views.
+3. Mechanism explainers small: "This Floor Heats the Whole Room" 89K (phone clip + text), "Radiant Floor Heating Explained" 104K, 3D breakdowns 3.1K / 4.3K / 2.4K.
+4. vidIQ `vidiq_keyword_research` "how does radiant floor heating work" (US): all radiant variants < 750/mo; "underfloor heating" 61K/mo (US 35 %), "heated floor" 29.7K/mo (-72 %). -> title leads with the hook / "Heated Floors", not the long search phrase.
+5. Run outliers (state/outliers-2026-12-04-run.md, < 12 h): "Earth Tube Cooling - Free AC From Ground!" 308K (5.3x) = comfort-system + surprising physics wins; claim-first titles.
+**Applied element:** the REF's heat-flow cross-section (warm colour running from the source under the floor into the room) as the main hero move, used twice: the PEX slab heat map and the ondol flashback; plus a split-screen comparison (vent room vs radiant room, heat map) from the radiators-vs-underfloor outliers (95K).

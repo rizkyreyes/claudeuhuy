@@ -1,0 +1,29 @@
+# radiant-floor-heat-3d (3d-93) — claim -> source (verified 5 Dec 2026, cloud, WebSearch summaries of the pages)
+
+"the floor itself stays under about eighty-five degrees": finished floor temperature should not exceed 85 F (29 C) (CMHC, quoted by InspectAPedia "Radiant heat temperatures"); flooring industry max for wood floors ~85 F (JLC "Hardwood flooring over radiant heat"):
+  https://inspectapedia.com/heat/Radiant_Heat_Temperatures.php
+  https://www.jlconline.com/how-to/interiors/hardwood-flooringover-radiant-heat_o/
+"loops of plastic tubing called PEX ... in the concrete": hydronic radiant floors pump heated water through tubing laid in a pattern under the floor; "wet installations" embed it in a concrete slab (US DOE Energy Saver "Radiant heating"); PEX with oxygen barrier for closed heating loops (SupplyHouse radiant guide):
+  https://www.energy.gov/energysaver/radiant-heating
+  https://www.supplyhouse.com/resources/radiantHeat
+"A boiler or a water heater warms water": hydronic systems can be heated by gas or oil boilers, wood boilers, solar water heaters (DOE); water heaters also used in small systems (DOE page lists boilers + water heaters as heat sources).
+"a manifold, a row of valves on the wall, sends it out into each loop": each loop on the manifold has its own supply and return shutoff (SupplyHouse; Caleffi idronics 4):
+  https://www.caleffi.com/sites/default/files/media/external-file/idronics_4.pdf
+"Old-style radiators need much hotter water": radiant floors are designed to work at lower supply temperatures than hydronic baseboards or panel radiators (JLC); boiler water is mixed down before it enters radiant tubing (SupplyHouse). No baseboard number said (sources did not agree on one).
+"often around eighty-five to a hundred twenty-five degrees": typical radiant floor systems operate at 85-125 F water entering the tubing (InspectAPedia).
+"radiates it back out, warming your feet, the furniture, and you": radiant heating supplies heat directly to the floor; heat moves by radiation to people and objects in the room (DOE Energy Saver).
+"Vents ... blow hot air that races to the ceiling, while your toes stay cold": forced air stratifies, warm air collects at the ceiling (This Old House discussion; Montana State Univ. study notes stratification with warm-air heating even at 100 F supply):
+  https://www.thisoldhouse.com/discussions/topic/radiant-floor-heating
+  https://arch.montana.edu/idl/pdf/RMEH%2005.pdf
+"In one university test, the air two feet up and eighteen feet up stayed within about one degree": Montana State University test: difference between sensors at 2 ft and 18 ft was 0.8-1.1 F during the radiant floor portion (RMEH 05 above). Olesen, ASHRAE Journal: floor heating gives a uniform vertical temperature profile:
+  https://inspectapedia.com/heat/Radiant-floor-heating-Oleson-ASHRAE.pdf
+"A cold slab can take many hours to warm up, but once it's warm, it holds that heat for hours": a concrete-slab radiant floor takes many hours to heat if allowed to become cold; with enough thermal mass the stored heat keeps the house comfortable for 8-10 hours (Penn State EGEE 102, Radiant Heating Systems - Floors); DOE: wet installations use the slab's large thermal mass:
+  https://courses.ems.psu.edu/egee102/book/export/html/2111
+"a layer of insulation stops the heat from sinking into the ground": slab-on-grade radiant floors need insulation beneath the slab (Green Building Advisor); IRC requires min R-5 insulation under radiant piping in slab-on-grade (Penn State PHRC handout):
+  https://greenbuildingadvisor.com/article/radiant-heating-and-cooling
+  https://www.phrc.psu.edu/assets/docs/Webinars/Radiantfloorhandouts.pdf
+"Korean homes heated their stone floors with smoke from the kitchen fire for centuries. Today, hot water pipes do the same job": ondol = direct heat transfer from wood smoke (firebox/agungi, also used for cooking) under a thick masonry floor via smoke passages to a chimney; modern Korean homes and apartments use hydronic radiant floor heating, hot water pipes replaced the smoke channels (Wikipedia Ondol; Asia Society). No start year said: sources disagree (5000 BC vs 1000 BC vs 200 BC).
+  https://en.wikipedia.org/wiki/Ondol
+  https://www.asiasociety.org/korea/ondol-korean-traditional-heating-system
+Dropped: tube spacing and max loop length (supplier figures only), "lower thermostat saves money" (marketing-adjacent source).
+Visual only, not claimed: 1/2 in PEX at ~12 in spacing, 4 in slab, rigid foam under it; generic boiler + manifold, no brand.

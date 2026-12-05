@@ -222,3 +222,8 @@
 - REF watched (Nexlev `watch_youtube_video_and_ask`), cover via vidIQ `vidiq_get_images`.
 - Run outliers reused from state/outliers-2026-12-04-run.md (< 12 h).
 - Web: WebSearch summaries (Fine Homebuilding, EPA WaterSense, patents US4651770/US7980268/US3810602, Chicago Faucet Shoppe, QS Supplies, iFixit, Bob Vila, Engineer Fix, Dummies).
+## 5 Dec 2026 (cloud, ~00:55 UTC) radiant-floor-heat-3d (3d-93)
+- Nexlev `youtube_search` shorts US by views "how radiant floor heating works": install clips 27M / 8.6M / 302K; Ondol 7.2M (REF 361jR5zgkzE) + 2.4M; 3D explainers 2.4-4.3K; "This Floor Heats the Whole Room" 89K.
+- Nexlev `watch_youtube_video_and_ask` on REF 361jR5zgkzE (6 s 2D ondol cross-section, heat band = aha). vidIQ `vidiq_get_images` REF + 2 covers (free).
+- vidIQ `vidiq_keyword_research` "how does radiant floor heating work" US: radiant variants < 750/mo; "underfloor heating" 61K, "heated floor" 29.7K (-72 %). 5 credits.
+- Run outliers reused: state/outliers-2026-12-04-run.md.
