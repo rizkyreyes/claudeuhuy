@@ -1324,3 +1324,9 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Covers: 3 fal.ai heroes first try; A suggested. vidIQ titles: "Why Microwave Doors Have Holes" 92 (main), "How a Microwave Works" 82 (backup). "How It's Built #80".
 - Open for the laptop: listen to the added breaths once (e.g. 9.6 s, 51.6 s), rigid bake (drips ~68.9-71 s), GPU check: the bowl reads through the mesh at frame 0, the electron spokes curl (19.4-23 s), hot spots read at food height (39-42 s), the door swings without hitting the switches (67.5-68.2 s).
 - vidIQ this run: 5 keyword + 4 title scores (10+10) = 30 credits on 2 episodes. Run stop: context is long after 2 full episodes; stopping here to keep quality. Next run takes 3d-91 squeaky-floor-3d; carousel c28 due from the ~04:00 UTC run.
+
+## 5 Dec 2026 ~07:10 WIB, laptop morning run
+- No RunPod pods. render-next loop busy (radon-mitigation-3d, frame ~722/2200); renders + assembly done through 3d-56 outlet-ground-pin.
+- 3d-65 ice-dam-never-3d: filmstrip OK; true peak was -0.7 dBTP -> Ice.mp4 audio limited (video copied): -15.3 LUFS / -1.7 dBTP. Pipe/Inside/Yard/Furnace/Frost/Outlet already pass (-15.4..-15.8 LUFS, <= -1.2 dBTP).
+- Waiting on Rizky's cover letter (2 Dec rule) for ice-dam (A suggested); Sun 6 Dec ET is free in Buffer. Cloud prep triggered once.
+- Carousels: no `ready` row; c22 + c23 set posted, media removed. YT comments: 2 unanswered drafted (chimney, P-trap follow-up), not posted.
