@@ -279,3 +279,10 @@
 ## 2026-12-05 (cloud, ~19:00 UTC) batch research 3d-102..3d-115
 - Nexlev `youtube_search` (shorts, US, by views), 14 queries: brick veneer/weep holes, fire sprinkler bulb, tamper-resistant outlet, sidewalk control joints, tankless water heater, gas stove igniter, attic ventilation, post-tension slab, frost line/heave, tempered glass shower door, retaining wall drainage, LED bulb, hot water recirculation, washer concrete counterweight. Top finds per topic in state/queue-3d.md + docs/topic-bank-3d.md.
 - vidIQ: run outliers reused (state/outliers-2026-12-05-run.md, < 12 h old); balance 1,187.
+
+## 2026-12-05 (cloud, ~19:30 UTC) house-underpinning-3d (3d-100)
+- Nexlev `youtube_search` shorts US by views "underpinning push piers lifting house foundation": fWZiBFY_MCA 767K (REF), eQAi3P59NR8 3.7M (stake), G0r5lgM0pG8 588K, 8qhozYwFLKc 301K; 3D explainers small (wnLIYr7CstY 2.1K).
+- REF watched (Nexlev `watch_youtube_video_and_ask`), covers via vidIQ `vidiq_get_images` (free).
+- vidIQ `vidiq_keyword_research` "foundation repair" US: ~33K/mo, competition 36 (5 credits).
+- vidIQ `vidiq_score_title`: "How a Sinking House Gets Lifted" 87, "The House Lifts Itself Back Up" 87 (dropped, misleading) (10 credits).
+- Web: WebSearch summaries (FSI technical manual pages on drive force x 1.5-2.0 and series lift, engineerfix, eppconcrete, gothrasher, concretenetwork, US 4338047, Angi + Newcastle foundation engineering on settlement causes). WebFetch blocked for jlconline.com / piertech.com.
