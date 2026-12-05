@@ -1,0 +1,37 @@
+# downspout-drain-3d (3d-95) — claims -> sources (checked 5 Dec 2026, cloud)
+
+Hook "hundreds of gallons" / "1 inch of rain on 1,000 sq ft of roof ~ 620 gallons"
+- USGS Water Science School, rain and precipitation: a 40 x 70 ft roof (2,800 sq ft) gives 1,743 gallons from 1 inch of rain -> 622 gal per 1,000 sq ft. https://www.usgs.gov/water-science-school/science/rain-and-precipitation
+- USGS "How much water falls during a storm": https://www.usgs.gov/water-science-school/science/water-qa-how-much-water-falls-during-a-storm
+- Texas Water Development Board, roof runoff (~0.62 gal per sq ft per inch, theoretical): https://www.twdb.texas.gov/innovativewater/rainwater/roofrunoff.asp
+
+Water dumped at the wall soaks the soil against the foundation, wet soil pushes water through cracks / loads the wall
+- PNNL Building America Solution Center, gutters and downspouts: https://basc.pnnl.gov/resource-guides/gutters-and-downspouts
+- DOE BSESC foundation drain, gutters, downspouts: https://bsesc.energy.gov/energy-basics/foundation-drain-gutters-downspouts
+- ICC Building Safety Journal (IRC foundation performance; saturated expansive soil adds load on the foundation wall): https://www.iccsafe.org/building-safety-journal//international-residential-code-understanding-the-importance-of-foundation-performance-part-1
+
+"at least five feet from the foundation, or ten feet if it goes to an underground system"
+- PNNL BASC gutters and downspouts: terminate at least 5 ft from the foundation or to an underground catchment system at least 10 ft from the foundation. https://basc.pnnl.gov/resource-guides/gutters-and-downspouts
+- IRC 2021 R801.3 (where expansive/collapsible soils): discharge at least 5 ft from foundation walls or to an approved drainage system. https://www.jaspector.com/codes/irc-2021/ch09-roof-assemblies/roof-drainage-code/
+  (VO says "building guidelines", not "code", because the IRC line only applies on expansive/collapsible soils.)
+
+"The pipe is solid, not perforated; holes would leak the water out next to the house"
+- InspectAPedia, buried downspouts (no perforated pipe near the building, solid plastic): https://inspectapedia.com/exterior/Downspouts_Buried.php
+- Ask the Builder, downspout drainage pipes (solid 4 in SDR-35): https://www.askthebuilder.com/downspout-drainage-pipes/
+
+"at least an eighth of an inch per foot"
+- Engineer Fix, how to bury downspouts (1/8 in per ft minimum, 1/4 preferred): https://engineerfix.com/how-to-bury-downspouts-for-effective-drainage/
+- Minnesota plumbing rule 4715.2400 (1/8 in per ft for 3-6 in horizontal drainage, general reference): https://www.revisor.mn.gov/rules/4715.2400/
+
+"Many installers add a cleanout" (capped Y fitting at the base)
+- Ask the Builder, installing downspout drain lines: https://www.askthebuilder.com/installing-downspout-drain-lines
+- REF short gSCpFfgovkY shows a Y cleanout at the downspout base (format reference only).
+
+Pop-up emitter: flush with the grass, at the low end, cap lifts as water pressure builds, spreads water, closes when flow drops, keeps debris and rodents out
+- NDS (manufacturer), pop-up drain emitters: https://www.ndspro.com/us/en/products/drainage/pop-up-drain-emitters
+- Bob Vila, pop-up drain emitter: https://www.bobvila.com/articles/pop-up-drain-emitter
+
+"The ground should drop at least six inches in the first ten feet"
+- IRC R401.3 / PNNL BASC final grade slopes away from foundation (6 in within the first 10 ft): https://basc.pnnl.gov/resource-guides/final-grade-slopes-away-foundation
+
+Dropped: "most basement leaks come from downspouts" (no solid source); exact emitter spring force; brand names.
