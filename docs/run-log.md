@@ -1387,3 +1387,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - vidIQ this episode: keyword 5 + 2 title scores 10 (balance ~1,264). Run outliers reused from state/outliers-2026-12-04-run.md.
 - Carousel c28 (Mon 7 Dec 9 AM ET = 14:00 UTC) was 60.75 h away at 01:15 UTC: just outside the 60 h window; the ~04:00 UTC run makes it.
 - Run stop: covers are blocked for every new episode until fal.ai is topped up (or billing on the Gemini key), and the context is long after one full episode; next run takes 3d-95 downspout-drain-3d.
+
+## 2026-12-05 (laptop) ice-dam-never-3d
+- Approved cover undefined, scheduled for Sun 6 Dec 2026 AM: TikTok undefined, YT undefined, IG undefined. 
