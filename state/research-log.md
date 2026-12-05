@@ -242,3 +242,10 @@
 - Run outliers reused from state/outliers-2026-12-04-run.md (< 12 h).
 - vidIQ `vidiq_score_title` x2: "How Underwater Welding Works" 92, "Why the Sea Can't Put Out This Fire" 96 (10 credits). Episode total 15 credits.
 - Web: WebSearch summaries (TWI FAQs + 2006 paper, US patents 5436428/4517440/4133935/5981896, DTIC ADA456350, OSHA 1910.422 via Cornell LII, Materials 2020 polarity, Wikipedia hyperbaric welding, Offshore Magazine / CSIRO habitats, AWS Welding Digest, National Geographic, CDC/NIOSH maritime + MMWR 1998). WebFetch/curl blocked for wikipedia, aws.org, twi-global, cdc.gov.
+
+## 2026-12-05 ~05:15 UTC (cloud) sewer-cleanout-3d (3d-97)
+- vidIQ `vidiq_keyword_research` "sewer cleanout" US: seed + variants < 750/mo (competition 27); "sewer" 673K/mo, "drain cleaning" 90K (5 credits).
+- Nexlev `youtube_search` shorts US by views "sewer cleanout": Q1XSSPHuYjY 211K (REF, cap off -> backup geysers out), 0VKy1gXbbJQ 695K (cut flush), clog clips 23M/14M/5M/2.4M; explainers 13-17K.
+- REF watched (Nexlev `watch_youtube_video_and_ask`), covers via vidIQ `vidiq_get_images` (REF + 0VKy1gXbbJQ, free).
+- Run outliers reused from state/outliers-2026-12-04-run.md (< 12 h). docs/refs/: nothing for this topic.
+- Web: WebSearch summaries (Tampa, Engineer Fix, Brantford, San Diego, Fullerton, Minneapolis, Los Altos, IPC 708 study guides, Michigan R 408.30757, Campbell, Richardson, Alameda, Grass Valley, San Mateo 7.38.095, Central San, US4261386, Aberdeen, Lawrence, Cedar Rapids, Inspect & Test, InterNACHI, Madison, Onondaga). WebFetch blocked (cityofgrassvalley.com, campbellca.gov).
