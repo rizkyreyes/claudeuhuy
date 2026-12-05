@@ -261,3 +261,10 @@
 ## 2026-12-05 ~13:40 UTC (cloud) run outliers + sewer-cleanout-3d (3d-97) packaging
 - vidIQ `vidiq_outliers` (Shorts, this month) + `vidiq_instagram_tiktok_outlier_search` -> state/outliers-2026-12-05-run.md (10 credits).
 - vidIQ `vidiq_score_title`: "What's the Capped Pipe in Your Yard?" 95, "How a Sewer Cleanout Works" 85 (10 credits). Keyword research for this topic was done by the 05:15 UTC run. Balance before: 1,237.
+
+## 2026-12-05 ~14:00 UTC (cloud) garage-door-sensor-3d (3d-98)
+- Nexlev `youtube_search` shorts US by views "garage door sensor": fix clips 536K (WCOLLKEidNU, REF), 338K, 287K, 232K, 219K; explainers 59K / 42K (2D) / 2.6K; no 3D cutaway.
+- REF watched (Nexlev `watch_youtube_video_and_ask`), covers via vidIQ `vidiq_get_images` (WCOLLKEidNU + XDp4pjc1LP0, free).
+- vidIQ `vidiq_keyword_research` "garage door sensor" US: seed + long tails < 750/mo; "garage door" ~553K/mo (5 credits).
+- vidIQ `vidiq_score_title`: "Why Your Garage Door Goes Back Up" 93, "How Garage Door Sensors Work" 81 (10 credits). Run outliers reused (state/outliers-2026-12-05-run.md).
+- Web: WebSearch summaries (eCFR/Cornell 16 CFR 1211.7 + 1211.8, 2007 amendment via Justia, CPSC 1991/1993 releases + garage.pdf, Chamberlain support (sensor height, travel limit, safety reversal test, flashing lights), DASMA TDS-364 + six-inch rule, Genie Safe-T-Beam + sunlight, Clopay, Brinks).

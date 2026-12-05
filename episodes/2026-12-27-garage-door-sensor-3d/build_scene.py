@@ -1189,12 +1189,12 @@ SHOTS = [
     (T_LOOK - 0.01, (-280, -760, 160), (0, 0, 90), 24),
     (T_LOOK, (95, -45, 22), (X_EYE, Y_EYE, 12), 34, "cut"),                                   # low on each side: the receiver
     (T_TWO - 0.01, (90, -50, 20), (X_EYE, Y_EYE, 12), 34),
-    (T_TWO, (0, -280, 32), (0, Y_EYE, 16), 18, "cut"),                                        # two boxes face each other
-    (T_NO - 0.01, (0, -265, 30), (0, Y_EYE, 16), 18),
+    (T_TWO, (0, -340, 34), (0, Y_EYE, 16), 18, "cut"),                                        # two boxes face each other
+    (T_NO - 0.01, (0, -325, 32), (0, Y_EYE, 16), 18),
     (T_NO, (-100, -70, 24), (-X_EYE, Y_EYE, 9), 30, "cut"),                                   # no higher than six inches
     (T_ONE - 0.01, (-105, -66, 22), (-X_EYE, Y_EYE, 9), 30),
-    (T_ONE, (-40, -250, 34), (0, Y_EYE, 15), 18, "cut"),                                      # infrared beam sender -> receiver
-    (T_THEIR - 0.01, (30, -240, 32), (0, Y_EYE, 15), 18),
+    (T_ONE, (-20, -330, 34), (0, Y_EYE, 15), 18, "cut"),                                      # infrared beam sender -> receiver
+    (T_THEIR - 0.01, (20, -320, 32), (0, Y_EYE, 15), 18),
     (T_THEIR, (118, -32, 22), (X_EYE, Y_EYE, 14), 40, "cut"),                                 # the lights show they're lined up
     (T_AS - 0.01, (120, -30, 22), (X_EYE, Y_EYE, 14), 40),
     (T_AS, (-430, 230, 140), (0, 210, 120), 18, "cut"),                                       # side cutaway: door down, the opener watches, ball -> reverse
