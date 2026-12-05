@@ -344,6 +344,8 @@ for v in bm.verts: v.co.z *= 0.75
 BOWL = mesh_obj("KBowl", bm, M_PORC); BOWL.location = (0, -2, CZ - 0.5)
 try: BOWL.data.shade_smooth()
 except Exception: pass
+WETDOT = sphere("KWetDot", 0.28, M_WATER, (0, 0, -900), sub=2); WETDOT.scale = (1, 1, 0.45)
+fx.scatter(CTR, WETDOT, density=0.015, scale_min=0.4, scale_max=1.8, seed=7)      # water droplets on the counter
 box("KCabinet", -90, 90, -28, 45, 0, CZ - 3, mat("CabinetWhite", (0.82, 0.82, 0.80), 0.45)[0], bevel=0.5)
 box("KBacksplash", -90, 90, 45, 47, CZ, CZ + 60, M_TILE)
 box("KWall", -200, 200, 47, 50, 0, 260, M_WALL)
