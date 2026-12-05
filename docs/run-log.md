@@ -1393,3 +1393,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 
 ## 2026-12-05 (laptop) pipe-burst-not-frozen-3d
 - Approved cover undefined, scheduled for Sun 6 Dec 2026 PM: TikTok undefined, YT undefined, IG undefined. 
+
+## 2026-12-05 (laptop) yard-hole-heats-house-3d
+- Approved cover undefined, scheduled for Mon 7 Dec 2026 AM: TikTok undefined, YT undefined, IG undefined. 
