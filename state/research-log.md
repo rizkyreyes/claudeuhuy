@@ -275,3 +275,7 @@
 - vidIQ `vidiq_keyword_research` "house wall layers" US: < 750/mo, competition 28 (5 credits).
 - vidIQ `vidiq_score_title`: "What's Inside Your Wall?" 87, "Your Siding Is Made to Leak" 84 (10 credits). Run outliers reused (state/outliers-2026-12-05-run.md, < 12 h old). Balance 1,187.
 - Web: WebSearch summaries (PNNL Building America siding + drainage plane + cold-weather condensation, JLC field guides, GBA on IRC R703.1.1, AWC/Wikipedia studs, DOE insulation, Insulation Institute + ICC TN06 vapor retarders, Gypsum Association / USG / NIST gypsum water).
+
+## 2026-12-05 (cloud, ~19:00 UTC) batch research 3d-102..3d-115
+- Nexlev `youtube_search` (shorts, US, by views), 14 queries: brick veneer/weep holes, fire sprinkler bulb, tamper-resistant outlet, sidewalk control joints, tankless water heater, gas stove igniter, attic ventilation, post-tension slab, frost line/heave, tempered glass shower door, retaining wall drainage, LED bulb, hot water recirculation, washer concrete counterweight. Top finds per topic in state/queue-3d.md + docs/topic-bank-3d.md.
+- vidIQ: run outliers reused (state/outliers-2026-12-05-run.md, < 12 h old); balance 1,187.
