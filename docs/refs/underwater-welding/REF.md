@@ -1,6 +1,7 @@
 # Reference for underwater-welding-3d (3d-101), from Rizky 5 Dec 2026
 
 Rizky sent this as "contoh videonya seperti ini". Source: "How Underwater welding Work" (vidssave download, 720x1280, 24.6 s, 24 fps). The video itself is NOT in the repo; `frames.png` = one frame every 1.5 s.
+Found by Rizky on Nexlev: very high outlier score, about 28M views. That is why this format is worth adapting.
 Use it for the FORMAT and VISUAL REGISTER. Do not copy it: our video is our own script, ~70-78 s (playbook), our own scenes, our own facts from sources.txt.
 
 ## What it does (transcript, faster-whisper)
