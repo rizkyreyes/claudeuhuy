@@ -268,3 +268,10 @@
 - vidIQ `vidiq_keyword_research` "garage door sensor" US: seed + long tails < 750/mo; "garage door" ~553K/mo (5 credits).
 - vidIQ `vidiq_score_title`: "Why Your Garage Door Goes Back Up" 93, "How Garage Door Sensors Work" 81 (10 credits). Run outliers reused (state/outliers-2026-12-05-run.md).
 - Web: WebSearch summaries (eCFR/Cornell 16 CFR 1211.7 + 1211.8, 2007 amendment via Justia, CPSC 1991/1993 releases + garage.pdf, Chamberlain support (sensor height, travel limit, safety reversal test, flashing lights), DASMA TDS-364 + six-inch rule, Genie Safe-T-Beam + sunlight, Clopay, Brinks).
+
+## 2026-12-05 (cloud, ~16:00 UTC) wall-layers-3d (3d-99)
+- Nexlev `youtube_search` shorts US by views "what's inside your wall layers house": "Exterior Wall Insulation... #1, #2, or #3" jY5DddQIZM4 1.3M (REF), "Wall Insulation Tip" 1M, "behind your walls!! Stud Partitions" 87K; 3D layer explainers small (1.2-8K), incl. Z7QLdVw__Fc "7 Hidden Layers" (layer tracker device).
+- REF watched (Nexlev `watch_youtube_video_and_ask`), covers via vidIQ `vidiq_get_images` (jY5DddQIZM4 + Z7QLdVw__Fc, free).
+- vidIQ `vidiq_keyword_research` "house wall layers" US: < 750/mo, competition 28 (5 credits).
+- vidIQ `vidiq_score_title`: "What's Inside Your Wall?" 87, "Your Siding Is Made to Leak" 84 (10 credits). Run outliers reused (state/outliers-2026-12-05-run.md, < 12 h old). Balance 1,187.
+- Web: WebSearch summaries (PNNL Building America siding + drainage plane + cold-weather condensation, JLC field guides, GBA on IRC R703.1.1, AWC/Wikipedia studs, DOE insulation, Insulation Institute + ICC TN06 vapor retarders, Gypsum Association / USG / NIST gypsum water).
