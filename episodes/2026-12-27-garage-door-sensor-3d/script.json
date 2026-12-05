@@ -1,0 +1,13 @@
+{
+ "slug": "garage-door-sensor-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Your garage door watches the floor with an invisible beam. Break it, and a heavy closing door stops and goes back up, instead of coming down on a kid, a pet, or your car. Look low on each side of the opening. Two small boxes face each other, no higher than six inches off the floor. One shines an infrared beam. The other catches it. Their lights show they're lined up. As the door comes down, the opener watches that beam. The moment something blocks it, the motor stops and reverses, all the way back up. And it won't start closing while the beam is broken. But a beam can't see everything. So the motor unit has a second guard. It feels how hard the motor is working. If the door hits something it can't push past, it has to start reversing within two seconds. Federal rules have required this on home openers since the early nineties. Glitches? Low sun shining into the receiver can blind it, so the door won't close. A bumped sensor does the same. And a door that touches the floor, then bounces back up, usually has its down travel set too short. You can test yours. Lay a two by four flat under the door and close it. It should reverse when it touches the board. Does your garage door ever go back up by itself? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}

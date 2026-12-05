@@ -1,0 +1,13 @@
+# Format scan: garage-door-sensor-3d (3d-98): Nexlev + vidIQ (5 Dec 2026, cloud)
+
+**REF (picked this run):** YouTube Short WCOLLKEidNU "How to fix the garage door that won't close" 536K (Nexlev `youtube_search` "garage door sensor", US shorts by views); watched with Nexlev `watch_youtube_video_and_ask`; cover via vidIQ `vidiq_get_images` (real photo inside a garage, opener + open door, big tilted white text with black outline "Fixed! Garage won't close"). Real footage, 48 s, no on-screen text in the video, ~5-6 cuts / 10 s: hook "If you press the button and your garage door won't close..." -> check sensor alignment -> clean the lenses -> disconnect the door -> replace the sensors -> door closes. No loop, no CTA.
+- What we keep: the problem-first stake (a door that won't close / goes back up), the sensor eyes as the hero, the "test it" payoff the viewer can do today.
+- What we change: a 3D cutaway a phone can't film: the invisible infrared beam drawn as a cyan line, the receiver's view, the motor unit opened to show the force sensing, the 2-second reversal on a 2x4, and why sun, a bumped eye or a short down-travel make it misbehave. Claim-first hook with a stake, 70-76 s.
+
+**Other outliers / coverage (Nexlev `youtube_search` "garage door sensor", US shorts by views):**
+1. Fix clips dominate: "realignment of chamberlain sensor" YdZgAwr0F0g 338K, "How to Align Your Garage Door Sensors" 2DAPsX8eITA 287K, "How to fix a garage door sensor!" oD22ZP9O418 232K, "genie sensor blinking red 3 times" 219K, "misaligned" CSWqc7nl-is 152K.
+2. Explainers are small: "Garage Door Sensors Explained in Seconds!" -kNHMeshHQs 59K, "Garage Door Goes Back Up? It Thinks Someone's Under It" XDp4pjc1LP0 42K (flat 2D animation, "HOLD UNTIL SHUT" wall button cover), "Sunlight vs Garage Sensors Which Wins?" 2.6K. No 3D cutaway.
+3. vidIQ `vidiq_keyword_research` "garage door sensor" (US): seed and long tails < 750/mo (competition 9-40); broad "garage door" ~553K/mo (US 50 %), "garage door repair" ~19.9K. Search is thin; the curiosity + the stake carry it.
+4. Run outliers (state/outliers-2026-12-05-run.md): IG @rayblackwoodyt "If your ceiling fills with water, you stab it" 127K (12.4x, counter-intuitive action), IG @builtwiththis garage drywall tip 845K (31x), TikTok @1hidden_by_design "Why Doesn't Rain Leak Through Your Roof?" 5.2M (77 s voiced 3D breakdown).
+
+**Applied element:** the REF's troubleshooting run, turned into the "why it acts weird" beat (sun, bumped eye, short down travel), plus the run-outlier pattern of a do-it-today action at the end (the 2x4 test). Spaced from garage-door-spring-3d (posted ~12 days earlier): no spring, no cables; the hero is the beam and the opener's force sense.

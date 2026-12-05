@@ -1,0 +1,1432 @@
+{
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "modelId": "eleven_v4_turbo",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Your garage door watches the floor with an invisible beam. Break it, and a heavy closing door stops and goes back up, instead of coming down on a kid, a pet, or your car. Look low on each side of the opening. Two small boxes face each other, no higher than six inches off the floor. One shines an infrared beam. The other catches it. Their lights show they're lined up. As the door comes down, the opener watches that beam. The moment something blocks it, the motor stops and reverses, all the way back up. And it won't start closing while the beam is broken. But a beam can't see everything. So the motor unit has a second guard. It feels how hard the motor is working. If the door hits something it can't push past, it has to start reversing within two seconds. Federal rules have required this on home openers since the early nineties. Glitches? Low sun shining into the receiver can blind it, so the door won't close. A bumped sensor does the same. And a door that touches the floor, then bounces back up, usually has its down travel set too short. You can test yours. Lay a two by four flat under the door and close it. It should reverse when it touches the board. Does your garage door ever go back up by itself? Tell me in the comments.",
+   "wav": "vo.wav",
+   "duration": 72.88,
+   "speechStart": 0,
+   "speechEnd": 72.96,
+   "words": [
+    {
+     "id": "w0",
+     "text": "Your",
+     "start": 0,
+     "end": 0.16
+    },
+    {
+     "id": "w1",
+     "text": "garage",
+     "start": 0.24,
+     "end": 0.56
+    },
+    {
+     "id": "w2",
+     "text": "door",
+     "start": 0.64,
+     "end": 0.88
+    },
+    {
+     "id": "w3",
+     "text": "watches",
+     "start": 0.92,
+     "end": 1.28
+    },
+    {
+     "id": "w4",
+     "text": "the",
+     "start": 1.36,
+     "end": 1.44
+    },
+    {
+     "id": "w5",
+     "text": "floor",
+     "start": 1.56,
+     "end": 1.68
+    },
+    {
+     "id": "w6",
+     "text": "with",
+     "start": 1.76,
+     "end": 1.84
+    },
+    {
+     "id": "w7",
+     "text": "an",
+     "start": 1.92,
+     "end": 1.96
+    },
+    {
+     "id": "w8",
+     "text": "invisible",
+     "start": 2,
+     "end": 2.48
+    },
+    {
+     "id": "w9",
+     "text": "beam.",
+     "start": 2.64,
+     "end": 3.36
+    },
+    {
+     "id": "w10",
+     "text": "Break",
+     "start": 3.48,
+     "end": 3.6
+    },
+    {
+     "id": "w11",
+     "text": "it,",
+     "start": 3.68,
+     "end": 4
+    },
+    {
+     "id": "w12",
+     "text": "and",
+     "start": 4.04,
+     "end": 4.08
+    },
+    {
+     "id": "w13",
+     "text": "a",
+     "start": 4.16,
+     "end": 4.24
+    },
+    {
+     "id": "w14",
+     "text": "heavy",
+     "start": 4.32,
+     "end": 4.56
+    },
+    {
+     "id": "w15",
+     "text": "closing",
+     "start": 4.76,
+     "end": 4.96
+    },
+    {
+     "id": "w16",
+     "text": "door",
+     "start": 5.12,
+     "end": 5.28
+    },
+    {
+     "id": "w17",
+     "text": "stops",
+     "start": 5.52,
+     "end": 5.76
+    },
+    {
+     "id": "w18",
+     "text": "and",
+     "start": 5.84,
+     "end": 5.92
+    },
+    {
+     "id": "w19",
+     "text": "goes",
+     "start": 5.96,
+     "end": 6.16
+    },
+    {
+     "id": "w20",
+     "text": "back",
+     "start": 6.28,
+     "end": 6.4
+    },
+    {
+     "id": "w21",
+     "text": "up,",
+     "start": 6.48,
+     "end": 6.88
+    },
+    {
+     "id": "w22",
+     "text": "instead",
+     "start": 7.04,
+     "end": 7.2
+    },
+    {
+     "id": "w23",
+     "text": "of",
+     "start": 7.24,
+     "end": 7.28
+    },
+    {
+     "id": "w24",
+     "text": "coming",
+     "start": 7.36,
+     "end": 7.6
+    },
+    {
+     "id": "w25",
+     "text": "down",
+     "start": 7.68,
+     "end": 7.76
+    },
+    {
+     "id": "w26",
+     "text": "on",
+     "start": 7.84,
+     "end": 7.92
+    },
+    {
+     "id": "w27",
+     "text": "a",
+     "start": 7.96,
+     "end": 8
+    },
+    {
+     "id": "w28",
+     "text": "kid,",
+     "start": 8.08,
+     "end": 8.56
+    },
+    {
+     "id": "w29",
+     "text": "a",
+     "start": 8.613,
+     "end": 8.667
+    },
+    {
+     "id": "w30",
+     "text": "pet,",
+     "start": 8.72,
+     "end": 9.12
+    },
+    {
+     "id": "w31",
+     "text": "or",
+     "start": 9.2,
+     "end": 9.28
+    },
+    {
+     "id": "w32",
+     "text": "your",
+     "start": 9.36,
+     "end": 9.44
+    },
+    {
+     "id": "w33",
+     "text": "car.",
+     "start": 9.52,
+     "end": 10.4
+    },
+    {
+     "id": "w34",
+     "text": "Look",
+     "start": 10.52,
+     "end": 10.64
+    },
+    {
+     "id": "w35",
+     "text": "low",
+     "start": 10.72,
+     "end": 11.04
+    },
+    {
+     "id": "w36",
+     "text": "on",
+     "start": 11.16,
+     "end": 11.28
+    },
+    {
+     "id": "w37",
+     "text": "each",
+     "start": 11.36,
+     "end": 11.52
+    },
+    {
+     "id": "w38",
+     "text": "side",
+     "start": 11.64,
+     "end": 11.76
+    },
+    {
+     "id": "w39",
+     "text": "of",
+     "start": 11.8,
+     "end": 11.84
+    },
+    {
+     "id": "w40",
+     "text": "the",
+     "start": 11.88,
+     "end": 11.92
+    },
+    {
+     "id": "w41",
+     "text": "opening.",
+     "start": 12,
+     "end": 12.88
+    },
+    {
+     "id": "w42",
+     "text": "Two",
+     "start": 12.96,
+     "end": 13.04
+    },
+    {
+     "id": "w43",
+     "text": "small",
+     "start": 13.2,
+     "end": 13.44
+    },
+    {
+     "id": "w44",
+     "text": "boxes",
+     "start": 13.52,
+     "end": 13.92
+    },
+    {
+     "id": "w45",
+     "text": "face",
+     "start": 14,
+     "end": 14.16
+    },
+    {
+     "id": "w46",
+     "text": "each",
+     "start": 14.24,
+     "end": 14.4
+    },
+    {
+     "id": "w47",
+     "text": "other,",
+     "start": 14.52,
+     "end": 14.88
+    },
+    {
+     "id": "w48",
+     "text": "no",
+     "start": 14.96,
+     "end": 15.12
+    },
+    {
+     "id": "w49",
+     "text": "higher",
+     "start": 15.24,
+     "end": 15.36
+    },
+    {
+     "id": "w50",
+     "text": "than",
+     "start": 15.44,
+     "end": 15.6
+    },
+    {
+     "id": "w51",
+     "text": "six",
+     "start": 15.68,
+     "end": 15.84
+    },
+    {
+     "id": "w52",
+     "text": "inches",
+     "start": 15.88,
+     "end": 16.16
+    },
+    {
+     "id": "w53",
+     "text": "off",
+     "start": 16.24,
+     "end": 16.32
+    },
+    {
+     "id": "w54",
+     "text": "the",
+     "start": 16.4,
+     "end": 16.48
+    },
+    {
+     "id": "w55",
+     "text": "floor.",
+     "start": 16.64,
+     "end": 17.2
+    },
+    {
+     "id": "w56",
+     "text": "One",
+     "start": 17.36,
+     "end": 17.52
+    },
+    {
+     "id": "w57",
+     "text": "shines",
+     "start": 17.6,
+     "end": 17.84
+    },
+    {
+     "id": "w58",
+     "text": "an",
+     "start": 17.92,
+     "end": 18
+    },
+    {
+     "id": "w59",
+     "text": "infrared",
+     "start": 18.08,
+     "end": 18.48
+    },
+    {
+     "id": "w60",
+     "text": "beam.",
+     "start": 18.56,
+     "end": 19.12
+    },
+    {
+     "id": "w61",
+     "text": "The",
+     "start": 19.2,
+     "end": 19.28
+    },
+    {
+     "id": "w62",
+     "text": "other",
+     "start": 19.48,
+     "end": 19.68
+    },
+    {
+     "id": "w63",
+     "text": "catches",
+     "start": 19.76,
+     "end": 20.08
+    },
+    {
+     "id": "w64",
+     "text": "it.",
+     "start": 20.16,
+     "end": 20.56
+    },
+    {
+     "id": "w65",
+     "text": "Their",
+     "start": 20.64,
+     "end": 20.8
+    },
+    {
+     "id": "w66",
+     "text": "lights",
+     "start": 20.96,
+     "end": 21.12
+    },
+    {
+     "id": "w67",
+     "text": "show",
+     "start": 21.24,
+     "end": 21.36
+    },
+    {
+     "id": "w68",
+     "text": "they're",
+     "start": 21.4,
+     "end": 21.6
+    },
+    {
+     "id": "w69",
+     "text": "lined",
+     "start": 21.72,
+     "end": 21.84
+    },
+    {
+     "id": "w70",
+     "text": "up.",
+     "start": 21.92,
+     "end": 22.48
+    },
+    {
+     "id": "w71",
+     "text": "As",
+     "start": 22.56,
+     "end": 22.64
+    },
+    {
+     "id": "w72",
+     "text": "the",
+     "start": 22.72,
+     "end": 22.8
+    },
+    {
+     "id": "w73",
+     "text": "door",
+     "start": 22.88,
+     "end": 22.96
+    },
+    {
+     "id": "w74",
+     "text": "comes",
+     "start": 23.04,
+     "end": 23.28
+    },
+    {
+     "id": "w75",
+     "text": "down,",
+     "start": 23.44,
+     "end": 23.76
+    },
+    {
+     "id": "w76",
+     "text": "the",
+     "start": 23.84,
+     "end": 23.92
+    },
+    {
+     "id": "w77",
+     "text": "opener",
+     "start": 24,
+     "end": 24.32
+    },
+    {
+     "id": "w78",
+     "text": "watches",
+     "start": 24.4,
+     "end": 24.8
+    },
+    {
+     "id": "w79",
+     "text": "that",
+     "start": 24.92,
+     "end": 25.04
+    },
+    {
+     "id": "w80",
+     "text": "beam.",
+     "start": 25.2,
+     "end": 25.68
+    },
+    {
+     "id": "w81",
+     "text": "The",
+     "start": 25.76,
+     "end": 25.84
+    },
+    {
+     "id": "w82",
+     "text": "moment",
+     "start": 25.92,
+     "end": 26.16
+    },
+    {
+     "id": "w83",
+     "text": "something",
+     "start": 26.24,
+     "end": 26.48
+    },
+    {
+     "id": "w84",
+     "text": "blocks",
+     "start": 26.68,
+     "end": 26.88
+    },
+    {
+     "id": "w85",
+     "text": "it,",
+     "start": 26.92,
+     "end": 27.2
+    },
+    {
+     "id": "w86",
+     "text": "the",
+     "start": 27.28,
+     "end": 27.36
+    },
+    {
+     "id": "w87",
+     "text": "motor",
+     "start": 27.52,
+     "end": 27.68
+    },
+    {
+     "id": "w88",
+     "text": "stops",
+     "start": 27.92,
+     "end": 28.16
+    },
+    {
+     "id": "w89",
+     "text": "and",
+     "start": 28.2,
+     "end": 28.24
+    },
+    {
+     "id": "w90",
+     "text": "reverses,",
+     "start": 28.32,
+     "end": 29.12
+    },
+    {
+     "id": "w91",
+     "text": "all",
+     "start": 29.24,
+     "end": 29.36
+    },
+    {
+     "id": "w92",
+     "text": "the",
+     "start": 29.4,
+     "end": 29.44
+    },
+    {
+     "id": "w93",
+     "text": "way",
+     "start": 29.52,
+     "end": 29.6
+    },
+    {
+     "id": "w94",
+     "text": "back",
+     "start": 29.68,
+     "end": 29.84
+    },
+    {
+     "id": "w95",
+     "text": "up.",
+     "start": 29.92,
+     "end": 30.48
+    },
+    {
+     "id": "w96",
+     "text": "And",
+     "start": 30.52,
+     "end": 30.56
+    },
+    {
+     "id": "w97",
+     "text": "it",
+     "start": 30.64,
+     "end": 30.72
+    },
+    {
+     "id": "w98",
+     "text": "won't",
+     "start": 30.76,
+     "end": 30.88
+    },
+    {
+     "id": "w99",
+     "text": "start",
+     "start": 30.96,
+     "end": 31.2
+    },
+    {
+     "id": "w100",
+     "text": "closing",
+     "start": 31.4,
+     "end": 31.6
+    },
+    {
+     "id": "w101",
+     "text": "while",
+     "start": 31.68,
+     "end": 31.76
+    },
+    {
+     "id": "w102",
+     "text": "the",
+     "start": 31.8,
+     "end": 31.84
+    },
+    {
+     "id": "w103",
+     "text": "beam",
+     "start": 31.92,
+     "end": 32
+    },
+    {
+     "id": "w104",
+     "text": "is",
+     "start": 32.08,
+     "end": 32.16
+    },
+    {
+     "id": "w105",
+     "text": "broken.",
+     "start": 32.24,
+     "end": 33.12
+    },
+    {
+     "id": "w106",
+     "text": "But",
+     "start": 33.2,
+     "end": 33.44
+    },
+    {
+     "id": "w107",
+     "text": "a",
+     "start": 33.52,
+     "end": 33.68
+    },
+    {
+     "id": "w108",
+     "text": "beam",
+     "start": 33.84,
+     "end": 34
+    },
+    {
+     "id": "w109",
+     "text": "can't",
+     "start": 34.08,
+     "end": 34.32
+    },
+    {
+     "id": "w110",
+     "text": "see",
+     "start": 34.4,
+     "end": 34.64
+    },
+    {
+     "id": "w111",
+     "text": "everything.",
+     "start": 34.92,
+     "end": 35.6
+    },
+    {
+     "id": "w112",
+     "text": "So",
+     "start": 35.72,
+     "end": 35.84
+    },
+    {
+     "id": "w113",
+     "text": "the",
+     "start": 35.92,
+     "end": 36
+    },
+    {
+     "id": "w114",
+     "text": "motor",
+     "start": 36.08,
+     "end": 36.32
+    },
+    {
+     "id": "w115",
+     "text": "unit",
+     "start": 36.4,
+     "end": 36.64
+    },
+    {
+     "id": "w116",
+     "text": "has",
+     "start": 36.72,
+     "end": 36.8
+    },
+    {
+     "id": "w117",
+     "text": "a",
+     "start": 36.88,
+     "end": 36.96
+    },
+    {
+     "id": "w118",
+     "text": "second",
+     "start": 37.12,
+     "end": 37.28
+    },
+    {
+     "id": "w119",
+     "text": "guard.",
+     "start": 37.36,
+     "end": 37.92
+    },
+    {
+     "id": "w120",
+     "text": "It",
+     "start": 38,
+     "end": 38.16
+    },
+    {
+     "id": "w121",
+     "text": "feels",
+     "start": 38.24,
+     "end": 38.56
+    },
+    {
+     "id": "w122",
+     "text": "how",
+     "start": 38.68,
+     "end": 38.8
+    },
+    {
+     "id": "w123",
+     "text": "hard",
+     "start": 38.92,
+     "end": 39.04
+    },
+    {
+     "id": "w124",
+     "text": "the",
+     "start": 39.12,
+     "end": 39.2
+    },
+    {
+     "id": "w125",
+     "text": "motor",
+     "start": 39.32,
+     "end": 39.44
+    },
+    {
+     "id": "w126",
+     "text": "is",
+     "start": 39.52,
+     "end": 39.6
+    },
+    {
+     "id": "w127",
+     "text": "working.",
+     "start": 39.8,
+     "end": 40.32
+    },
+    {
+     "id": "w128",
+     "text": "If",
+     "start": 40.4,
+     "end": 40.48
+    },
+    {
+     "id": "w129",
+     "text": "the",
+     "start": 40.52,
+     "end": 40.56
+    },
+    {
+     "id": "w130",
+     "text": "door",
+     "start": 40.68,
+     "end": 40.8
+    },
+    {
+     "id": "w131",
+     "text": "hits",
+     "start": 40.92,
+     "end": 41.04
+    },
+    {
+     "id": "w132",
+     "text": "something",
+     "start": 41.2,
+     "end": 41.36
+    },
+    {
+     "id": "w133",
+     "text": "it",
+     "start": 41.44,
+     "end": 41.52
+    },
+    {
+     "id": "w134",
+     "text": "can't",
+     "start": 41.6,
+     "end": 41.76
+    },
+    {
+     "id": "w135",
+     "text": "push",
+     "start": 41.84,
+     "end": 42
+    },
+    {
+     "id": "w136",
+     "text": "past,",
+     "start": 42.08,
+     "end": 42.64
+    },
+    {
+     "id": "w137",
+     "text": "it",
+     "start": 42.72,
+     "end": 42.8
+    },
+    {
+     "id": "w138",
+     "text": "has",
+     "start": 42.88,
+     "end": 43.04
+    },
+    {
+     "id": "w139",
+     "text": "to",
+     "start": 43.12,
+     "end": 43.2
+    },
+    {
+     "id": "w140",
+     "text": "start",
+     "start": 43.28,
+     "end": 43.36
+    },
+    {
+     "id": "w141",
+     "text": "reversing",
+     "start": 43.44,
+     "end": 43.84
+    },
+    {
+     "id": "w142",
+     "text": "within",
+     "start": 43.92,
+     "end": 44.24
+    },
+    {
+     "id": "w143",
+     "text": "two",
+     "start": 44.32,
+     "end": 44.48
+    },
+    {
+     "id": "w144",
+     "text": "seconds.",
+     "start": 44.56,
+     "end": 45.44
+    },
+    {
+     "id": "w145",
+     "text": "Federal",
+     "start": 45.6,
+     "end": 45.76
+    },
+    {
+     "id": "w146",
+     "text": "rules",
+     "start": 45.92,
+     "end": 46.16
+    },
+    {
+     "id": "w147",
+     "text": "have",
+     "start": 46.2,
+     "end": 46.24
+    },
+    {
+     "id": "w148",
+     "text": "required",
+     "start": 46.32,
+     "end": 46.72
+    },
+    {
+     "id": "w149",
+     "text": "this",
+     "start": 46.8,
+     "end": 46.88
+    },
+    {
+     "id": "w150",
+     "text": "on",
+     "start": 46.96,
+     "end": 47.04
+    },
+    {
+     "id": "w151",
+     "text": "home",
+     "start": 47.12,
+     "end": 47.28
+    },
+    {
+     "id": "w152",
+     "text": "openers",
+     "start": 47.36,
+     "end": 47.76
+    },
+    {
+     "id": "w153",
+     "text": "since",
+     "start": 47.84,
+     "end": 47.92
+    },
+    {
+     "id": "w154",
+     "text": "the",
+     "start": 48,
+     "end": 48.08
+    },
+    {
+     "id": "w155",
+     "text": "early",
+     "start": 48.16,
+     "end": 48.4
+    },
+    {
+     "id": "w156",
+     "text": "nineties.",
+     "start": 48.48,
+     "end": 49.24
+    },
+    {
+     "id": "w157",
+     "text": "Glitches?",
+     "start": 49.52,
+     "end": 50.24
+    },
+    {
+     "id": "w158",
+     "text": "Low",
+     "start": 50.48,
+     "end": 50.72
+    },
+    {
+     "id": "w159",
+     "text": "sun",
+     "start": 50.8,
+     "end": 51.04
+    },
+    {
+     "id": "w160",
+     "text": "shining",
+     "start": 51.12,
+     "end": 51.44
+    },
+    {
+     "id": "w161",
+     "text": "into",
+     "start": 51.52,
+     "end": 51.6
+    },
+    {
+     "id": "w162",
+     "text": "the",
+     "start": 51.64,
+     "end": 51.68
+    },
+    {
+     "id": "w163",
+     "text": "receiver",
+     "start": 51.92,
+     "end": 52.16
+    },
+    {
+     "id": "w164",
+     "text": "can",
+     "start": 52.28,
+     "end": 52.4
+    },
+    {
+     "id": "w165",
+     "text": "blind",
+     "start": 52.56,
+     "end": 52.72
+    },
+    {
+     "id": "w166",
+     "text": "it,",
+     "start": 52.8,
+     "end": 52.96
+    },
+    {
+     "id": "w167",
+     "text": "so",
+     "start": 53.04,
+     "end": 53.12
+    },
+    {
+     "id": "w168",
+     "text": "the",
+     "start": 53.16,
+     "end": 53.2
+    },
+    {
+     "id": "w169",
+     "text": "door",
+     "start": 53.32,
+     "end": 53.44
+    },
+    {
+     "id": "w170",
+     "text": "won't",
+     "start": 53.48,
+     "end": 53.68
+    },
+    {
+     "id": "w171",
+     "text": "close.",
+     "start": 53.88,
+     "end": 54.48
+    },
+    {
+     "id": "w172",
+     "text": "A",
+     "start": 54.52,
+     "end": 54.56
+    },
+    {
+     "id": "w173",
+     "text": "bumped",
+     "start": 54.64,
+     "end": 54.88
+    },
+    {
+     "id": "w174",
+     "text": "sensor",
+     "start": 54.96,
+     "end": 55.36
+    },
+    {
+     "id": "w175",
+     "text": "does",
+     "start": 55.44,
+     "end": 55.52
+    },
+    {
+     "id": "w176",
+     "text": "the",
+     "start": 55.6,
+     "end": 55.68
+    },
+    {
+     "id": "w177",
+     "text": "same.",
+     "start": 55.76,
+     "end": 56.4
+    },
+    {
+     "id": "w178",
+     "text": "And",
+     "start": 56.52,
+     "end": 56.64
+    },
+    {
+     "id": "w179",
+     "text": "a",
+     "start": 56.72,
+     "end": 56.8
+    },
+    {
+     "id": "w180",
+     "text": "door",
+     "start": 56.88,
+     "end": 57.04
+    },
+    {
+     "id": "w181",
+     "text": "that",
+     "start": 57.12,
+     "end": 57.2
+    },
+    {
+     "id": "w182",
+     "text": "touches",
+     "start": 57.28,
+     "end": 57.52
+    },
+    {
+     "id": "w183",
+     "text": "the",
+     "start": 57.6,
+     "end": 57.68
+    },
+    {
+     "id": "w184",
+     "text": "floor,",
+     "start": 57.76,
+     "end": 58.16
+    },
+    {
+     "id": "w185",
+     "text": "then",
+     "start": 58.28,
+     "end": 58.4
+    },
+    {
+     "id": "w186",
+     "text": "bounces",
+     "start": 58.48,
+     "end": 58.8
+    },
+    {
+     "id": "w187",
+     "text": "back",
+     "start": 58.92,
+     "end": 59.04
+    },
+    {
+     "id": "w188",
+     "text": "up,",
+     "start": 59.12,
+     "end": 59.52
+    },
+    {
+     "id": "w189",
+     "text": "usually",
+     "start": 59.6,
+     "end": 60
+    },
+    {
+     "id": "w190",
+     "text": "has",
+     "start": 60.08,
+     "end": 60.16
+    },
+    {
+     "id": "w191",
+     "text": "its",
+     "start": 60.28,
+     "end": 60.4
+    },
+    {
+     "id": "w192",
+     "text": "down",
+     "start": 60.48,
+     "end": 60.72
+    },
+    {
+     "id": "w193",
+     "text": "travel",
+     "start": 60.88,
+     "end": 61.04
+    },
+    {
+     "id": "w194",
+     "text": "set",
+     "start": 61.12,
+     "end": 61.28
+    },
+    {
+     "id": "w195",
+     "text": "too",
+     "start": 61.36,
+     "end": 61.52
+    },
+    {
+     "id": "w196",
+     "text": "short.",
+     "start": 61.6,
+     "end": 62.32
+    },
+    {
+     "id": "w197",
+     "text": "You",
+     "start": 62.36,
+     "end": 62.4
+    },
+    {
+     "id": "w198",
+     "text": "can",
+     "start": 62.48,
+     "end": 62.56
+    },
+    {
+     "id": "w199",
+     "text": "test",
+     "start": 62.68,
+     "end": 62.8
+    },
+    {
+     "id": "w200",
+     "text": "yours.",
+     "start": 62.88,
+     "end": 63.6
+    },
+    {
+     "id": "w201",
+     "text": "Lay",
+     "start": 63.64,
+     "end": 63.76
+    },
+    {
+     "id": "w202",
+     "text": "a",
+     "start": 63.84,
+     "end": 63.92
+    },
+    {
+     "id": "w203",
+     "text": "two",
+     "start": 63.96,
+     "end": 64
+    },
+    {
+     "id": "w204",
+     "text": "by",
+     "start": 64.08,
+     "end": 64.32
+    },
+    {
+     "id": "w205",
+     "text": "four",
+     "start": 64.4,
+     "end": 64.48
+    },
+    {
+     "id": "w206",
+     "text": "flat",
+     "start": 64.64,
+     "end": 64.88
+    },
+    {
+     "id": "w207",
+     "text": "under",
+     "start": 64.96,
+     "end": 65.12
+    },
+    {
+     "id": "w208",
+     "text": "the",
+     "start": 65.16,
+     "end": 65.2
+    },
+    {
+     "id": "w209",
+     "text": "door",
+     "start": 65.28,
+     "end": 65.6
+    },
+    {
+     "id": "w210",
+     "text": "and",
+     "start": 65.68,
+     "end": 65.76
+    },
+    {
+     "id": "w211",
+     "text": "close",
+     "start": 65.92,
+     "end": 66.08
+    },
+    {
+     "id": "w212",
+     "text": "it.",
+     "start": 66.28,
+     "end": 66.56
+    },
+    {
+     "id": "w213",
+     "text": "It",
+     "start": 66.64,
+     "end": 66.72
+    },
+    {
+     "id": "w214",
+     "text": "should",
+     "start": 66.8,
+     "end": 66.96
+    },
+    {
+     "id": "w215",
+     "text": "reverse",
+     "start": 67.2,
+     "end": 67.44
+    },
+    {
+     "id": "w216",
+     "text": "when",
+     "start": 67.48,
+     "end": 67.52
+    },
+    {
+     "id": "w217",
+     "text": "it",
+     "start": 67.6,
+     "end": 67.68
+    },
+    {
+     "id": "w218",
+     "text": "touches",
+     "start": 67.8,
+     "end": 67.92
+    },
+    {
+     "id": "w219",
+     "text": "the",
+     "start": 68,
+     "end": 68.08
+    },
+    {
+     "id": "w220",
+     "text": "board.",
+     "start": 68.24,
+     "end": 68.96
+    },
+    {
+     "id": "w221",
+     "text": "Does",
+     "start": 69.04,
+     "end": 69.12
+    },
+    {
+     "id": "w222",
+     "text": "your",
+     "start": 69.2,
+     "end": 69.28
+    },
+    {
+     "id": "w223",
+     "text": "garage",
+     "start": 69.36,
+     "end": 69.68
+    },
+    {
+     "id": "w224",
+     "text": "door",
+     "start": 69.8,
+     "end": 69.92
+    },
+    {
+     "id": "w225",
+     "text": "ever",
+     "start": 70.04,
+     "end": 70.16
+    },
+    {
+     "id": "w226",
+     "text": "go",
+     "start": 70.28,
+     "end": 70.4
+    },
+    {
+     "id": "w227",
+     "text": "back",
+     "start": 70.52,
+     "end": 70.64
+    },
+    {
+     "id": "w228",
+     "text": "up",
+     "start": 70.72,
+     "end": 70.8
+    },
+    {
+     "id": "w229",
+     "text": "by",
+     "start": 70.88,
+     "end": 70.96
+    },
+    {
+     "id": "w230",
+     "text": "itself?",
+     "start": 71.08,
+     "end": 71.84
+    },
+    {
+     "id": "w231",
+     "text": "Tell",
+     "start": 71.92,
+     "end": 72
+    },
+    {
+     "id": "w232",
+     "text": "me",
+     "start": 72.04,
+     "end": 72.08
+    },
+    {
+     "id": "w233",
+     "text": "in",
+     "start": 72.12,
+     "end": 72.16
+    },
+    {
+     "id": "w234",
+     "text": "the",
+     "start": 72.2,
+     "end": 72.24
+    },
+    {
+     "id": "w235",
+     "text": "comments.",
+     "start": 72.32,
+     "end": 72.96
+    }
+   ]
+  }
+ ]
+}

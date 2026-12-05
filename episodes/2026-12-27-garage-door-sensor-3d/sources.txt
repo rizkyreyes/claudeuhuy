@@ -1,0 +1,43 @@
+# garage-door-sensor-3d (3d-98) — claims -> sources (checked 5 Dec 2026, cloud, WebSearch summaries of the pages below)
+
+"Your garage door watches the floor with an invisible beam; break it and a closing door stops and goes back up" / "the motor stops and reverses, all the way back up"
+- 16 CFR 1211.8(a) (external photoelectric sensor: when triggered, the operator reverses the door and returns it to the fully open position): https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1211/subpart-A/section-1211.8 , https://www.law.cornell.edu/cfr/text/16/1211.8
+- CPSC brochure (electric eye at floor level reverses a closing door when an object crosses the door's path): https://www.cpsc.gov/s3fs-public/garage.pdf
+Stake "instead of coming down on a kid, a pet, or your car" (entrapment protection exists to stop the door on people/objects in its path)
+- CPSC releases on child entrapment deaths and the standard: https://www.cpsc.gov/Newsroom/News-Releases/1991/CPSC-Safety-Standard-Targets-Garage-Door-Deaths , https://www.cpsc.gov/Newsroom/News-Releases/1993/Safety-Commission-Publishes-Final-Rules-For-Automatic-Garage-Door-Openers
+  (no death counts used)
+
+"Two small boxes face each other, low on each side of the opening, no higher than six inches off the floor"
+- Chamberlain support, aligning safety reversing sensors (both sides of the opening, no higher than 6 in / 15 cm): https://support.chamberlaingroup.com/s/article/How-to-align-safety-reversing-sensors-1484145609323
+- DASMA TDS-364 + "The Six-Inch Rule" (lowest lens beam no higher than six inches above the floor): https://www.dasma.com/wp-content/uploads/2026/07/TDS364.pdf , https://www.dasma.com/the-six-inch-rule/
+
+"One shines an infrared beam, the other catches it; their lights show they're lined up"
+- Genie Safe-T-Beams explained (sending + receiving sensor, infrared beam, indicator lights): https://store.geniecompany.com/blogs/genie-blog/genie-safe-t-beams-explained
+- Clopay, how to align garage door sensors (indicator lights steady when aligned): https://clopaydoor.com/residential/buyingguide/how-to-align-garage-door-sensors
+
+"It won't start closing while the beam is broken"
+- 16 CFR 1211.8(a) (the sensor must also prevent an open door from closing): https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1211/subpart-A/section-1211.8
+
+"A second guard in the motor unit feels how hard the motor is working; if the door hits something it can't push past it has to start reversing within two seconds"
+- 16 CFR 1211.7(a)(1) as amended 2007 (inherent entrapment protection: a downward-moving door shall initiate reversal within 2 seconds of contact with an obstruction): https://regulations.justia.com/regulations/fedreg/2007/09/27/E7-18846.html , https://www.law.cornell.edu/cfr/text/16/1211.7
+- Chamberlain force adjustment articles (the opener's force setting decides when contact makes it reverse): https://support.chamberlaingroup.com/s/article/How-to-Adjust-the-Force-on-a-Garage-Door-Opener-with-Manual-Adjustment-Screws
+
+"Federal rules have required this on home openers since the early nineties"
+- CPSC 1991/1993 releases: the 1990 Consumer Product Safety Improvement Act; openers made after 1 Jan 1991 meet UL 325 entrapment rules, additional entrapment protection from 1 Jan 1993 (16 CFR 1211): https://www.cpsc.gov/Newsroom/News-Releases/1993/Safety-Commission-Publishes-Final-Rules-For-Automatic-Garage-Door-Openers
+  (no single year said; "early nineties" covers 1991-1993)
+
+"Low sun shining into the receiver can blind it, so the door won't close"
+- Genie, Safe-T-Beam sunlight interference (strong sunlight on the sensor eye can stop the door closing; shade or move the receiver): https://store.geniecompany.com/blogs/genie-blog/genie-safe-t-beam-sunlight-interference-solutions
+- Brinks Home, can sunlight affect a garage door sensor: https://brinkshome.com/smartcenter/can-sunlight-affect-my-garage-door-sensor
+
+"A bumped sensor does the same" (misaligned sensors stop the door closing)
+- Chamberlain, lights flash and the door will not close (sensors misaligned/obstructed): https://support.chamberlaingroup.com/s/article/Why-do-the-lights-on-my-garage-door-opener-flash-and-my-door-will-not-close-1484145609322
+
+"A door that touches the floor then bounces back up usually has its down travel set too short"
+- Chamberlain support, door reverses after touching the floor -> down travel/limit (often reverses once it touches the floor): https://support.chamberlaingroup.com/s/closing-issues/reverses-after-eight-inches , https://support.chamberlaingroup.com/s/article/How-To-Adjust-The-Limit-Or-Travel-On-A-Garage-Door-Opener-With-Manual-Adjustment-Screws
+
+"Test yours: lay a two by four flat under the door and close it; it should reverse when it touches the board"
+- CPSC (place a 2x4 on the floor in the door's path; if it does not reverse, disengage the opener until adjusted/repaired/replaced; test monthly): https://www.cpsc.gov/s3fs-public/garage.pdf
+- Chamberlain, how do I test the safety reversal system (board / 2x4 laid flat, door must reverse on contact): https://support.chamberlaingroup.com/s/article/How-do-I-test-the-Safety-Reversal-System-1484145519301
+
+Dropped: door weights, death counts, the 2-inch minimum reversal distance, test-object heights (sources differ: 1 in, 1.5 in, 2 in, 40 mm), brand names on screen, the hold-the-wall-button bypass (not told as a tip).
