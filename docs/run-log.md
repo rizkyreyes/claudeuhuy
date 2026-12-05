@@ -1370,4 +1370,4 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - vidIQ titles: "Your Faucet Isn't a Valve" 92 (main), "How One Faucet Handle Mixes Water" 92 (backup). "How It's Built #83". YouTube PM slot (Fri 4 PM) is only 4 h after the AM YouTube post: move to 6 PM ET.
 - Open for the laptop: rigid bake (cap ~11.2 s), `--bake-fluid` for the stream shot, check on GPU: the lever lift/swing matches the disc view, the channel glows red on "left" (35.7 s) and blue on "right" (38.7 s), the cartridge rises out (12.7-13.6 s) and a new one drops in (70.3-71 s), the groove grows (61.7-62.9 s).
 - vidIQ this episode: keyword 5 + 2 title scores 10 (balance ~1,259).
-- Run stop: fal.ai balance exhausted + Gemini image quota out (no covers possible for new episodes), and context is long after 3 full episodes. ElevenLabs left ~12K characters (counter lags).
+- Run stop: fal.ai balance exhausted + Gemini image quota out (no covers possible for new episodes), and context is long after 3 full episodes. ElevenLabs 15,194 characters left. Carousel c28 (Mon 7 Dec 14:00 UTC) was ~60.8 h away at 01:12 UTC: just outside the 60 h window, the next run makes it.
