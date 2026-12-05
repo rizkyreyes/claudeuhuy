@@ -12,7 +12,7 @@ if [ -n "${1:-}" ]; then
 fi
 fails=0
 while :; do
-  OUT=$(bash pipeline3d/bin/render-next.sh 2>&1 | tee /dev/stderr | tail -1)
+  OUT=$(bash pipeline3d/bin/render-next.sh 2>&1 | tee >(cat >&2) | tail -1)   # not tee /dev/stderr: on Windows it reopens the log at offset 0 and overwrites it
   case "$OUT" in
     RENDERED*) fails=0; EP=$(basename "${OUT#RENDERED }"); log "done $EP"
       [ -f episodes/$EP/previews/covers.png ] || bash ../remotion/cover.sh "$EP" >/dev/null 2>&1 && log "covers $EP" ;;
