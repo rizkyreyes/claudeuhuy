@@ -201,3 +201,10 @@
 - Nexlev `youtube_search` shorts US by views "how a microwave oven works magnetron": KEpp0pyeG64 2.4M (REF), j4GLPy7r6tE 890K, LwdwSq3TKqU 1.3M (danger), 3D explainers <= 13K.
 - REF watched (Nexlev `watch_youtube_video_and_ask`), cover via vidIQ `vidiq_get_images`.
 - vidIQ `vidiq_keyword_research` "how does a microwave work" US: 17.3K/mo; "how microwaves work" 18.8K (+90 %).
+
+## 2026-12-05 ~00:20 UTC (cloud) squeaky-floor-3d (3d-91)
+- vidIQ `vidiq_balance`: 1,304. `vidiq_keyword_research` "why do floors squeak" US: all squeak variants < 750/mo (5 credits).
+- Nexlev `youtube_search` shorts US by views: "squeaky floor fix" (x-YuJopPt-s 1.8M = REF, idBsAX-FeQc 1.7M, 708K, 672K, 558K), "why do floors squeak 3d animation" (explainers 1.1K; castle/nightingale angle 20K, 7.3K).
+- REF watched (Nexlev `watch_youtube_video_and_ask`), cover via vidIQ `vidiq_get_images`.
+- Run outliers reused from state/outliers-2026-12-04-run.md (< 12 h).
+- Web: WebSearch summaries (APA tech note + Q300, GSA historic preservation, Floor Trends, JLC, Weyerhaeuser, Wikipedia Nijo Castle / Nightingale floor); WebFetch blocked (gsa.gov, floortrendsmag).
