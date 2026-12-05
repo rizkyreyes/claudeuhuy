@@ -1,0 +1,13 @@
+{
+ "slug": "surge-protector-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Your surge protector has a part inside that's built to take the hit, and it wears out every time it does. Inside, between the hot wire and the ground wire, sits a small disc called a varistor. At the normal one hundred twenty volts, it acts like a wall, so power flows straight to your TV and computer. But when a spike hits, the disc's resistance collapses. In a split second it becomes a shortcut, and the extra energy dives down the ground wire instead of into your electronics. Then it goes back to being a wall. Where do spikes come from? Lightning and the power company, sure. But many start inside your own house, whenever a big motor, like your air conditioner or fridge, switches on or off. Here's the catch. Every spike wears the disc down a little more. That's what the joule number on the box means: how much energy it can soak up before it's spent. When it's used up, many strips keep giving you power with no protection at all. If the protected light is off, it's done. And a plain power strip? It's just an extension cord with extra outlets. No disc. The twenty twenty electrical code calls for a big one at the main panel in new homes. How old is the surge protector behind your TV? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}

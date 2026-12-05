@@ -1,0 +1,26 @@
+# surge-protector-3d (3d-92) — claim -> source (verified 5 Dec 2026, cloud, WebSearch summaries of the pages; WebFetch blocked for most hosts in this session)
+
+"a part inside that's built to take the hit ... a small disc called a varistor ... between the hot wire and the ground wire": the most common surge protector diverts the extra voltage with a metal oxide varistor (MOV) that connects the hot line and the grounding line (HowStuffWorks "How Surge Protectors Work"; Wikipedia Varistor / Surge protector; UL guide):
+  https://electronics.howstuffworks.com/gadgets/home/surge-protector1.htm
+  https://en.wikipedia.org/wiki/Varistor
+  https://www.ul.com/insights/guide-power-strips-and-surge-protectors
+"At the normal one hundred twenty volts, it acts like a wall ... when a spike hits, the disc's resistance collapses ... the extra energy dives down the ground wire": MOV resistance is high at normal voltage and drops as voltage rises, so the surge current flows through it into the ground wire while normal current keeps flowing to the devices (HowStuffWorks; Wikipedia Varistor). 120 V = standard US outlet voltage.
+"In a split second ... Then it goes back to being a wall": MOVs respond in nanoseconds and return to high resistance when the voltage falls (Wikipedia Varistor; Littelfuse/DigiKey MOV tutorial):
+  https://www.digikey.com/en/ptm/l/littelfuse-inc/surge-protection-devices-for-industrial-applications/tutorial?slide=6
+"Lightning and the power company ... many start inside your own house, whenever a big motor, like your air conditioner or fridge, switches on or off": lightning + utility switching cause the strongest surges; air conditioners and refrigerators cause smaller surges when they start/stop; NEMA (cited) 60-80 % internal, Green Building Advisor "more than 50 %" -> no number used, only "many" (State Farm, Direct Energy, Green Building Advisor, HowStuffWorks p.3):
+  https://www.statefarm.com/simple-insights/residence/are-power-surges-damaging-your-electronics.html
+  https://greenbuildingadvisor.com/article/why-your-heat-pump-should-have-surge-protection
+  https://electronics.howstuffworks.com/gadgets/home/surge-protector3.htm
+"Every spike wears the disc down a little more ... the joule number on the box ... how much energy it can soak up before it's spent": MOV capacity is permanently reduced after each event; when the cumulative absorbed energy reaches its limit it loses protection; the joule rating = maximum energy the device can absorb (Belkin; Schneider Electric blog "How long should a surge protector last?"; Bob Vila "Surge protector vs power strip"):
+  https://blog.se.com/energy-management-energy-efficiency/electrical-safety/2021/12/20/how-long-should-a-surge-protector-last
+  https://www.bobvila.com/articles/surge-protector-vs-power-strip
+"many strips keep giving you power with no protection at all. If the protected light is off, it's done": a degraded unit keeps passing power without protection; the light monitors the MOV, light out = no more surge protection, replace (Fellowes support "What does the surge light mean?"; Schneider/APC community):
+  https://fellowes.knowledgeowl.com/help/what-does-the-surge-light-mean
+  https://community.se.com/t5/APC-UPS-for-Home-and-Office-Forum/Do-Surge-Protectors-Lose-Their-Protection-Over-Time/td-p/325202
+"a plain power strip ... just an extension cord with extra outlets. No disc.": UL: "the power strip is just an extension cord with a lot of outlets"; a surge protector adds a component that clamps the surge (UL guide; Edison "When to use power strips vs surge protectors"):
+  https://www.ul.com/insights/guide-power-strips-and-surge-protectors
+  https://energized.edison.com/stories/when-to-use-power-strips-vs-surge-protectors
+"The twenty twenty electrical code calls for a big one at the main panel in new homes": NEC 2020 230.67: all services supplying dwelling units shall have a Type 1 or Type 2 SPD, in or next to the service equipment (also when a service is replaced); local adoption varies (Mike Holt 2020 code change PDF; Leviton; EC&M):
+  https://www.mikeholt.com/files/PDF/20CC_230.67.pdf
+  https://leviton.com/products/commercial/surge-protection/nec-code-requirements-for-surge
+Dropped: any clamping-voltage number, any share of internal surges, any lifespan in years (sources differ), no brand.

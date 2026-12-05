@@ -208,3 +208,10 @@
 - REF watched (Nexlev `watch_youtube_video_and_ask`), cover via vidIQ `vidiq_get_images`.
 - Run outliers reused from state/outliers-2026-12-04-run.md (< 12 h).
 - Web: WebSearch summaries (APA tech note + Q300, GSA historic preservation, Floor Trends, JLC, Weyerhaeuser, Wikipedia Nijo Castle / Nightingale floor); WebFetch blocked (gsa.gov, floortrendsmag).
+
+## 2026-12-05 ~00:40 UTC (cloud) surge-protector-3d (3d-92)
+- vidIQ `vidiq_keyword_research` "how does a surge protector work" US: < 750/mo; "surge protector" 96K/mo (5 credits).
+- Nexlev `youtube_search` shorts US by views "how a surge protector works": E8JEXIYaBzs 5.1M, VYv_NtVr4Ks 1.8M (REF), SPD installs 486K/378K/309K, explainers ~1-2K.
+- REF watched (Nexlev `watch_youtube_video_and_ask`), cover via vidIQ `vidiq_get_images`.
+- Run outliers reused from state/outliers-2026-12-04-run.md (< 12 h).
+- Web: WebSearch summaries (HowStuffWorks, UL, Wikipedia Varistor, Schneider Electric, Fellowes, Bob Vila, Edison, State Farm, Green Building Advisor, Mike Holt / Leviton NEC 230.67).
