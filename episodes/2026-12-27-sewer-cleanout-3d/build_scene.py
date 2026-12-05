@@ -872,7 +872,7 @@ M_MAIN, B_MAIN = mat("SewerMain", (0.52, 0.51, 0.49), rough=0.85, noise=2.0, emi
 M_GRATE = mat("Grate", (0.18, 0.18, 0.19), rough=0.4, metallic=0.8, emit_rgb=(0.35, 1.0, 0.45))[0]
 B_GRATE = bsdf_of(M_GRATE)
 M_SNAKE, B_SNAKE = mat("Snake", (0.95, 0.42, 0.08), rough=0.35, emit_rgb=(1.0, 0.45, 0.12))
-B_SNAKE.inputs["Emission Strength"].default_value = 0.6
+B_SNAKE.inputs["Emission Strength"].default_value = 1.5
 M_HEAD = emit_mat("SnakeHead", (1.0, 0.80, 0.30), 4.0)[0]
 M_CLOG, B_CLOG = mat("Clog", (0.55, 0.50, 0.40), rough=0.8, noise=3.0, emit_rgb=(1.0, 0.30, 0.24))
 M_SEW = wet_mat("Sewage", SEWC, 0.12, emis=0.35, fac=0.82)[0]
@@ -1129,7 +1129,7 @@ glow(B_CLOG, pulse(T_CLOGS, 2.5, hold=0.8) + pulse(T_CATCH, 2.5, hold=0.8)[1:] +
 # ---- the snake (drain auger): a curve whose visible length grows; head follows ----
 def snake(name, pts, t0, t1, wins):
     P = chaikin([Vector(p) for p in pts], 2)
-    cd = bpy.data.curves.new(name, "CURVE"); cd.dimensions = "3D"; cd.bevel_depth = 1.2; cd.bevel_resolution = 3
+    cd = bpy.data.curves.new(name, "CURVE"); cd.dimensions = "3D"; cd.bevel_depth = 2.0; cd.bevel_resolution = 3
     sp = cd.splines.new("POLY"); sp.points.add(len(P) - 1)
     for i, p in enumerate(P): sp.points[i].co = (p.x, 1.6, p.z, 1)
     try: cd.bevel_factor_mapping_end = "SPLINE"
@@ -1272,8 +1272,8 @@ SHOTS = [
     (C_("drops") - 0.01, (-170, -250, -40), (-118, 0, -95), 30),
     (C_("drops"), (-175, -260, -150), (-125, 0, -225), 30),
     (T_THAT2 - 0.01, (-180, -255, -160), (-130, 0, -230), 30),
-    (T_THAT2, (-220, -400, -140), (-200, 0, -225), 28, "cut"),                              # the snake only goes one way: downstream
-    (T_DOWN - 0.01, (-250, -420, -150), (-240, 0, -235), 28),
+    (T_THAT2, (-170, -400, -130), (-160, 0, -215), 28, "cut"),                              # the snake only goes one way: downstream
+    (T_DOWN - 0.01, (-200, -430, -150), (-190, 0, -230), 28),
     (T_TWO, (-120, -430, -110), (-130, 0, -180), 28, "cut"),                                # two-way: a branch facing the house
     (T_SAY - 0.01, (-90, -450, -110), (-100, 0, -190), 28),
     (T_SAY, (-200, -1000, -110), (-200, 0, -210), 26, "cut"),                               # a clog downstream, water stacks up behind it

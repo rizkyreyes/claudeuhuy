@@ -257,3 +257,7 @@
 - Run outliers reused from state/outliers-2026-12-04-run.md (TikTok @civilstudyline 851K, 55x).
 - vidIQ `vidiq_score_title` x2: "Why Trees Crack Foundations" 92, "How a Tree Cracks Your House" 88 (10 credits). Episode total 15 credits.
 - Web: WebSearch summaries (RHS trees near buildings, Woodland Trust, NHBC 4.2 / 4.2.7 / 4.2.10, BRE Digest 298 via NBS, ASCE Geo-Institute "Living With Shrink/Swell Soils", CMHC CE31, NRC CBD 184, AZGS problem soils, USDA NRCS, CSU/Illinois/OSU extension, UF IFAS, Financial Ombudsman, Howden, InspectAPedia, Selfridge AFB ASCE paper). WebFetch/curl blocked for wikipedia, rhs.org.uk, nhbc-standards.co.uk, hort.ifas.ufl.edu, web.mit.edu, geoinstitute.org.
+
+## 2026-12-05 ~13:40 UTC (cloud) run outliers + sewer-cleanout-3d (3d-97) packaging
+- vidIQ `vidiq_outliers` (Shorts, this month) + `vidiq_instagram_tiktok_outlier_search` -> state/outliers-2026-12-05-run.md (10 credits).
+- vidIQ `vidiq_score_title`: "What's the Capped Pipe in Your Yard?" 95, "How a Sewer Cleanout Works" 85 (10 credits). Keyword research for this topic was done by the 05:15 UTC run. Balance before: 1,237.
