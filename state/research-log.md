@@ -286,3 +286,10 @@
 - vidIQ `vidiq_keyword_research` "foundation repair" US: ~33K/mo, competition 36 (5 credits).
 - vidIQ `vidiq_score_title`: "How a Sinking House Gets Lifted" 87, "The House Lifts Itself Back Up" 87 (dropped, misleading) (10 credits).
 - Web: WebSearch summaries (FSI technical manual pages on drive force x 1.5-2.0 and series lift, engineerfix, eppconcrete, gothrasher, concretenetwork, US 4338047, Angi + Newcastle foundation engineering on settlement causes). WebFetch blocked for jlconline.com / piertech.com.
+
+## 2026-12-05 (cloud, ~22:00 UTC) brick-veneer-3d (3d-102)
+- Nexlev `youtube_search` shorts US by views "brick veneer weep holes air gap brick ties": I64GyMkH3n8 "How We Flash Brick Walls So The House Stays Dry" 8.6M (REF), FX4-T6iaYU0 "When you forget your weep holes" 21M (humour, trapped water), 3D/explainer coverage tiny ("How brick siding is ACTUALLY attached" 1.1K, "Never Caulk These Holes" 1.2K, "Is Your Brick House Actually Made of Wood?" 121).
+- REF watched (Nexlev `watch_youtube_video_and_ask`: 59 s, VO, no on-screen text, 24 cuts, sponge hook, brick-vs-siding CTA); thumbnail via vidIQ `vidiq_get_images` (free): cored brick over a bucket, water pouring through.
+- vidIQ `vidiq_keyword_research` "brick veneer" US: every variant < 750/mo (feed/share topic, not search) (5 credits).
+- vidIQ `vidiq_score_title`: "Why Brick Walls Have Holes" 92, "Your Brick House Is Wood" 82 (10 credits). Run outliers reused (state/outliers-2026-12-05-run.md, < 12 h).
+- Web: WebSearch summaries (Fortune/NAHB 11 Nov 2026, InterNACHI, WoodWorks, JLC x3, BIA TN 7/28, IRC 2018 Table R703.8 excerpt, FEMA, Structure magazine, Knox County handout, GBA, IIBEC). gobrick.com, jaspector.com and fema.gov fetches blocked by the session network (DNS / 403).
