@@ -642,7 +642,6 @@ prefs.keyframe_new_interpolation_type = "BEZIER"
 linearize_all()
 # ================= simulations =================
 if "--no-rigid-bake" in ARGS: print("[fx] bake_rigid deferred")
-if "--no-rigid-bake" in ARGS: print("[fx] bake_rigid deferred")
 else: fx.bake_rigid(max(1, F(T_FLAKE) - 3), FRAMES)
 print("[fx] fluid not used: no liquid in the story (current, spikes and energy are keyed beads)")
 
