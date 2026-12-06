@@ -300,3 +300,9 @@
 - vidIQ `vidiq_keyword_research` "how fire sprinklers work" US: phrases < 750/mo; "fire sprinkler" ~74.7K/mo worldwide (US 24 %), competition 31 (5 credits).
 - vidIQ `vidiq_score_title`: "Why Only One Sprinkler Goes Off" 94, "How a Fire Sprinkler Knows" 83 (10 credits). Run outliers reused (state/outliers-2026-12-05-run.md, 11 h old). Balance 1,137.
 - Web: WebSearch summaries (NFPA U.S. Experience with Sprinklers 2017 + 2021 eds via mtnbrook mirror / NFPA Journal / NY DOS / PA OSFC, NFSA colours, Viking bulb chart, QRFS x3, Explain That Stuff, ScienceABC, HowStuffWorks, San Mateo County Fire, Frederick County MD). nfpa.org and nfsa.org fetches blocked by the session network (DNS).
+
+## 2026-12-06 (cloud) washer-counterweight-3d (3d-104)
+- Nexlev youtube_search 'why is there concrete in washing machine' (shorts, US, views): qbFDvHExs68 83K (REF), 66V2gyAiIJA 24K, vuCdNfwBrtw 16K, TPmL8ETqw90 10K; ~20 more 1-6K question-title clips.
+- Nexlev watch_youtube_video_and_ask qbFDvHExs68 (structure, ~50 lb claim). vidIQ get_images qbFDvHExs68 + 66V2gyAiIJA (0 credits).
+- vidIQ keyword_research 'washing machine counterweight' US (5): all concrete phrases <750/mo; 'washing machine inside' ~27.4K (+143%), 'how a washing machine works' ~17.8K.
+- vidIQ score_title x2 (10): 93 / 83.
