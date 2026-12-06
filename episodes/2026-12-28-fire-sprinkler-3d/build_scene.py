@@ -824,7 +824,7 @@ if FLUID_BAKE: fx.bake_fluid(FL_DOM)
 else: print("[fx] bake_fluid deferred to the laptop (--bake-fluid): the jet on the deflector at ~46-49 s; cloud stills use the glass jet + spray shell")
 
 # ================= export =================
-AP = {"r_h1": (HX1, 0, HEAD_TIP_Z + 2), "r_h2": (HX2, 0, HEAD_TIP_Z + 2), "r_h3": (HX3, 0, HEAD_TIP_Z + 2), "r_pipe": (HX1 + 60, 0, PIPE_Z), "r_fire": (FIRE_X, FIRE_Y, 60),
+AP = {"r_h1": (HX1, 0, HEAD_TIP_Z + 2), "r_h2": (HX2, 0, HEAD_TIP_Z + 2), "r_h3": (HX3, 0, HEAD_TIP_Z + 2), "r_pipe": (HX1 + 60, 0, PIPE_Z), "r_fire": (FIRE_X, FIRE_Y, 95),
       "r_ceiling": (HX1 + 140, 0, CH - 2), "r_partition": (XP + 6, -200, 150),
       "h_plug": (HX + 6.5, 0, 39.5), "h_bulb": (HX + BR, 0, 27), "h_bubble": (HX + 1.6, 0, BZ1 - 3.2), "h_screw": (HX + 2.4, 0, 14.5), "h_deflector": (HX + 17, 0, 6.2),
       "h_water": (HX + 8, 0, 100), "h_frame": (HX + 14, 0, 34), "b_red": (BX, -10, 41)}
