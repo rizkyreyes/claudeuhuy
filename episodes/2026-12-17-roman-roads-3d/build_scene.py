@@ -732,12 +732,12 @@ def voro_mat(name, c1, c2, scale, rough=0.85, bump=0.4):
 M_SOIL, B_SOIL = noise_mat("SoilSection", (0.23, 0.15, 0.09), (0.36, 0.25, 0.15), 0.02, bump=0.3)
 M_GROUND, B_GROUND = noise_mat("DryGround", (0.42, 0.33, 0.20), (0.33, 0.33, 0.17), 0.004, bump=0.2)
 M_AGGER, B_AGGER = noise_mat("AggerEarth", (0.30, 0.20, 0.12), (0.42, 0.30, 0.18), 0.03, bump=0.3)
-M_STONE, B_STONE = noise_mat("StatumenStone", (0.42, 0.40, 0.36), (0.58, 0.55, 0.48), 0.12, rough=0.75, bump=0.5)
-M_STFAR, B_STFAR = voro_mat("StatumenBed", (0.30, 0.27, 0.23), (0.52, 0.49, 0.43), 0.06)
-M_RUDUS, B_RUDUS = voro_mat("RudusLime", (0.62, 0.60, 0.56), (0.80, 0.78, 0.72), 0.25)
-M_NUCL, B_NUCL = voro_mat("NucleusSand", (0.62, 0.50, 0.33), (0.76, 0.64, 0.45), 0.6, bump=0.2)
-M_BAS, B_BAS = noise_mat("Basalt", (0.10, 0.10, 0.11), (0.20, 0.19, 0.19), 0.08, rough=0.55, bump=0.35)
-M_BASNEW, B_BASNEW = noise_mat("BasaltNew", (0.11, 0.11, 0.12), (0.22, 0.21, 0.21), 0.08, rough=0.7, bump=0.45)
+M_STONE, B_STONE = noise_mat("StatumenStone", (0.12, 0.11, 0.09), (0.22, 0.20, 0.17), 0.15, rough=0.8, bump=0.8)
+M_STFAR, B_STFAR = voro_mat("StatumenBed", (0.18, 0.16, 0.13), (0.34, 0.30, 0.25), 0.06)
+M_RUDUS, B_RUDUS = voro_mat("RudusLime", (0.40, 0.38, 0.35), (0.62, 0.60, 0.55), 0.25)
+M_NUCL, B_NUCL = voro_mat("NucleusSand", (0.48, 0.37, 0.22), (0.62, 0.50, 0.33), 0.6, bump=0.2)
+M_BAS, B_BAS = noise_mat("Basalt", (0.045, 0.045, 0.05), (0.10, 0.095, 0.095), 0.08, rough=0.5, bump=0.35)
+M_BASNEW, B_BASNEW = noise_mat("BasaltNew", (0.05, 0.05, 0.055), (0.11, 0.105, 0.105), 0.08, rough=0.65, bump=0.45)
 M_KERB, B_KERB = noise_mat("KerbStone", (0.62, 0.58, 0.50), (0.74, 0.70, 0.62), 0.05, rough=0.7, bump=0.3)
 M_GRAV, B_GRAV = voro_mat("GravelTop", (0.55, 0.47, 0.34), (0.70, 0.62, 0.48), 0.5, bump=0.35)
 M_WOOD, B_WOOD = noise_mat("RoughWood", (0.30, 0.19, 0.10), (0.42, 0.28, 0.15), 0.3, rough=0.7, bump=0.2)
@@ -745,13 +745,13 @@ M_IRON, _ = mat("IronWeight", (0.25, 0.24, 0.23), rough=0.4, metallic=1.0)
 M_STRING, _ = mat("String", (0.85, 0.80, 0.68), rough=0.6)
 M_ASPH, B_ASPH = voro_mat("Asphalt", (0.07, 0.07, 0.075), (0.16, 0.16, 0.16), 1.2, bump=0.3)
 M_BASEMOD, B_BASEMOD = voro_mat("ModernBase", (0.46, 0.44, 0.40), (0.60, 0.58, 0.54), 0.5)
-M_CLAY, B_CLAY = noise_mat("Clay", (0.40, 0.26, 0.15), (0.50, 0.33, 0.20), 0.03, bump=0.2)
+M_CLAY, B_CLAY = noise_mat("Clay", (0.26, 0.16, 0.09), (0.36, 0.23, 0.13), 0.03, bump=0.3)
 M_PINEN, _ = noise_mat("PineNeedles", (0.07, 0.15, 0.06), (0.13, 0.22, 0.09), 0.2, rough=0.8, bump=0.6)
 M_CYP, _ = noise_mat("Cypress", (0.05, 0.12, 0.05), (0.09, 0.17, 0.07), 0.3, rough=0.8, bump=0.6)
 M_TRUNK, _ = noise_mat("PineTrunk", (0.22, 0.15, 0.10), (0.32, 0.22, 0.14), 0.2, rough=0.8, bump=0.5)
 M_ROCK, _ = noise_mat("FieldRock", (0.45, 0.42, 0.37), (0.60, 0.56, 0.50), 0.1, rough=0.8, bump=0.5)
 M_GRASS, _ = noise_mat("DryGrass", (0.50, 0.42, 0.22), (0.36, 0.36, 0.16), 0.5, rough=0.9)
-M_FLOOR, _ = mat("DioramaFloor", (0.05, 0.035, 0.025), rough=0.9)
+M_FLOOR, _ = mat("DioramaFloor", (0.12, 0.08, 0.05), rough=0.9)
 M_WATER, B_WATER = emit_mat("WaterBead", CYAN, 3.0)
 M_SIGHT, B_SIGHT = emit_mat("SightLine", WHITE, 6.0)
 M_CRACK, B_CRACK = emit_mat("CrackGlow", RED, 0.0)
@@ -773,7 +773,7 @@ def wet_mat(name, base_m):
 LAYER_B = [B_STONE, B_STFAR, B_RUDUS, B_NUCL, B_BAS, B_BASNEW]
 def flash(bsdf, t0, peak=1.2): return pulse(t0, peak, 0.0, 0.12, 0.35, 0.5)
 t_l = cue("layers")
-FL = {id(B_STONE): [t_l], id(B_STFAR): [t_l], id(B_RUDUS): [t_l + 0.25], id(B_NUCL): [t_l + 0.5], id(B_BAS): [t_l + 0.75], id(B_AGGER): [t_l - 0.25]}
+FL = {id(B_STONE): [t_l], id(B_STFAR): [t_l], id(B_RUDUS): [t_l + 0.25], id(B_NUCL): [t_l + 0.5], id(B_AGGER): [t_l - 0.25]}
 FL[id(B_STONE)] += [cue("big")]; FL[id(B_RUDUS)] += [cue("crushed")]; FL[id(B_NUCL)] += [cue("finer")]; FL[id(B_BASNEW)] = [cue("volcanic")]
 for b_ in (B_STONE, B_STFAR, B_RUDUS, B_NUCL, B_BAS, B_BASNEW, B_AGGER):
     ks = [(0, 0.0)]
@@ -781,7 +781,7 @@ for b_ in (B_STONE, B_STFAR, B_RUDUS, B_NUCL, B_BAS, B_BASNEW, B_AGGER):
     glow(b_, hard(sorted(ks)))
 
 # ---------- ground: diorama block x +-1500 (section face at y = 0), terrain beyond ----------
-XB = 1500.0; ZB = -250.0
+XB = 1500.0; ZB = -700.0
 DX0, DX1, DD = 390.0, 470.0, 55.0                 # ditch outer edges (|x|), depth
 def ground_profile():
     pts = [(-XB, ZB), (XB, ZB), (XB, 0)]
@@ -800,7 +800,8 @@ def strip(name, x0, x1, y0, y1, z, m_):
 SKL = strip("GroundSkinL", -XB, -DX1, 0, LEN + 6000, 0.3, M_GROUND); SKR = strip("GroundSkinR", DX1, XB, 0, LEN + 6000, 0.3, M_GROUND)
 strip("GroundSkinMid", -DX0, DX0, 0, LEN + 6000, 0.2, M_GROUND)
 FAR = []
-FAR.append(strip("TerrainW", -40000, -XB, -3000, 90000, 0.3, M_GROUND)); FAR.append(strip("TerrainE", XB, 40000, -3000, 90000, 0.3, M_GROUND))
+FAR.append(strip("TerrainW", -40000, -XB, -3000, 90000, 0.3, M_GROUND)); FAR.append(strip("TerrainE", XB, 4700, -3000, 90000, 0.3, M_GROUND))
+FAR.append(strip("TerrainE2", 7300, 40000, -3000, 90000, 0.3, M_GROUND)); FAR.append(strip("TerrainE3", 4700, 7300, 1700, 90000, 0.3, M_GROUND))
 FAR.append(strip("TerrainN", -XB, XB, LEN + 6000, 90000, 0.3, M_GROUND))
 strip("DioramaFloor", -XB, XB, -3000, 0, ZB - 1, M_FLOOR)
 # ditch fill: earth that is dug out on "dug"
@@ -832,7 +833,7 @@ stone_meshes = []
 for k in range(6):
     bm = bmesh.new(); bmesh.ops.create_icosphere(bm, subdivisions=2, radius=1.0)
     for v in bm.verts:
-        v.co *= 1.0 + 0.18 * (random.random() - 0.5)
+        v.co *= 1.0 + 0.35 * (random.random() - 0.5)
     me = bpy.data.meshes.new(f"StoneMesh{k}"); bm.to_mesh(me); bm.free(); me.materials.append(M_STONE)
     try: me.shade_smooth()
     except Exception: pass
@@ -841,20 +842,20 @@ t_st0, t_st1 = cue("big"), cue("fist") + 0.4
 rows = []
 yy = 16.0
 while yy < ST_NEAR - 10:
-    rows.append(yy); yy += 29.0
+    rows.append(yy); yy += 25.0
 for ri, yy in enumerate(rows):
     xx = -KX + 15.0 + (7.0 if ri % 2 else 0.0)
     while xx < KX - 12:
         o = obj_from(f"Stone{len(STONES)}", stone_meshes[random.randrange(6)], None)
-        r_ = 12.0 + 3.0 * random.random()
-        o.scale = (r_, r_ * (0.9 + 0.2 * random.random()), r_ * 0.95)
+        r_ = 11.0 + 5.0 * random.random()
+        o.scale = (r_ * (0.9 + 0.35 * random.random()), r_ * (0.8 + 0.4 * random.random()), r_ * (0.6 + 0.25 * random.random()))
         o.rotation_euler = (random.random() * 3, random.random() * 3, random.random() * 3)
-        zrest = Z_AG + 13.0 + 2.0 * random.random()
+        zrest = Z_AG + 9.0 + 4.0 * random.random()
         o.location = (xx + 3.0 * (random.random() - 0.5), yy + 3.0 * (random.random() - 0.5), zrest)
         td = t_st0 + (t_st1 - t_st0) * (ri / max(1, len(rows) - 1)) * 0.85 + 0.12 * random.random()
         windows(o, [(0, T_BUILD), (td, DUR + 1)])
         bake(o, "location", 2, [zrest if t < T_BUILD else zrest + drop(t, td, 70.0, 0.4) for t in TS])
-        STONES.append((o, td)); xx += 29.0 + 3.0 * random.random()
+        STONES.append((o, td)); xx += 24.0 + 5.0 * random.random()
 windows(ST_BED, [(0, T_BUILD), (t_st1 - 0.2, DUR + 1)])
 bake_loc(ST_BED, lambda t: (0, 0, 0 if t < T_BUILD else drop(t, t_st1 - 0.2, 60.0, 0.4)))
 # rudus + nucleus rise (scale z from their bottom)
@@ -1082,6 +1083,7 @@ for i in range(3):
 box("ModKerbL", MX0 - 360, MX0 - 330, 0, MY1, -32, 14, concrete_mat("ModCurb", (0.62, 0.62, 0.60), 0.05)[0])
 box("ModKerbR", MX0 + 330, MX0 + 360, 0, MY1, -32, 14, bpy.data.materials["ModCurb"])
 box("ModVerge", MX0 - 1200, MX0 - 360, 0, MY1, -220, 0, M_SOIL); box("ModVerge2", MX0 + 360, MX0 + 1200, 0, MY1, -220, 0, M_SOIL)
+strip("ModFloor", MX0 - 1200, MX0 + 1200, -3000, 0, -221, M_FLOOR)
 strip("ModVergeTopL", MX0 - 1200, MX0 - 360, 0, MY1, 0.3, M_GRASS); strip("ModVergeTopR", MX0 + 360, MX0 + 1200, 0, MY1, 0.3, M_GRASS)
 # crack lines (glow red on "cracks")
 CRK = []
@@ -1123,10 +1125,12 @@ print("[fx] fluid_domain not used: thin water reads better as beads than a sim (
 # ---------- landscape: umbrella pines, cypress, rocks, dry grass (Geometry Nodes scatter) ----------
 bm = bmesh.new()
 for v in bmesh.ops.create_cone(bm, cap_ends=True, segments=8, radius1=22, radius2=14, depth=700)["verts"]: v.co.z += 350
-r0 = bmesh.ops.create_icosphere(bm, subdivisions=2, radius=1.0)["verts"]
+r0 = bmesh.ops.create_icosphere(bm, subdivisions=3, radius=1.0)["verts"]
 for v in r0: v.co = Vector((v.co.x * 420, v.co.y * 420, v.co.z * 130 + 760))
 for f in bm.faces: f.material_index = 0 if f.calc_center_median().z > 640 else 1
 PINE = mesh_obj("UmbrellaPineInst", bm, [M_PINEN, M_TRUNK])
+try: PINE.data.shade_smooth()
+except Exception: pass
 bm = bmesh.new()
 for v in bmesh.ops.create_cone(bm, cap_ends=True, segments=10, radius1=110, radius2=0, depth=1300)["verts"]: v.co.z += 700
 for v in bmesh.ops.create_cone(bm, cap_ends=True, segments=6, radius1=14, radius2=14, depth=60)["verts"]: v.co.z += 30
@@ -1141,7 +1145,7 @@ TUFT = mesh_obj("GrassTuftInst", bm, M_GRASS)
 for s in (1, -1):
     bed = strip(f"PineBed{s}", s * 900 if s > 0 else -2600, s * 2600 if s > 0 else -900, 0, LEN + 4000, 0.5, M_GROUND)
     fx.scatter(bed, PINE if s > 0 else CYP, density=0.0000016, scale_min=0.7, scale_max=1.3, seed=3 + s)
-    bed2 = strip(f"FarBed{s}", s * 2600 if s > 0 else -12000, s * 12000 if s > 0 else -2600, 0, 60000, 0.4, M_GROUND)
+    bed2 = strip(f"FarBed{s}", 12000 if s > 0 else -12000, 20000 if s > 0 else -2600, 6000 if s > 0 else 0, 60000, 0.4, M_GROUND)   # right side starts past the modern-street set
     fx.scatter(bed2, PINE if s < 0 else CYP, density=0.0000003, scale_min=0.6, scale_max=1.4, seed=8 + s)
     tb = strip(f"TuftBed{s}", s * DX1 if s > 0 else -XB, s * XB if s > 0 else -DX1, 0, LEN, 0.5, M_GROUND)
     fx.scatter(tb, TUFT, density=0.00025, scale_min=0.5, scale_max=1.5, seed=11 + s)
@@ -1149,46 +1153,74 @@ for s in (1, -1):
     fx.scatter(rb, ROCKI, density=0.000004, scale_min=0.3, scale_max=1.6, seed=21 + s)
 
 # ================= lights + world =================
-fx.hdri("sunset", strength=0.6, rotation_deg=160.0, show_background=True)
+fx.hdri("sunset", strength=2.2, rotation_deg=160.0, show_background=False)
+def sky_mat(name):
+    m = bpy.data.materials.new(name)
+    try: m.use_nodes = True
+    except Exception: pass
+    nt = m.node_tree; N, L = nt.nodes, nt.links
+    for n in list(N):
+        if n.type != "OUTPUT_MATERIAL": N.remove(n)
+    out = next(n for n in N if n.type == "OUTPUT_MATERIAL")
+    geo = N.new("ShaderNodeNewGeometry"); sep = N.new("ShaderNodeSeparateXYZ"); L.new(geo.outputs["Position"], sep.inputs[0])
+    u = MATH(nt, "MULTIPLY", MATH(nt, "ADD", sep.outputs["Z"], 0.0), 1.0 / 40000.0, clamp=True)
+    ramp = N.new("ShaderNodeValToRGB"); L.new(u, ramp.inputs[0])
+    ramp.color_ramp.elements[0].color = (1.0, 0.62, 0.32, 1); ramp.color_ramp.elements[1].color = (0.20, 0.36, 0.70, 1)
+    e = ramp.color_ramp.elements.new(0.12); e.color = (1.0, 0.80, 0.55, 1)
+    e = ramp.color_ramp.elements.new(0.45); e.color = (0.50, 0.62, 0.85, 1)
+    em = N.new("ShaderNodeEmission"); L.new(ramp.outputs[0], em.inputs["Color"]); em.inputs["Strength"].default_value = 1.0
+    L.new(em.outputs[0], out.inputs["Surface"]); return m
+SKY = box("SkyBackdrop", -200000, 200000, 100000, 100010, -3000, 120000, sky_mat("GoldenSky"))
+try: SKY.visible_shadow = False; SKY.visible_diffuse = False; SKY.visible_glossy = False
+except Exception: pass
+# distant low hills
+M_HILL, _ = noise_mat("DistantHills", (0.32, 0.30, 0.22), (0.25, 0.27, 0.18), 0.0003, rough=0.9)
+for k in range(9):
+    bm = bmesh.new(); bmesh.ops.create_icosphere(bm, subdivisions=3, radius=1.0)
+    for v in bm.verts:
+        v.co = Vector((v.co.x * random.uniform(12000, 22000), v.co.y * 6000, max(-0.2, v.co.z) * random.uniform(2500, 5500)))
+    o = mesh_obj(f"Hill{k}", bm, M_HILL); o.location = (-70000 + k * 17500 + random.uniform(-4000, 4000), 75000 + random.uniform(-6000, 6000), 0)
 fx.glare(threshold=1.2, strength=0.35, size=6)
 LS = float(arg("--light", "1.0"))
-sun_d = bpy.data.lights.new("GoldenSun", "SUN"); sun_d.energy = 3.2 * LS; sun_d.color = (1.0, 0.80, 0.58); sun_d.angle = math.radians(1.5)
+sun_d = bpy.data.lights.new("GoldenSun", "SUN"); sun_d.energy = 2.6 * LS; sun_d.color = (1.0, 0.80, 0.58); sun_d.angle = math.radians(1.5)
 SUN = bpy.data.objects.new("GoldenSun", sun_d); scene.collection.objects.link(SUN); SUN.rotation_euler = (math.radians(74), 0, math.radians(-38))
 area("SectionFill", (0, -1400, 300), 1400, 1.2e6 * LS, (1.0, 0.93, 0.85), (0, 0, 40))
-area("ModernFill", (MX0, -900, 260), 900, 6.0e5 * LS, (0.95, 0.97, 1.0), (MX0, 0, -40))
+area("ModernFill", (MX0, -900, 260), 900, 2.0e5 * LS, (0.95, 0.97, 1.0), (MX0, 0, -40))
 
 # ================= camera =================
 cam_d = bpy.data.cameras.new("Cam"); cam = bpy.data.objects.new("Cam", cam_d); scene.collection.objects.link(cam); scene.camera = cam
 TGT = bpy.data.objects.new("CamTarget", None); scene.collection.objects.link(TGT)
 tc = cam.constraints.new("TRACK_TO"); tc.target = TGT; tc.track_axis = "TRACK_NEGATIVE_Z"; tc.up_axis = "UP_Y"
-cam_d.clip_start = 1.0; cam_d.clip_end = 120000
+cam_d.clip_start = 1.0; cam_d.clip_end = 400000
 SEC = ((0, -760, 150), (0, 0, 55), 26)
 SHOTS = [  # (t, cam loc, target, lens[, "cut"])
     (0.0, (-55, 260, 168), (40, 2600, 115), 24),                                          # hook: low over the worn paving
     (cue("secret") - 0.2, (-40, 900, 185), (30, 3200, 115), 24),
     (cue("layers") + 0.1, (-560, -1150, 330), (0, 0, 40), 26),                            # swing to the cut face, front drops
     (cue("every") - 0.01, (-430, -900, 260), (0, 0, 40), 26),
-    (cue("every"), (MX0 - 330, -640, 230), (MX0 + 30, 160, -40), 30, "cut"),             # modern street: water
-    (cue("thats"), (MX0 - 160, -330, 120), (MX0 + 40, 60, -30), 32),
-    (cue("potholes") + 0.9, (MX0 - 140, -300, 105), (MX0 + 40, 60, -30), 32),
-    (cue("first"), (-380, -160, 250), (0, 1600, 120), 26, "cut"),                        # bare land, groma, sight line
-    (cue("crews") - 0.01, (-300, 40, 230), (0, 1800, 110), 26),
-    (cue("crews"), (0, -1300, 260), (0, 0, -10), 26, "cut"),                             # ditches + agger
-    (cue("then"), (0, -1050, 200), (0, 0, 20), 26),
+    (cue("every"), (MX0 - 300, -520, 150), (MX0 + 40, 90, -20), 30, "cut"),             # modern street: water
+    (cue("thats"), (MX0 - 190, -330, 95), (MX0 + 40, 60, -22), 32),
+    (cue("potholes") + 0.9, (MX0 - 170, -300, 85), (MX0 + 40, 60, -25), 32),
+    (cue("first"), (-250, -230, 175), (60, GY, 150), 26, "cut"),                          # bare land, groma
+    (cue("straight") - 0.01, (-210, -180, 190), (0, GY, 160), 26),
+    (cue("straight"), (-160, -130, 235), (0, 2600, 170), 26),                             # the sight line shoots out
+    (cue("crews") - 0.01, (-120, -60, 250), (0, 3200, 160), 26),
+    (cue("crews"), (0, -1500, 210), (0, 0, 30), 20, "cut"),                             # ditches + agger
+    (cue("then"), (0, -1150, 200), (0, 0, 20), 22),
     (cue("bottom") - 0.01, (0, -720, 150), (0, 0, 50), 28),
     (cue("bottom"), (-70, -430, 120), (-40, 60, 55), 30, "cut"),                          # big stones
     (cue("above"), (40, -440, 130), (20, 60, 75), 30),
     (cue("then2"), (110, -470, 190), (40, 80, 100), 30, "cut"),                           # gravel + sand, rammer
     (cue("on"), (-300, -360, 360), (0, 300, 110), 26, "cut"),                             # basalt blocks drop
     (cue("puzzle") + 0.2, (-240, -300, 300), (0, 280, 115), 26),
-    (cue("and"), *SEC, "cut"),                                                            # crown, rain, ditches
-    (cue("most") - 0.01, (0, -880, 170), (0, 0, 55), 26),
-    (cue("most"), (-1100, -700, 1500), (0, 4200, 0), 24, "cut"),                          # myth-bust, high wide
-    (cue("on2") - 0.01, (-1000, -300, 1350), (0, 4600, 0), 24),
+    (cue("and"), (-330, -560, 300), (0, 120, 50), 24, "cut"),                                                            # crown, rain, ditches
+    (cue("most") - 0.01, (-240, -640, 260), (0, 120, 45), 24),
+    (cue("most"), (-180, -500, 700), (0, 4500, 0), 24, "cut"),                          # myth-bust, high wide
+    (cue("on2") - 0.01, (-140, -200, 640), (0, 5000, 0), 24),
     (cue("on2"), (95, 420, 150), (75, 2400, 126), 30, "cut"),                             # Appian Way grooves
     (cue("would") - 0.01, (95, 1350, 148), (75, 3400, 126), 30),
-    (cue("would"), (-420, -150, 360), (0, 3200, 110), 26, "cut"),                         # CTA pull-out
-    (DUR, (-640, -900, 560), (0, 3200, 110), 26),
+    (cue("would"), (-150, -200, 300), (0, 3200, 110), 26, "cut"),                         # CTA pull-out
+    (DUR, (-260, -900, 480), (0, 3200, 110), 26),
 ]
 SHOTS.sort(key=lambda s: s[0])
 def ev(p, t): return Vector(p(t)) if callable(p) else Vector(p)

@@ -1,16 +1,76 @@
 {
  "unit_m": 0.01,
  "materials": {
-  "SoilSection": {"tex": "excavated_soil_wall", "scale": 1.0, "dirt": 0.2},
-  "DryGround": {"tex": "brown_mud_dry", "scale": 0.5, "dirt": 0.2},
-  "AggerEarth": {"tex": "brown_mud_dry", "scale": 1.0, "dirt": 0.3},
-  "Basalt": {"tex": "rock_wall_08", "scale": 1.5, "dirt": 0.35, "bright": 0.6},
-  "KerbStone": {"tex": "granite_tile", "scale": 1.0, "dirt": 0.4},
-  "GravelTop": {"tex": "gravel", "scale": 1.0, "dirt": 0.2},
-  "Asphalt": {"tex": "asphalt_02", "scale": 1.0, "dirt": 0.3},
-  "RoughWood": {"tex": "rough_wood", "scale": 2.0, "dirt": 0.3},
-  "PineTrunk": {"tex": "bark_brown_01", "scale": 1.0, "dirt": 0.1}
+  "SoilSection": {
+   "tex": "excavated_soil_wall",
+   "scale": 1.0,
+   "dirt": 0.2
+  },
+  "DryGround": {
+   "tex": "brown_mud_dry",
+   "scale": 0.5,
+   "dirt": 0.2
+  },
+  "Basalt": {
+   "tex": "rock_wall_08",
+   "scale": 1.5,
+   "dirt": 0.35,
+   "bright": 0.6
+  },
+  "KerbStone": {
+   "tex": "granite_tile",
+   "scale": 1.0,
+   "dirt": 0.4
+  },
+  "GravelTop": {
+   "tex": "gravel",
+   "scale": 1.0,
+   "dirt": 0.0,
+   "bright": 1.7
+  },
+  "Asphalt": {
+   "tex": "asphalt_02",
+   "scale": 1.0,
+   "dirt": 0.3
+  },
+  "RoughWood": {
+   "tex": "rough_wood",
+   "scale": 2.0,
+   "dirt": 0.3
+  },
+  "PineTrunk": {
+   "tex": "bark_brown_01",
+   "scale": 1.0,
+   "dirt": 0.1
+  },
+  "Clay": {
+   "tex": "brown_mud_dry",
+   "scale": 1.0,
+   "dirt": 0.3,
+   "bright": 0.8
+  }
  },
- "sun": {"lat": 41.85, "lon": 12.55, "utc": 1, "month": 10, "day": 10, "hour": 17.2, "energy": 3.2},
- "shake": [[0.0, 2.5, 0.3, "THE_CLOSEUP"], [17.2, 18.4, 0.55, "THE_CLOSEUP"]]
+ "sun": {
+  "lat": 41.85,
+  "lon": 12.55,
+  "utc": 1,
+  "month": 10,
+  "day": 10,
+  "hour": 17.2,
+  "energy": 3.2
+ },
+ "shake": [
+  [
+   0.0,
+   2.5,
+   0.3,
+   "THE_CLOSEUP"
+  ],
+  [
+   17.2,
+   18.4,
+   0.55,
+   "THE_CLOSEUP"
+  ]
+ ]
 }
