@@ -1560,3 +1560,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Open for the laptop: covers (Google Flow, prompts in make_covers.sh, A suggested); rigid bake (chunks ~11.4-13 s, stones ~31-33 s); GPU check: the wall reads as tipping (11.3-12.9 s) without a black gap under the footing, the blue pocket reads as trapped water, the beads crawl in soil and race in gravel (33-37 s), the pipe hole + sock read at the base (37-44 s), geogrid layers are visible under the gold ghost (59-65 s).
 - ElevenLabs left: 12,797 characters. vidIQ: 25 credits this run (run outliers 10, keyword 5, 2 title scores 10); balance ~1,082.
 - Run stop (cloud ~05:35 UTC, 6 Dec): 1 episode this run (3d-105), stopped before 3d-106 tamper-resistant-outlet-3d to keep quality (session context is long; VO retakes are being blocked by the permission check, so a new VO that lands out of range could only be fixed by splicing). 3d-106 is unclaimed (`todo`), the next run takes it. Carousel: none due (c29 slot Wed 9 Dec 9 AM ET = 14:00 UTC is ~80 h away, outside 60 h).
+
+## 2026-12-06 (laptop) underwater-welding-3d
+- Approved cover undefined, scheduled for Sat 12 Dec 2026 PM: TikTok undefined, YT undefined, IG undefined. 
