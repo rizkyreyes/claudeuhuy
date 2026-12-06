@@ -1581,3 +1581,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 
 ## 2026-12-06 (laptop) sewer-line-roots-3d
 - Approved cover undefined, scheduled for Sat 12 Dec 2026 AM: TikTok undefined, YT undefined, IG undefined. 
+
+## 2026-12-06 (laptop) heat-pump-winter-3d
+- Approved cover undefined, scheduled for Sun 13 Dec 2026 AM: TikTok undefined, YT undefined, IG undefined. 
