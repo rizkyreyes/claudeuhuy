@@ -1,7 +1,7 @@
 # Publish pack: three-way-switch-3d (3d-79), target Fri 18 Dec 2026 AM
 
 Nothing is posted until Rizky says "setuju" on the final video + caption. AM video of Fri 18 Dec (PM = 3d-80 gfci-outlet-3d). Check Buffer first.
-Ends on "NEXT: THE OUTLET THAT CUTS POWER" = 3d-80 gfci-outlet (Fri 18 Dec PM): keep it the next episode posted after this one.
+Ends on "NEXT: HOW ROMAN ROADS LASTED" = 3d-118 roman-roads-3d (Thu 17 Dec PM, inserted after this AM slot in the 7 Dec queue re-sort; changed by the cloud run 6 Dec). Old line was "NEXT: THE OUTLET THAT CUTS POWER" (3d-80). Target day is now Thu 17 Dec AM per state/queue-3d.md: re-check the slots below against the playbook table before scheduling.
 Comes right after 3d-78 ice-maker-3d (Thu 17 Dec PM), which teases this one ("NEXT: HOW 2 SWITCHES RUN 1 LIGHT").
 REF: YouTube Short _4rEwUx6LG0 "how 3way and 4way switches work" (218K) for the follow-the-path structure (format only; our words, our render).
 

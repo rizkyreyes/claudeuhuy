@@ -319,3 +319,10 @@
 - Nexlev faceless_outliers_videos (shorts, attic/roof vents/ice dams/3D home): Structure Unknown chimney 708K (24.9x), hole story 3d 801K (9.9x), Pile To Palace 8.6M (9.2x), ABW "Terrifying Flaw in 3D-Printed Houses" 11.5M (382x).
 - Nexlev watch_youtube_video_and_ask GP2P7t1bi9k (no transcript): 6 s 2D cross-section, damage vs solution, red X / green check.
 - vidIQ (paused per ROUTINE 7 Dec; tie-break only): score_title x2 = 10 credits ("Why Your Attic Has Holes" 92, "Why Your Roof Needs Soffit Vents" 85). Balance before 1,099.
+
+## 6 Dec 2026 (cloud ~22:00 UTC) 3d-118 roman-roads-3d
+- Nexlev youtube_search "how roman roads were built" (shorts, US, views): ccH3-sn7xpE 6.87M (REF, Learn History Simply, 84 s, bottom-up build + "most weren't stone-paved" myth-bust), iNcjYc6ialc 45.7M (BlobbyClips "Roman Road vs. Modern Street!", 24 s split comparison), 9oCeaPeRIr8 125K, 3zB8js9k_s4 121K, rjofz7OGFl8 102K (Via Appia), ZNDczpGn61g 55K; most other explainers 1-25K.
+- Nexlev faceless_outliers_videos (shorts, Roman roads / ancient engineering 3D): 4GgupBU1NB0 Roman aqueducts 3.58M (298x), rY5c9H4hARc "How a Pile of Dirt Becomes a Castle" 9.45M (220x), 7ZMu9EHSan0 castles 1.44M (80x), qeYe2Sw9qi8 "Why Pothole Always Coming Back" 2.70M (5.6x), hole story 3d interchange 1.46M (18x).
+- Nexlev get_video_transcript + youtube_video_details on the REF (transcript enough, no watch call needed).
+- vidIQ (paused per ROUTINE 7 Dec; tie-break only): score_title x2 = 10 credits ("How Roman Roads Were Built" 92, "Why Roman Roads Lasted 2,000 Years" 92). Balance before 1,089.
+- Web (facts): Britannica, English Heritage, National Geographic, Turismo Roma, Parco Appia Antica, FIG 2009, Springer 2022; en.wikipedia.org blocked for direct fetch (search snippets only).
