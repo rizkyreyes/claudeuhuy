@@ -1050,8 +1050,8 @@ ATTIC = ((400, -980, 400), (400, 0, 400), 26)
 SHOTS = [  # (t, cam loc, target, lens[, "cut"])
     (0.0, (-760, -1180, 210), (380, 300, 320), 26),                                   # hook: snowy house at dusk, push in
     (cue("winter") + 0.9, (-560, -980, 280), (380, 0, 320), 26),                       # the front gable slides away
-    (cue("holes"), (-130, -330, 300), (-15, 0, 288), 30, "cut"),                        # soffit vent
-    (cue("roof"), (400, -300, 425), (400, 0, 505), 28, "cut"),                          # ridge vent
+    (cue("holes"), (200, -800, 385), (195, 0, 395), 26, "cut"),                         # soffit vent + ridge vent in one frame
+    (cue("get") - 0.01, (215, -740, 395), (200, 0, 400), 26),
     (cue("get"), (230, -150, 318), (250, 450, 420), 24, "cut"),                           # the stake: rot from the inside
     (cue("under") - 0.01, (260, -110, 318), (280, 450, 425), 24),
     (cue("under"), (-70, -300, 300), (-20, 0, 282), 30, "cut"),                         # soffit vents under the overhang
@@ -1141,7 +1141,7 @@ else: fx.bake_rigid(max(1, F(cue("behind")) - 10), FRAMES)
 
 # ================= export cues, events and projected anchors for the typography =================
 AP = {"soffitL": (-30, 0, 270), "soffitR": (830, 0, 270), "ridge": (XR, 0, RZ + 6), "eave": (-40, 0, 285), "attic": (XR, 0, 400), "deck": tuple(RP(200, -2)),
-      "pipe": (140, 0, 252), "light": (420, 0, 254), "hatch": (655, 0, 252), "insul": (150, 0, 300), "mold": tuple(RP(230, -2)), "frost": tuple(RP(180, -2)),
+      "pipe": (140, 0, 252), "light": (420, 0, 254), "hatch": (655, 0, 252), "insul": (150, 0, 300), "mold": tuple(RP(230, -1, 300)), "frost": tuple(RP(180, -1, 300)),
       "shower": (85, 0, 170), "pot": (340, 0, 125), "sofa": (660, 0, 110), "overhang": (-35, 0, 300), "dam": tuple(RP(40, 30)), "pool": tuple(RP(130, 18)),
       "shingle": tuple(RP(120, 3.5)), "ceilstain": (45, 0, 256), "wallstain": (14, 0, 230), "warmroof": tuple(RP(300, 30)), "icicle": (-61.5, 0, 245),
       "baffle": tuple(RP(100, -4)), "channel": tuple(RP(110, -1.5)), "gable": (XR, 990, 436), "splitL": (200, 0, 560), "splitR": (600, 0, 560),

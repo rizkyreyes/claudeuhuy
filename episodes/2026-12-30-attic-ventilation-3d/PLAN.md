@@ -6,7 +6,7 @@ Colours: cyan = cold outside air / cold surfaces, gold = warm air leaving / the 
 | # | t (s) | cue word | job | hero (3D) | type on screen | SFX |
 |---|---|---|---|---|---|---|
 | 1 | 0.0-3.3 | your | HOOK: claim, moves in frame 1 | exterior: snowy house at dusk, snow falling, handheld push-in toward the roof; at "winter" the front half slides away (section), attic glows cyan, rooms warm gold | "ICE COLD ON PURPOSE" slam | wind bed, whoosh, ice crackle |
-| 2 | 3.3-5.5 | holes | the holes | eave close-up: soffit vent strip lights cyan, tilt to the ridge slot lighting gold | labels SOFFIT VENT, RIDGE VENT (tracked) | ping x2 |
+| 2 | 3.3-5.5 | holes | the holes | one frame of the left half section: soffit vent strip lights cyan, the ridge slot lights gold, first air beads | labels SOFFIT VENT, RIDGE VENT (tracked) | ping x2 |
 | 3 | 5.5-8.9 | get | stake | inside the attic: plywood above goes dark, mold spreads, red pulse | "ROTS FROM THE INSIDE" red | creak, deny thud |
 | 4 | 8.9-11.1 | under | intake | section at the eave: perforated soffit glows, first cyan beads enter | label SOFFIT VENTS | whoosh, air hiss |
 | 5 | 11.1-14.7 | up | exhaust | ridge close-up: slot between the sheathing glows gold, ridge cap drops on ("cap") | label RIDGE VENT | saw buzz (short), cap thunk |
@@ -21,11 +21,13 @@ Colours: cyan = cold outside air / cold surfaces, gold = warm air leaving / the 
 | 14 | 44.7-51.2 | a | warm roof melts | heat rises, plywood above the rooms glows orange; meltwater beads run under the snow to the cold overhang (cyan), freeze: ice ridge + icicles grow | "WARM ROOF" orange / label COLD OVERHANG cyan | heat hum, drips, ice crackle |
 | 15 | 51.2-52.8 | thats | name it | ice ridge glows, camera kick | "ICE DAM" slam | impact, ice crack |
 | 16 | 52.8-57.7 | water | the leak | pond grows behind the dam, beads slip under the shingles, drip down the wall, brown stain spreads on the ceiling; a chunk of ice breaks off the edge and falls (rigid, snow puff); short handheld shake | labels UNDER THE SHINGLES, CEILING LEAK (red) | trickle, drip, ice crack + thud |
-| 17 | 57.7-60.1 | a2 | the fix | heat glow fades, cyan airflow under the roof, the snow stays frozen, drips stop | "COLD ROOF = NO ICE DAM" | airflow whoosh, ping |
+| 17 | 57.7-60.1 | a2 | the fix | SPLIT (format-scan REF): wide section, left half blocked (insulation in the soffit, red; warm orange roof, dam stays), right half vented (cyan beads in, gold out, even snow) | "COLD ROOF = NO ICE DAM" + tracked BLOCKED (red) / VENTED (green) | airflow whoosh, ping |
 | 18 | 60.1-61.7 | two | rules | wide attic | "2 RULES" pop | pop |
 | 19 | 61.7-67.1 | keep | rule 1 baffle | eave: insulation heaped into the soffit (red), beads stop; baffle slides in (gold), insulation falls back, beads stream through the channel; dimension bar at "inch" | "KEEP THE SOFFITS CLEAR" / counter "1 INCH" (spoken) | squish, plastic slide, whoosh |
 | 20 | 67.1-73.4 | and | rule 2 don't mix | wide attic: gable vent opens on the back wall; beads go gable -> ridge, soffit beads stop, soffits flash red | "DON'T MIX EXHAUST VENTS" / label GABLE VENT | louvre clack, deny thud |
-| 21 | 73.4-77.1 | do | CTA | exterior dusk: icicles on the eave, slow pull-out, snow falling, fade | question title + "TELL ME IN THE COMMENTS"; "NEXT: TANKLESS WATER HEATERS" last 2 s | pop + ping, pad out |
+| 21 | 73.4-77.1 | do | CTA | exterior dusk: icicles on the eave, slow pull-out, snow falling, fade | question title + "TELL ME IN THE COMMENTS"; "NEXT: HIDDEN EMERGENCY WATER" last 2 s (next row 3d-117 after the 7 Dec queue re-sort) | pop + ping, pad out |
 
 Gates: hook moves in frame 1 (camera already pushing, snow falling); the only spoken number ("an inch") is on screen as a counter; no dead air > 1.2 s (longest VO gap 0.40 s); camera cuts every 2-5 s.
 fx: hdri (winter dusk light), glare (glowing vents, heat, beads), particles (falling snow; ice-chunk snow puff), rigid (ice chunks off the dam), scatter (snow mounds + pine trees on the lawn), Cycles. Mantaflow not used (beads read better than a sim for air and thin meltwater). Shake: opener 0-2.7 s, ice-dam failure 52.8-54.3 s only (upgrade.json).
+
+Build notes (cloud 6 Dec, resumed run): the section roof starts at the cut plane (y = 0); the front rake overhang only shows with the front gable shell (opener + CTA). Frost/mold shots look up at the deck underside from just in front of the cut. Extensions (blender.org) are blocked in the cloud: fx.extensions + shake only warn here; the laptop has them (upgrade.json shake windows 0-2.6 s and 52.8-54.3 s).
