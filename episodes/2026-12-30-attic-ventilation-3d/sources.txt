@@ -1,0 +1,29 @@
+# attic-ventilation-3d (3d-107) sources, checked 6 Dec 2026 (cloud). Most primary hosts are blocked for direct fetch in this session; claims kept only where several search snippets from these sources agreed.
+
+Soffit (low) intake + ridge (high) exhaust; warm air rises out the top and pulls cooler outside air in at the soffits (convection, no fan)
+  -> GAF, "Attic ventilation options" + tech bulletin R-120: https://www.gaf.com/en-us/blog/residential-roofing/attic-ventilation-options-what-you-need-to-know-281474980041211 ; https://www.gaf.com/en-us/document-library/documents/technical-bulletins-&-notes/r-120-proper-attic-ventilation.pdf
+  -> Owens Corning, "Why proper roof and attic ventilation is important": https://www.owenscorning.com/roofing/blog/why-proper-roof-and-attic-ventilation-is-important-for-your-home
+  -> IIBEC, "Attic ventilation 101" (ridge vent basically ineffective without soffit intake): https://iibec.org/attic-ventilation-101/
+Ridge vent = continuous slot cut open along the peak, covered by a ridge cap
+  -> GAF Cobra ridge vents / Owens Corning (as above); ridge must be cut out before the vent goes on (roofer Short eldu2M91r8U, 103K)
+Purpose in cold climates: keep the roof deck cold; carry out moisture; inadequate ventilation perpetuates ice dams
+  -> PNNL Building America Solution Center, "Ice dam prevention": https://basc.pnnl.gov/resource-guides/construct-roofs-and-attics-ice-dam-prevention ; https://basc.pnnl.gov/information/attic-air-sealing-insulating-and-ventilating-ice-dam-prevention
+  -> UMass BCT, "Preventing ice dams": https://www.umass.edu/bct/publications/articles/preventing-ice-dams/
+House makes moisture; warm damp indoor air leaks into the attic (light cans, plumbing/wire holes, attic hatch), condenses/frosts on cold sheathing and nails; melting frost wets insulation, mold, rot
+  -> PNNL BASC, "Condensation control, attics and roofs, cold weather": https://basc.pnnl.gov/resource-guides/condensation-control-attics-and-roofs-cold-weather
+  -> Green Building Advisor, "Why is there frost in the attic": https://greenbuildingadvisor.com/article/why-is-there-frost-in-the-attic
+  -> Structure Tech (home inspector, MN), attic frost: https://structuretech.com/attic-frost/
+Air sealing first, ventilation second ("Sealing those gaps is step one")
+  -> PNNL BASC condensation guide (primary mechanisms: control air leakage, then intake + exhaust ventilation); UMN Extension ice dams
+Ice dam: warm roof deck melts snow from below, water refreezes at the cold overhang, water backs up and leaks into walls, ceilings, insulation
+  -> University of Minnesota Extension, "Dealing with and preventing ice dams": https://extension.umn.edu/protecting-home-rain-and-ice/dealing-and-preventing-ice-dams
+  -> PNNL BASC ice dam guide (overhangs are not warmed by indoor heat loss, so ice forms at the edge)
+Insulation must not block eave vents; minimum 1 inch air space between insulation and roof sheathing at the vent (baffles)
+  -> IRC R806.3, quoted by City of St. Paul MN attic insulation + ventilation handout: https://www.stpaul.gov/sites/default/files/Media%20Root/Safety%20%26%20Inspections/Attic%20Insulation%20and%20Ventilation%202015..pdf
+  -> IRC R806 (ICC): https://iccsafe.org/wp-content/uploads/bcac/IRC-R806.pdf
+Don't mix exhaust types; a gable vent with a ridge vent can short-circuit the airflow and bypass the soffits
+  -> PNNL BASC "Roof vents" (gable end vents should not be used with ridge or off-ridge vents, likely to short-circuit): https://basc.pnnl.gov/resource-guides/roof-vents
+  -> Roofing Contractor, "Ventilation short circuiting": https://www.roofingcontractor.com/articles/90692-ventilation-short-circuiting-how-short-circuiting-happens-and-how-to-correct-it
+  (GBA says the effect is often overstated -> script says "can", not "will")
+
+DROPPED (not verified / disputed): any summer attic temperature number (e.g. "150 F"); "ventilation makes shingles last X years longer" (FSEC/GBA: shingle color and climate matter more than venting); 1/150 and 1/300 vent-area ratios (true but not needed on screen); wind-driven ridge suction.
