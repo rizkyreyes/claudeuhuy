@@ -411,7 +411,7 @@ M_INVIS = mat("Invisible", (1, 1, 1), 0.5, alpha=0.0)[0]
 # =====================================================================================================
 T_PREV = (c("without") - 0.05, c("behind") - 0.05)            # hook preview: no concrete, the washer shakes and walks
 T_FLY0, T_BOLT = c("makers") - 0.05, c("bolt") + 0.15         # blocks fly in and land
-T_LOOSE, T_CRACK = c("loose"), c("cracks") + 0.1
+T_LOOSE, T_CRACK = c("bolt2"), c("cracks") + 0.1
 T_ROCK = (c("rocks"), c("and9"))
 T_SPLIT = c("spread2")
 STUDIO = [(c("same") - 0.05, c("the15") - 0.05), (c("why") - 0.05, c("if") - 0.05), (c("some") - 0.05, c("has") - 0.05)]
@@ -779,8 +779,8 @@ SHOTS = [
     (c("a3") - 0.1, (-80, -135, 62), (0, 0, 44), 30),
     (c("a3") - 0.1, (-120, -235, 105), (-20, 0, 45), 28, "cut"),                                # light tub: slams, walks
     (c("so2") - 0.1, (-130, -228, 100), (-30, 0, 45), 28),
-    (c("so2") - 0.1, (-80, -125, 112), (0, 0, 60), 30, "cut"),                                  # concrete flies in and bolts on
-    (c("same") - 0.1, (-66, -112, 104), (0, 0, 58), 31),
+    (c("so2") - 0.1, (-100, -160, 100), (0, 0, 50), 30, "cut"),                                  # concrete flies in and bolts on
+    (c("same") - 0.1, (-88, -145, 96), (0, 0, 49), 31),
     (c("same") - 0.1, (SX, -275, 66), (SX, 0, 46), 28, "cut"),                                  # studio: same yank, light vs heavy
     (c("the15") - 0.1, (SX, -262, 64), (SX, 0, 46), 28),
     (c("the15") - 0.1, (-95, -135, 62), (0, 0, 42), 30, "cut"),                                 # springs + dampers soak up the rest
