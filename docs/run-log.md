@@ -1517,3 +1517,9 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Open for the laptop: covers (Google Flow, prompts in make_covers.sh, A suggested); rigid bake (droppings ~63.5-64.8 s); GPU check: the x-ray at 2.1-3.9 s shows studs (not just glass), the pull-away courses don't pass through each other (6.7-9 s), the ties read in the gap at the cut end (22.5-23.6 s), the blue trails read through the x-ray brick (44-45.7 s, 51-57.7 s), the wet/rot on the OSB from inside (47.6-50 s), the droppings settle on the flashing inside the gap (63.5-65 s).
 - ElevenLabs left: 13,554 characters.
 - Run stop (cloud ~23:40 UTC, 5 Dec): 1 episode this run (3d-102). Stopped before 3d-103 fire-sprinkler-3d to keep quality (session context very long); 3d-103 is unclaimed (`todo`), the next run takes it. Carousel: none due (c29 slot Wed 9 Dec 9 AM ET = 14:00 UTC is ~88 h away, outside 60 h; next run(s) make it). vidIQ ~1,150 credits.
+
+## 2026-12-06 (laptop morning) water-hammer-3d (3d-60) QA + upload file
+- No RunPod pods. Overnight render loop had already rendered + assembled water-hammer, fire-hydrant, sewer-line-roots; underwater-welding rendering now.
+- water-hammer: filmstrip ok (text in safe box, NEXT: WHY HYDRANTS DON'T FREEZE), -15.7 LUFS / -1.7 dBTP, 74.0 s. Cover B (cover.md suggestion). publish-prep pushed media/water-hammer-3d.mp4 (raw 200).
+- Buffer full: TikTok, YouTube, Facebook each 10 scheduled. Water-hammer posts + c28 carousel wait for slots (first frees 6 Dec 14:00 UTC when ice-dam goes out).
+- Cloud prep triggered once. c24 carousel -> posted, media removed. YT comments: 2 new on the basement video, replies drafted for Rizky's OK.
