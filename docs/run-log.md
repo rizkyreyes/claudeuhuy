@@ -1563,3 +1563,11 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 
 ## 2026-12-06 (laptop) underwater-welding-3d
 - Approved cover undefined, scheduled for Sat 12 Dec 2026 PM: TikTok undefined, YT undefined, IG undefined. 
+
+## 2026-12-06 (cloud, ~09:50-10:40 UTC): 3d-106 tamper-resistant-outlet-3d prepped (resumed)
+- Start: local main had diverged again (origin force-updated; nothing unique locally) -> reset to origin/main. 3d-106 was claimed 06:54Z by a run that stopped after build_scene.py (last push 07:07Z); claim renewed 09:53Z and continued from its files (VO take 1 75.84 s reused, not re-recorded). ElevenLabs 200, 12,653 characters left (0 used this run). Blender 5.2.3 installed.
+- Already there from the first run: sources.txt, format-scan.md (REF u_HrxitgfmQ 116K), script (236 words), VO, PLAN.md (14 beats), build_scene.py + 8 checks + upgrade.json + polyhaven.txt. Looked at the 8 check stills again (contact sheet): outlet, x-ray shutter, hairpin, TR mark, giant section with plug / paperclip jam / angled plug, wall of outlets: OK, no re-render.
+- New this run: synth_sfx.js (14 WAVs: room-air, plug-thunk, metal-tick, shutter-slide, shutter-click, plug-seat, spring-boing, mains-hum, cap-pop, plastic-clatter, shutter-jam, light-tick + deny-thud, studio-hum); timeline.js (all C./EV./anchor names exist, node check; 58 duplicate captions dropped, 0 text layers outside the safe box, 0 labels skipped; every title measured with Poppins ExtraBold: 2 overflowing titles shrunk). Spoken numbers on screen: 120 VOLTS, 2,400 KIDS A YEAR (+ ESFI line), SINCE 2008. NEXT: WHY YOUR ATTIC HAS HOLES (3d-107).
+- cover.md + make_covers.sh (Flow prompts A/B/C, A suggested, title "TR / OUTLET"); publish.md ("How It's Built #96").
+- vidIQ titles: "Why New Outlets Are So Hard to Plug In" 90 (38 chars, backup), "The Hidden Door Inside Your Outlet" 88 -> main "Hidden Door Inside Your Outlet" (30 chars). 10 credits; balance ~1,104.
+- Open for the laptop: covers (Google Flow, A suggested); polyhaven fetch + rigid bake (old outlet cap ~50.6-51.2 s); GPU check: the x-ray shutter reads gold behind the slots (3.3-6 s), the hairpin stops at the shutter (7.9 s), the shutter slides and the blades touch the contacts (26-30 s), the paperclip tip/jam reads (35-39 s), the angled plug jam matches the paperclip (64-69 s).
