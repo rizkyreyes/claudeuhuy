@@ -313,3 +313,9 @@
 - Nexlev watch_youtube_video_and_ask u_HrxitgfmQ (REF): problem hook, kid stake, wiggle/push-evenly technique, 59 s single take.
 - vidIQ get_images u_HrxitgfmQ + qwdSAR-66QU (0 credits); vidIQ keyword_research "tamper resistant outlet" (5): all variants < 750/mo; "outlet" 869K broad.
 - Run outliers reused: state/outliers-2026-12-06-run.md.
+
+## 6 Dec 2026 (cloud ~19:00 UTC) 3d-107 attic-ventilation-3d (resumed)
+- Nexlev youtube_search "attic ventilation soffit ridge vent" (shorts, US, views): 2XUcRkHIt8w 23M (product install), 0TsN6h2UH4Q 5.4M (ridge vent install), DtKKLJEKcNo 633K, GP2P7t1bi9k 273K (REF, 2D damage vs fix), yeB1kChoODM 264K (baffles), Waet5Dt2LjI 169K; explainers 0.4-3K.
+- Nexlev faceless_outliers_videos (shorts, attic/roof vents/ice dams/3D home): Structure Unknown chimney 708K (24.9x), hole story 3d 801K (9.9x), Pile To Palace 8.6M (9.2x), ABW "Terrifying Flaw in 3D-Printed Houses" 11.5M (382x).
+- Nexlev watch_youtube_video_and_ask GP2P7t1bi9k (no transcript): 6 s 2D cross-section, damage vs solution, red X / green check.
+- vidIQ (paused per ROUTINE 7 Dec; tie-break only): score_title x2 = 10 credits ("Why Your Attic Has Holes" 92, "Why Your Roof Needs Soffit Vents" 85). Balance before 1,099.
