@@ -35,7 +35,7 @@ def TA(word):
 CUES = [("some","Some"),("thousand","thousand"),("walk","walk"),("the","The"),("secret","secret"),("stone","stone"),("layers","layers"),("buried","buried"),
   ("underneath","underneath"),("every","Every"),("road","road"),("enemy","enemy"),("water","water"),("soaks","soaks"),("base","base"),("soft","soft"),
   ("surface","surface"),("cracks","cracks"),("thats","That's"),("potholes","potholes"),("first","First"),("surveyor","surveyor"),("straight","straight"),
-  ("line","line"),("groma","groma"),("cross","cross"),("pole","pole"),("hanging","hanging"),("weights","weights"),("crews","Crews"),("dug","dug"),
+  ("line","line"),("groma","groma"),("cross","cross"),("pole","pole"),("hanging","hanging"),("weights","weights"),("crews","Crews"),("dug","dug"),("two","two"),
   ("ditches","ditches"),("piled","piled"),("dirt","dirt"),("raised","raised"),("bank","bank"),("agger","agger"),("then","Then"),("layers2","layers"),
   ("bottom","bottom"),("big","big"),("stones","stones"),("fist","fist"),("water2","water"),("drain","drain"),("through","through"),("above","Above"),
   ("crushed","crushed"),("rock","rock"),("lime","lime"),("then2","Then"),("finer","finer"),("gravel","gravel"),("sand","sand"),("pounded","pounded"),
@@ -1291,7 +1291,7 @@ else: fx.bake_rigid(max(1, F(cue("potholes")) - 15), min(FRAMES, F(cue("first"))
 AP = {"groma": (-18, GY, 226), "pole": (0, GY, 120), "ditchL": (-430, 0, -30), "ditchR": (430, 0, -30), "agger": (300, 0, 25),
       "statumen": (-120, 0, 55), "rudus": (90, 0, 81), "nucleus": (-60, 0, 101), "paving": (60, 0, 130), "kerb": (225, 0, 130),
       "crown": (0, 0, ztop(0) + 10), "drain": (0, 0, 50), "runoffL": (-330, 0, 20), "runoffR": (330, 0, 20),
-      "stoneT": (0, 0, 132), "gravelT": (0, TL * 1.5, 128), "grooves": (GX, 1800, 132), "grooveL": (-GX, 1800, 132),
+      "stoneT": (0, TL * 5.5, 132), "gravelT": (0, TL * 3.5, 128), "grooves": (GX, 1800, 132), "grooveL": (-GX, 1800, 132),
       "crack": (MX0 + HX, 90, 0), "pothole": (MX0 + HX, HY, -10), "base": (MX0 - 150, 0, -21), "asphalt": (MX0 - 150, 0, -5),
       "road": (0, 2000, 130), "section": (0, 0, 60)}
 anchors = {k: [] for k in AP}
