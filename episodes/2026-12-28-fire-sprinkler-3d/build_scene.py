@@ -355,11 +355,11 @@ m_, nt_, b_ = new_mat("Glass"); b_.inputs["Base Color"].default_value = (0.95, 0
 b_.inputs["Transmission Weight"].default_value = 1.0; b_.inputs["IOR"].default_value = 1.5; M_GLASS = m_
 m_, nt_, b_ = new_mat("Water"); b_.inputs["Base Color"].default_value = (0.85, 0.95, 1.0, 1); b_.inputs["Roughness"].default_value = 0.04
 b_.inputs["Transmission Weight"].default_value = 1.0; b_.inputs["IOR"].default_value = 1.33; M_WATER = m_
-M_SPRAY, B_SPRAY = mat("SprayShell", (0.80, 0.92, 1.0), 0.1, emit_rgb=(0.55, 0.8, 1.0), alpha=0.28); B_SPRAY.inputs["Emission Strength"].default_value = 0.6
+M_SPRAY, B_SPRAY = mat("SprayShell", (0.80, 0.92, 1.0), 0.1, emit_rgb=(0.55, 0.8, 1.0), alpha=0.12); B_SPRAY.inputs["Emission Strength"].default_value = 0.25
 M_WATERIN, B_WATERIN = emat("PipeWater", (0.25, 0.55, 1.0), 1.2)
 M_LIQ, B_LIQ = mat("BulbLiquid", (0.85, 0.05, 0.04), 0.1, emit_rgb=(1.0, 0.12, 0.06))
 b_ = B_LIQ; b_.inputs["Transmission Weight"].default_value = 0.6; b_.inputs["IOR"].default_value = 1.45
-M_BUBBLE = mat("Bubble", (0.95, 0.95, 1.0), 0.05, alpha=0.55)[0]
+M_BUBBLE, B_BUBBLE = mat("Bubble", (0.97, 0.97, 1.0), 0.05, emit_rgb=(1, 1, 1), alpha=0.9); B_BUBBLE.inputs["Emission Strength"].default_value = 0.6
 M_SHARD = M_GLASS
 M_SHARDR, _ = mat("ShardRed", (0.85, 0.08, 0.05), 0.08)
 M_FLAME, B_FLAME = emat("Flame", (1.0, 0.45, 0.10), 18.0)
@@ -379,7 +379,8 @@ M_ASH = mat("Ash", (0.06, 0.06, 0.06), 0.9)[0]
 M_BACK = mat("StudioBack", (0.035, 0.04, 0.05), 0.8)[0]
 M_GROUND = mat("Ground", (0.05, 0.06, 0.07), 0.8)[0]
 M_WET = mat("WetDot", (0.7, 0.85, 1.0), 0.02)[0]
-M_SMOKE = mat("Smoke", (0.18, 0.18, 0.19), 0.9, alpha=0.6)[0]
+M_SMOKE = mat("Smoke", (0.30, 0.30, 0.31), 0.9, alpha=0.22)[0]
+M_DROP, B_DROP = mat("Drop", (0.85, 0.95, 1.0), 0.05, emit_rgb=(0.7, 0.88, 1.0)); B_DROP.inputs["Emission Strength"].default_value = 1.5
 BULB_COLS = {"orange": (1.0, 0.35, 0.05), "red": (0.9, 0.04, 0.03), "yellow": (1.0, 0.8, 0.05), "green": (0.1, 0.8, 0.2), "blue": (0.1, 0.3, 1.0)}
 
 # =====================================================================================================
@@ -401,12 +402,12 @@ xj = X0 + 20
 while xj < X1:
     if abs(xj - XP - 6) > 14: JOISTS.append(box(f"RJoist{len(JOISTS)}", xj - 2.0, xj + 2.0, Y0, Y1, CH + DRY_T, J_TOP, M_JOIST))
     xj += 40.6
-box("RGround", -3000, 3000, -3000, 3000, -14, -12, M_GROUND)
+box("RGround", -1600, 1800, -1600, 1600, -14, -12, M_GROUND)
 # baseboards + furniture (no brands, no people)
 box("RBaseB", X0, X1, Y1 - 1.5, Y1, 0, 10, M_WOODF)
 box("RSofaBase", -260, -60, 150, 240, 0, 42, M_SOFA, bevel=3); box("RSofaBack", -260, -60, 215, 245, 42, 85, M_SOFA, bevel=4)
 box("RSofaArmL", -270, -250, 150, 245, 0, 62, M_SOFA, bevel=4); box("RSofaArmR", -70, -50, 150, 245, 0, 62, M_SOFA, bevel=4)
-box("RTableTop", -40, 60, -40, 30, 42, 45, M_WOODF, bevel=1); [box(f"RTableLeg{i}", x_ - 2, x_ + 2, y_ - 2, y_ + 2, 0, 42, M_WOODF) for i, (x_, y_) in enumerate([(-36, -36), (56, -36), (-36, 26), (56, 26)])]
+box("RTableTop", -190, -90, -60, 10, 42, 45, M_WOODF, bevel=1); [box(f"RTableLeg{i}", x_ - 2, x_ + 2, y_ - 2, y_ + 2, 0, 42, M_WOODF) for i, (x_, y_) in enumerate([(-186, -56), (-94, -56), (-186, 6), (-94, 6)])]
 box("RShelf", 120, 220, 225, 250, 0, 180, M_WOODF, bevel=1)
 box("RBedBase", 420, 640, 60, 245, 0, 45, M_WOODF, bevel=2); box("RBedMat", 425, 635, 65, 240, 45, 62, M_BED, bevel=5)
 box("RNightstand", 650, 695, 200, 245, 0, 55, M_WOODF, bevel=1)
@@ -442,8 +443,9 @@ def xray_keys(bsdf, lo=0.12):
     inp = bsdf.inputs["Alpha"]
     for t, v in ks: inp.default_value = v; inp.keyframe_insert("default_value", frame=F(t))
 xray_keys(B_DRY)
-glow(B_WATERIN, [(0, 0.3), (c("full") - 0.1, 0.3), (c("full") + 0.3, 3.0), (c("small") - 0.2, 3.0), (c("small") + 0.4, 0.6), (c("but"), 0.6), (DUR, 0.6)])
-glow(B_CPVC, [(0, 0.0), (c("pipe") - 0.1, 0.0), (c("pipe") + 0.3, 1.2), (c("full") + 0.2, 0.2), (DUR, 0.2)])
+B_JOIST = next(n for n in M_JOIST.node_tree.nodes if n.type == "BSDF_PRINCIPLED"); xray_keys(B_JOIST, lo=0.18)
+glow(B_WATERIN, [(0, 0.3), (c("full") - 0.1, 0.3), (c("full") + 0.3, 1.4), (c("small") - 0.2, 1.4), (c("small") + 0.4, 0.6), (c("but"), 0.6), (DUR, 0.6)])
+glow(B_CPVC, [(0, 0.0), (c("pipe") - 0.1, 0.0), (c("pipe") + 0.3, 2.5), (c("full") + 0.2, 0.8), (c("inside"), 0.0), (c("but") - 0.1, 0.0), (c("but") + 0.4, 1.5), (c("in3"), 0.0), (DUR, 0.0)])
 ring_burst("RPipeRing", (HX1, -3, PIPE_Z), [c("pushing"), c("all")], R0=2, R1=18, dur=0.6, axis="Y")
 
 # bulbs at room scale: H1's bulb is gone once it shattered (and in the hook's spray preview)
@@ -460,7 +462,7 @@ ring_burst("RHeadRing3", (HX3, -2, HEAD_TIP_Z + 3), [c("bulb3") - 0.1, c("cold")
 ring_burst("ROneRing", (HX1, -2, HEAD_TIP_Z + 3), [c("one2"), c("head3") + 0.2], R0=2, R1=30, dur=0.7, m_=M_GOLDRING, axis="Y")
 
 # ---------- fire in a metal wastebasket under H1 ----------
-FIRE_X, FIRE_Y = HX1 + 10, 40.0
+FIRE_X, FIRE_Y = HX1 + 10, 62.0
 BASKET = half_tube("RBasketBack", 13.0, 14.0, 0, 32, M_BASKET, loc=(FIRE_X, FIRE_Y, 0))
 bf = half_tube("RBasketFront", 13.0, 14.0, 0, 32, M_BASKET, loc=(FIRE_X, FIRE_Y, 0)); bf.rotation_euler = (0, 0, math.pi)
 cyl("RBasketBottom", 14.0, 1.0, (FIRE_X, FIRE_Y, 0.5), M_BASKET, seg=32)
@@ -475,7 +477,7 @@ def FIRE(t):
     if FIRE_ON[1][0] <= t < FIRE_ON[1][1]: v = ease((t - c("fire2")) / 1.8) * (1.0 - ease((t - T_OUT) / 1.8))
     return v
 FLAMES = []
-for k, (dx, dy, rr, hh) in enumerate([(0, 0, 9, 62), (-5, 3, 6, 44), (5, -2, 6, 48), (2, 5, 5, 36), (-3, -5, 5, 40), (0, 0, 4, 75)]):
+for k, (dx, dy, rr, hh) in enumerate([(0, 0, 12, 80), (-6, 4, 8, 58), (6, -3, 8, 62), (3, 6, 7, 48), (-4, -6, 7, 52), (0, 0, 5, 95)]):
     o = cyl(f"RFlame{k}", 1.0, 1.0, (0, 0, 0.5), M_FLAMEC if k == 5 else M_FLAME, seg=16, r2=0.0)
     ph = random.uniform(0, 6)
     bake_loc(o, lambda t, dx=dx, dy=dy: Vector((FIRE_X + dx, FIRE_Y + dy, 26)))
@@ -491,15 +493,16 @@ SPARK_E.show_instancer_for_render = False; windows(SPARK_E, [(c("fire2"), c("but
 SMOKE_E = disc_mesh("RSmokeEmitter", 8.0, M_ASH, (FIRE_X, FIRE_Y, 60))
 pm_ = fx.particles(SMOKE_E, "dust", F(c("fire2") + 0.3), F(c("but")), count=900)
 if pm_:
-    ps = pm_.particle_system.settings; ps.normal_factor = 90; ps.factor_random = 0.8; ps.particle_size = 4.0; ps.size_random = 0.8; ps.lifetime = 60
+    ps = pm_.particle_system.settings; ps.normal_factor = 110; ps.factor_random = 0.8; ps.particle_size = 8.0; ps.size_random = 0.8; ps.lifetime = 60
     ps.effector_weights.gravity = 0.0; ps.brownian_factor = 8.0; ps.instance_object.data.materials[0] = M_SMOKE
 SMOKE_E.show_instancer_for_render = False; windows(SMOKE_E, [(c("fire2"), c("other") + 0.5)])
 # hook: smoke rises from the coffee table past H1, the bulb ignores it
-SMOKE_H = disc_mesh("RHookSmoke", 10.0, M_ASH, (5, -5, 46))
+SMOKE_H = disc_mesh("RHookSmoke", 8.0, M_ASH, (HX1 - 15, -25, 46))
+cyl("RHookDish", 9.0, 1.2, (HX1 - 15, -25, 45.6), M_ASH, seg=24)
 pm_ = fx.particles(SMOKE_H, "dust", F(c("and") - 0.4), F(c("only") - 0.2), count=600)
 if pm_:
-    ps = pm_.particle_system.settings; ps.normal_factor = 160; ps.factor_random = 0.6; ps.particle_size = 5.0; ps.size_random = 0.8; ps.lifetime = 45
-    ps.effector_weights.gravity = 0.0; ps.brownian_factor = 10.0; ps.instance_object.data.materials[0] = M_SMOKE
+    ps = pm_.particle_system.settings; ps.normal_factor = 130; ps.factor_random = 1.6; ps.particle_size = 7.0; ps.size_random = 0.8; ps.lifetime = 45
+    ps.effector_weights.gravity = 0.0; ps.brownian_factor = 30.0; ps.count = 1400; ps.instance_object.data.materials[0] = M_SMOKE
 SMOKE_H.show_instancer_for_render = False; windows(SMOKE_H, [(c("and") - 0.5, c("only"))])
 # hot air: plume from the flames up to the ceiling, then the hot layer spreads under the ceiling (core over the fire, faint edge)
 PLUME = cyl("RPlume", 1.0, 1.0, (0, 0, 0.5), M_HEAT, seg=32, r2=1.6)
@@ -515,7 +518,7 @@ def spread(t):
     return ease((t - c("spreads")) / 1.5) * (1.0 - ease((t - T_OUT - 0.6) / 2.0))
 bake_scale(HEAT_O, lambda t: (lambda s: (max(0.01, 330 * s), max(0.01, 235 * s), 1))(spread(t)))
 bake_scale(HEAT_C, lambda t: (lambda s: (max(0.01, 120 * s), max(0.01, 110 * s), 1))(spread(t)))
-for bsdf, a, e in ((B_HEAT, 0.22, 2.5), (B_HEATC, 0.35, 5.0)):
+for bsdf, a, e in ((B_HEAT, 0.08, 1.2), (B_HEATC, 0.16, 2.5)):
     for inp_name, val in (("Alpha", a), ("Emission Strength", e)): bsdf.inputs[inp_name].default_value = val
 windows(PLUME, [FIRE_ON[0], (c("hot") - 0.05, T_OUT + 2.0)])
 windows(HEAT_O, [FIRE_ON[0], (c("spreads") - 0.05, T_OUT + 2.6)]); windows(HEAT_C, [FIRE_ON[0], (c("spreads") - 0.05, T_OUT + 2.6)])
@@ -532,7 +535,7 @@ SPR_E = hemi("RSprayEmitter", 2.0, M_WATER, (HX1, 0, HEAD_TIP_Z - 0.3))
 pm_ = fx.particles(SPR_E, "rain", F(SPRAY_ON[0][0]), F(SPRAY_ON[1][1]), count=6000)
 if pm_:
     ps = pm_.particle_system.settings; ps.normal_factor = 380; ps.factor_random = 0.25; ps.particle_size = 0.45; ps.size_random = 0.5; ps.lifetime = 24
-    ps.effector_weights.gravity = 1.0; ps.instance_object.data.materials[0] = M_WATER
+    ps.effector_weights.gravity = 1.0; ps.instance_object.data.materials[0] = M_DROP
 SPR_E.show_instancer_for_render = False; windows(SPR_E, SPRAY_ON)
 GHOSTS = []
 for k, x_ in enumerate((HX2, HX3)):
@@ -544,8 +547,8 @@ for t, a, e in [(0, 0.0, 0.0), (c("movies") - 0.1, 0.0, 0.0), (c("movies") + 0.2
 # wet floor under H1 after the spray (Geometry Nodes scatter)
 M_INVIS = mat("Invisible", (1, 1, 1), 0.5, alpha=0.0)[0]
 WETPATCH = disc_mesh("RWetPatch", 110.0, M_INVIS, (HX1, 0, 0.05))
-WETDOT = sphere("RWetDot", 1.0, M_WET, sub=1); WETDOT.scale = (1, 1, 0.12)
-fx.scatter(WETPATCH, WETDOT, density=0.02, scale_min=0.5, scale_max=2.2, seed=3)
+WETDOT = sphere("RWetDot", 1.0, M_WATER, sub=1); WETDOT.scale = (1, 1, 0.12)
+fx.scatter(WETPATCH, WETDOT, density=0.03, scale_min=0.3, scale_max=0.9, seed=3)
 windows(WETPATCH, [(c("umbrella") + 0.8, DUR)])
 
 # =====================================================================================================
@@ -580,7 +583,7 @@ bpar(cyl("HBulbGlass", BR, BZ1 - BZ0 - 3.0, (0, 0, (BZ0 + BZ1) / 2), M_GLASS, se
 bpar(sphere("HBulbCapT", BR, M_GLASS, loc=(0, 0, BZ1 - 1.5), sub=3)); bpar(sphere("HBulbCapB", BR, M_GLASS, loc=(0, 0, BZ0 + 1.5), sub=3))
 LIQ = bpar(cyl("HBulbLiquid", BR * 0.82, BZ1 - BZ0 - 3.4, (0, 0, (BZ0 + BZ1) / 2), M_LIQ, seg=32))
 bpar(sphere("HLiqCapT", BR * 0.82, M_LIQ, loc=(0, 0, BZ1 - 1.7), sub=3)); bpar(sphere("HLiqCapB", BR * 0.82, M_LIQ, loc=(0, 0, BZ0 + 1.7), sub=3))
-BUB = sphere("HBubble", 1.55, M_BUBBLE, loc=(0, -0.4, BZ1 - 3.2), sub=3); bpar(BUB)
+BUB = sphere("HBubble", 1.55, M_BUBBLE, loc=(0, -1.0, BZ1 - 3.2), sub=3); bpar(BUB)
 T_HEAT = c("heats"); T_GONE = c("gone")
 def bub_s(t):
     s = 1.0
@@ -588,7 +591,7 @@ def bub_s(t):
     s -= 0.05 * ease((t - T_HEAT) / 1.2)
     return max(0.001, s)
 bake_scale(BUB, lambda t: (bub_s(t), bub_s(t), bub_s(t)))
-bake_loc(BUB, lambda t: Vector((0.25 * math.sin(3 * t), -0.4, BZ1 - 3.2 + 0.8 * (1 - bub_s(t)))))
+bake_loc(BUB, lambda t: Vector((0.25 * math.sin(3 * t), -1.0, BZ1 - 3.2 + 0.8 * (1 - bub_s(t)))))
 glow(B_LIQ, [(0, 0.6), (c("red") - 0.1, 0.6), (c("red") + 0.2, 3.0), (c("rated"), 1.0), (T_HEAT - 0.1, 1.0), (T_GONE, 4.0), (c("spikes"), 6.0), (SHATTER, 9.0)])
 def jitter(t):
     a = 0.9 * ease((t - c("spikes")) / 0.9) if t < SHATTER else 0.0
@@ -597,12 +600,12 @@ bake_loc(BULB, jitter)
 windows(BULB, [(0, SHATTER)])
 # pressure + force arrows: water pushing down on the plug (cyan), the bulb pushing back up (gold), liquid pushing out on the glass (red)
 DOWN = [arrow(f"HPush{k}", HL(x_, -2, 58), (0, 0, -1), 13, 0.9, M_ARROWC) for k, x_ in enumerate((-8, 0, 8))]
-glow(B_ARROWC, [(0, 0.0), (c("pushing") - 0.1, 0.0), (c("pushing") + 0.2, 7.0), (c("the5"), 7.0), (c("holding") + 0.2, 3.0), (c("inside") - 0.2, 3.0), (c("inside"), 0.0),
-                (c("nowhere") - 0.1, 0.0), (c("nowhere") + 0.2, 7.0), (SHATTER + 0.05, 7.0), (SHATTER + 0.15, 0.0), (DUR, 0.0)])
+glow(B_ARROWC, [(0, 0.0), (c("pushing") - 0.1, 0.0), (c("pushing") + 0.2, 3.0), (c("the5"), 3.0), (c("holding") + 0.2, 1.5), (c("inside") - 0.2, 1.5), (c("inside"), 0.0),
+                (c("nowhere") - 0.1, 0.0), (c("nowhere") + 0.2, 3.0), (SHATTER + 0.05, 3.0), (SHATTER + 0.15, 0.0), (c("water3") - 0.25, 0.0), (c("water3") - 0.1, 3.0), (c("slams") + 0.2, 3.0), (c("slams") + 0.35, 0.0), (DUR, 0.0)])
 for o in DOWN: windows(o, [(c("pushing") - 0.15, c("inside")), (c("water3") - 0.2, c("slams") + 0.3)])
 UP = arrow("HBraceUp", HL(0, -4.5, 17), (0, 0, 1), 20, 0.8, M_ARROWG)
 windows(UP, [(c("bulb2") - 0.15, c("inside"))])
-glow(B_ARROWG, [(0, 0.0), (c("bulb2") - 0.1, 0.0), (c("bulb2") + 0.2, 7.0), (DUR, 7.0)])
+glow(B_ARROWG, [(0, 0.0), (c("bulb2") - 0.1, 0.0), (c("bulb2") + 0.2, 3.0), (DUR, 3.0)])
 OUTA = [arrow(f"HOut{k}", HL(math.cos(a_) * 3.4, -3.0, 22 + 4 * k), (math.cos(a_), 0, 0), 5.5, 0.45, M_ARROWC) for k, a_ in enumerate((0, math.pi, 0, math.pi, 0, math.pi))]
 for o in OUTA: windows(o, [(c("nowhere") - 0.1, SHATTER)])
 glow(B_PLUG, [(0, 0.0), (c("small") - 0.1, 0.0), (c("plug") + 0.1, 5.0), (c("is4"), 1.0), (c("bulb2") + 0.4, 0.0), (DUR, 0.0)])
@@ -615,14 +618,17 @@ SHARDS = []
 rs = random.Random(7)
 for k in range(16):
     a_ = rs.uniform(0, 2 * math.pi); z_ = rs.uniform(BZ0 + 1, BZ1 - 1)
-    bm = bmesh.new(); bmesh.ops.create_icosphere(bm, subdivisions=0, radius=1.0)
+    bm = bmesh.new(); bmesh.ops.create_icosphere(bm, subdivisions=0, radius=1.7)
     for v in bm.verts: v.co = Vector((v.co.x * rs.uniform(0.4, 1.4), v.co.y * rs.uniform(0.2, 0.6), v.co.z * rs.uniform(0.6, 2.0)))
-    o = mesh_obj(f"HShard{k}", bm, M_SHARDR if k % 3 == 0 else M_SHARD)
+    o = mesh_obj(f"HShard{k}", bm, M_SHARDR if k % 2 == 0 else M_SHARD)
     p0 = HL(math.cos(a_) * BR * 0.9, math.sin(a_) * BR * 0.9, z_); v0 = Vector((math.cos(a_), math.sin(a_) * 0.6 - 0.3, rs.uniform(-0.2, 0.5))) * rs.uniform(25, 45)
     o.rotation_euler = (rs.uniform(0, 3), rs.uniform(0, 3), rs.uniform(0, 3))
-    bake_loc(o, lambda t, p0=p0, v0=v0: p0 + v0 * clamp01((t - SHATTER) / 0.12) * 0.12 * 8)
-    windows(o, [(SHATTER, c("the17") + 3.0)]); SHARDS.append(o)
+    bake_loc(o, lambda t, p0=p0, v0=v0: p0 + v0 * clamp01((t - SHATTER) / 0.12) * 0.3)
+    SHARDS.append(o)
 fx.rigid(SHARDS, passive=[DEFL, BOSS], mass=0.02, friction=0.4, bounce=0.3)
+try: scene.rigidbody_world.time_scale = 0.35          # slow-motion shards at 10x scale
+except Exception as e: print("[fx] rigid time_scale skipped", e)
+for o in SHARDS: windows(o, [(SHATTER, c("the17") + 3.0)])
 T_KIN = SHATTER + 0.13
 for o in SHARDS:
     try:
@@ -650,7 +656,7 @@ HSPR_E = hemi("HSprayEmitter", 15.0, M_WATER, HL(0, 0, 5.0))
 pm_ = fx.particles(HSPR_E, "rain", F(T_SLAM), FRAMES, count=5000)
 if pm_:
     ps = pm_.particle_system.settings; ps.normal_factor = 260; ps.factor_random = 0.3; ps.particle_size = 0.9; ps.size_random = 0.6; ps.lifetime = 30
-    ps.effector_weights.gravity = 1.0; ps.instance_object.data.materials[0] = M_WATER
+    ps.effector_weights.gravity = 1.0; ps.instance_object.data.materials[0] = M_DROP
 HSPR_E.show_instancer_for_render = False; windows(HSPR_E, [(T_SLAM, DUR)])
 ring_burst("HSlamRing", HL(0, -2, 6.5), [T_SLAM], R0=4, R1=40, dur=0.5, axis="Z")
 # Mantaflow: one short shot of the jet hitting the deflector (laptop bake only; cloud stills keep the glass jet + shell)
@@ -707,8 +713,8 @@ tc_ = cam.constraints.new("TRACK_TO"); tc_.target = TGT; tc_.track_axis = "TRACK
 cam_d.clip_start = 0.5; cam_d.clip_end = 60000
 H1T = (HX1, 0, CH - 3)
 SHOTS = [
-    (0.0, (-40, -430, 125), (HX1, 0, 222), 30),                                               # hook: the living room, push in to the head on the ceiling
-    (c("tiny") - 0.15, (-85, -230, 170), (HX1, 0, 232), 34),
+    (0.0, (-92, -62, 198), (HX1, 0, 238), 30),                                               # hook: the living room, push in to the head on the ceiling
+    (c("tiny") - 0.15, (-108, -38, 212), (HX1, 0, 239), 30),
     (c("tiny") - 0.15, (HX + 45, -175, 34), (HX, 0, 30), 40, "cut"),                          # H: the head, a tiny glass bulb
     (c("and") - 0.2, (HX + 35, -150, 32), (HX, 0, 30), 42),
     (c("and") - 0.2, (-10, -330, 140), (HX1 + 20, 0, 190), 30, "cut"),                        # R: smoke rises past the head, nothing happens
@@ -747,13 +753,13 @@ SHOTS = [
     (c("in2") - 0.2, (60, -640, 190), (60, 0, 220), 24),
     (c("in2") - 0.2, (-60, -330, 170), (HX1, 0, 205), 28, "cut"),                             # R: one head does the job
     (c("one3") - 0.2, (-40, -320, 175), (HX1, 0, 210), 28),
-    (c("one3") - 0.2, (250, -460, 170), (330, 0, 200), 28, "cut"),                            # R: one room away, bulbs stay cold
-    (c("cold") + 0.2, (430, -420, 175), (HX3, 0, 225), 28),
-    (c("in3") - 0.15, (430, -420, 175), (HX3, 0, 225), 28),
+    (c("one3") - 0.2, (330, -360, 140), (400, 0, 200), 28, "cut"),                            # R: one room away, bulbs stay cold
+    (c("cold") + 0.2, (470, -260, 150), (HX3, 0, 215), 30),
+    (c("in3") - 0.15, (472, -245, 152), (HX3, 0, 217), 30),
     (c("in3") - 0.15, (200, -1250, 520), (200, 0, 120), 26, "cut"),                           # R outside: the whole cutaway home
     (c("is8") - 0.2, (200, -1150, 460), (200, 0, 125), 26),
-    (c("is8") - 0.2, (HX2 + 10, -110, 120), (HX2, 0, CH - 2), 24, "cut"),                     # CTA: looking up at a head, slow pull back
-    (DUR, (HX2 + 30, -280, 105), (HX2, 0, CH - 10), 24),
+    (c("is8") - 0.2, (HX2 + 6, -48, 175), (HX2, 0, CH - 3), 40, "cut"),                     # CTA: looking up at a head, slow pull back
+    (DUR, (HX2 + 20, -150, 135), (HX2, 0, CH - 8), 34),
 ]
 SHOTS.sort(key=lambda s: s[0])
 cam_loc, cam_tgt, cam_lens = [], [], []
@@ -845,6 +851,7 @@ if "--stills" in ARGS:
     r.resolution_percentage = int(arg("--pct", "25"))
     import time
     for fr in [int(x) for x in arg("--stills").split(",")]:
+        for wf in range(max(1, fr - int(arg("--warm", "0"))), fr): scene.frame_set(wf)      # particles need consecutive frames
         scene.frame_set(fr); r.filepath = os.path.join(out, f"still_{fr:04d}.png")
         t0 = time.time(); bpy.ops.render.render(write_still=True); print("STILL", fr, round(time.time() - t0, 1))
 if "--anim" in ARGS:
