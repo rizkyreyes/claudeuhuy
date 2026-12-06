@@ -1,0 +1,9 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Drywall": {"tex": "painted_plaster_wall", "scale": 1.0, "dirt": 0.15},
+  "WoodFloor": {"tex": "wood_floor", "scale": 1.0, "dirt": 0.2},
+  "Rug": {"tex": "dirty_carpet", "scale": 1.0, "dirt": 0.1}
+ },
+ "shake": [[0.0, 3.2, 0.35, "THE_CLOSEUP"], [50.5, 51.4, 0.5, "THE_CLOSEUP"]]
+}
