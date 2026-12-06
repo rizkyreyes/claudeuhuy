@@ -38,7 +38,7 @@ curl -s -o /dev/null -w "%{http_code}\n" https://api.elevenlabs.io/v1/voices/TX3
 - Skip a topic covered in the last 30 days.
 - In each new 7-topic batch, make about one big build a two-parter (`<slug>-p1` / `<slug>-p2` on consecutive days, playbook "Follower growth" 6). Topics requested in comments (marked in the topic bank) count as demand evidence and go first when they also pass the YouTube check.
 
-**vidIQ PAUSED (Rizky, 7 Dec 2026: credits almost gone).** Until Rizky says otherwise, do ALL research with Nexlev only: topics, outliers, format scan, title checks. Make NO vidIQ calls (no outliers, no score_title, no keyword research). Wherever this file says vidIQ, use the closest Nexlev tool instead (search_viral_videos_small_channels / faceless_outliers_videos / youtube_search / search_videos / get_similar_videos) and judge titles yourself against docs rules.
+**vidIQ PAUSED (Rizky, 7 Dec 2026: credits almost gone).** Until Rizky says otherwise, do ALL research with Nexlev only: topics, outliers, format scan, title checks. The ONE exception: vidIQ score_title for titles is allowed (Rizky 7 Dec: "untuk judul tidak apa apa pakai vidiq"), one call per episode. No other vidIQ calls (no outliers, no keyword research). Wherever this file says vidIQ for anything else, use the closest Nexlev tool instead (search_viral_videos_small_channels / faceless_outliers_videos / youtube_search / search_videos / get_similar_videos).
 
 ## Step 1a — Nexlev + vidIQ research (EVERY batch and EVERY episode, BEFORE picking topics or writing; Rizky 1 Dec 2026: "maximise both tools")
 Use BOTH tools as much as the credits allow; web search is only a fallback. Log what you ran in `state/research-log.md` (date, tool, query, top finds).
