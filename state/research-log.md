@@ -307,3 +307,9 @@
 - vidIQ keyword_research 'washing machine counterweight' US (5): all concrete phrases <750/mo; 'washing machine inside' ~27.4K (+143%), 'how a washing machine works' ~17.8K.
 - vidIQ score_title x2 (10): 93 / 83.
 - 2026-12-06 (cloud ~04:00 UTC) run: vidIQ outliers (Shorts, month) + IG/TikTok outlier search -> state/outliers-2026-12-06-run.md (10 credits). 3d-105 retaining-wall-3d: vidIQ keyword "retaining wall" US (~79.5K/mo, comp 46); Nexlev youtube_search "why retaining walls fail" (US shorts by views: OB6GC8zXUd8 455K = REF, 40kMlupFpAo 461K, qo1FMj9d5iI 8.8M, Le3v1wADawU 6.3M); Nexlev watch_youtube_video_and_ask OB6GC8zXUd8; vidIQ get_images (2 thumbnails).
+
+## 6 Dec 2026 (cloud ~07:00 UTC) 3d-106 tamper-resistant-outlet-3d
+- Nexlev youtube_search "tamper resistant outlet how it works" (shorts, US, views): top u_HrxitgfmQ 116K (how to plug in), gvd8vSiPtFs 28K, qwdSAR-66QU 18K, HAW_oS9qvgk 14K; 3D shutter explainers ~1-2K -> moat open.
+- Nexlev watch_youtube_video_and_ask u_HrxitgfmQ (REF): problem hook, kid stake, wiggle/push-evenly technique, 59 s single take.
+- vidIQ get_images u_HrxitgfmQ + qwdSAR-66QU (0 credits); vidIQ keyword_research "tamper resistant outlet" (5): all variants < 750/mo; "outlet" 869K broad.
+- Run outliers reused: state/outliers-2026-12-06-run.md.
