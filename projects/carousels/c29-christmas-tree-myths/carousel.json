@@ -1,0 +1,23 @@
+{
+  "slides": [
+    { "type": "cover", "bg": "bg/cover.jpg", "title": "5 real Christmas tree myths almost everyone believes", "sub": "Swipe" },
+    { "type": "myth", "bg": "bg/water.jpg", "myth": "Aspirin or sugar in the water keeps your tree fresh longer.",
+      "fact": "Extension tree experts at Michigan State and Iowa State say additives give no real benefit. Plain tap water is all it needs. Just never let the stand run dry.",
+      "source": "MSU & Iowa State Extension" },
+    { "type": "myth", "bg": "bg/lot.jpg", "myth": "The cut they made at the tree lot is all it needs.",
+      "fact": "If it's been more than 12 hours since that cut, recut the trunk before it goes in the stand. A dried cut end seals over with resin and can't soak up water.",
+      "source": "Penn State & Illinois Extension" },
+    { "type": "myth", "bg": "bg/trunk.jpg", "myth": "Cut the trunk at an angle or in a V so it drinks more.",
+      "fact": "Make a straight cut. Angled or V cuts make the tree harder to hold in the stand and leave it less water to reach. Drilling holes in the trunk doesn't help either.",
+      "source": "Penn State Extension" },
+    { "type": "myth", "bg": "bg/fireplace.jpg", "myth": "A warm spot by the fireplace helps your tree drink up.",
+      "fact": "Heat just dries it out faster. Keep it away from fireplaces, heaters, heat vents and direct sun. Fire safety pros say at least 3 feet from any heat source.",
+      "source": "Penn State Extension, NFPA" },
+    { "type": "myth", "bg": "bg/branches.jpg", "myth": "Tree fires are so rare that a dried-out tree is no big deal.",
+      "fact": "The NFPA says real trees get more flammable as they dry, and more than a third of home Christmas tree fires happen in January. Water it every day.",
+      "source": "National Fire Protection Association" },
+    { "type": "end", "bg": "bg/end.jpg", "title": "Which one did you believe?",
+      "cta": "Follow for the real reason behind everyday stuff",
+      "sources": ["Michigan State Univ. Extension", "Iowa State Extension", "Penn State Extension", "Univ. of Illinois Extension", "NFPA"] }
+  ]
+}
