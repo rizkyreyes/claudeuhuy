@@ -293,3 +293,10 @@
 - vidIQ `vidiq_keyword_research` "brick veneer" US: every variant < 750/mo (feed/share topic, not search) (5 credits).
 - vidIQ `vidiq_score_title`: "Why Brick Walls Have Holes" 92, "Your Brick House Is Wood" 82 (10 credits). Run outliers reused (state/outliers-2026-12-05-run.md, < 12 h).
 - Web: WebSearch summaries (Fortune/NAHB 11 Nov 2026, InterNACHI, WoodWorks, JLC x3, BIA TN 7/28, IRC 2018 Table R703.8 excerpt, FEMA, Structure magazine, Knox County handout, GBA, IIBEC). gobrick.com, jaspector.com and fema.gov fetches blocked by the session network (DNS / 403).
+
+## 2026-12-06 (cloud, ~00:20 UTC) fire-sprinkler-3d (3d-103)
+- Nexlev `youtube_search` shorts US by views "how fire sprinkler head works glass bulb": TsXWz7vOnqw "HOW IT WORKS - Fire Suppression Sprinkler Head" 1M (REF), cBqFlCkt-jM 28K, EOQ54Rln7_c 27K, jInIYfQI8m0 22K, "why only one goes off" clips 1.2-1.3K; ~20 small 3D/AI bulb clips (13-1.6K).
+- REF watched (Nexlev `watch_youtube_video_and_ask`: 15 s, one real shot, blowtorch -> bulb bursts -> spray, white caps text, no VO); thumbnails via vidIQ `vidiq_get_images` (free).
+- vidIQ `vidiq_keyword_research` "how fire sprinklers work" US: phrases < 750/mo; "fire sprinkler" ~74.7K/mo worldwide (US 24 %), competition 31 (5 credits).
+- vidIQ `vidiq_score_title`: "Why Only One Sprinkler Goes Off" 94, "How a Fire Sprinkler Knows" 83 (10 credits). Run outliers reused (state/outliers-2026-12-05-run.md, 11 h old). Balance 1,137.
+- Web: WebSearch summaries (NFPA U.S. Experience with Sprinklers 2017 + 2021 eds via mtnbrook mirror / NFPA Journal / NY DOS / PA OSFC, NFSA colours, Viking bulb chart, QRFS x3, Explain That Stuff, ScienceABC, HowStuffWorks, San Mateo County Fire, Frederick County MD). nfpa.org and nfsa.org fetches blocked by the session network (DNS).
