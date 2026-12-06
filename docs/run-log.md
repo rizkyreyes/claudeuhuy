@@ -1572,3 +1572,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - vidIQ titles: "Why New Outlets Are So Hard to Plug In" 90 (38 chars, backup), "The Hidden Door Inside Your Outlet" 88 -> main "Hidden Door Inside Your Outlet" (30 chars). 10 credits; balance ~1,104.
 - Open for the laptop: covers (Google Flow, A suggested); polyhaven fetch + rigid bake (old outlet cap ~50.6-51.2 s); GPU check: the x-ray shutter reads gold behind the slots (3.3-6 s), the hairpin stops at the shutter (7.9 s), the shutter slides and the blades touch the contacts (26-30 s), the paperclip tip/jam reads (35-39 s), the angled plug jam matches the paperclip (64-69 s).
 - Run stop (cloud ~10:45 UTC, 6 Dec): 1 episode this run (3d-106, resumed), stopped before 3d-107 attic-ventilation-3d to keep quality (a new episode needs a full new build_scene.py; better started fresh by the next run in 3 h). 3d-107 is unclaimed (`todo`). Carousel: none due (no `todo` row in state/carousels.md; c28 Mon 7 Dec and c29 Wed 9 Dec already ready). ElevenLabs 12,653 characters left.
+
+## 2026-12-06 (laptop) water-hammer-3d
+- Approved cover undefined, scheduled for Fri 11 Dec 2026 AM: TikTok undefined, YT undefined, IG undefined. 
