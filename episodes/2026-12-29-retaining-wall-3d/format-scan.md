@@ -8,4 +8,4 @@ Second: 40kMlupFpAo "Why Retaining Walls Fail Without Proper Drainage!" 461K: co
 - Keep: the wrong -> right spine (failure first, then the same section rebuilt with gravel + pipe + weep holes, then rain again and it holds), blue water arrows vs one big red push arrow, the rain loop.
 - Change: claim hook (playbook), voiced 75 s with the WHY (pressure grows with depth, water fills the pores), block wall with setback + geogrid as the "wall fights back" act, photoreal backyard (lawn, house up the slope, patio below), our own covers.
 
-**Applied element:** the REF's failure -> rebuild -> rain-again before/after, told on ONE persistent cross-section so the viewer sees the same wall fail and then survive (the 8.8M WRONG vs CORRECT split as a quick side-by-side at the payoff).
+**Applied element:** the REF's failure -> rebuild -> rain-again before/after, told on ONE persistent cross-section so the viewer sees the same wall fail and then survive (the 8.8M WRONG vs CORRECT split lives in cover option C, not in the video).
