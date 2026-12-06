@@ -1475,13 +1475,16 @@ try:
         if n.type == "BACKGROUND" and tuple(n.inputs["Color"].default_value)[:3] == (0.02, 0.02, 0.03): n.inputs["Color"].default_value = (0.005, 0.03, 0.045, 1)
 except Exception as e: print("world tint skipped", e)
 for nm, loc, tgt, en in (("ShaftS0", (60, 250, 1500), (0, 40, 0), 6.0e7), ("ShaftS0b", (-500, 500, 1500), (-450, 300, 0), 3.5e7),
-                         ("ShaftS1", (MX + 60, 200, 1300), (MX, 40, 0), 3.0e7), ("ShaftS2", (HX, 250, 1500), (HX, 60, 0), 5.0e7)):
+                         ("ShaftS1", (MX + 60, 200, 1300), (MX, 40, 0), 3.0e7), ("ShaftS2", (HX, 250, 1500), (HX, 60, 0), 1.6e8)):
     d_ = bpy.data.lights.new(nm, "SPOT"); d_.energy = en; d_.spot_size = DEG(34); d_.spot_blend = 0.6; d_.color = (0.65, 0.88, 1.0); d_.shadow_soft_size = 40
     o = bpy.data.objects.new(nm, d_); scene.collection.objects.link(o); o.location = loc; aim(o, tgt)
 area("DiverFill", (220, -380, 160), 200, 4.0e5, (0.55, 0.80, 1.0), (-20, 0, 70))
 area("MacroKey", (MX - 160, -260, 140), 160, 2.4e5, (0.80, 0.90, 1.0), (MX, 0, 10))
 area("MacroRim", (MX + 220, 120, 160), 120, 1.2e5, (0.55, 0.85, 1.0), (MX, 0, 30))
-area("HabFill", (HX + 300, -700, 300), 300, 1.4e6, (0.55, 0.80, 1.0), (HX, 60, 120))
+area("HabFill", (HX + 300, -700, 300), 300, 5.0e6, (0.55, 0.80, 1.0), (HX, 60, 120))
+# Rizky 6 Dec 2026: the habitat beat (52.6-63.5 s) read almost black; a warm work light inside + a front key make the chamber and welder readable
+area("HabWork", (HX - 40, -60, 260), 140, 1.2e6, (1.0, 0.85, 0.60), (HX, 40, 90))
+area("HabKey", (HX + 120, -420, 220), 220, 2.5e6, (0.85, 0.92, 1.0), (HX, 40, 120))
 sun_d = bpy.data.lights.new("Sun", "SUN"); sun_d.energy = 3.0; sun_d.angle = DEG(3); sun_d.color = (1.0, 0.80, 0.60)
 sun = bpy.data.objects.new("Sun", sun_d); scene.collection.objects.link(sun); sun.rotation_euler = (DEG(62), DEG(0), DEG(-150))
 area("DeckKey", (TX + 150, -300, 420), 220, 3.0e5, (1.0, 0.88, 0.75), (TX, 50, 160))

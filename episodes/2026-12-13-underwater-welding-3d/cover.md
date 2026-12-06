@@ -11,3 +11,5 @@ Check after generating: helmet closed with a dark visor (no face), no logos or t
 pos A: center 440
 pos B: center 440
 pos C: center 440
+
+**Heroes from Google Flow (6 Dec 2026, laptop):** A = diver at the pipe joint (Flow edit/2fdaa93f), B = cut-open pipe with the arc inside (edit/2514afda), C = yellow dry habitat with welder inside (edit/2b489191). Preview heroes are screenshots; the picked option is downloaded at 2K before publishing.
