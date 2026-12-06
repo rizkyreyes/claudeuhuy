@@ -1,0 +1,18 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Soil": {"tex": "excavated_soil_wall", "scale": 1.0, "dirt": 0.2},
+  "ClayBackfill": {"tex": "brown_mud_dry", "scale": 1.0, "dirt": 0.3},
+  "Backfill": {"tex": "brown_mud_dry", "scale": 1.0, "dirt": 0.2},
+  "ConcreteWall": {"tex": "concrete_wall_008", "scale": 1.0, "dirt": 0.4},
+  "Footing": {"tex": "concrete", "scale": 1.0, "dirt": 0.4},
+  "WallBlock": {"tex": "acg_Concrete034", "scale": 2.0, "dirt": 0.35},
+  "CapBlock": {"tex": "acg_Concrete034", "scale": 2.0, "dirt": 0.35},
+  "Lawn": {"tex": "leafy_grass", "scale": 1.0, "dirt": 0.1},
+  "Gravel": {"tex": "gravel", "scale": 1.0, "dirt": 0.1},
+  "Pavers": {"tex": "patterned_concrete_pavers", "scale": 1.0, "dirt": 0.3},
+  "Siding": {"tex": "weathered_plank_siding", "scale": 1.0, "dirt": 0.2}
+ },
+ "sun": {"lat": 40.0, "lon": -83.0, "utc": -5, "month": 12, "day": 29, "hour": 14.5},
+ "shake": [[11.3, 12.9, 0.6, "THE_CLOSEUP"]]
+}
