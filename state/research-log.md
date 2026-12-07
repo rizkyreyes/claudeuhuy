@@ -362,3 +362,11 @@
 - Nexlev faceless_outliers_videos semantic (Roman concrete, ash, lime clasts, harbor): ES long rsZ0LewuGog 251K (239x), Roman aqueducts Short 4GgupBU1NB0 3.58M (298x), concrete-crack "spray" long 162K (3,644x).
 - Nexlev get_video_transcript 0MD367oN764 (structure in format-scan.md).
 - Web (facts): MIT News 2023 + Science Advances (hot mixing), Utah/LBL 2017 + American Mineralogist (seawater Al-tobermorite), History.com, Smithsonian, Imperial College (rebar corrosion); WebFetch not used (blocked hosts).
+
+## 2026-12-07 (cloud, ~16:00 UTC) great-wall-china-3d (3d-122)
+- vidIQ: none (paused per ROUTINE 7 Dec).
+- Nexlev youtube_search (shorts, US, views) "how the great wall of china was built": top = DiSSzHgAO9o "Stacking Humans To Build Great Wall Of China" 60M (AI/meme, not a format match), G6ohmHkfLEI "The Secret Inside the Great Wall of China" 3.9M (REF), Mj9GHXXm5uM "How China Built a 10,000-Ton Great Wall in a River" 2.2M (3D), BgMOAcYgJek "How a Dirt Pile Became the Great Wall" 840K, kKYtZXU53Rs "...Unbreakable Wall From Packed Earth" 714K (3D), 5mubZkmb8wU "...Into the Ocean" 407K, Pow0DKVxPE0 "Why Did They Build..." 357K.
+- Nexlev faceless_outliers_videos (semantic: Great Wall rammed earth sticky rice): rY5c9H4hARc "How a Pile of Dirt Becomes a Castle" 9.4M (210x, Mortar & Moat) -> dirt-to-fortress process framing is hot; long-form China mega-build outliers (dam, bridge, sea wall) 300K-2M.
+- Nexlev get_video_transcript G6ohmHkfLEI + kKYtZXU53Rs (structure + hook pattern, see episode format-scan.md).
+- Web (search snippets; wikipedia/britannica/natgeo not reachable by fetch from the cloud): Built Heritage 2022, Bloomberg/Global Times 2012 survey, Sci Rep 2022 + Stein (Han reeds), ACR 2010 sticky rice, Google Arts & Culture text bricks.
+- Idea for later: "How China built the Great Wall into the sea" (Laolongtou) has 407K + 133K + 59K Shorts; candidate for the ancient series.

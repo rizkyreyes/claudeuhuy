@@ -1708,3 +1708,14 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 
 ## 2026-12-07 (laptop) double-pane-window-3d
 - Approved cover undefined, scheduled for Sat 19 Dec 2026 AM: TikTok undefined, YT undefined, IG undefined. 
+
+## 2026-12-07 (cloud ~15:50-17:00 UTC) great-wall-china-3d (3d-122, Tue 29 Dec PM)
+- git: local clone was shallow and origin/main had been force-updated; fetched deeper and fast-forwarded (no local work lost).
+- Preflight: ElevenLabs 200, 30,386 - 19,126 = 11,260 characters before this run (reset 21 Dec). Blender 5.2.3 installed (CPU). Extensions not installable in the cloud (warn only).
+- Research: Nexlev only (vidIQ paused). REF G6ohmHkfLEI 3.9M. Facts in sources.txt (dropped: visible from space, Great-Wall layer thickness, cannon-proof, willow every 20 cm, worker counts).
+- VO: take 1 77.84 s (229 words, 1,446 characters) -> one sentence cut at silences -> 73.48 s (217 words); video 74.86 s. No second take.
+- Scene: 9 sets, CPU check stills x4 rounds; fixes in render-notes.md. fx: hdri, glare, particles, scatter, Cycles; rigid/fluid not used (reasons in PLAN.md).
+- Timeline: 0 missing cues/events/anchors, 0 text layers outside the safe box, 48 duplicate captions dropped; typography rotation (typo.js) picks "round" for this slug.
+- 3d-95 downspout-drain-3d: NEXT changed to "WHAT'S INSIDE THE GREAT WALL", editable.json regenerated, publish.md note.
+- Carousel: next slot Fri 11 Dec 9 AM is > 60 h away -> not due this run.
+- Open for the laptop: listen to the splice at ~52.1 s; ridge rain visibility (render-notes); covers in Flow (A suggested); polyhaven fetch; GPU checks.
