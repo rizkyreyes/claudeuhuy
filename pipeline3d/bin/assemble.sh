@@ -18,14 +18,15 @@ if [ ! -f "$P" ]; then
     [ -f "sfx/$f.wav" ] || cp "$KIT/$f.wav" sfx/ 2>/dev/null || echo "WARN missing sfx $f" >&2
   done
   "$TSRCT" project create --project "$P" >/dev/null
-  "$TSRCT" project import-font --project "$P" --file "$REPO/pipeline3d/fonts/Poppins-ExtraBold.ttf" >/dev/null 2>&1
+  for f in "$REPO"/pipeline3d/fonts/*.ttf; do "$TSRCT" project import-font --project "$P" --file "$f" >/dev/null 2>&1; done
   "$TSRCT" project import-asset --project "$P" --file assets/vo/vo.wav --asset-id vo --kind audio >/dev/null
   for f in sfx/*.wav; do "$TSRCT" project import-asset --project "$P" --file "$f" --asset-id "sfx-$(basename "$f" .wav)" --kind audio >/dev/null; done
 fi
 RMS=$(dur_ms render.mp4); RID="render$(stat -c %Y render.mp4)"     # new asset id whenever the render changes
 "$TSRCT" project import-video --project "$P" --file render.mp4 --asset-id "$RID" >/dev/null 2>&1 || true
 "$TSRCT" project checkout --project "$P" --output editable.json >/dev/null
-RENDER_ID="$RID" RENDER_MS="$RMS" node timeline.js
+TYPO=$(node "$REPO/pipeline3d/bin/typo.js" .); echo "typography: $TYPO"
+RENDER_ID="$RID" RENDER_MS="$RMS" node timeline.typo.js
 "$TSRCT" project commit --project "$P" --file editable.json >/dev/null
 "$TSRCT" project apply --project "$P" --actions edits.json >/dev/null
 mkdir -p previews
