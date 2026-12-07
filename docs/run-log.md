@@ -1636,7 +1636,7 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Carousel: none due (no `todo` row in state/carousels.md; c29 Wed 9 Dec ready, next slot Fri 11 Dec ~106 h away).
 - Run stop (cloud ~05:05 UTC): 1 episode this run (3d-114). Stopped before 3d-120 persian-qanat-3d to keep quality (needs the Nexlev check, fresh research, a new VO and a full new set; this session's context is nearly used up; better started fresh by the next run in 3 h). 3d-120 is unclaimed (`todo`). ElevenLabs ~10,860 characters left. Note: a second VO take was refused by the session's permission check this run; if a take lands outside 70-76 s, splice at silent points (as here) or trim the script before the first take.
 
-## 7 Dec 2026, cloud ~09:52-10:20 UTC: 3d-120 persian-qanat-3d finished (resumed stale claim)
+## 7 Dec 2026, cloud ~09:52-09:58 UTC: 3d-120 persian-qanat-3d finished (resumed stale claim)
 - The 06:53Z run stopped after timeline.js (sources, format scan, script, VO 76.00 s take 1, PLAN, build_scene.py, 8 check stills, synth_sfx.js, timeline.js/json were in the folder). Claim renewed 09:55Z; VO reused, not re-recorded (0 ElevenLabs characters this run; ~11,950 left).
 - Added: cover.md + make_covers.sh (Flow prompts A/B/C, A suggested, "PERSIAN / QANAT"), publish.md (How It's Built #101; titles modeled on Nexlev youtube_search: 130K / 29K / 27K qanat Shorts; vidIQ paused, no score), render-notes.md. Cue/event/anchor check in timeline.js: none missing. fx: hdri sunset, glare, particles (dust x4), rigid (STEEP chunks), scatter (rocks, shrubs), Cycles; Mantaflow not used (thin water as beads).
 - Stills re-checked (contact sheet): OK; the grey pit floor shows under the block edge at ~8 s and ~42 s (noted in render-notes for the laptop GPU check). Blender 5.2.3 installed but no scene edits needed.
@@ -1644,7 +1644,7 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Open for the laptop: covers (Google Flow, A suggested); polyhaven fetch; rigid bake; final render + assembly.
 - Carousel: none due (c28 Mon 7 Dec + c29 Wed 9 Dec ready, no `todo` row; next slot Fri 11 Dec ~100 h away).
 
-## 7 Dec 2026, cloud ~10:22-11:30 UTC: 3d-110 gas-stove-igniter-3d prepped
+## 7 Dec 2026, cloud ~10:00-10:13 UTC: 3d-110 gas-stove-igniter-3d prepped
 - Research: Nexlev youtube_search (shorts, US: fix clips 709K / 538K / 401K / 212K, how-it-works 0.2-3K) + search_viral_videos_small_channels ("stove": off-format only); facts from GE / Whirlpool / Amana support, Whirlpool service manuals, Robertshaw, RepairClinic, iFixit (web search; manualslib + partselect fetch blocked). vidIQ not used (paused).
 - VO take 1: 75.20 s, 235 words, 1,247 characters (~10,700 left). Video 76.58 s.
 - Scene: kitchen range cutaway (plate lifts, grates fall = rigid, knob valves + switches, one spark module, HV leads, 4 electrodes, flames), S switch + module macro, M burner macro (sparks, gas + air beads, flame ring, wet drops), O glow bar + bimetal safety valve loop with flames along the bake tube. fx: hdri interior, glare, particles (sparks), rigid (grates), scatter (crumbs), Cycles; Mantaflow not used (beads read better). Shake: opener 0-1.8 s.
