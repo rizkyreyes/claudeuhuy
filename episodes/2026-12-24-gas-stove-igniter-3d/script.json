@@ -1,0 +1,13 @@
+{
+ "slug": "gas-stove-igniter-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Every click on your gas stove is a spark of thousands of volts. And your oven won't let any gas in until something inside it is glowing hot. Without these tricks, gas would pour into your kitchen with nothing to light it. Turn a knob to light, and a tiny switch behind it closes. That wakes up a spark module under the cooktop. It charges up and pulses a step-up transformer, a few times every second. Each spark jumps from a metal electrode to the burner, a few millimeters away. Click. Click. Click. Meanwhile, gas mixed with air flows out of the burner, and the spark lights it. Here's the weird part. On many stoves, one module feeds every burner, so all of them spark, even though gas only flows to one. And if a burner stays wet after cleaning, it can keep clicking on and off. The oven has no spark. It has a glow bar, wired in a loop with the gas valve. Cold, the bar fights electricity, so little current gets through. As it heats, current climbs and warms a metal strip inside the valve. Only when the bar is above eighteen hundred degrees Fahrenheit does the strip bend open and let gas in. That's why an old, weak igniter can glow and glow, and your oven never lights. Did your stove click before it lit today? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}

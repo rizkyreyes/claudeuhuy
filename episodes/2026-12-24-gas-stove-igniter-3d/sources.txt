@@ -1,0 +1,26 @@
+gas-stove-igniter-3d — sources (checked 7 Dec 2026, cloud; WebFetch to manualslib / partselect blocked in this session, facts from web-search summaries of the pages below; disputed numbers dropped)
+
+Spark voltage "thousands of volts": spark module output 9-14 kV (Robertshaw data sheet), 15 kV (Robertshaw re-ignition module), min 16-19 kV (Whirlpool service manual spec table) -> only "thousands of volts" said
+  -> Robertshaw ignition controls https://robertshaw.com/solutions/ignition-controls/ ; Whirlpool gas range service manual (tgs325e) https://manualsonline.com/manuals/mfg/whirlpool/tgs325e_w.html?p=81 ; Robertshaw spark module data sheet https://www.scribd.com/document/585716230/spark-module
+Knob to LITE closes an ignition switch that supplies voltage to the spark module; clicking only while the switch is closed
+  -> GE Appliances "Electric Ignition for Surface Burners" https://products.geappliances.com/appliance/gea-support-search-content?contentId=16920 ; Whirlpool "Clicking or Ticking" https://producthelp.whirlpool.com/Cooking/Wall_Ovens_and_Ranges/Gas_and_Dual_Fuel_Range/Noise/Gas_Cooktop/Clicking_or_Ticking_-_Gas_and_Dual_Fuel_Range
+Module "charges up and pulses a step-up transformer, a few times every second": rectifier charging circuit pulses a step-up transformer 2-3 times per second (Whirlpool manual); 2-8 sparks/s across modules -> "a few times every second"
+  -> Whirlpool tgs325e service manual (above); Robertshaw (3.7-4.7/s)
+Spark jumps from the electrode to the burner / earthed part, gap a few millimeters (2.5-3.5 mm, up to ~4 mm)
+  -> Robertshaw data sheet (gap measured electrode tip to earthed part of the cooktop); Robertshaw ignition controls (gaps up to 0.160 in)
+Gas mixed with air flows out of the burner and the spark lights it; clicking stops once lit
+  -> GE Appliances contentId=16920 ; Whirlpool Clicking or Ticking
+One module feeds every burner, so all spark though gas flows to only one ("on many stoves")
+  -> GE Appliances "Surface Burners Sparking" https://products.geappliances.com/appliance/gea-support-search-content?contentId=19158 ; Whirlpool / Amana https://producthelp.amana.com/Cooking/Wall_Ovens_and_Ranges/Gas_and_Dual_Fuel_Range/Burner_Concerns/Oval_Burner/Surface_Burner(s)_Sparking_or_Clicking_-_Gas_and_Dual_Fuel_Range
+A burner wet after cleaning can keep clicking on and off
+  -> GE Appliances "Common Causes for Slow Ignition, No Ignition or Clicking" https://products.geappliances.com/appliance/gea-support-search-content?contentId=17827 ; GE "One or More Burners Are Clicking" https://products.geappliances.com/appliance/gea-support-search-content?contentId=16936
+Oven: hot surface igniter (glow bar) wired in series with the oven safety valve; no spark
+  -> Whirlpool gas range service manual (gas_ranges_1_2) https://audio.manualsonline.com/manuals/mfg/whirlpool/gas_ranges_1_2.html?p=52 ; Fred's Appliance Academy "Hot Surface Ignition in Gas Ranges" https://academy.fredsappliance.com/video/hot-surface-ignition-in-gas-ranges/
+Cold igniter = high resistance (~500 ohm, ~0.24 A), resistance falls as it heats (~40-45 ohm, ~3 A); rising current heats a bimetal in the valve that flexes open
+  -> Whirlpool service manual (above, "Lower ignitor resistance increases the current flow through the bimetal coil"); PartSelect "How to test igniter and safety valve" https://www.partselect.com/blog/how-to-test-igniter-and-safety-valve/
+Valve current threshold chosen so the igniter is above 1800 F before the valve opens
+  -> Whirlpool service manual (3.2 A minimum "to insure that the temperature of the oven igniter is above 1800 F before the valve opens") https://www.manualsdir.com/manuals/221496/whirlpool-4322452.html?page=54
+A weak igniter glows but cannot open the valve, so the oven does not light
+  -> RepairClinic igniter WB2X9154 ("glows for more than 90 seconds without igniting ... too weak to open the valve") https://www.repairclinic.com/PartDetail/Igniter/WB2X9154/1990 ; iFixit GE Gas Oven Bake Igniter Replacement https://proxy.ifixit.com/Guide/GE+Gas+Oven+Bake+Igniter+Replacement/207339
+
+DROPPED (sources disagree or unverified): exact kV, exact sparks per second, exact amp threshold (2.5-3.6 A by brand), the 30-90 s warm-up time, spark colour, standing pilot lights, thermocouple flame sensing (European / pro ranges), re-ignition modules.
