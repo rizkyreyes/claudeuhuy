@@ -1,7 +1,7 @@
 # Publish pack: microwave-magnetron-3d (3d-90), target Wed 23 Dec 2026 PM
 
 Nothing is posted until Rizky says "setuju" on the final video + caption. PM video of Wed 23 Dec (AM = 3d-89 gas-meter-regulator-3d). Check Buffer first.
-Ends on "NEXT: WHY FLOORS SQUEAK" = 3d-91 squeaky-floor-3d (Thu 24 Dec AM): keep it the next episode posted after this one.
+Ends on "NEXT: A BRIDGE MADE OF GRASS" = 3d-121 inca-rope-bridge-3d (Sun 27 Dec PM; changed 7 Dec from "WHY FLOORS SQUEAK" after the queue moved 3d-91 to Thu 7 Jan): keep it the next episode posted after this one.
 Comes right after 3d-89 gas-meter-regulator-3d (Wed 23 Dec AM), which teases this one ("NEXT: WHAT'S IN A MICROWAVE").
 REF: YouTube Short KEpp0pyeG64 (2.4M) for the magnetron cut in half + part-by-part labels (format only; our words, our 3D render).
 
