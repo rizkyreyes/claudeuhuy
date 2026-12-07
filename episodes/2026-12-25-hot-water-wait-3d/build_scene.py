@@ -554,8 +554,8 @@ SHOTS = [
     (c("the") - 0.15, (360, -120, 150), (470, 140, 90), 30),
     (c("the") - 0.15, (GX + 40, -560, 280), (GX, 0, 70), 32, "cut"),                         # G: jugs pile up
     (c("your2") - 0.15, (GX + 20, -480, 220), (GX, 0, 60), 32),
-    (c("your2") - 0.15, (-150, -900, 650), (-90, 100, 60), 17, "cut"),                       # H wide: heater far from the shower
-    (c("between") - 0.15, (-140, -850, 620), (-90, 100, 60), 17),
+    (c("your2") - 0.15, (-150, -900, 650), (-90, 100, 60), 13.5, "cut"),                       # H wide: heater far from the shower
+    (c("between") - 0.15, (-140, -850, 620), (-90, 100, 60), 13.5),
     (c("between") - 0.15, (-600, 10, 95), (-350, 138, 45), 30, "cut"),                       # dolly along the pipe
     (c("after") - 0.15, (300, 10, 95), (550, 138, 45), 30),
     (c("after") - 0.15, (-140, 30, 85), (-60, 138, 42), 34, "cut"),                          # pipe close: hot, then cools
@@ -584,8 +584,8 @@ SHOTS += [
     (c("or") - 0.15, (-605, 60, 165), (-640, 146, 150), 34),
     (c("or") - 0.15, (420, 60, 150), (470, 146, 130), 34, "cut"),                            # button
     (c("left") - 0.15, (430, 75, 145), (470, 146, 130), 34),
-    (c("left") - 0.15, (-150, -900, 650), (-90, 100, 60), 17, "cut"),                        # wide: heat lost all day
-    (T_HOW - 0.15, (-130, -950, 690), (-90, 100, 60), 17),
+    (c("left") - 0.15, (-150, -900, 650), (-90, 100, 60), 13.5, "cut"),                        # wide: heat lost all day
+    (T_HOW - 0.15, (-130, -950, 690), (-90, 100, 60), 13.5),
     (T_HOW - 0.15, (450, -20, 170), (530, 120, 150), 30, "cut"),                             # CTA pull-out
     (DUR, (320, -200, 190), (480, 140, 110), 30),
 ]
@@ -650,7 +650,7 @@ else: fx.bake_rigid(max(1, F(T_JUG0) - 2), F(c("your2")) + 2)
 print("[fx] fluid not used: water inside the x-ray pipes reads better as temperature-coloured segments + beads than as a Mantaflow sim")
 
 # ================= export =================
-AP = {"h_heater": (HX, HY - 28, 120), "h_shower": (530, 122, 186), "h_pipe": (-200, 138, 42.5), "h_pump": (HX + 45, 120, 128), "h_valve": (370, 132, 64),
+AP = {"h_heater": (HX, HY - 28, 120), "h_shower": (530, 122, 186), "h_pipe": (450, 138, 42.5), "h_pump": (HX + 45, 120, 128), "h_valve": (370, 132, 64),
       "h_timer": (-640, 141.5, 158), "h_button": (470, 144, 134), "h_faucet": (370, 122, 96), "h_cold": (100, 141, 27),
       "p_short": (PX - 70, 0, 170), "p_long": (PX + 70, 0, 420), "v_element": (VX + 20, -7, 27), "v_plunger": (VX + 2, -9, 29), "v_cold": (VX + 30, -6, -60), "v_hot": (VX - 30, -6, -60)}
 anchors = {k: [] for k in AP}

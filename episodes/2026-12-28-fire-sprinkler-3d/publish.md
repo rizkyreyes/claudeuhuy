@@ -1,7 +1,7 @@
 # Publish pack: fire-sprinkler-3d (3d-103), target Mon 28 Dec 2026 PM
 
 Nothing is posted until Rizky says "setuju" on the final video + caption. PM video of Mon 28 Dec. It follows 3d-102 brick-veneer-3d (Mon 28 Dec AM), which ends on "NEXT: HOW SPRINKLERS SENSE FIRE": keep this the next episode posted after it. Check Buffer first.
-Ends on "NEXT: THE CONCRETE IN YOUR WASHER" = 3d-104 washer-counterweight-3d (Tue 29 Dec AM): keep it the next episode posted after this one.
+Ends on "NEXT: WHY HOT WATER TAKES SO LONG" = 3d-112 hot-water-wait-3d (Fri 25 Dec PM; changed 7 Dec by the cloud run, was "NEXT: THE CONCRETE IN YOUR WASHER" for 3d-104, which moved): keep it the next episode posted after this one.
 REF: YouTube Short TsXWz7vOnqw "HOW IT WORKS - Fire Suppression Sprinkler Head" (1M) for the heat -> burst -> spray payoff; "why only one goes off" shorts (1.2-1.3K) for the myth-bust (format only; our words, our render).
 
 ## YouTube title (21 Nov rule: ~30 chars, no hashtags)

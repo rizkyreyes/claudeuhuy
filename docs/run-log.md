@@ -1652,3 +1652,12 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - synth_sfx.js (16 WAVs), timeline.js (all C./EV./anchor names exist; 37 duplicate captions dropped; 0 text layers outside the safe box; all titles measured with Poppins ExtraBold). Spoken number on screen: 1,800°F (counter). NEXT: THE NO-SCALD SHOWER (3d-88).
 - 3d-89 gas-meter-regulator-3d: NEXT changed "WHAT'S IN A MICROWAVE" (3d-90 moved to Sun 27 Dec) -> "WHY YOUR STOVE CLICKS", editable.json regenerated, publish.md note.
 - Open for the laptop: covers (Google Flow, A suggested); polyhaven fetch; rigid bake; GPU check list in render-notes.md.
+
+## 7 Dec 2026, cloud ~10:14-10:30 UTC: 3d-112 hot-water-wait-3d prepped
+- Research: Nexlev youtube_search (shorts, US: recirculation installs 162K / 112K / 55K / 50K, "why" explainers 0.02-4K); facts from EPA WaterSense (3,650+ gal/yr), ENERGY STAR, PNNL BASC, Ferguson, Watts, Fine Homebuilding, NRDC (web search; energystar.gov fetch blocked). vidIQ not used (paused).
+- VO take 1: 72.72 s, 235 words, 1,226 characters. Video 74.10 s.
+- Scene: x-ray house (heater + pump, hot line water coloured by temperature: cools, cold slug pushed out, front follows to the shower; crossover valve under the vanity; timer; button; heat loss), G gallon jugs pile (rigid, 48), P short-narrow vs long-wide pipe, V crossover valve cutaway (element + plunger close). fx: hdri interior, glare, particles (rain = shower spray), rigid (jugs), scatter (dust on the utility floor), Cycles; Mantaflow not used. Shake: opener 0-1.8 s.
+- Check stills (8 committed, 25 %), fixed after looking: sofa blocked the pipe dolly -> moved to the front of the room; pump sat inside the heater -> riser moved out to x+45; vanity was a solid box -> open carcass; spray/tap beads too faint -> bigger, less emission (colours read); steam looked like snowballs -> smaller + dimmer; wide shots cropped the heater -> lens 13.5.
+- synth_sfx.js (12 WAVs), timeline.js (all C./EV./anchor names exist, 0 labels skipped; 38 duplicate captions dropped; 0 text layers outside the safe box; titles measured). Spoken number on screen: 3,650+ (counter). NEXT: THE CAP IN YOUR YARD (3d-97).
+- 3d-103 fire-sprinkler-3d: NEXT changed "THE CONCRETE IN YOUR WASHER" (3d-104 moved to Tue 29 Dec) -> "WHY HOT WATER TAKES SO LONG", editable.json regenerated, publish.md note.
+- Open for the laptop: covers (Google Flow, A suggested); polyhaven fetch; rigid bake; GPU check list in render-notes.md. Fri 25 Dec = Christmas: ask Rizky whether to post.
