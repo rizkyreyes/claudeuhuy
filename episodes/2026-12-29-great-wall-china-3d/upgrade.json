@@ -1,0 +1,11 @@
+{
+ "unit_m": 1.0,
+ "materials": {
+  "WallBrick": {"tex": "brick_wall_08", "scale": 1.0, "dirt": 0.35},
+  "WallStone": {"tex": "medieval_blocks_02", "scale": 0.45, "dirt": 0.3},
+  "BoardWood": {"tex": "rough_wood", "scale": 1.5, "dirt": 0.25},
+  "FormSoil": {"tex": "excavated_soil_wall", "scale": 0.6, "dirt": 0.3}
+ },
+ "sun": {"lat": 40.43, "lon": 116.57, "utc": 8, "month": 10, "day": 15, "hour": 16.3, "energy": 3.6},
+ "shake": [[0.0, 1.8, 0.3, "THE_CLOSEUP"], [38.0, 41.0, 0.35, "THE_CLOSEUP"]]
+}
