@@ -930,7 +930,8 @@ SHOTS = [  # (t, cam loc, target, lens[, "cut"])
     (cue("some2") - 0.01, (MIX + 0.0, -4.0, 2.2), (MIX, 0, 0.7), 34),
     (cue("some2"), (x_s + 0.35, -1.7, z_s + 0.45), (x_s, -0.3, z_s + 0.05), 36, "cut"),  # stamped brick
     (T_BAD - 0.01, (x_s + 0.2, -1.4, z_s + 0.35), (x_s, -0.4, z_s + 0.05), 40),
-    (T_BAD, (SX - 0.9, -1.9, 1.4), (SX - 2.0, 3.0, 0.8), 30),                          # bad brick -> kiln
+    (T_BAD, (x_b + 0.1, -1.6, 1.2), (x_b - 0.15, 0.3, 0.9), 32, "cut"),               # bad brick
+    (T_TRACED - 0.05, (x_b + 0.05, -1.7, 1.25), (x_b - 0.25, 0.4, 0.9), 32),            # -> traced back to the kiln
     (cue("would") - 0.01, (SX - 1.6, -2.4, 1.8), (SX - 4.0, 7.0, 0.8), 28),
     (cue("would"), RP(11, -13, 6.5), RP(-2.2, 0, 4.5), 24, "cut"),                         # CTA: back to the open wall on the ridge
     (DUR, RP(70, -95, 40), RP(-10, 0, 5), 24),
@@ -1003,10 +1004,10 @@ print("[fx] rigid not used: no collapse beat in this story (the rain beat erodes
 # ================= export cues, events and projected anchors for the typography =================
 cx = lambda x: tuple(frame_at(x)[0])
 AP = {"wall": RP(0, 0, 6), "core": tuple(p_sl + side_sl * 0 + th_sl * -2.0 + Vector((0, 0, 4.5))), "brickshell": tuple(p_sl + th_sl * -2.0 + side_sl * -2.9 + Vector((0, 0, 6.0))),
-      "found": tuple(p_sl + th_sl * -2.0 + side_sl * -2.6 + Vector((0, 0, 0.7))), "frame": (FX_ + FL - 0.4, -FWD - 0.1, 1.1), "soil": (FX_, -FWD + 0.1, 0.25),
+      "found": tuple(p_sl + th_sl * -2.0 + side_sl * -2.6 + Vector((0, 0, 0.7))), "frame": (FX_ + 1.2, -FWD - 0.08, 1.0), "soil": (FX_, -FWD + 0.1, 0.25),
       "tamper": (FX_, 0, 0.6), "tall": (FW2 - 6, -1.4, 4.0), "reeds": (DX - HL_, -0.6, 1.5), "gravel": (DX - HL_, -1.1, 0.7), "ruin": (RX - 4, -2.0, 2.4),
       "rainwall": (RX2 - 4, -1.6, 2.6), "m_found": (MGX + 2.0, -WB - 0.3, 0.8), "m_brick": (MGX + 1.5, -WB + 0.2, 4.2), "m_core": (MGX - ML, 0.0, 4.6),
-      "mortar": (MOX - 0.5, -BD / 2, 0.112 * 1 - 0.006), "bowl": (MOX + SB, -0.3, 0.6), "plain": (MIX - 0.75, -0.5, 1.05), "rice": (MIX + 0.75, -0.5, 1.05),
+      "mortar": (MOX - 0.15, -BD / 2, 0.106), "bowl": (MOX + SB, -0.3, 0.6), "plain": (MIX - 0.75, -0.5, 1.05), "rice": (MIX + 0.75, -0.5, 1.05),
       "stamp": (x_s, -0.5, z_s + 0.05), "bad": (x_b, -0.01, z_b + 0.05), "kiln": (KX[0], KX[1] - 1.6, 1.2)}
 anchors = {k: [] for k in AP}
 for fr in range(1, FRAMES + 1):

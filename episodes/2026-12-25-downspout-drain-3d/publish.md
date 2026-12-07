@@ -39,3 +39,5 @@ Add to the "How It's Built" playlist.
 | Instagram Reels (manual, fb-page-push sends the file 1 h before) | Fri 25 Dec, 9:00 AM | Fri 25 Dec, 21:00 |
 | YouTube Shorts (Buffer) | Fri 25 Dec, 12:00 PM | Sat 26 Dec, 00:00 |
 6-hour rule: > 14 h after the Thu PM faucet posts. The Fri PM tree-roots video uses the Friday row (TikTok 6 PM, IG 10 PM, YouTube 4 PM): YouTube 4 PM is only 4 h after this one, so move tree-roots' YouTube to 6 PM ET.
+
+Note (cloud 7 Dec 2026): the NEXT tease was changed from "HOW A TREE CRACKS A HOUSE" to "WHAT'S INSIDE THE GREAT WALL", because 3d-122 great-wall-china-3d now follows this video (Tue 29 Dec PM). editable.json regenerated. Keep 3d-122 the next episode posted after this one.
