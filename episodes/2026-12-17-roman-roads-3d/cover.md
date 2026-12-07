@@ -7,6 +7,6 @@ Text = ONLY the object's name, added by Remotion `cover.sh` (style: bold). Cover
 - **B: "ROMAN / ROAD"** on `cover/hero_B.png` (golden-hour Mediterranean landscape, umbrella pines and cypress, the Roman road running straight to the hills, the near end cut open to show the layers and side ditches). Prompt: `make_covers.sh` PB.
 - **C: "ROMAN / ROAD"** on `cover/hero_C.png` (dark studio, exploded view: the four layers lifted apart one above the other over the earth bank, basalt blocks on top, warm rim light). Prompt: `make_covers.sh` PC.
 Check after generating: polygonal (not square) dark volcanic paving blocks, kerb stones at both edges, crowned surface, big round stones at the bottom; no people, no soldiers, no animals, no carts with drivers, no text or numbers drawn by the AI, no brand, no modern objects.
-pos A: center 440
-pos B: center 440
-pos C: center 440
+pos A: center 1560
+pos B: center 1560
+pos C: center 1560
