@@ -1,0 +1,18 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Ashlar": {"tex": "rock_wall_08", "scale": 1.2, "dirt": 0.45, "bright": 0.9},
+  "Voussoir": {"tex": "rock_wall_08", "scale": 1.5, "dirt": 0.4, "bright": 1.0},
+  "DrainFloor": {"tex": "granite_tile", "scale": 1.0, "dirt": 0.5},
+  "SoilSection": {"tex": "excavated_soil_wall", "scale": 0.6, "dirt": 0.2},
+  "Basalt": {"tex": "granite_tile", "scale": 1.2, "dirt": 0.35, "bright": 0.55},
+  "Plaster": {"tex": "painted_plaster_wall", "scale": 0.6, "dirt": 0.35},
+  "PlasterRed": {"tex": "damaged_plaster", "scale": 0.6, "dirt": 0.35, "bright": 0.8},
+  "RoofTiles": {"tex": "roof_tiles_14", "scale": 1.5, "dirt": 0.3},
+  "DryGround": {"tex": "brown_mud_dry", "scale": 0.1, "dirt": 0.2},
+  "HillGrass": {"tex": "leafy_grass", "scale": 0.2, "dirt": 0.1},
+  "RoughWood": {"tex": "rough_wood", "scale": 2.0, "dirt": 0.3}
+ },
+ "sun": {"lat": 41.89, "lon": 12.49, "utc": 1, "month": 10, "day": 10, "hour": 17.0, "energy": 3.0},
+ "shake": [[0.0, 2.4, 0.3, "THE_CLOSEUP"], [64.4, 65.8, 0.55, "THE_CLOSEUP"]]
+}
