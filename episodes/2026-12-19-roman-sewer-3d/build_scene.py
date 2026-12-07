@@ -1494,7 +1494,7 @@ AP = {"vault": (-R_OUT + 20, 0, SPR + 150), "water": (0, 300, ZW), "street": (-6
       "forum": (VX + PX, PY, PZ + 260), "hillA": (VX - 2300, 700, hval(-2300, 700) + 80), "tiber": (VX + RX + 200, 600, hval(RX, 600) + 40),
       "channel": (VX + (PX + RX) / 2, PY - 220, hval((PX + RX) / 2, PY - 220) + 40), "bridge": (R_OUT + 40, 420, SPR + 40),
       "aqueduct": (LX - 2200, AQ_Y0, ZA + 60), "basin": (LX - 500, BAS_Y0, 100), "bench": (LX + 500, SL_Y0, SL_Z1),
-      "seat": (SEATS_X[3], 410, SL_Z1 + 5), "runwater": (LX + 500, 400, -60), "shaft": (SHX, 400, -260), "gutter": (LX + 650, 220, -2),
+      "seat": (SEATS_X[3], 410, SL_Z1 + 5), "runwater": (LX + 820, 400, -60), "shaft": (SHX, 400, -260), "gutter": (LX + 470, 220, -2),
       "sponge": (LX + 430, 210, 10), "insula": (B_X0 + 300, 0, 900), "sewerI": (SW_X, 0, -420), "nc": tuple(mid), "pot": (B_X1 + 40, 370, WIN_Z0 + 20),
       "streetI": (B_X1 + 160, 370, 0), "outlet": (EMB, 150, -380), "river": (EMB + 600, 0, -150), "grate": (GR_X, 150, Z_STO + 10),
       "boat": (0, 2950, ZW + 40), "seatrow": (LX + 500, 410, SL_Z1)}
