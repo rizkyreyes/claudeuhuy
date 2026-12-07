@@ -1,0 +1,16 @@
+microwave-hot-spots-3d — sources (checked 7 Dec 2026, cloud; facts from web-search summaries of the pages below; disputed numbers dropped)
+
+Microwaves bounce (reflect) off the metal walls of the oven cavity; oven frequency about 2,450 MHz ("wiggle two and a half billion times a second")
+  -> USDA FSIS "Microwave Ovens and Food Safety" https://www.fsis.usda.gov/es/node/3532 (archived PDF https://webarchive.library.unt.edu/web/20120915114427/http:/www.fsis.usda.gov/PDF/Microwave_Ovens_and_Food_Safety.pdf); FDA "Microwave Ovens" https://www.fda.gov/radiation-emittingproducts/resourcesforyouradiationemittingproducts/ucm252762.htm
+Overlapping waves form a fixed standing-wave pattern: hot spots where they add up, cold spots where they cancel
+  -> Open University "Measure the speed of light with your microwave" https://www.open.edu/openlearn/science-maths-technology/science/physics-and-astronomy/physics/measure-the-speed-light-your-microwave ; Tasting Table (standing waves cancel -> cold spots) https://tastingtable.com/stories/the-microwave-tip-that-wont-leave-your-food-with-a-cold-middle
+Hot and cold spots "can be just a few inches apart" (melt spots ~6 cm = half a wavelength in the chocolate demo; measured spacings 5.5-14.5 cm, never below half a wavelength) -> only "a few inches"
+  -> Open University (above); University of Melbourne science lab https://umsu.unimelb.edu.au/news/article/7797/2015-03-31-science-lab-the-speed-of-light ; Chem 13 News (U Waterloo) letters https://uwaterloo.ca/chem13-news-magazine/node/619 , https://uwaterloo.ca/centre-advanced-science-education/news/letter-editor-evaluate-and-validate-procedures-described
+Ovens heat unevenly, leaving cold spots; stir or rotate midway; standing time (USDA: at least 3 minutes) -> "let it stand for a few minutes"; cold spots are where harmful bacteria can survive
+  -> USDA FSIS (above); Clemson HGIC "Microwave food safety" https://hgic.clemson.edu/factsheet/microwave-food-safety/ ; Nebraska Extension "Microwave safety" https://food.unl.edu/article/microwave-safety/
+The turntable carries food through the fixed pattern; the very centre of the turntable does not travel (it turns in place), so food there stays in the same spot of the pattern -> put the dish toward the edge
+  -> Tasting Table (place the dish toward the edge so it passes through more hot spots) (above); turntable patents (pattern fixed per oven/load) https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4885446 ; the stationary centre is geometry (a point on the rotation axis has zero travel)
+Some ovens use a stirrer instead: a feature that constantly changes the standing-wave pattern (a rotating metal fan / mode stirrer)
+  -> 21 CFR 1030.10 (definition of "stirrer") https://www.law.cornell.edu/cfr/text/21/1030.10
+
+DROPPED (sources disagree or unverified): exact hot-spot spacing in cm, "4 inches crest to crest", penetration depth, "cooks from the inside out" (a myth, not needed here), wattage / power-level tips, stirrer location in the oven.
