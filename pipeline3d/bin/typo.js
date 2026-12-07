@@ -12,7 +12,10 @@ const ep = path.resolve(process.argv[2]);
 const slug = path.basename(ep).split("-").slice(3).join("-");
 const pick = fs.existsSync(path.join(ep, "typo.txt")) ? fs.readFileSync(path.join(ep, "typo.txt"), "utf8").trim() : null;
 const rot = ["blueprint", "round"];   // doc dropped (Rizky 7 Dec: not a fan)
-const name = STYLES[pick] ? pick : rot[[...slug].reduce((a, c) => a + c.charCodeAt(0), 0) % rot.length];
+const q = fs.readFileSync(path.join(__dirname, "../../state/queue-3d.md"), "utf8").split("
+").filter(l => /^\| 3d-/.test(l));
+const qi = q.findIndex(l => l.includes(`| ${slug} |`));   // alternate along the queue so neighbours differ
+const name = STYLES[pick] ? pick : rot[(qi < 0 ? [...slug].reduce((a, c) => a + c.charCodeAt(0), 0) : qi) % rot.length];
 const s = STYLES[name];
 let src = fs.readFileSync(path.join(ep, "timeline.js"), "utf8");
 const line = /const DISPLAY = \{[^}]*\}, BODY = \{[^}]*\};/;
