@@ -222,7 +222,7 @@ show(text("SEWER GAS OUT", 540, TOP_Y, 980, 220, 120, GREEN), C.and6 - 0.05, C.d
 show(text("WHERE'S YOUR\nSEWER CLEANOUT?", 540, H, 980, 300, 100, WHITE), C.do - 0.05, C.tell - 0.05, "pop", "impact");
 show(text("TELL ME IN\nTHE COMMENTS", 540, H, 980, 300, 100, GOLD), C.tell - 0.05, TL.duration - 0.05, "pop", "ping");
 tracked("CLEANOUT", "cap", C.cleanout5 - 0.2, C.tell - 0.1, 110, -150, GOLD, null);
-{ const nx = text("NEXT: WHY GARAGE DOORS REVERSE", 540, 1240, 900, 70, 40, WHITE, BODY, { stroke: 8, tracking: 10, name: "Next tease" });
+{ const nx = text("NEXT: NEVER CENTER YOUR BOWL", 540, 1240, 900, 70, 40, WHITE, BODY, { stroke: 8, tracking: 10, name: "Next tease" });
   const t0 = TL.duration - 2.0; nx.activeRange = R(ms(t0), DUR - ms(t0)); kf(nx.id, "opacity", [[0, 0], [150, 100]]); layers.push(nx); TITLES.push({ t0, t1: TL.duration, text: nx.sourceText.text }); }
 { const fo = rect("Fade out", 1080, 1920, [0, 0, 0, 1], { pos: [540, 960], anchor: [540, 960] }); const t0 = TL.duration - 0.8;
   fo.activeRange = R(ms(t0), DUR - ms(t0)); kf(fo.id, "opacity", [[0, 0], [ms(0.8), 100]]); layers.push(fo); }
