@@ -152,7 +152,6 @@ show(text("WATER UNDER\nTHE DESERT", 540, H, 980, 300, 112, CYAN), C.water - 0.0
 show(text("NO PUMPS", 540, TOP_Y, 980, 220, 150, RED), C.nobody - 0.05, C.theyre - 0.1, "slam", "impact");
 // B2 name + stake
 show(text("QANAT", 540, TOP_Y, 980, 220, 160, GOLD), C.qanats - 0.05, C.without - 0.1, "slam", "impact");
-tracked("VILLAGE", "village", C.towns - 0.1, C.around - 0.15, -110, -170, WHITE, "tick");
 show(text("NO QANAT,\nNO TOWN", 540, H, 980, 300, 124, RED), C.never - 0.05, C.around - 0.1, "slam", "deny");
 // B3 where the water is
 counter(0, 3000, C.three - 0.2, C.persians - 0.1, n => `${n.toLocaleString("en-US")} YEARS\nAGO`, 540, H, 980, 300, 128, WHITE, 3, 300);
@@ -191,7 +190,6 @@ show(text("SUN CAN'T\nSTEAL IT", 540, H, 980, 300, 124, GOLD), C.sun - 0.05, C.o
 show(text("GONABAD", 540, TOP_Y, 980, 220, 140, GOLD), C.gonabad - 0.05, C.four - 0.1, "pop", "pop");
 counter(0, 427, C.four - 0.15, C.mother2 - 0.1, n => `${n} SHAFTS`, 540, TOP_Y, 980, 220, 128, WHITE, 3, 61);
 counter(0, 300, C.three2 - 0.2, C.it6 - 0.1, n => `${n}+ M\nDEEP`, 540, H, 980, 300, 132, GOLD, 3, 50);
-tracked("MOTHER WELL", "deep", C.meters - 0.05, C.it6 - 0.1, 110, -170, CYAN, null);
 show(text("STILL RUNS\nTODAY", 540, H, 980, 300, 124, CYAN), C.still - 0.05, C.iran - 0.1, "pop", "ping");
 // B12 scale
 show(text("TENS OF\nTHOUSANDS", 540, H, 980, 300, 120, GOLD), C.tens - 0.05, C.could2 - 0.1, "slam", "impact");
