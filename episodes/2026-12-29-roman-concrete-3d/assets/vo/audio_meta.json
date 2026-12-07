@@ -1,0 +1,1258 @@
+{
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "modelId": "eleven_v4_turbo",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Roman concrete heals its own cracks. That's one reason Roman harbor walls still stand in the sea after two thousand years, while modern concrete in seawater can crumble within decades. The recipe was lime, water, and volcanic ash from near Naples. Inside are tiny white lumps of lime. In 2023, researchers at MIT showed they're the secret. The Romans mixed in quicklime, which gets hot when it meets water. That heat left lumps of lime that never fully dissolved. Years later, a crack forms and runs straight into a lump. Water seeps in and dissolves the lime. That calcium-rich water turns into calcium carbonate crystals, which grow across the gap until the crack is sealed. In the lab, cracked samples sealed in about two weeks. Samples made without quicklime never healed. In the sea, there's a second trick. Seawater soaks through the wall and reacts with the ash. New crystals grow in the pores and lock the concrete together. Modern concrete hides steel bars inside. When water reaches the steel, it rusts. Rust takes up more space than steel, so it splits the concrete from the inside. Roman concrete had no steel to rust. Would you trust Roman concrete for your driveway? Tell me in the comments.",
+   "wav": "vo.wav",
+   "duration": 74.95,
+   "speechStart": 0,
+   "speechEnd": 75.03,
+   "words": [
+    {
+     "id": "w0",
+     "text": "Roman",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "id": "w1",
+     "text": "concrete",
+     "start": 0.4,
+     "end": 0.912
+    },
+    {
+     "id": "w2",
+     "text": "heals",
+     "start": 0.96,
+     "end": 1.307
+    },
+    {
+     "id": "w3",
+     "text": "its",
+     "start": 1.36,
+     "end": 1.547
+    },
+    {
+     "id": "w4",
+     "text": "own",
+     "start": 1.6,
+     "end": 1.787
+    },
+    {
+     "id": "w5",
+     "text": "cracks.",
+     "start": 1.84,
+     "end": 2.48
+    },
+    {
+     "id": "w6",
+     "text": "That's",
+     "start": 2.88,
+     "end": 3.12
+    },
+    {
+     "id": "w7",
+     "text": "one",
+     "start": 3.2,
+     "end": 3.28
+    },
+    {
+     "id": "w8",
+     "text": "reason",
+     "start": 3.36,
+     "end": 3.68
+    },
+    {
+     "id": "w9",
+     "text": "Roman",
+     "start": 3.84,
+     "end": 4.0
+    },
+    {
+     "id": "w10",
+     "text": "harbor",
+     "start": 4.08,
+     "end": 4.32
+    },
+    {
+     "id": "w11",
+     "text": "walls",
+     "start": 4.4,
+     "end": 4.72
+    },
+    {
+     "id": "w12",
+     "text": "still",
+     "start": 4.84,
+     "end": 4.96
+    },
+    {
+     "id": "w13",
+     "text": "stand",
+     "start": 5.12,
+     "end": 5.36
+    },
+    {
+     "id": "w14",
+     "text": "in",
+     "start": 5.4,
+     "end": 5.44
+    },
+    {
+     "id": "w15",
+     "text": "the",
+     "start": 5.48,
+     "end": 5.52
+    },
+    {
+     "id": "w16",
+     "text": "sea",
+     "start": 5.68,
+     "end": 5.92
+    },
+    {
+     "id": "w17",
+     "text": "after",
+     "start": 6.12,
+     "end": 6.32
+    },
+    {
+     "id": "w18",
+     "text": "two",
+     "start": 6.44,
+     "end": 6.56
+    },
+    {
+     "id": "w19",
+     "text": "thousand",
+     "start": 6.72,
+     "end": 7.12
+    },
+    {
+     "id": "w20",
+     "text": "years,",
+     "start": 7.28,
+     "end": 8.0
+    },
+    {
+     "id": "w21",
+     "text": "while",
+     "start": 8.12,
+     "end": 8.24
+    },
+    {
+     "id": "w22",
+     "text": "modern",
+     "start": 8.32,
+     "end": 8.56
+    },
+    {
+     "id": "w23",
+     "text": "concrete",
+     "start": 8.64,
+     "end": 9.04
+    },
+    {
+     "id": "w24",
+     "text": "in",
+     "start": 9.12,
+     "end": 9.2
+    },
+    {
+     "id": "w25",
+     "text": "seawater",
+     "start": 9.24,
+     "end": 9.68
+    },
+    {
+     "id": "w26",
+     "text": "can",
+     "start": 9.76,
+     "end": 9.92
+    },
+    {
+     "id": "w27",
+     "text": "crumble",
+     "start": 10.0,
+     "end": 10.32
+    },
+    {
+     "id": "w28",
+     "text": "within",
+     "start": 10.48,
+     "end": 10.64
+    },
+    {
+     "id": "w29",
+     "text": "decades.",
+     "start": 10.76,
+     "end": 11.76
+    },
+    {
+     "id": "w30",
+     "text": "The",
+     "start": 11.84,
+     "end": 11.92
+    },
+    {
+     "id": "w31",
+     "text": "recipe",
+     "start": 12.16,
+     "end": 12.4
+    },
+    {
+     "id": "w32",
+     "text": "was",
+     "start": 12.48,
+     "end": 12.56
+    },
+    {
+     "id": "w33",
+     "text": "lime,",
+     "start": 12.64,
+     "end": 13.28
+    },
+    {
+     "id": "w34",
+     "text": "water,",
+     "start": 13.48,
+     "end": 13.76
+    },
+    {
+     "id": "w35",
+     "text": "and",
+     "start": 13.8,
+     "end": 13.84
+    },
+    {
+     "id": "w36",
+     "text": "volcanic",
+     "start": 13.96,
+     "end": 14.4
+    },
+    {
+     "id": "w37",
+     "text": "ash",
+     "start": 14.56,
+     "end": 14.8
+    },
+    {
+     "id": "w38",
+     "text": "from",
+     "start": 14.88,
+     "end": 14.96
+    },
+    {
+     "id": "w39",
+     "text": "near",
+     "start": 15.04,
+     "end": 15.12
+    },
+    {
+     "id": "w40",
+     "text": "Naples.",
+     "start": 15.2,
+     "end": 16.08
+    },
+    {
+     "id": "w41",
+     "text": "Inside",
+     "start": 16.36,
+     "end": 16.64
+    },
+    {
+     "id": "w42",
+     "text": "are",
+     "start": 16.72,
+     "end": 16.8
+    },
+    {
+     "id": "w43",
+     "text": "tiny",
+     "start": 16.88,
+     "end": 17.2
+    },
+    {
+     "id": "w44",
+     "text": "white",
+     "start": 17.28,
+     "end": 17.52
+    },
+    {
+     "id": "w45",
+     "text": "lumps",
+     "start": 17.6,
+     "end": 17.76
+    },
+    {
+     "id": "w46",
+     "text": "of",
+     "start": 17.84,
+     "end": 17.92
+    },
+    {
+     "id": "w47",
+     "text": "lime.",
+     "start": 18.0,
+     "end": 18.72
+    },
+    {
+     "id": "w48",
+     "text": "In",
+     "start": 18.79,
+     "end": 18.87
+    },
+    {
+     "id": "w49",
+     "text": "2023,",
+     "start": 18.95,
+     "end": 19.99
+    },
+    {
+     "id": "w50",
+     "text": "researchers",
+     "start": 20.07,
+     "end": 20.55
+    },
+    {
+     "id": "w51",
+     "text": "at",
+     "start": 20.63,
+     "end": 20.71
+    },
+    {
+     "id": "w52",
+     "text": "MIT",
+     "start": 20.79,
+     "end": 21.43
+    },
+    {
+     "id": "w53",
+     "text": "showed",
+     "start": 21.51,
+     "end": 21.83
+    },
+    {
+     "id": "w54",
+     "text": "they're",
+     "start": 21.91,
+     "end": 22.15
+    },
+    {
+     "id": "w55",
+     "text": "the",
+     "start": 22.23,
+     "end": 22.31
+    },
+    {
+     "id": "w56",
+     "text": "secret.",
+     "start": 22.51,
+     "end": 23.19
+    },
+    {
+     "id": "w57",
+     "text": "The",
+     "start": 23.23,
+     "end": 23.27
+    },
+    {
+     "id": "w58",
+     "text": "Romans",
+     "start": 23.35,
+     "end": 23.75
+    },
+    {
+     "id": "w59",
+     "text": "mixed",
+     "start": 23.83,
+     "end": 24.07
+    },
+    {
+     "id": "w60",
+     "text": "in",
+     "start": 24.19,
+     "end": 24.31
+    },
+    {
+     "id": "w61",
+     "text": "quicklime,",
+     "start": 24.47,
+     "end": 25.03
+    },
+    {
+     "id": "w62",
+     "text": "which",
+     "start": 25.11,
+     "end": 25.19
+    },
+    {
+     "id": "w63",
+     "text": "gets",
+     "start": 25.31,
+     "end": 25.43
+    },
+    {
+     "id": "w64",
+     "text": "hot",
+     "start": 25.51,
+     "end": 25.75
+    },
+    {
+     "id": "w65",
+     "text": "when",
+     "start": 25.79,
+     "end": 25.83
+    },
+    {
+     "id": "w66",
+     "text": "it",
+     "start": 25.91,
+     "end": 25.99
+    },
+    {
+     "id": "w67",
+     "text": "meets",
+     "start": 26.043,
+     "end": 26.15
+    },
+    {
+     "id": "w68",
+     "text": "water.",
+     "start": 26.23,
+     "end": 26.95
+    },
+    {
+     "id": "w69",
+     "text": "That",
+     "start": 27.07,
+     "end": 27.19
+    },
+    {
+     "id": "w70",
+     "text": "heat",
+     "start": 27.35,
+     "end": 27.59
+    },
+    {
+     "id": "w71",
+     "text": "left",
+     "start": 27.67,
+     "end": 27.83
+    },
+    {
+     "id": "w72",
+     "text": "lumps",
+     "start": 27.99,
+     "end": 28.23
+    },
+    {
+     "id": "w73",
+     "text": "of",
+     "start": 28.31,
+     "end": 28.39
+    },
+    {
+     "id": "w74",
+     "text": "lime",
+     "start": 28.55,
+     "end": 28.71
+    },
+    {
+     "id": "w75",
+     "text": "that",
+     "start": 28.83,
+     "end": 28.95
+    },
+    {
+     "id": "w76",
+     "text": "never",
+     "start": 29.11,
+     "end": 29.27
+    },
+    {
+     "id": "w77",
+     "text": "fully",
+     "start": 29.39,
+     "end": 29.51
+    },
+    {
+     "id": "w78",
+     "text": "dissolved.",
+     "start": 29.55,
+     "end": 30.47
+    },
+    {
+     "id": "w79",
+     "text": "Years",
+     "start": 30.63,
+     "end": 30.79
+    },
+    {
+     "id": "w80",
+     "text": "later,",
+     "start": 30.95,
+     "end": 31.35
+    },
+    {
+     "id": "w81",
+     "text": "a",
+     "start": 31.43,
+     "end": 31.51
+    },
+    {
+     "id": "w82",
+     "text": "crack",
+     "start": 31.59,
+     "end": 31.83
+    },
+    {
+     "id": "w83",
+     "text": "forms",
+     "start": 31.91,
+     "end": 32.23
+    },
+    {
+     "id": "w84",
+     "text": "and",
+     "start": 32.31,
+     "end": 32.39
+    },
+    {
+     "id": "w85",
+     "text": "runs",
+     "start": 32.55,
+     "end": 32.71
+    },
+    {
+     "id": "w86",
+     "text": "straight",
+     "start": 32.91,
+     "end": 33.11
+    },
+    {
+     "id": "w87",
+     "text": "into",
+     "start": 33.23,
+     "end": 33.35
+    },
+    {
+     "id": "w88",
+     "text": "a",
+     "start": 33.43,
+     "end": 33.51
+    },
+    {
+     "id": "w89",
+     "text": "lump.",
+     "start": 33.59,
+     "end": 34.15
+    },
+    {
+     "id": "w90",
+     "text": "Water",
+     "start": 34.23,
+     "end": 34.55
+    },
+    {
+     "id": "w91",
+     "text": "seeps",
+     "start": 34.59,
+     "end": 34.79
+    },
+    {
+     "id": "w92",
+     "text": "in",
+     "start": 34.87,
+     "end": 35.11
+    },
+    {
+     "id": "w93",
+     "text": "and",
+     "start": 35.15,
+     "end": 35.19
+    },
+    {
+     "id": "w94",
+     "text": "dissolves",
+     "start": 35.23,
+     "end": 35.67
+    },
+    {
+     "id": "w95",
+     "text": "the",
+     "start": 35.75,
+     "end": 35.83
+    },
+    {
+     "id": "w96",
+     "text": "lime.",
+     "start": 35.99,
+     "end": 36.55
+    },
+    {
+     "id": "w97",
+     "text": "That",
+     "start": 36.67,
+     "end": 36.79
+    },
+    {
+     "id": "w98",
+     "text": "calcium-rich",
+     "start": 36.87,
+     "end": 37.59
+    },
+    {
+     "id": "w99",
+     "text": "water",
+     "start": 37.67,
+     "end": 37.99
+    },
+    {
+     "id": "w100",
+     "text": "turns",
+     "start": 38.11,
+     "end": 38.31
+    },
+    {
+     "id": "w101",
+     "text": "into",
+     "start": 38.39,
+     "end": 38.47
+    },
+    {
+     "id": "w102",
+     "text": "calcium",
+     "start": 38.59,
+     "end": 38.95
+    },
+    {
+     "id": "w103",
+     "text": "carbonate",
+     "start": 39.03,
+     "end": 39.43
+    },
+    {
+     "id": "w104",
+     "text": "crystals,",
+     "start": 39.51,
+     "end": 40.23
+    },
+    {
+     "id": "w105",
+     "text": "which",
+     "start": 40.35,
+     "end": 40.47
+    },
+    {
+     "id": "w106",
+     "text": "grow",
+     "start": 40.59,
+     "end": 40.71
+    },
+    {
+     "id": "w107",
+     "text": "across",
+     "start": 40.79,
+     "end": 41.11
+    },
+    {
+     "id": "w108",
+     "text": "the",
+     "start": 41.15,
+     "end": 41.19
+    },
+    {
+     "id": "w109",
+     "text": "gap",
+     "start": 41.27,
+     "end": 41.51
+    },
+    {
+     "id": "w110",
+     "text": "until",
+     "start": 41.63,
+     "end": 41.75
+    },
+    {
+     "id": "w111",
+     "text": "the",
+     "start": 41.79,
+     "end": 41.83
+    },
+    {
+     "id": "w112",
+     "text": "crack",
+     "start": 41.91,
+     "end": 42.15
+    },
+    {
+     "id": "w113",
+     "text": "is",
+     "start": 42.23,
+     "end": 42.31
+    },
+    {
+     "id": "w114",
+     "text": "sealed.",
+     "start": 42.39,
+     "end": 43.11
+    },
+    {
+     "id": "w115",
+     "text": "In",
+     "start": 43.15,
+     "end": 43.19
+    },
+    {
+     "id": "w116",
+     "text": "the",
+     "start": 43.27,
+     "end": 43.31
+    },
+    {
+     "id": "w117",
+     "text": "lab,",
+     "start": 43.35,
+     "end": 43.99
+    },
+    {
+     "id": "w118",
+     "text": "cracked",
+     "start": 44.03,
+     "end": 44.31
+    },
+    {
+     "id": "w119",
+     "text": "samples",
+     "start": 44.39,
+     "end": 44.79
+    },
+    {
+     "id": "w120",
+     "text": "sealed",
+     "start": 44.95,
+     "end": 45.11
+    },
+    {
+     "id": "w121",
+     "text": "in",
+     "start": 45.15,
+     "end": 45.19
+    },
+    {
+     "id": "w122",
+     "text": "about",
+     "start": 45.35,
+     "end": 45.51
+    },
+    {
+     "id": "w123",
+     "text": "two",
+     "start": 45.59,
+     "end": 45.75
+    },
+    {
+     "id": "w124",
+     "text": "weeks.",
+     "start": 45.83,
+     "end": 46.63
+    },
+    {
+     "id": "w125",
+     "text": "Samples",
+     "start": 46.79,
+     "end": 46.95
+    },
+    {
+     "id": "w126",
+     "text": "made",
+     "start": 47.03,
+     "end": 47.19
+    },
+    {
+     "id": "w127",
+     "text": "without",
+     "start": 47.35,
+     "end": 47.51
+    },
+    {
+     "id": "w128",
+     "text": "quicklime",
+     "start": 47.59,
+     "end": 48.15
+    },
+    {
+     "id": "w129",
+     "text": "never",
+     "start": 48.31,
+     "end": 48.55
+    },
+    {
+     "id": "w130",
+     "text": "healed.",
+     "start": 48.63,
+     "end": 49.51
+    },
+    {
+     "id": "w131",
+     "text": "In",
+     "start": 49.55,
+     "end": 49.59
+    },
+    {
+     "id": "w132",
+     "text": "the",
+     "start": 49.67,
+     "end": 49.75
+    },
+    {
+     "id": "w133",
+     "text": "sea,",
+     "start": 49.83,
+     "end": 50.31
+    },
+    {
+     "id": "w134",
+     "text": "there's",
+     "start": 50.35,
+     "end": 50.47
+    },
+    {
+     "id": "w135",
+     "text": "a",
+     "start": 50.55,
+     "end": 50.63
+    },
+    {
+     "id": "w136",
+     "text": "second",
+     "start": 50.75,
+     "end": 50.87
+    },
+    {
+     "id": "w137",
+     "text": "trick.",
+     "start": 50.95,
+     "end": 51.51
+    },
+    {
+     "id": "w138",
+     "text": "Seawater",
+     "start": 51.75,
+     "end": 52.31
+    },
+    {
+     "id": "w139",
+     "text": "soaks",
+     "start": 52.35,
+     "end": 52.63
+    },
+    {
+     "id": "w140",
+     "text": "through",
+     "start": 52.71,
+     "end": 52.79
+    },
+    {
+     "id": "w141",
+     "text": "the",
+     "start": 52.83,
+     "end": 52.87
+    },
+    {
+     "id": "w142",
+     "text": "wall",
+     "start": 52.95,
+     "end": 53.19
+    },
+    {
+     "id": "w143",
+     "text": "and",
+     "start": 53.27,
+     "end": 53.35
+    },
+    {
+     "id": "w144",
+     "text": "reacts",
+     "start": 53.55,
+     "end": 53.79
+    },
+    {
+     "id": "w145",
+     "text": "with",
+     "start": 53.83,
+     "end": 53.91
+    },
+    {
+     "id": "w146",
+     "text": "the",
+     "start": 53.95,
+     "end": 53.99
+    },
+    {
+     "id": "w147",
+     "text": "ash.",
+     "start": 54.15,
+     "end": 54.67
+    },
+    {
+     "id": "w148",
+     "text": "New",
+     "start": 54.87,
+     "end": 55.03
+    },
+    {
+     "id": "w149",
+     "text": "crystals",
+     "start": 55.11,
+     "end": 55.51
+    },
+    {
+     "id": "w150",
+     "text": "grow",
+     "start": 55.59,
+     "end": 55.75
+    },
+    {
+     "id": "w151",
+     "text": "in",
+     "start": 55.79,
+     "end": 55.83
+    },
+    {
+     "id": "w152",
+     "text": "the",
+     "start": 55.91,
+     "end": 55.99
+    },
+    {
+     "id": "w153",
+     "text": "pores",
+     "start": 56.03,
+     "end": 56.39
+    },
+    {
+     "id": "w154",
+     "text": "and",
+     "start": 56.47,
+     "end": 56.55
+    },
+    {
+     "id": "w155",
+     "text": "lock",
+     "start": 56.63,
+     "end": 56.87
+    },
+    {
+     "id": "w156",
+     "text": "the",
+     "start": 56.95,
+     "end": 57.03
+    },
+    {
+     "id": "w157",
+     "text": "concrete",
+     "start": 57.15,
+     "end": 57.43
+    },
+    {
+     "id": "w158",
+     "text": "together.",
+     "start": 57.51,
+     "end": 57.91
+    },
+    {
+     "id": "w159",
+     "text": "Modern",
+     "start": 58.47,
+     "end": 58.79
+    },
+    {
+     "id": "w160",
+     "text": "concrete",
+     "start": 58.91,
+     "end": 59.27
+    },
+    {
+     "id": "w161",
+     "text": "hides",
+     "start": 59.35,
+     "end": 59.67
+    },
+    {
+     "id": "w162",
+     "text": "steel",
+     "start": 59.79,
+     "end": 59.91
+    },
+    {
+     "id": "w163",
+     "text": "bars",
+     "start": 60.07,
+     "end": 60.31
+    },
+    {
+     "id": "w164",
+     "text": "inside.",
+     "start": 60.39,
+     "end": 61.19
+    },
+    {
+     "id": "w165",
+     "text": "When",
+     "start": 61.27,
+     "end": 61.35
+    },
+    {
+     "id": "w166",
+     "text": "water",
+     "start": 61.47,
+     "end": 61.59
+    },
+    {
+     "id": "w167",
+     "text": "reaches",
+     "start": 61.67,
+     "end": 61.91
+    },
+    {
+     "id": "w168",
+     "text": "the",
+     "start": 61.99,
+     "end": 62.07
+    },
+    {
+     "id": "w169",
+     "text": "steel,",
+     "start": 62.15,
+     "end": 62.71
+    },
+    {
+     "id": "w170",
+     "text": "it",
+     "start": 62.79,
+     "end": 62.87
+    },
+    {
+     "id": "w171",
+     "text": "rusts.",
+     "start": 62.95,
+     "end": 63.83
+    },
+    {
+     "id": "w172",
+     "text": "Rust",
+     "start": 63.87,
+     "end": 64.23
+    },
+    {
+     "id": "w173",
+     "text": "takes",
+     "start": 64.31,
+     "end": 64.47
+    },
+    {
+     "id": "w174",
+     "text": "up",
+     "start": 64.55,
+     "end": 64.71
+    },
+    {
+     "id": "w175",
+     "text": "more",
+     "start": 64.79,
+     "end": 64.87
+    },
+    {
+     "id": "w176",
+     "text": "space",
+     "start": 64.95,
+     "end": 65.27
+    },
+    {
+     "id": "w177",
+     "text": "than",
+     "start": 65.35,
+     "end": 65.43
+    },
+    {
+     "id": "w178",
+     "text": "steel,",
+     "start": 65.51,
+     "end": 66.07
+    },
+    {
+     "id": "w179",
+     "text": "so",
+     "start": 66.15,
+     "end": 66.23
+    },
+    {
+     "id": "w180",
+     "text": "it",
+     "start": 66.31,
+     "end": 66.39
+    },
+    {
+     "id": "w181",
+     "text": "splits",
+     "start": 66.47,
+     "end": 66.79
+    },
+    {
+     "id": "w182",
+     "text": "the",
+     "start": 66.83,
+     "end": 66.87
+    },
+    {
+     "id": "w183",
+     "text": "concrete",
+     "start": 66.95,
+     "end": 67.35
+    },
+    {
+     "id": "w184",
+     "text": "from",
+     "start": 67.39,
+     "end": 67.43
+    },
+    {
+     "id": "w185",
+     "text": "the",
+     "start": 67.51,
+     "end": 67.59
+    },
+    {
+     "id": "w186",
+     "text": "inside.",
+     "start": 67.67,
+     "end": 68.55
+    },
+    {
+     "id": "w187",
+     "text": "Roman",
+     "start": 68.63,
+     "end": 68.87
+    },
+    {
+     "id": "w188",
+     "text": "concrete",
+     "start": 68.95,
+     "end": 69.43
+    },
+    {
+     "id": "w189",
+     "text": "had",
+     "start": 69.51,
+     "end": 69.67
+    },
+    {
+     "id": "w190",
+     "text": "no",
+     "start": 69.75,
+     "end": 69.83
+    },
+    {
+     "id": "w191",
+     "text": "steel",
+     "start": 69.99,
+     "end": 70.23
+    },
+    {
+     "id": "w192",
+     "text": "to",
+     "start": 70.31,
+     "end": 70.39
+    },
+    {
+     "id": "w193",
+     "text": "rust.",
+     "start": 70.47,
+     "end": 71.27
+    },
+    {
+     "id": "w194",
+     "text": "Would",
+     "start": 71.35,
+     "end": 71.43
+    },
+    {
+     "id": "w195",
+     "text": "you",
+     "start": 71.51,
+     "end": 71.59
+    },
+    {
+     "id": "w196",
+     "text": "trust",
+     "start": 71.71,
+     "end": 71.83
+    },
+    {
+     "id": "w197",
+     "text": "Roman",
+     "start": 71.91,
+     "end": 72.23
+    },
+    {
+     "id": "w198",
+     "text": "concrete",
+     "start": 72.31,
+     "end": 72.63
+    },
+    {
+     "id": "w199",
+     "text": "for",
+     "start": 72.71,
+     "end": 72.79
+    },
+    {
+     "id": "w200",
+     "text": "your",
+     "start": 72.87,
+     "end": 73.03
+    },
+    {
+     "id": "w201",
+     "text": "driveway?",
+     "start": 73.07,
+     "end": 73.83
+    },
+    {
+     "id": "w202",
+     "text": "Tell",
+     "start": 73.91,
+     "end": 73.99
+    },
+    {
+     "id": "w203",
+     "text": "me",
+     "start": 74.03,
+     "end": 74.07
+    },
+    {
+     "id": "w204",
+     "text": "in",
+     "start": 74.11,
+     "end": 74.15
+    },
+    {
+     "id": "w205",
+     "text": "the",
+     "start": 74.19,
+     "end": 74.23
+    },
+    {
+     "id": "w206",
+     "text": "comments.",
+     "start": 74.31,
+     "end": 75.03
+    }
+   ]
+  }
+ ]
+}

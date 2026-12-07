@@ -355,3 +355,10 @@
 - Nexlev youtube_search shorts US by views "inca grass rope bridge": 597K (uCx5aF5L2LI), 216K (VayqdmHyi-8), 101K, 85K, 29K, 27K, 20K; rest 0.1-12K.
 - Nexlev faceless_outliers_videos "Inca rope bridge woven from grass...": "This Bridge Holds Together Without a Single Nail!" 2.9M (2,419x, 26 Nov 2026); ancient-bridge listicles 230-406K (PT/RU).
 - Nexlev get_video_transcript: VayqdmHyi-8 ok (structure in format-scan.md); uCx5aF5L2LI none.
+
+## 7 Dec 2026 cloud ~13:25 UTC — 3d-122 roman-concrete-3d (Nexlev only, vidIQ paused)
+- Nexlev youtube_search shorts US by views "roman concrete self healing": SciShow Wc7Q2UJ3WtE 22M, Id-iFDSGRF8 19K, rest 0.2-3.9K.
+- Nexlev youtube_search shorts US by views "why roman concrete lasts longer than modern concrete": 0MD367oN764 480K (REF), mZ6eb6Deh8M 739K, jUkPZSWcDaM 195K, yrq5kxcz1go 62K, NJsqdXa7y04 46K, AR8_bHFmwKw 32K.
+- Nexlev faceless_outliers_videos semantic (Roman concrete, ash, lime clasts, harbor): ES long rsZ0LewuGog 251K (239x), Roman aqueducts Short 4GgupBU1NB0 3.58M (298x), concrete-crack "spray" long 162K (3,644x).
+- Nexlev get_video_transcript 0MD367oN764 (structure in format-scan.md).
+- Web (facts): MIT News 2023 + Science Advances (hot mixing), Utah/LBL 2017 + American Mineralogist (seawater Al-tobermorite), History.com, Smithsonian, Imperial College (rebar corrosion); WebFetch not used (blocked hosts).
