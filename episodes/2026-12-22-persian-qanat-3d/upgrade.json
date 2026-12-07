@@ -1,0 +1,13 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "Sand": {"tex": "coast_sand_01", "scale": 0.3, "dirt": 0.2},
+  "SoilCut": {"tex": "excavated_soil_wall", "scale": 0.6, "dirt": 0.2},
+  "MountainRock": {"tex": "aerial_rocks_02", "scale": 0.05, "dirt": 0.1},
+  "MudBrick": {"tex": "brown_mud_dry", "scale": 0.8, "dirt": 0.3},
+  "RoughWood": {"tex": "rough_wood", "scale": 2.0, "dirt": 0.3},
+  "WetField": {"tex": "brown_mud_dry", "scale": 0.5, "dirt": 0.4, "bright": 0.6}
+ },
+ "sun": {"lat": 34.35, "lon": 58.68, "utc": 3.5, "month": 10, "day": 10, "hour": 16.5, "energy": 3.2},
+ "shake": [[0.0, 1.8, 0.3, "THE_CLOSEUP"], [41.3, 42.5, 0.6, "THE_CLOSEUP"]]
+}
