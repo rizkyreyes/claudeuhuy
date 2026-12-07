@@ -11,7 +11,7 @@ const STYLES = {
 const ep = path.resolve(process.argv[2]);
 const slug = path.basename(ep).split("-").slice(3).join("-");
 const pick = fs.existsSync(path.join(ep, "typo.txt")) ? fs.readFileSync(path.join(ep, "typo.txt"), "utf8").trim() : null;
-const rot = ["doc", "blueprint", "round"];
+const rot = ["blueprint", "round"];   // doc dropped (Rizky 7 Dec: not a fan)
 const name = STYLES[pick] ? pick : rot[[...slug].reduce((a, c) => a + c.charCodeAt(0), 0) % rot.length];
 const s = STYLES[name];
 let src = fs.readFileSync(path.join(ep, "timeline.js"), "utf8");
