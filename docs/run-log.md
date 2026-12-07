@@ -1684,3 +1684,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 
 ## 2026-12-07 (laptop) roman-roads-3d
 - Approved cover undefined, scheduled for Thu 17 Dec 2026 PM: TikTok undefined, YT undefined, IG undefined. 
+
+## 2026-12-07 (laptop) well-pressure-tank-3d
+- Approved cover undefined, scheduled for Tue 15 Dec 2026 PM: TikTok undefined, YT undefined, IG undefined. 
