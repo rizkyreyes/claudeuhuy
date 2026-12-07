@@ -1,0 +1,11 @@
+{
+ "unit_m": 0.01,
+ "materials": {
+  "RockCliff": {"tex": "rock_wall_08", "scale": 0.25, "dirt": 0.3},
+  "StoneBase": {"tex": "rock_wall_08", "scale": 1.2, "dirt": 0.35},
+  "StudioTable": {"tex": "rough_wood", "scale": 1.5, "dirt": 0.2},
+  "CenteringWood": {"tex": "rough_wood", "scale": 2.0, "dirt": 0.3}
+ },
+ "sun": {"lat": -14.38, "lon": -71.48, "utc": -5, "month": 6, "day": 12, "hour": 15.5, "energy": 3.4},
+ "shake": [[0.0, 1.8, 0.3, "THE_CLOSEUP"], [70.3, 71.6, 0.6, "THE_CLOSEUP"]]
+}

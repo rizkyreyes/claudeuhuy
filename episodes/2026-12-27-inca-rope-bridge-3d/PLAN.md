@@ -1,0 +1,30 @@
+# PLAN: inca-rope-bridge-3d (3d-121), "In Peru, people still cross a river gorge on a bridge made of grass."
+VO take 1 (one ElevenLabs take, 84.64 s) edited without re-recording: 5 phrases cut at real silences + silent pauses capped (energy-based, no speech touched) -> 74.28 s, 223 words. Offset 0.30 s, video ~75.4 s, 30 fps, 1080x1920. Cues = words of the take (timeline.json `cues`; auto names = word, word2, ...). Note: v4 word timestamps run ~0.1-0.4 s late; cues land on or just after the word.
+Sets (1 unit = 1 cm, illustrative, NOT to scale, no people, no animals, no brands, no text in 3D):
+- GORGE (x = -9000..9000): river gorge (river at z = -2580), Inca stone bases at x = +-1600, six grass cables (4 floor + 2 handrails; each cable = left + right half curve, points baked per frame), side weaving cords, deck cords, four adobe villages, distant snow peaks. States: built -> dragged across -> tied -> floor -> handrails -> woven from both ends -> aged -> cut loose (hangs down the right cliff) -> dropped in the river -> 2020 old grey bridge -> 2021 collapse (halves hang down both cliffs) -> rebuilt (CTA).
+- ROAD (x = 200000): mountains with Inca road lines; 28 gold bridges pop on in 0.9 s ("hundreds").
+- ARCH (x = 30000): what-if. 11 voussoirs placed from both sides on a red ghost centering whose posts reach down into the void; centering vanishes, the incomplete arch falls (rigid body); a rope drops into a catenary and glows.
+- STUDIO (x = 50000): ichu clump -> harvested bundle pounded 3x by a stone (dust) -> two-strand cord grows out (bevel_factor_end) -> runs 70 m along gold 10 m ticks.
+- EXPLODE (x = 70000): 7 cords converge + twist -> helical rope; 2 more ropes slide in; 3 ropes converge + turn -> braided cable (cyan end ring) -> six cables.
+- STRENGTH (x = 90000): one blade with a tiny weight snaps (red); cable end face: thousands of fibre cells light gold from the centre; cable between stone posts takes a hanging stone block.
+Colours: gold = the Inca fix / load shared / tie points, cyan = section ring, red = danger (falls, cut, snap, centering that can't stand).
+
+| # | t (s) | cue word | job | hero (3D) | type on screen | SFX |
+|---|---|---|---|---|---|---|
+| 1 | 0.0-4.9 | in / grass | HOOK: claim, moves in frame 1 | POV on the deck looking across (handheld 0-1.8 s), pull back to the gorge and the river far below | "A BRIDGE MADE OF GRASS" at "bridge" (GRASS gold) | wind bed, rope creak, whoosh |
+| 2 | 4.9-11.0 | its / falls | name + stake | from the river looking up at the bridge; cut to wide side view; at "falls" the cables flash red | "Q'ESWACHAKA" slam; label LAST INCA ROPE BRIDGE; red "NO REBUILD = IT FALLS" at "nobody" | impact, deny thud |
+| 3 | 11.0-13.8 | the2 / this | scale | Inca road over the mountains, gold bridges pop on one by one | "HUNDREDS OF BRIDGES" (counter feel, no number) | ticks x8, riser |
+| 4 | 13.8-18.7 | a3 / hangs | why rope, not stone | arch stones placed on a red centering whose posts go down into nothing; centering vanishes, the half-built arch falls (rigid); a rope drops into a curve, glows gold | red "NEEDS SUPPORT", "ROPE JUST HANGS" | stone clacks, crumble, whoosh, ping |
+| 5 | 18.7-28.3 | it4 / feet | grass -> cord | ichu clump; bundle pounded 3x (dust); cord twists out of the bundle; long run along 10 m ticks | label ICHU GRASS; "POUND / TWIST" pops on hits; counter "200+ FT" | 3 thuds, rope twist creak, ticks |
+| 6 | 28.3-33.7 | the3 / cables | cord -> rope -> cable | 7 cords converge and twist into a rope; 3 ropes slide in, braid into a cable; six cables | labels CORDS / ROPE / CABLE; "x6 CABLES" | twist creaks, whoosh, impact on "six" |
+| 7 | 33.7-40.9 | one / pounds | strength from numbers | one blade snaps (red); fibre end face lights gold from the centre; a stone block hangs from the cable | red "WEAK"; "THOUSANDS SHARE THE LOAD"; counter "4,000 LB" | snap + deny, shimmer, heavy thud, creak |
+| 8 | 40.9-45.6 | villagers / sides | pull across + tie | cables dragged across the gorge, hanging loose; gold rings flash at the left then the right stone base | "PULLED BY HAND"; label STONE BASE (both) | rope drag, ping x2 |
+| 9 | 45.6-49.7 | the7 / handrails | floor + rails | floor cables tighten, deck cords appear; handrails rise | labels FLOOR / HANDRAILS (tracked) | creak, pop x2 |
+| 10 | 49.7-55.7 | two2 / middle | weave | two gold fronts run from the ends to the middle, side cords appear behind them; flash where they meet | label MASTER BUILDERS (x2); "MEET IN THE MIDDLE" | ticks with the fronts, ping |
+| 11 | 55.7-59.0 | four2 / days | community | wide golden aerial: four villages glow one by one | "4 COMMUNITIES" + counter "3 DAYS" | pop x4, impact |
+| 12 | 59.0-64.9 | but / river2 | why rebuild | close on the cable going grey; red flash at the base, the bridge swings down the cliff, drops into the river (splash particles) | "GRASS DOESN'T LAST"; "EVERY JUNE" (gold); red "CUT LOOSE" | rope snap, whoosh, splash |
+| 13 | 64.9-71.4 | in4 / collapsed | proof of the stake | old grey bridge sags; at "bridge4" it breaks in the middle, halves fall against both cliffs (shake) | counter "2020" + red "SKIPPED"; "MARCH 2021"; red "COLLAPSED" | low drone, creak, snap + crash |
+| 14 | 71.4-75.4 | would / comments | CTA | rebuilt fresh bridge, slow pull-out over the gorge | question "WOULD YOU CROSS IT?" + "TELL ME IN THE COMMENTS"; "NEXT: HEAT FROM YOUR FLOOR" last 2 s (next row 3d-93 radiant-floor-heat-3d) | pop + ping, pad out |
+
+Gates: hook moves in frame 1 (handheld POV on the deck); stake in sentence 2 ("if nobody rebuilds it, it falls"); spoken numbers on screen: 200+ FT, 4,000 LB, 3 DAYS, 2020, MARCH 2021 (four communities = "4 COMMUNITIES"); no dead air > 1.2 s (longest VO pause 0.40 s); camera cuts every 2-6 s.
+fx: hdri (sunrise, light only), glare (gold glows), particles (pound dust, splash, break dust), rigid (arch voussoirs), scatter (ichu tufts on the plateaus), Cycles. Mantaflow not used (river is far below; animated water reads better). Shake: opener 0-1.8 s and the collapse 70.3-71.6 s only (upgrade.json).
