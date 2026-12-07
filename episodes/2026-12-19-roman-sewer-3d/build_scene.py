@@ -721,11 +721,13 @@ def noise_mat(name, c1, c2, scale, rough=0.8, bump=0.0, detail=8.0):
 def flow_water(name, deep, glow_rgb, strength, axis="Y", speed=60.0, sign=1.0, keys=None):
     """dark glossy water with bright streaks that drift along an axis (Mapping location keyed linear over the whole video)."""
     m, nt, b = new_mat(name); N, L = nt.nodes, nt.links
-    b.inputs["Base Color"].default_value = (*deep, 1); b.inputs["Roughness"].default_value = 0.06
+    b.inputs["Base Color"].default_value = (*deep, 1); b.inputs["Roughness"].default_value = 0.04
     tc = N.new("ShaderNodeTexCoord"); mp = N.new("ShaderNodeMapping"); L.new(tc.outputs["Object"], mp.inputs["Vector"])
     mp.inputs["Scale"].default_value = (0.012, 0.004, 0.012) if axis == "Y" else (0.004, 0.012, 0.012)
-    nz = N.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 3.0; nz.inputs["Detail"].default_value = 6.0; L.new(mp.outputs[0], nz.inputs["Vector"])
-    cr = N.new("ShaderNodeValToRGB"); cr.color_ramp.elements[0].position = 0.52; cr.color_ramp.elements[1].position = 0.72; L.new(nz.outputs["Fac"], cr.inputs[0])
+    nz = N.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 7.0; nz.inputs["Detail"].default_value = 8.0; L.new(mp.outputs[0], nz.inputs["Vector"])
+    try: nz.inputs["Distortion"].default_value = 1.5
+    except Exception: pass
+    cr = N.new("ShaderNodeValToRGB"); cr.color_ramp.elements[0].position = 0.60; cr.color_ramp.elements[1].position = 0.70; L.new(nz.outputs["Fac"], cr.inputs[0])
     b.inputs["Emission Color"].default_value = (*glow_rgb, 1)
     sv = N.new("ShaderNodeValue"); sv.outputs[0].default_value = strength
     if keys: keyval(sv.outputs[0], keys)
@@ -820,14 +822,14 @@ M_CERAMIC, _ = noise_mat("Terracotta", (0.62, 0.32, 0.18), (0.70, 0.40, 0.24), 0
 M_SPONGE, _ = noise_mat("Sponge", (0.72, 0.58, 0.32), (0.58, 0.44, 0.22), 0.6, rough=0.95, bump=0.8)
 M_CYP, _ = noise_mat("Cypress", (0.06, 0.13, 0.06), (0.10, 0.18, 0.08), 0.05, rough=0.9)
 M_ROCK, _ = noise_mat("Rock", (0.42, 0.40, 0.36), (0.52, 0.50, 0.45), 0.05, rough=0.9, bump=0.4)
-M_WATER, SV_WATER = flow_water("WaterFlow", (0.02, 0.07, 0.08), CYAN, 3.0, "Y", speed=80.0)
-M_WATERX, SV_WATERX = flow_water("WaterFlowX", (0.02, 0.07, 0.08), CYAN, 2.5, "X", speed=80.0)
+M_WATER, SV_WATER = flow_water("WaterFlow", (0.035, 0.13, 0.14), CYAN, 1.6, "Y", speed=80.0)
+M_WATERX, SV_WATERX = flow_water("WaterFlowX", (0.035, 0.13, 0.14), CYAN, 1.6, "X", speed=80.0)
 M_RIVER, SV_RIVER = flow_water("RiverWater", (0.04, 0.10, 0.09), (0.40, 0.85, 0.80), 1.2, "Y", speed=40.0)
 M_BEAD, B_BEAD = emit_mat("WaterBead", CYAN, 6.0)
 M_WASTE, B_WASTE = emit_mat("WasteBead", (0.55, 0.30, 0.10), 2.5)
 M_WASTE_S, _ = mat("WasteSplat", (0.20, 0.12, 0.05), rough=0.3)
 M_GOLDG, MX_GOLDG = ghost("GhostGold", GOLD, 0.22, 3.0)
-M_REDG, MX_REDG = ghost("GhostRed", RED, 0.35, 4.0)
+M_REDG, MX_REDG = ghost("GhostRed", RED, 0.5, 2.2)
 M_RED, B_RED = emit_mat("RedLine", RED, 8.0)
 M_GOLDE, B_GOLDE = emit_mat("GoldGlow", GOLD, 6.0)
 M_LAMP, _ = emit_mat("LanternFlame", (1.0, 0.62, 0.25), 25.0)
@@ -889,9 +891,13 @@ TOP_PTS = [(-R_OUT, SPR), (-R_OUT, Z_ST), (R_OUT, Z_ST), (R_OUT, SPR)] + arch_ou
 SOIL_TOP = prism_xz("SoilTop", TOP_PTS, 0, LEN, M_SOIL)
 SOIL_L = box("SoilL", -SOIL_W, -R_OUT, 0, LEN, -45, Z_ST, M_SOIL)
 SOIL_R = box("SoilR", R_OUT, SOIL_W, 0, LEN, -45, Z_ST, M_SOIL)
-box("SoilBelow", -SOIL_W, SOIL_W, 0, LEN, -400, -45, M_SOIL)
+box("SoilBelow", -SOIL_W, SOIL_W, 0, LEN, -2500, -45, M_SOIL)
+box("SoilFar", -20000, 20000, LEN, 90000, -2500, SPR - 2, M_SOIL)
 OPEN_L = box("OpenGroundL", -SOIL_W, -R_OUT, 0, LEN, -45, SPR, M_SOIL)
 OPEN_R = box("OpenGroundR", R_OUT, SOIL_W, 0, LEN, -45, SPR, M_SOIL)
+FARG = plane("OpenGrassFar", -20000, 20000, LEN, 90000, SPR + 2, M_GRASS); windows(FARG, [(T_AT - 0.02, T_BUILT + 0.5)])
+FARS = box("CityFarGround", -20000, 20000, LEN, 90000, SPR, Z_ST + 18, M_PAVE); windows(FARS, FIN_WIN + [(T_CITY - 0.02, DUR + 1)])
+bake_fn(FARS, "location", 2, lambda t: 0.0 if t < T_AT else drop(t, T_CITY, h=300.0, d=0.35))
 for o in (OPEN_L, OPEN_R): windows(o, [(T_AT - 0.02, T_BUILT + 0.5)])
 for o in (SOIL_L, SOIL_R, SOIL_TOP):
     windows(o, FIN_WIN + [(T_BUILT - 0.02, DUR + 1)])
@@ -901,7 +907,7 @@ bake_fn(SOIL_TOP, "location", 2, lambda t: 0.0 if t < T_AT else drop(t, T_BUILT 
 # open-channel grass edge + two little footbridges
 GRASS_EDGE = []
 for s in (-1, 1):
-    g = box(f"OpenGrass{s}", s * R_OUT, s * SOIL_W, 0, LEN, SPR, SPR + 4, M_GRASS); windows(g, [(T_AT - 0.02, T_BUILT + 0.5)]); GRASS_EDGE.append(g)
+    g = box(f"OpenGrass{s}", s * R_OUT, s * 20000, 0, LEN, SPR, SPR + 4, M_GRASS); windows(g, [(T_AT - 0.02, T_BUILT + 0.5)]); GRASS_EDGE.append(g)
 BRIDGES = []
 for k, (yb, tb) in enumerate(((420.0, cue("crossed")), (1500.0, cue("bridges")))):
     bm = bmesh.new()
@@ -932,8 +938,6 @@ WASTE_B = []
 for k, x in enumerate((-90, -30, 40, 100)):
     WASTE_B += beads(f"WasteDrain{k}", BY_(x), 14, 6.0, M_WASTE, [(cue("waste") - 0.35, cue("forum"))], 120.0)
 HOOK_B = []
-for k, x in enumerate((-110, -40, 30, 95)):
-    HOOK_B += beads(f"HookBead{k}", BY_(x), 18, 3.2, M_BEAD, [(0, cue("forum")), (cue("one") - 0.02, cue("would"))], 150.0)
 # hay wagon ghost (size proof): bed, 4 wheels, hay mound; slides toward the cut face
 WAG = empty("WagonGhost", (0, 0, 0))
 bm = bmesh.new()
@@ -965,13 +969,13 @@ T_BOAT = cue("one") - 0.05
 bake_loc(BOAT, lambda t: (0.0, 2700.0 + 230.0 * max(0.0, t - T_BOAT), 3.0 * math.sin(2.1 * t)))
 bake_rot(BOAT, lambda t: (0.012 * math.sin(1.7 * t), 0.02 * math.sin(2.3 * t), 0.0))
 for o in [BOAT] + list(BOAT.children_recursive): windows(o, [(T_BOAT - 0.02, cue("would"))])
-light_keys(lamp_d, [(0, 0.0), (T_BOAT - 0.04, 0.0), (T_BOAT, 9.0e4), (cue("would") - 0.04, 9.0e4), (cue("would"), 0.0)])
+light_keys(lamp_d, [(0, 0.0), (T_BOAT - 0.04, 0.0), (T_BOAT, 2.0e6), (cue("would") - 0.04, 2.0e6), (cue("would"), 0.0)])
 # tunnel light: soft warm strips along the springline + cyan glow off the water
 for k in range(7):
     yk = 600.0 + 950.0 * k
-    point(f"TunWarm{k}", (0, yk, 300), 1.6e5, (1.0, 0.78, 0.55), 40.0)
+    point(f"TunWarm{k}", (0, yk, 250), 2.2e6, (1.0, 0.78, 0.55), 40.0)
 for k in range(5):
-    point(f"TunCyan{k}", (0, 900 + 1300 * k, ZW + 20), 5.0e4, (0.35, 0.9, 1.0), 60.0)
+    point(f"TunCyan{k}", (0, 900 + 1300 * k, ZW + 25), 1.5e5, (0.35, 0.9, 1.0), 60.0)
 
 # =====================================================================================================
 # VAL: the Forum valley (x = 40000)
@@ -993,6 +997,12 @@ for j in range(NYg + 1):
 for j in range(NYg):
     for i in range(NXg): bm.faces.new((grid[j][i], grid[j][i + 1], grid[j + 1][i + 1], grid[j + 1][i]))
 TERRAIN = mesh_obj("ValleyGround", bm, M_GROUND)
+plane("ValleyFar", VX - 30000, VX + 30000, Y1g - 50, 120000, -30, M_GRASS)
+M_HILL, _ = noise_mat("DistantHills", (0.30, 0.30, 0.20), (0.22, 0.26, 0.15), 0.0003, rough=0.9)
+for k in range(8):
+    hb = bmesh.new(); bmesh.ops.create_icosphere(hb, subdivisions=3, radius=1.0)
+    for v in hb.verts: v.co = Vector((v.co.x * random.uniform(9000, 16000), v.co.y * 5000, max(-0.2, v.co.z) * random.uniform(2000, 4200)))
+    o = mesh_obj(f"DistHill{k}", hb, M_HILL); o.location = (VX - 28000 + k * 8000 + random.uniform(-2000, 2000), 40000 + random.uniform(-5000, 5000), 0)
 try: TERRAIN.data.shade_smooth()
 except Exception: pass
 # pond in the valley floor (the lowest point between the hills)
@@ -1001,7 +1011,7 @@ PZ, PX, PY = best
 POND = obj_from("ValleyPond", sphere_mesh("PondM", 1.0, 3), M_RIVER, (VX + PX, PY, PZ + 6))
 T_POOL0, T_POOL1 = cue("streams"), cue("so")
 T_DRAIN0, T_DRAIN1 = cue("water3"), cue("tiber") + 0.6
-bake_scale(POND, lambda t: (max(0.01, 520 * ease((t - T_POOL0) / 1.6) * (1 - 0.85 * ease((t - T_DRAIN0) / (T_DRAIN1 - T_DRAIN0)))),) * 2 + (8.0,))
+bake_scale(POND, lambda t: (max(0.01, 650 * ease((t - T_POOL0) / 1.6) * (1 - 0.85 * ease((t - T_DRAIN0) / (T_DRAIN1 - T_DRAIN0)))),) * 2 + (8.0,))
 windows(POND, [(cue("forum") - 0.02, cue("at"))])
 # Forum buildings in the valley
 for k, (dx, dy, w, d, h) in enumerate(((-300, 200, 260, 160, 180), (250, 650, 200, 300, 150), (-150, 1000, 300, 180, 210), (520, 120, 160, 160, 120))):
@@ -1062,8 +1072,13 @@ for j in range(NYg // 3):
         xc = X0g + (X1g - X0g) * (i + 0.5) / (NXg // 3)
         if xc < PX - 900 or xc > PX + 2200 or True:
             bm.faces.new((gv[j][i], gv[j][i + 1], gv[j + 1][i + 1], gv[j + 1][i]))
-HB = mesh_obj("HillScatterBed", bm, None)
-fx.scatter(HB, CYP, density=0.0000012, scale_min=0.6, scale_max=1.3, seed=5)
+bm.free()
+for k in range(60):                                 # cypress placed by hand on the slopes (scatter instances lost their material)
+    while True:
+        x = random.uniform(-5500, 3500); y = random.uniform(1500, 7500)
+        if hval(x, y) > 250: break
+    c_ = bpy.data.objects.new(f"Cypress{k}", CYP.data); CL.objects.link(c_); c_.location = (VX + x, y, hval(x, y) - 10)
+    c_.scale = (random.uniform(0.7, 1.2),) * 2 + (random.uniform(0.8, 1.5),)
 fx.scatter(TERRAIN, ROCKI, density=0.0000008, scale_min=0.4, scale_max=1.5, seed=9)
 
 # =====================================================================================================
@@ -1098,7 +1113,17 @@ OVER_B = beads("BasinOverflow", Path([(BAS_X1 - 10, 850, 96), (BAS_X1 + 20, 850,
 PIPE = poly_obj("OverflowPipe", [(BAS_X1 + 30, 850, 20), (BAS_X1 + 30, 420, 2), (LX - 160, 420, 2), (LX - 160, 420, -45), (R_X0 + 30, 400, -70)], 9.0, M_LEAD, seg=12)
 # latrine room
 R_X0, R_X1, R_Y0, R_Y1 = LX - 100, LX + 1150, 0, 560
-box("LatFloor", R_X0, R_X1, R_Y0, 330, -12, 0, M_PAVE)
+M_MOSAIC, _ = mat("Mosaic", (0.8, 0.78, 0.72), rough=0.5)
+_mt = M_MOSAIC.node_tree; _ck = _mt.nodes.new("ShaderNodeTexChecker"); _tc = _mt.nodes.new("ShaderNodeTexCoord")
+_ck.inputs["Scale"].default_value = 0.08; _ck.inputs["Color1"].default_value = (0.66, 0.58, 0.46, 1); _ck.inputs["Color2"].default_value = (0.50, 0.30, 0.19, 1)
+_mt.links.new(_tc.outputs["Object"], _ck.inputs["Vector"]); _mt.links.new(_ck.outputs["Color"], bsdf_of(M_MOSAIC).inputs["Base Color"])
+box("LatFloor", R_X0, R_X1, R_Y0, 200, -12, 0, M_MOSAIC)
+box("LatFloorMid", R_X0, R_X1, 240, 330, -12, 0, M_MOSAIC)
+box("LatDado", R_X0, R_X1, R_Y1 - 3, R_Y1, 0, 130, M_PLASTER2)
+for k in range(3):
+    xn = LX + 150 + 400 * k
+    box(f"LatNiche{k}", xn - 45, xn + 45, R_Y1 - 4, R_Y1, 200, 330, M_DARK)
+box("GutterBase", R_X0, R_X1, 200, 240, -12, -10, M_STONE)
 box("LatFloorBack", R_X0, R_X1, 470, R_Y1, -12, 0, M_PAVE)
 box("LatWallBack", R_X0, R_X1, R_Y1, R_Y1 + 40, -12, 420, M_PLASTER)
 box("LatWallL", R_X0 - 40, R_X0, R_Y0, R_Y1 + 40, -12, 420, M_PLASTER)
@@ -1107,8 +1132,7 @@ box("LatSoilBack", R_X0 - 40, R_X1 + 40, 470, R_Y1 + 40, -900, -12, M_SOIL)
 box("LatSoilBelow", R_X0 - 40, LX + 990, 330, 470, -900, -95, M_SOIL)
 box("LatSoilR", LX + 1130, R_X1 + 40, 330, 470, -300, -12, M_SOIL)
 box("LatSoilDeep", LX + 990, R_X1 + 40, 330, 470, -900, -520, M_SOIL)
-box("LatSoilFront", R_X0 - 40, LX + 900, 0, 300, -900, -140, M_SOIL)
-box("LatTrenchLip", R_X0, R_X1, 318, 330, -95, -12, M_STONE)
+box("LatDeep", LX - 4200, LX + 2400, 0, 60000, -2500, -900, M_SOIL)
 # channel under the seats (trench y 330..470, floor z -95)
 box("TrenchWater", R_X0, LX + 1020, 335, 465, -92, -60, M_WATERX)
 # bench: marble slab with 8 keyhole seats (boolean), stone brackets, open front
@@ -1121,6 +1145,10 @@ for xs in SEATS_X:
     add_box(cbm, xs - 5.5, xs + 5.5, SL_Y0 - 5, 405, SL_Z0 - 5, SL_Z1 + 5)
 CUT = mesh_obj("SeatCutter", cbm, None); CUT.hide_render = True; CUT.display_type = "WIRE"
 md = boolean(SLAB, CUT, "Holes")
+for xs in SEATS_X:                                  # dark hole read (the boolean alone is too subtle at render size)
+    cyl(f"SeatHole{SEATS_X.index(xs)}", 12.6, 1.0, "Z", (xs, 410, SL_Z1 + 0.2), M_DARK, seg=28)
+try: md.use_self = True; md.use_hole_tolerant = True
+except Exception as e: print("bool opts", e)
 for k in range(5):
     xb = R_X0 + 30 + (R_X1 - R_X0 - 60) * k / 4
     box(f"Bracket{k}", xb - 12, xb + 12, 470, SL_Y1, -12, SL_Z0, M_STONE)
@@ -1129,11 +1157,7 @@ for k in range(5):
 SEAT_G = []
 T_S0, T_S1 = cue("people"), cue("side2") + 0.2
 for k, xs in enumerate(SEATS_X):
-    me = bpy.data.meshes.new(f"SeatRingM{k}"); bmr = bmesh.new()
-    bmesh.ops.create_circle(bmr, cap_ends=False, radius=17.0, segments=32)
-    bmr.to_mesh(me); bmr.free()
-    o = obj_from(f"SeatRing{k}", me, M_GOLDE, (xs, 410, SL_Z1 + 0.6))
-    sk = o.modifiers.new("W", "WIREFRAME"); sk.thickness = 2.2
+    o = torus(f"SeatRing{k}", 18.0, 1.6, M_GOLDE, (xs, 410, SL_Z1 + 1.2))
     tk = T_S0 + (T_S1 - T_S0) * k / 7
     windows(o, [(tk - 0.02, cue("under"))]); bake_scale(o, lambda t, tk=tk: (max(0.001, pop(t, tk, 0.22)),) * 3)
     SEAT_G.append(o)
@@ -1142,16 +1166,26 @@ DIVS = []
 T_NO, T_WALLS = cue("no"), cue("walls")
 for k in range(7):
     xd = (SEATS_X[k] + SEATS_X[k + 1]) / 2
-    o = box(f"Divider{k}", xd - 3, xd + 3, SL_Y0 + 10, SL_Y1 - 10, SL_Z1, SL_Z1 + 150, M_REDG)
-    o.rotation_euler = (0.0, math.radians(3.0 * (1 if k % 2 else -1)), 0.0)
+    hy, hz = (SL_Y1 - SL_Y0 - 20) / 2, 80.0
+    o = box(f"Divider{k}", -4, 4, -hy, hy, -hz, hz, M_REDG)
+    o.location = (xd, (SL_Y0 + SL_Y1) / 2, SL_Z1 + 0.8 + hz)
+    o.rotation_euler = (math.radians(-6.0), math.radians(5.0 * (1 if k % 2 else -1)), 0.0)
     windows_r(o, [(T_NO - 0.25, cue("under") - 0.02)]); DIVS.append(o)
-keyval(MX_REDG.inputs[0], [(T_NO - 0.25, 0.10), (T_WALLS, 0.45), (T_WALLS + 0.6, 0.30)])
-fx.rigid(DIVS, [SLAB], mass=2.0, friction=0.6, bounce=0.1)
+keyval(MX_REDG.inputs[0], [(T_NO - 0.25, 0.45), (T_WALLS, 0.85), (T_WALLS + 0.6, 0.6)])
+def cbox(name, x0, x1, y0, y1, z0, z1):            # collider with its origin at its centre (Bullet BOX shapes sit on the origin)
+    o = box(name, -(x1 - x0) / 2, (x1 - x0) / 2, -(y1 - y0) / 2, (y1 - y0) / 2, -(z1 - z0) / 2, (z1 - z0) / 2, None)
+    o.location = ((x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2); o.hide_render = True; o.display_type = "WIRE"; return o
+COLL = cbox("BenchCollider", R_X0, R_X1, SL_Y0, SL_Y1, SL_Z0, SL_Z1)
+COLF = cbox("FloorCollider", R_X0 - 400, R_X1 + 400, -600, R_Y1, -40, 0)
+fx.rigid(DIVS, [COLL, COLF], mass=2.0, friction=0.6, bounce=0.1)
+for o in (COLL, COLF):
+    try: o.rigid_body.collision_shape = "BOX"
+    except Exception: pass
 # water under the seats -> drop shaft -> small sewer below (beads)
 SHX = LX + 1060
 box("ShaftWallL", SHX - 70, SHX - 50, 330, 470, -470, -60, M_STONE)
 box("ShaftWallR", SHX + 50, SHX + 70, 330, 470, -470, -60, M_STONE)
-box("SmallSewerFloor", SHX - 260, SHX + 600, 330, 470, -520, -470, M_STONE)
+box("SmallSewerFloor", SHX - 70, SHX + 600, 330, 470, -520, -470, M_STONE)
 box("SmallSewerTop", SHX + 70, SHX + 600, 330, 470, -330, -300, M_STONE)
 box("SmallSewerWater", SHX - 50, SHX + 600, 335, 465, -470, -445, M_WATERX)
 UNDER_B = beads("UnderSeatBead", Path([(R_X0 + 10, 400, -58), (SHX - 20, 400, -58), (SHX, 400, -120), (SHX, 400, -430), (SHX + 40, 400, -446), (SHX + 600, 400, -446)]),
@@ -1159,7 +1193,6 @@ UNDER_B = beads("UnderSeatBead", Path([(R_X0 + 10, 400, -58), (SHX - 20, 400, -5
 WASTE_L = beads("UnderSeatWaste", Path([(SEATS_X[2], 410, 40), (SEATS_X[2], 410, -60), (SHX - 20, 405, -60), (SHX, 405, -430), (SHX + 600, 405, -446)]),
                 10, 7.0, M_WASTE, [(cue("everything") - 0.1, cue("at2"))], 300.0)
 # front gutter + sponge on a stick
-box("Gutter", R_X0, R_X1, 200, 240, -10, -2, M_STONE)
 GW = box("GutterWater", R_X0, R_X1, 203, 237, -8, -3.5, M_WATERX)
 SPG = empty("SpongeStick", (LX + 430, 220, -2))
 cyl("Stick", 1.4, 75, "Z", (0, 0, 37), M_WOOD, parent=SPG, seg=10)
@@ -1169,13 +1202,14 @@ bake_rot(SPG, lambda t: (math.radians(-28 + 14 * math.sin(max(0.0, t - T_RIN) * 
 GUT_B = beads("GutterBead", Path([(R_X0 + 5, 220, -2), (R_X1 - 5, 220, -2)]), 26, 2.6, M_BEAD, [(cue("at2") - 0.02, cue("but"))], 160.0)
 for k in range(4):
     point(f"LatWarm{k}", (LX + 100 + 300 * k, 250, 330), 1.2e5, (1.0, 0.80, 0.58), 30.0)
-point("LatUnder", (LX + 500, 300, -40), 4.0e4, (0.4, 0.9, 1.0), 30.0)
+point("LatUnder", (LX + 500, 280, -50), 1.5e5, (0.5, 0.9, 1.0), 30.0)
 point("ShaftLight", (SHX + 150, 250, -380), 3.0e4, (0.4, 0.9, 1.0), 30.0)
 # ground outside the latrine, a few cypress
 box("LatGroundL", LX - 4200, R_X0 - 40, 0, 3000, -900, -12, M_SOIL)
 box("LatGroundR", R_X1 + 40, LX + 2400, 0, 3000, -900, -12, M_SOIL)
 box("LatGroundB", R_X0 - 40, R_X1 + 40, R_Y1 + 40, 3000, -900, -12, M_SOIL)
 plane("LatGrass", LX - 4200, LX + 2400, 560, 3000, -11, M_GRASS)
+plane("LatGrassFar", LX - 20000, LX + 20000, 3000, 90000, -11, M_GRASS)
 
 # =====================================================================================================
 # INS: apartment block + street + sewer, NOT connected (x = 120000)
@@ -1202,7 +1236,7 @@ for k, z in enumerate(FLOORS[:3]):
     box(f"Table{k}", B_X0 + 420, B_X0 + 560, 380, 520, z + 70, z + 78, M_WOOD)
     box(f"TableLeg{k}", B_X0 + 485, B_X0 + 495, 445, 455, z, z + 70, M_WOOD)
 box("InsStreet", B_X1 + 40, IX + 900, 0, 1500, -20, 0, M_PAVE)
-box("InsSoil", B_X0 - 400, IX + 900, 0, 1500, -700, -20, M_SOIL)
+box("InsSoil", B_X0 - 400, IX + 900, 0, 1500, -2500, -20, M_SOIL)
 # sewer under the street (section through its vault at the cut)
 SW_X = IX + 380
 bm = bmesh.new()
@@ -1232,7 +1266,7 @@ glow(B_RED, [(0, 8.0)])
 POT = empty("ChamberPot", (B_X1 + 30, 370, WIN_Z0 + 10))
 prof = [(0, 0), (14, 0), (19, 8), (20, 20), (17, 30), (19, 34), (16, 36)]
 pot_o = lathe("PotBody", prof, M_CERAMIC, a0=0.0, ang=2 * math.pi, seg=32)
-pot_o.parent = POT; pot_o.matrix_parent_inverse = Matrix.Identity(4)
+pot_o.parent = POT; pot_o.matrix_parent_inverse = Matrix.Identity(4); pot_o.scale = (1.7, 1.7, 1.7)
 T_EMP = cue("emptied")
 bake_rot(POT, lambda t: (0.0, math.radians(-115.0 * ease((t - T_EMP) / 0.6)), 0.0))
 bake_loc(POT, lambda t: (B_X1 + 30 + 25 * ease((t - T_EMP + 0.4) / 0.4), 370, WIN_Z0 + 10))
@@ -1256,7 +1290,7 @@ point("InsSewerGlow", (SW_X, 120, -470), 2.5e4, (0.4, 0.9, 1.0), 30.0)
 # neighbour blocks behind
 for k in range(4):
     house(f"Neighbour{k}", IX - 2400 + 1200 * k, IX - 1500 + 1200 * k, 1700, 2400, 0, 900 + 150 * (k % 2), M_PLASTER if k % 2 else M_PLASTER2, M_ROOF, M_DARK, door=True, win_rows=3)
-plane("InsGroundFar", IX - 4000, IX + 4000, 1500, 4000, -1, M_PAVE)
+plane("InsGroundFar", IX - 20000, IX + 20000, 1500, 90000, -1, M_PAVE)
 
 # =====================================================================================================
 # OUT: outlet + flood backflow (x = 160000), longitudinal section at y = 0
@@ -1267,7 +1301,9 @@ T_FL0, T_FL1 = cue("flooded") - 0.4, cue("pushed") + 0.6
 box("OutTunFloor", OX - 1500, EMB + 60, 0, 300, -520, -480, M_STONE)
 box("OutTunBack", OX - 1500, EMB + 60, 300, 340, -520, -200, M_STONE)
 box("OutTunCeil", OX - 1500, EMB + 60, 0, 340, -260, -200, M_VOUS)
-box("OutSoilBelow", OX - 1500, EMB + 60, 0, 340, -800, -520, M_SOIL)
+box("OutSoilBelow", OX - 1500, EMB + 60, 0, 340, -2500, -520, M_SOIL)
+box("OutFarGround", OX - 20000, EMB + 60, 1200, 90000, -2500, Z_STO, M_PAVE)
+box("OutBankFar", EMB + 3000, OX + 20000, -1500, 90000, -2500, Z_STO, M_GRASS)
 GR_X = OX - 700
 box("OutSoilA", OX - 1500, GR_X - 50, 0, 340, -200, Z_STO - 20, M_SOIL)
 box("OutSoilB", GR_X + 50, EMB, 0, 340, -200, Z_STO - 20, M_SOIL)
@@ -1280,7 +1316,7 @@ bm = bmesh.new()
 for k in range(6): add_box(bm, GR_X - 33 + 13 * k, GR_X - 28 + 13 * k, 0, 340, Z_STO - 6, Z_STO - 1)
 mesh_obj("OutGrate", bm, M_LEAD)
 # embankment wall (with the outlet arch opening) + river
-box("EmbWallLow", EMB, EMB + 60, 0, 1500, -800, -520, M_STONE)
+box("EmbWallLow", EMB, EMB + 60, 0, 1500, -2500, -520, M_STONE)
 box("EmbWallHigh", EMB, EMB + 60, 0, 1500, -200, Z_STO, M_STONE)
 box("EmbWallSide", EMB, EMB + 60, 340, 1500, -520, -200, M_STONE)
 RIV_TOP = lambda t: -420.0 + 330.0 * ease((t - T_FL0) / (T_FL1 - T_FL0))
@@ -1355,10 +1391,10 @@ SHOTS = [  # (t, cam loc, target, lens[, "cut"])
     (cue("maxima") + 0.2, (0, -2300, 900), (0, 0, 560), 24),                                     # rise: soil, street, buildings
     (cue("waste") - 0.55, (70, -260, 290), (0, 1000, 35), 22, "cut"),                            # waste beads join the flow
     (cue("forum") - 0.01, (50, -150, 250), (0, 1100, 35), 22),
-    (cue("forum"), (VX + 300, -10500, 4300), (VX + 500, 1500, 300), 26, "cut"),                  # valley
-    (cue("so") - 0.01, (VX + 700, -9300, 3800), (VX + 800, 1300, 200), 26),
-    (cue("so"), (VX + 2300, -8200, 3400), (VX + 2300, 800, 0), 26, "cut"),                       # channel to the Tiber
-    (cue("at") - 0.01, (VX + 2600, -7400, 3000), (VX + 2500, 700, 0), 26),
+    (cue("forum"), (VX - 300, -6800, 6200), (VX - 100, 2000, 100), 24, "cut"),                   # valley between the hills
+    (cue("so") - 0.01, (VX + 100, -6000, 5600), (VX + 200, 1800, 50), 24),
+    (cue("so"), (VX + 2300, -5600, 5200), (VX + 2400, 1000, -50), 24, "cut"),                    # channel to the Tiber
+    (cue("at") - 0.01, (VX + 2500, -5000, 4700), (VX + 2500, 900, -50), 24),
     (cue("at"), (-300, -1000, 480), (0, 600, 160), 24, "cut"),                                   # open channel + bridges
     (cue("later") - 0.01, (-200, -900, 500), (0, 600, 170), 24),
     (cue("later"), (0, -1400, 560), (0, 0, 300), 24, "cut"),                                     # vault drops in
@@ -1366,25 +1402,25 @@ SHOTS = [  # (t, cam loc, target, lens[, "cut"])
     (cue("ancient") - 0.01, (0, -2700, 1050), (0, 300, 600), 24),                                # city on top
     (cue("ancient"), (0, -560, 185), (0, 500, 170), 22, "cut"),                                  # hay wagon ghost
     (cue("then") - 0.01, (0, -640, 200), (0, 500, 170), 22),
-    (cue("then"), (LX - 1700, -2900, 950), (LX - 1500, 900, 450), 24, "cut"),                    # aqueduct + basin
-    (cue("their2") - 0.01, (LX - 1100, -2600, 820), (LX - 700, 700, 250), 24),
-    (cue("their2"), (LX + 500, -1550, 520), (LX + 500, 380, 110), 24, "cut"),                    # latrine room
-    (cue("no") - 0.01, (LX + 500, -1250, 430), (LX + 500, 380, 120), 24),
-    (cue("under"), (LX + 60, -300, 25), (LX + 650, 420, -45), 22, "cut"),                        # under the seats
-    (cue("down"), (LX + 760, -560, -150), (LX + 1080, 420, -280), 22),
-    (cue("at2") - 0.01, (LX + 820, -620, -200), (LX + 1100, 420, -330), 22),
-    (cue("at2"), (LX + 300, -170, 95), (LX + 430, 230, 5), 30, "cut"),                           # gutter + sponge
-    (cue("but") - 0.01, (LX + 370, -160, 85), (LX + 440, 230, 5), 30),
+    (cue("then"), (LX - 1900, -1900, 760), (LX - 1500, 900, 420), 24, "cut"),                    # aqueduct + basin
+    (cue("their2") - 0.01, (LX - 1300, -1700, 600), (LX - 800, 800, 200), 24),
+    (cue("their2"), (LX - 200, -560, 520), (LX + 600, 420, 40), 24, "cut"),                      # latrine room, 3/4 along the bench, from above
+    (cue("no") - 0.01, (LX - 60, -460, 470), (LX + 620, 420, 40), 24),
+    (cue("under"), (LX + 150, -300, -25), (LX + 650, 420, -80), 22, "cut"),                      # under the floor: the channel below the seats
+    (cue("down"), (LX + 760, -520, -170), (LX + 1070, 420, -280), 22),
+    (cue("at2") - 0.01, (LX + 820, -560, -220), (LX + 1090, 420, -340), 22),
+    (cue("at2"), (LX + 330, -60, 130), (LX + 430, 240, -5), 30, "cut"),                          # gutter + sponge, looking down
+    (cue("but") - 0.01, (LX + 370, -45, 120), (LX + 440, 240, -5), 30),
     (cue("but"), (IX + 100, -2900, 600), (IX - 50, 300, 150), 24, "cut"),                        # apartment block + sewer
     (cue("upstairs"), (IX - 150, -1700, 950), (IX - 60, 350, 760), 26),
     (cue("window") + 0.3, (IX + 50, -2000, 650), (IX, 350, 300), 26),
     (cue("andf") - 0.01, (IX + 80, -2100, 600), (IX, 350, 280), 26),
-    (cue("andf"), (OX - 350, -2700, -60), (OX - 300, 300, -200), 24, "cut"),                     # outlet + flood
-    (cue("one") - 0.01, (OX - 450, -2400, 0), (OX - 400, 300, -180), 24),
+    (cue("andf"), (OX + 60, -1500, -140), (OX + 60, 300, -210), 18, "cut"),                      # outlet + flood
+    (cue("one") - 0.01, (OX + 20, -1380, -110), (OX + 20, 300, -200), 18),
     (cue("one"), (-115, 2350, 150), (0, 3400, 70), 24, "cut"),                                   # boat
     (cue("would") - 0.01, (-100, 3250, 150), (0, 4300, 70), 24),
-    (cue("would"), (LX - 120, -650, 170), (LX + 420, 420, 55), 24, "cut"),                       # CTA: the seat row
-    (DUR, (LX + 250, -1350, 360), (LX + 520, 420, 80), 24),
+    (cue("would"), (LX - 150, -380, 380), (LX + 620, 420, 40), 24, "cut"),                       # CTA: along the seat row
+    (DUR, (LX - 250, -780, 560), (LX + 620, 420, 60), 24),
 ]
 SHOTS.sort(key=lambda s: s[0])
 def ev(p, t): return Vector(p(t)) if callable(p) else Vector(p)
@@ -1406,6 +1442,9 @@ for o_ in scene.objects:
     if o_.type == "LIGHT":
         try: o_.visible_camera = False
         except Exception: pass
+        if o_.data.type == "POINT":
+            try: o_.visible_glossy = False          # no light blobs mirrored in the glossy water
+            except Exception: pass
 emitter_off(*EMITTERS)
 for o_ in scene.objects:
     if o_.type == "MESH" and o_.data.materials and o_.data.materials[0] and o_.data.materials[0].name in ("WaterBead", "WasteBead", "GhostGold", "GhostRed", "RedLine", "GoldGlow", "LanternFlame"):
