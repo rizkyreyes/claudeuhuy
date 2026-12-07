@@ -1,7 +1,7 @@
 # Publish pack: double-pane-window-3d (3d-82), target Sat 19 Dec 2026 PM
 
 Nothing is posted until Rizky says "setuju" on the final video + caption. PM video of Sat 19 Dec (AM = 3d-81 plumbing-vent-3d). Check Buffer first.
-Ends on "NEXT: THE TANK ON YOUR HEATER" = 3d-83 expansion-tank-3d (Sun 20 Dec AM): keep it the next episode posted after this one.
+Ends on "NEXT: HOW ROME FLUSHED" = 3d-119 roman-sewer-3d (Sat 19 Dec PM): keep it the next episode posted after this one. (Changed 7 Dec by the cloud run from "NEXT: THE TANK ON YOUR HEATER": roman-sewer is now the next queue row; editable.json regenerated.)
 Comes right after 3d-81 plumbing-vent-3d (Sat 19 Dec AM), which teases this one ("NEXT: FOG INSIDE THE GLASS").
 REF: YouTube Short 0mj1O7xUBDQ (31K) for the "you can't wipe it, it's trapped" pain point and the before/after cover idea (format only; our words, our render).
 

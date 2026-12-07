@@ -326,3 +326,12 @@
 - Nexlev get_video_transcript + youtube_video_details on the REF (transcript enough, no watch call needed).
 - vidIQ (paused per ROUTINE 7 Dec; tie-break only): score_title x2 = 10 credits ("How Roman Roads Were Built" 92, "Why Roman Roads Lasted 2,000 Years" 92). Balance before 1,089.
 - Web (facts): Britannica, English Heritage, National Geographic, Turismo Roma, Parco Appia Antica, FIG 2009, Springer 2022; en.wikipedia.org blocked for direct fetch (search snippets only).
+
+## 2026-12-07 (cloud) 3d-119 roman-sewer-3d
+- Nexlev youtube_search "roman sewer cloaca maxima" (shorts, US, views): 8JDFL1aAubY 560K (REF, "Cloaca Maxima: Roman Sewer Engineering", claim hook + open channel then covered), I9IJ01vPoO0 40K, rest 0.2-7.8K (no 3D cutaway).
+- Nexlev youtube_search "roman public toilets latrine how it worked" (shorts): Fgo8__dBp8Y 1.0M (latrine beat model), YR-FeEl1FTA 10M ("Why Ancient Toilets Were So Dangerous?"), vIRHzwoUHZ0 64K, 2bG3dgqJj24 41K, Lw7JUuvGUoM 29K.
+- Nexlev youtube_search "how ancient rome sewer worked" (long): toldinstone latrines 2.44M, Simple History toilets 1.63M, Megaprojects sanitation 727K, Lost in Time 5.6M (evergreen demand).
+- Nexlev faceless_outliers_videos (shorts, Roman sewers/toilets): 4GgupBU1NB0 aqueducts 3.58M (298x), rY5c9H4hARc castle 9.45M (220x), 7ZMu9EHSan0 castles 1.44M (80x).
+- Nexlev get_video_transcript on 8JDFL1aAubY + Fgo8__dBp8Y (no watch call needed).
+- vidIQ (paused per ROUTINE 7 Dec; tie-break only): score_title x2 = 10 credits ("How Roman Sewers Worked" 88, "Rome's 2,500-Year-Old Sewer" 86). Balance before 1,079 -> ~1,069.
+- Web (facts): WebFetch blocked for every host in this session (wikipedia, britannica, livius, turismoroma): claims checked via web-search summaries only; disputed items dropped (see sources.txt).
