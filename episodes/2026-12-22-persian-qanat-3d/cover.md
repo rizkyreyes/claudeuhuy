@@ -1,0 +1,12 @@
+# Cover: persian-qanat-3d (3 options, Rizky picks)
+
+Rule of 14 Nov 2026 + look of 5 Dec 2026: video 100 % Blender; cover hero made on the laptop in **Google Flow** (Nano Banana 2.1, 9:16, 2K Upscaled -> 1080x1920) from the PA/PB/PC prompts in `make_covers.sh` (the cloud run does not call fal/Gemini). Subject whole in the lower two thirds, top third calm/dark for the title. The named object must be complete: a QANAT = the whole system in one picture: mountain foot with the glowing groundwater, the deep mother well, the long gently sloping water tunnel under the desert, the line of shafts with crater rings on the surface, and the water coming out at green fields; never a close-up of only one shaft or only a tunnel wall.
+Text = ONLY the object's name, added by Remotion `cover.sh` (style: bold). Cover REF (format-scan.md): EPWK_B6eiiQ ClayTaan Shorts "How Ancient Persians Moved Water Under the Desert!" (130K): desert cross-section, shafts above, water channel below. Ours: premium 3D cutaway with the water glowing cyan inside the ground.
+
+- **A: "PERSIAN / QANAT"** on `cover/hero_A.png` (desert at dusk, dark sky, a long clean cross-section cut through the ground: cyan glowing water tunnel sloping gently from the mountain on the left to green fields + mud-brick village on the right, deep mother well under the mountain, shafts with round crater rings on top). Prompt: `make_covers.sh` PA. **Suggested** (the whole system in one picture, matches the video's MAIN set).
+- **B: "PERSIAN / QANAT"** on `cover/hero_B.png` (bird's-eye from high above at golden hour: a line of crater rings running across the sand toward a green oasis, the ground cut open along the line so the glowing tunnel shows underneath). Prompt: `make_covers.sh` PB.
+- **C: "PERSIAN / QANAT"** on `cover/hero_C.png` (dark near-black studio, a floating block of desert soil cut in half like a cake: a vertical shaft from a crater ring down to a stone-lined tunnel with glowing cyan water and warm amber light inside, mountain and fields as small models at each end). Prompt: `make_covers.sh` PC.
+Check after generating: tunnel nearly level (a gentle slope, never steep), water underground (no open river on the surface), shafts are plain round holes with dirt rings (no towers, no modern pipes, no pumps, no concrete), mud-brick village, no people, no animals, no text, no flags.
+pos A: center 440
+pos B: center 440
+pos C: center 440
