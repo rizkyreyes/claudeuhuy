@@ -1662,7 +1662,7 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - 3d-103 fire-sprinkler-3d: NEXT changed "THE CONCRETE IN YOUR WASHER" (3d-104 moved to Tue 29 Dec) -> "WHY HOT WATER TAKES SO LONG", editable.json regenerated, publish.md note.
 - Open for the laptop: covers (Google Flow, A suggested); polyhaven fetch; rigid bake; GPU check list in render-notes.md. Fri 25 Dec = Christmas: ask Rizky whether to post.
 
-## 7 Dec 2026, cloud ~10:27-10:50 UTC: 3d-116 microwave-hot-spots-3d prepped
+## 7 Dec 2026, cloud ~10:27-10:39 UTC: 3d-116 microwave-hot-spots-3d prepped
 - Research: Nexlev youtube_search (shorts, US: "The Real Reason Microwaves Have a Spinning Tray" 30M, plate-in-the-middle tease 28K, standing-wave explainers 4-1.5K); facts from USDA FSIS, FDA, 21 CFR 1030.10, Open University, Chem 13 News, Clemson HGIC, Nebraska Extension (web search). vidIQ not used (paused).
 - VO take 1: 75.04 s, 234 words, ~1,250 characters. Video 76.42 s. ElevenLabs left after this run: ~11544 characters.
 - Scene: microwave cutaway on a kitchen counter (top, side and door fall = rigid), fixed standing-wave blobs, soup heat map COMPUTED per frame from the pattern as the plate turns (centred: cold middle; stopped: patchwork; off-centre: even; stirred), path rings that shrink to a dot at the centre, ruler, bacteria dots, stirrer oven with drifting blobs. fx: hdri interior, glare, particles (steam), rigid (shells), scatter (crumbs), Cycles; Mantaflow not used.
@@ -1670,3 +1670,5 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - synth_sfx.js (12 WAVs), timeline.js (all C./EV./anchor names exist, 0 labels skipped; 27 duplicate captions dropped; 0 text layers outside the safe box; 2 titles resized to fit). Spoken number on screen: 2.5 BILLION. NEXT: WHAT'S IN A MICROWAVE (3d-90).
 - 3d-97 sewer-cleanout-3d: NEXT changed "WHY GARAGE DOORS REVERSE" (3d-98 moved to Wed 30 Dec) -> "NEVER CENTER YOUR BOWL", editable.json regenerated, publish.md note.
 - Open for the laptop: covers (Google Flow, A suggested); polyhaven fetch; rigid bake; GPU check list in render-notes.md.
+- Carousel: none due (c28 Mon 7 Dec + c29 Wed 9 Dec ready, no `todo` row; next slot Fri 11 Dec ~99 h away).
+- Run stop (cloud ~10:40 UTC): 4 episodes this run (3d-120 finished from the stale claim, 3d-110, 3d-112, 3d-116). Stopped before 3d-121 inca-rope-bridge-3d (ancient series: needs the Nexlev check, a full terrain/gorge build and fresh research; this session's context is heavy, a fresh run in 3 h will do it better). 3d-121 is unclaimed (`todo`). ElevenLabs ~11,500 characters left. Blender 5.2.3 installed fine in the cloud this run (CPU stills ~1-3 s each at 25 %).
