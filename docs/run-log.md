@@ -1719,3 +1719,9 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - 3d-95 downspout-drain-3d: NEXT changed to "WHAT'S INSIDE THE GREAT WALL", editable.json regenerated, publish.md note.
 - Carousel: next slot Fri 11 Dec 9 AM is > 60 h away -> not due this run.
 - Open for the laptop: listen to the splice at ~52.1 s; ridge rain visibility (render-notes); covers in Flow (A suggested); polyhaven fetch; GPU checks.
+
+## 2026-12-07 (cloud ~16:10-16:40 UTC) after 3d-122
+- 3d-123 ottoman-dome-3d: Nexlev check failed (best Short 18K; dome Shorts mostly < 3K). Released (todo) with a note: ask Rizky to swap Fri 1 Jan PM to castle-walls-3d (castle outliers 1.45M / 9.4M) or another empire. No VO spent.
+- 3d-117 water-heater-emergency-water-3d: research, sources, format-scan, script done; VO take 1 = 61.84 s (216 words, v4 read fast), below 70-76 s. Recording a 2nd take (first with --force over take 1, then into a separate folder) was BLOCKED by the session permission check both times; stopped there, nothing recorded twice. Draft take 2 (253 words) in script_take2_draft.json. Row left as "prepping ... (STOPPED: needs Rizky)".
+- ElevenLabs after this run: ~9,700 characters left (reset 21 Dec).
+- Run ended here (blocked on the VO decision; next todo rows also need new VOs).

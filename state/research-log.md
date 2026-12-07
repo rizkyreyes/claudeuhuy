@@ -370,3 +370,14 @@
 - Nexlev get_video_transcript G6ohmHkfLEI + kKYtZXU53Rs (structure + hook pattern, see episode format-scan.md).
 - Web (search snippets; wikipedia/britannica/natgeo not reachable by fetch from the cloud): Built Heritage 2022, Bloomberg/Global Times 2012 survey, Sci Rep 2022 + Stein (Han reeds), ACR 2010 sticky rice, Google Arts & Culture text bricks.
 - Idea for later: "How China built the Great Wall into the sea" (Laolongtou) has 407K + 133K + 59K Shorts; candidate for the ancient series.
+
+## 2026-12-07 (cloud) ottoman-dome-3d (3d-123): Nexlev check FAILED
+- youtube_search shorts US views "ottoman mosque dome earthquake mimar sinan": best 18K (RMWHTIQFB-o Blue Mosque miniature), 10K (oJ8bkUqHEsc 31 m dome on 8 pillars), Sinan earthquake Shorts 0.1-2.7K.
+- "how mosque domes survive earthquakes": Hagia Sophia Shorts 30-535 views. "how ancient domes were built without collapsing": Pantheon Shorts <= 3K.
+- faceless_outliers (ancient domes): no dome outlier; castles 7ZMu9EHSan0 "How Ancient People Built Castles That Enemies Couldn't Break" 1.45M (80x), Roman aqueducts 4GgupBU1NB0 3.58M, bdcwtxe4vRs "Why This Ancient Tunnel Suddenly Swerves" 2.25M.
+- Not prepped; asked Rizky to swap Fri 1 Jan PM to castle-walls-3d (3d-127, on hold) or another empire.
+
+## 2026-12-07 (cloud) water-heater-emergency-water-3d (3d-117)
+- youtube_search shorts US views "water heater emergency drinking water": rB63EuPR5sM 270K, HkGAYCgodF8 89K (REF), ckaaPk7IMjc 12K, 68UYsDYILNo 4.2K.
+- "how a water heater works inside": ppNPRbNysg4 2.6M, Hczgu5JTbvY 1.7M, hI5UfAoUwBc 1.5M (Hindi), SlJWnoGNLLc 211K, XplAicutJJM 232K (3D).
+- transcript HkGAYCgodF8. Web: FEMA (node + f&web.pdf), CDC, ready.gov, energy.gov, Rheem/Lennox sizes, FEMA-derived county guides (Morgan Hill, Clatsop, Henry County).
