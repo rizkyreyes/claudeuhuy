@@ -1,7 +1,7 @@
 # Publish pack: roof-layers-3d (3d-85), target Mon 21 Dec 2026 AM
 
 Nothing is posted until Rizky says "setuju" on the final video + caption. AM video of Mon 21 Dec (PM = 3d-86 water-meter-leak-3d). Check Buffer first.
-Ends on "NEXT: YOUR METER'S LEAK TEST" = 3d-86 water-meter-leak-3d (Mon 21 Dec PM): keep it the next episode posted after this one.
+Ends on "NEXT: WHY LED BULBS DIE" = 3d-114 led-bulb-3d (Mon 21 Dec PM) (changed 7 Dec by the cloud run: led-bulb-3d is now the next row; was "YOUR METER'S LEAK TEST" = 3d-86, which moved to Tue 22 Dec AM): keep it the next episode posted after this one.
 Comes right after 3d-84 power-into-house-3d (Sun 20 Dec PM), which teases this one ("NEXT: WHAT KEEPS RAIN OUT").
 REF: YouTube Short bn17bKppvB8 (870K; TikTok 5.2M) for problem -> fix per layer (format only; our words, our render, the parts it skips).
 

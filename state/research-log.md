@@ -335,3 +335,11 @@
 - Nexlev get_video_transcript on 8JDFL1aAubY + Fgo8__dBp8Y (no watch call needed).
 - vidIQ (paused per ROUTINE 7 Dec; tie-break only): score_title x2 = 10 credits ("How Roman Sewers Worked" 88, "Rome's 2,500-Year-Old Sewer" 86). Balance before 1,079 -> ~1,069.
 - Web (facts): WebFetch blocked for every host in this session (wikipedia, britannica, livius, turismoroma): claims checked via web-search summaries only; disputed items dropped (see sources.txt).
+
+## 2026-12-07 (cloud ~03:55 UTC) — 3d-114 led-bulb-3d
+- Nexlev youtube_search (shorts, US, views) "what is inside an LED bulb why it dies": 3D explainers tiny (572, 44, 17, 1.9K "Your LED bulb is BLUE inside"); repair shorts huge (14M, 1.9M).
+- Nexlev youtube_search (all, US, views) "why LED bulbs fail so fast": Silver Cymbal dVjg_BK3G3s 1.91M (REF), ElectroBOOM 2.02M, "LED Bulbs Don't Last?" 461K, Doubtful Technician 274K, short "LED bulb failed for dumbest of reasons" 688K, "Why Modern Light Bulbs Feel So Wrong" 1.5M.
+- Nexlev faceless_outliers_videos (semantic: LED bulbs burn out early, driver capacitor heat): "A Farmer Created a Light Bulb That Never Burns Out!" 351K (219x); rest off-topic (headlights, TVs).
+- Nexlev get_video_transcript on dVjg_BK3G3s + sUdPuk1ud9w.
+- vidIQ (paused per ROUTINE 7 Dec; tie-break only): score_title x2 = 10 credits ("Why LED Bulbs Fail So Fast" 93, "Why LED Bulbs Die Early" 92). Balance 1,069 -> ~1,059.
+- Web (facts): WebFetch blocked (energystar.gov does not resolve); claims via web-search summaries of DOE, ENERGY STAR, LRC/RPI, Analog Devices, KEMET/CDE, FTC pages; disputed items dropped (sources.txt). ambientCG blocked in the cloud (ph-fetch FAIL).
