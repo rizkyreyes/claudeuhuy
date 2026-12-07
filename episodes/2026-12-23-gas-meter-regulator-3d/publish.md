@@ -1,7 +1,7 @@
 # Publish pack: gas-meter-regulator-3d (3d-89), target Wed 23 Dec 2026 AM
 
 Nothing is posted until Rizky says "setuju" on the final video + caption. AM video of Wed 23 Dec (PM = 3d-90 microwave-magnetron-3d). Check Buffer first.
-Ends on "NEXT: WHAT'S IN A MICROWAVE" = 3d-90 microwave-magnetron-3d (Wed 23 Dec PM): keep it the next episode posted after this one.
+Ends on "NEXT: WHY YOUR STOVE CLICKS" = 3d-110 gas-stove-igniter-3d (Thu 24 Dec AM; changed 7 Dec by the cloud run, was "NEXT: WHAT'S IN A MICROWAVE" for 3d-90, which moved): keep it the next episode posted after this one.
 Comes right after 3d-88 shower-scald-valve-3d (Tue 22 Dec PM), which teases this one ("NEXT: HOW GAS GETS IN").
 REF: YouTube Short DUOE9rK4QzA (412K) for the "too much pressure without it" stake and the regulator cut in half (format only; our words, our 3D render).
 

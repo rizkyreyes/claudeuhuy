@@ -1643,3 +1643,12 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - 3d-86 water-meter-leak-3d: NEXT changed "THE FRENCH DRAIN" -> "WATER UNDER THE DESERT" (qanat sits between them now), editable.json regenerated, publish.md note.
 - Open for the laptop: covers (Google Flow, A suggested); polyhaven fetch; rigid bake; final render + assembly.
 - Carousel: none due (c28 Mon 7 Dec + c29 Wed 9 Dec ready, no `todo` row; next slot Fri 11 Dec ~100 h away).
+
+## 7 Dec 2026, cloud ~10:22-11:30 UTC: 3d-110 gas-stove-igniter-3d prepped
+- Research: Nexlev youtube_search (shorts, US: fix clips 709K / 538K / 401K / 212K, how-it-works 0.2-3K) + search_viral_videos_small_channels ("stove": off-format only); facts from GE / Whirlpool / Amana support, Whirlpool service manuals, Robertshaw, RepairClinic, iFixit (web search; manualslib + partselect fetch blocked). vidIQ not used (paused).
+- VO take 1: 75.20 s, 235 words, 1,247 characters (~10,700 left). Video 76.58 s.
+- Scene: kitchen range cutaway (plate lifts, grates fall = rigid, knob valves + switches, one spark module, HV leads, 4 electrodes, flames), S switch + module macro, M burner macro (sparks, gas + air beads, flame ring, wet drops), O glow bar + bimetal safety valve loop with flames along the bake tube. fx: hdri interior, glare, particles (sparks), rigid (grates), scatter (crumbs), Cycles; Mantaflow not used (beads read better). Shake: opener 0-1.8 s.
+- Check stills (8 committed, 25 %), fixed after looking: burner macro too tight (only the electrode showed) -> pulled back so burner + cap + electrode read; sparks invisible in the top-down shot -> flash spheres at each electrode; water drops rendered black -> faint emission; weak-replay framing widened; gas haze beads bigger.
+- synth_sfx.js (16 WAVs), timeline.js (all C./EV./anchor names exist; 37 duplicate captions dropped; 0 text layers outside the safe box; all titles measured with Poppins ExtraBold). Spoken number on screen: 1,800°F (counter). NEXT: THE NO-SCALD SHOWER (3d-88).
+- 3d-89 gas-meter-regulator-3d: NEXT changed "WHAT'S IN A MICROWAVE" (3d-90 moved to Sun 27 Dec) -> "WHY YOUR STOVE CLICKS", editable.json regenerated, publish.md note.
+- Open for the laptop: covers (Google Flow, A suggested); polyhaven fetch; rigid bake; GPU check list in render-notes.md.
