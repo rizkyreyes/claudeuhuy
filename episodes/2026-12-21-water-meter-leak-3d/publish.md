@@ -1,7 +1,7 @@
 # Publish pack: water-meter-leak-3d (3d-86), target Mon 21 Dec 2026 PM
 
 Nothing is posted until Rizky says "setuju" on the final video + caption. PM video of Mon 21 Dec (AM = 3d-85 roof-layers-3d). Check Buffer first.
-Ends on "NEXT: THE FRENCH DRAIN" = 3d-87 french-drain-3d (Tue 22 Dec AM): keep it the next episode posted after this one.
+Ends on "NEXT: WATER UNDER THE DESERT" = 3d-120 persian-qanat-3d (Tue 22 Dec PM; changed 7 Dec by the cloud run, was "NEXT: THE FRENCH DRAIN" before the qanat episode was slotted in): keep it the next episode posted after this one.
 Comes right after 3d-85 roof-layers-3d (Mon 21 Dec AM), which teases this one ("NEXT: YOUR METER'S LEAK TEST").
 REF: YouTube Short izYtt-MjsS8 (792K, 72x) for the "thief in your water bill" stake + suspect line-up (format only; our words, our render, the mechanism it skips).
 
