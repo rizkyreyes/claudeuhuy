@@ -1,0 +1,20 @@
+hot-water-wait-3d — sources (checked 7 Dec 2026, cloud; WebFetch to energystar.gov blocked in this session, facts from web-search summaries of the pages below; disputed numbers dropped)
+
+Waiting = running out the water that sat (and cooled) in the hot pipe between the heater and the fixture; the pipe is full of water
+  -> EPA WaterSense "Guide for Efficient Hot Water Delivery Systems" (v1.1) https://www.epa.gov/sites/production/files/2017-02/documents/ws-specification-home-hw-distribution-guide-v1.1.pdf ; Fine Homebuilding "Hot Water Now" https://www.finehomebuilding.com/project-guides/plumbing/hot-water-now
+"The average home wastes more than three thousand six hundred gallons a year" waiting for hot water (EPA: "more than 3,650 gallons per year")
+  -> EPA WaterSense guide (above); EPA WaterSense newsletter winter 2014 https://19january2017snapshot.epa.gov/www3/watersense/our_water/winter2014.html
+"The longer and wider the pipe, the longer you wait" (more water volume held between heater and fixture; WaterSense limits the volume in the pipe: 0.38 gal core, 0.13 gal from a recirculation loop)
+  -> EPA WaterSense guide / specification (above)
+Recirculation: a pump (often at the water heater, sometimes under a sink) moves the cooled water so hot water sits near the fixtures
+  -> Ferguson "Hot water recirculation options" https://www.ferguson.com/content/ideas-and-learning-center/trade-talk/hot-water-recirculation-options/ ; University of Illinois Smart Energy "Domestic hot water recirculation" https://smartenergy.illinois.edu/domestic-hot-water-recirculation/
+No dedicated return line: a thermostatic crossover/bypass valve under the farthest sink lets cooled water cross into the cold line and return to the heater; closes when hot water reaches it
+  -> Ferguson (above: "thermal bypass valve, or crossover valve, installed under the sink at the furthest fixture ... Once the hot water reaches the valve and heats the internal thermostatic element, the valve closes"); Watts hot water recirculating system https://www.watts.com/products/plumbing-flow-control-solutions/water-heater-accessories/hot-water-recirculating-systems/500800
+"Many homes have no return pipe" (retrofit kits exist because most existing homes lack a dedicated return line) -> phrased as "many"
+  -> Ferguson (above); Fine Homebuilding (above)
+Controls: timer, or on demand with a button / sensor
+  -> ENERGY STAR "Demand hot water recirculating system" https://www.energystar.gov/products/water_heaters/demand_hot_water_recirculating_system ; PNNL Building America Solution Center "Demand pumping system" https://basc.pnnl.gov/building-science-measures/demand-pumping-system ; Brazeau & Edwards (timer control) https://jgb.kglmeridian.com/downloadpdf/view/journals/jgrb/8/2/article-p73.pdf
+Running continuously can waste energy (pump energy + heat lost from the pipes)
+  -> ENERGY STAR (above: "systems that operate continuously have the potential to use more energy ... than the energy saved"); NRDC "The little-known power of circulator pumps" https://www.nrdc.org/experts/pierre-delforge/little-known-power-circulator-pumps
+
+DROPPED (sources disagree or unverified): "10,000 gallons a year" (secondhand), DOE "400 billion gallons" national figure, gallons per foot of pipe, wait times in seconds, the 95 F valve set point, pump wattages, cost savings.
