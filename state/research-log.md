@@ -350,3 +350,8 @@
 - Nexlev faceless_outliers_videos semantic qanat: PT long-form "Persians made ice in the desert" 2.62M (114x), PT qanat long-form 398K (173x), ES 243K (187x), Roman aqueduct Short 3.58M (298x).
 - Transcripts: 9gQ7xArN1Ws (structure model); EPWK_B6eiiQ none; NatGeo mostly Farsi.
 - Web search (WebFetch to whc.unesco.org blocked): UNESCO / WHE / Iranica / Springer / Wikipedia facts, see episode sources.txt.
+
+## 7 Dec 2026 cloud ~13:00 UTC — 3d-121 inca-rope-bridge-3d (Nexlev only, vidIQ paused)
+- Nexlev youtube_search shorts US by views "inca grass rope bridge": 597K (uCx5aF5L2LI), 216K (VayqdmHyi-8), 101K, 85K, 29K, 27K, 20K; rest 0.1-12K.
+- Nexlev faceless_outliers_videos "Inca rope bridge woven from grass...": "This Bridge Holds Together Without a Single Nail!" 2.9M (2,419x, 26 Nov 2026); ancient-bridge listicles 230-406K (PT/RU).
+- Nexlev get_video_transcript: VayqdmHyi-8 ok (structure in format-scan.md); uCx5aF5L2LI none.

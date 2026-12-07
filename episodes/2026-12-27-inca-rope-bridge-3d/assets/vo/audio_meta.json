@@ -1,0 +1,1354 @@
+{
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "modelId": "eleven_v4_turbo",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "In Peru, people still cross a river gorge on a bridge made of grass. It's called Keswachaka, the last Inca rope bridge, and if nobody rebuilds it, it falls. The Inca road once had hundreds of bridges like this. A stone arch needs support underneath while you build it. A rope just hangs. It starts with a tough mountain grass called ichu. Families pound it with stones to soften it, then twist it into thin cords, each longer than two hundred feet. The cords are twisted into ropes, and the ropes are braided into six giant cables. One blade of grass is weak. Thousands of them, sharing the load, make a cable that can hold about four thousand pounds. Villagers drag the cables across by hand, and tie them to stone bases on both sides. The lower cables become the floor. The upper ones become the handrails. Two master builders start at opposite ends, tying the handrails to the floor, until they meet in the middle. Four communities finish the job in about three days. But grass doesn't last. So every June, the old bridge is cut loose and dropped into the river. In 2020, during the pandemic, the rebuild was skipped. By March 2021, the bridge had collapsed. Would you walk across a bridge made of grass? Tell me in the comments.",
+   "wav": "vo.wav",
+   "duration": 75.12,
+   "speechStart": 0.0,
+   "speechEnd": 75.2,
+   "words": [
+    {
+     "id": "w0",
+     "text": "In",
+     "start": 0.0,
+     "end": 0.12
+    },
+    {
+     "id": "w1",
+     "text": "Peru,",
+     "start": 0.16,
+     "end": 0.64
+    },
+    {
+     "id": "w2",
+     "text": "people",
+     "start": 0.88,
+     "end": 1.173
+    },
+    {
+     "id": "w3",
+     "text": "still",
+     "start": 1.2,
+     "end": 1.472
+    },
+    {
+     "id": "w4",
+     "text": "cross",
+     "start": 1.52,
+     "end": 1.792
+    },
+    {
+     "id": "w5",
+     "text": "a",
+     "start": 1.84,
+     "end": 1.92
+    },
+    {
+     "id": "w6",
+     "text": "river",
+     "start": 2.0,
+     "end": 2.208
+    },
+    {
+     "id": "w7",
+     "text": "gorge",
+     "start": 2.24,
+     "end": 2.64
+    },
+    {
+     "id": "w8",
+     "text": "on",
+     "start": 2.68,
+     "end": 2.72
+    },
+    {
+     "id": "w9",
+     "text": "a",
+     "start": 2.8,
+     "end": 2.88
+    },
+    {
+     "id": "w10",
+     "text": "bridge",
+     "start": 3.04,
+     "end": 3.2
+    },
+    {
+     "id": "w11",
+     "text": "made",
+     "start": 3.28,
+     "end": 3.36
+    },
+    {
+     "id": "w12",
+     "text": "of",
+     "start": 3.44,
+     "end": 3.52
+    },
+    {
+     "id": "w13",
+     "text": "grass.",
+     "start": 3.6,
+     "end": 4.56
+    },
+    {
+     "id": "w14",
+     "text": "It's",
+     "start": 4.6,
+     "end": 4.72
+    },
+    {
+     "id": "w15",
+     "text": "called",
+     "start": 4.8,
+     "end": 5.04
+    },
+    {
+     "id": "w16",
+     "text": "Keswachaka,",
+     "start": 5.2,
+     "end": 6.24
+    },
+    {
+     "id": "w17",
+     "text": "the",
+     "start": 6.32,
+     "end": 6.4
+    },
+    {
+     "id": "w18",
+     "text": "last",
+     "start": 6.48,
+     "end": 6.8
+    },
+    {
+     "id": "w19",
+     "text": "Inca",
+     "start": 6.88,
+     "end": 7.12
+    },
+    {
+     "id": "w20",
+     "text": "rope",
+     "start": 7.2,
+     "end": 7.44
+    },
+    {
+     "id": "w21",
+     "text": "bridge,",
+     "start": 7.6,
+     "end": 8.08
+    },
+    {
+     "id": "w22",
+     "text": "and",
+     "start": 8.2,
+     "end": 8.32
+    },
+    {
+     "id": "w23",
+     "text": "if",
+     "start": 8.4,
+     "end": 8.48
+    },
+    {
+     "id": "w24",
+     "text": "nobody",
+     "start": 8.56,
+     "end": 8.88
+    },
+    {
+     "id": "w25",
+     "text": "rebuilds",
+     "start": 8.96,
+     "end": 9.28
+    },
+    {
+     "id": "w26",
+     "text": "it,",
+     "start": 9.36,
+     "end": 9.76
+    },
+    {
+     "id": "w27",
+     "text": "it",
+     "start": 9.88,
+     "end": 10.0
+    },
+    {
+     "id": "w28",
+     "text": "falls.",
+     "start": 10.24,
+     "end": 11.12
+    },
+    {
+     "id": "w29",
+     "text": "The",
+     "start": 11.2,
+     "end": 11.28
+    },
+    {
+     "id": "w30",
+     "text": "Inca",
+     "start": 11.36,
+     "end": 11.6
+    },
+    {
+     "id": "w31",
+     "text": "road",
+     "start": 11.84,
+     "end": 11.92
+    },
+    {
+     "id": "w32",
+     "text": "once",
+     "start": 12.08,
+     "end": 12.16
+    },
+    {
+     "id": "w33",
+     "text": "had",
+     "start": 12.4,
+     "end": 12.48
+    },
+    {
+     "id": "w34",
+     "text": "hundreds",
+     "start": 12.68,
+     "end": 12.96
+    },
+    {
+     "id": "w35",
+     "text": "of",
+     "start": 13.04,
+     "end": 13.12
+    },
+    {
+     "id": "w36",
+     "text": "bridges",
+     "start": 13.2,
+     "end": 13.44
+    },
+    {
+     "id": "w37",
+     "text": "like",
+     "start": 13.52,
+     "end": 13.6
+    },
+    {
+     "id": "w38",
+     "text": "this.",
+     "start": 13.84,
+     "end": 14.16
+    },
+    {
+     "id": "w39",
+     "text": "A",
+     "start": 14.32,
+     "end": 14.44
+    },
+    {
+     "id": "w40",
+     "text": "stone",
+     "start": 14.56,
+     "end": 14.72
+    },
+    {
+     "id": "w41",
+     "text": "arch",
+     "start": 14.96,
+     "end": 15.08
+    },
+    {
+     "id": "w42",
+     "text": "needs",
+     "start": 15.2,
+     "end": 15.4
+    },
+    {
+     "id": "w43",
+     "text": "support",
+     "start": 15.6,
+     "end": 15.68
+    },
+    {
+     "id": "w44",
+     "text": "underneath",
+     "start": 15.92,
+     "end": 16.24
+    },
+    {
+     "id": "w45",
+     "text": "while",
+     "start": 16.32,
+     "end": 16.4
+    },
+    {
+     "id": "w46",
+     "text": "you",
+     "start": 16.48,
+     "end": 16.56
+    },
+    {
+     "id": "w47",
+     "text": "build",
+     "start": 16.64,
+     "end": 16.72
+    },
+    {
+     "id": "w48",
+     "text": "it.",
+     "start": 16.8,
+     "end": 17.28
+    },
+    {
+     "id": "w49",
+     "text": "A",
+     "start": 17.36,
+     "end": 17.44
+    },
+    {
+     "id": "w50",
+     "text": "rope",
+     "start": 17.52,
+     "end": 18.04
+    },
+    {
+     "id": "w51",
+     "text": "just",
+     "start": 18.16,
+     "end": 18.32
+    },
+    {
+     "id": "w52",
+     "text": "hangs.",
+     "start": 18.48,
+     "end": 19.28
+    },
+    {
+     "id": "w53",
+     "text": "It",
+     "start": 19.36,
+     "end": 19.44
+    },
+    {
+     "id": "w54",
+     "text": "starts",
+     "start": 19.68,
+     "end": 19.76
+    },
+    {
+     "id": "w55",
+     "text": "with",
+     "start": 19.84,
+     "end": 19.92
+    },
+    {
+     "id": "w56",
+     "text": "a",
+     "start": 20.0,
+     "end": 20.04
+    },
+    {
+     "id": "w57",
+     "text": "tough",
+     "start": 20.08,
+     "end": 20.4
+    },
+    {
+     "id": "w58",
+     "text": "mountain",
+     "start": 20.56,
+     "end": 20.72
+    },
+    {
+     "id": "w59",
+     "text": "grass",
+     "start": 21.0,
+     "end": 21.12
+    },
+    {
+     "id": "w60",
+     "text": "called",
+     "start": 21.24,
+     "end": 21.32
+    },
+    {
+     "id": "w61",
+     "text": "ichu.",
+     "start": 21.56,
+     "end": 22.32
+    },
+    {
+     "id": "w62",
+     "text": "Families",
+     "start": 22.36,
+     "end": 22.8
+    },
+    {
+     "id": "w63",
+     "text": "pound",
+     "start": 22.84,
+     "end": 23.12
+    },
+    {
+     "id": "w64",
+     "text": "it",
+     "start": 23.16,
+     "end": 23.24
+    },
+    {
+     "id": "w65",
+     "text": "with",
+     "start": 23.32,
+     "end": 23.52
+    },
+    {
+     "id": "w66",
+     "text": "stones",
+     "start": 23.72,
+     "end": 23.8
+    },
+    {
+     "id": "w67",
+     "text": "to",
+     "start": 23.88,
+     "end": 23.96
+    },
+    {
+     "id": "w68",
+     "text": "soften",
+     "start": 24.12,
+     "end": 24.28
+    },
+    {
+     "id": "w69",
+     "text": "it,",
+     "start": 24.36,
+     "end": 24.76
+    },
+    {
+     "id": "w70",
+     "text": "then",
+     "start": 24.84,
+     "end": 24.92
+    },
+    {
+     "id": "w71",
+     "text": "twist",
+     "start": 25.0,
+     "end": 25.28
+    },
+    {
+     "id": "w72",
+     "text": "it",
+     "start": 25.32,
+     "end": 25.4
+    },
+    {
+     "id": "w73",
+     "text": "into",
+     "start": 25.64,
+     "end": 25.76
+    },
+    {
+     "id": "w74",
+     "text": "thin",
+     "start": 25.88,
+     "end": 25.96
+    },
+    {
+     "id": "w75",
+     "text": "cords,",
+     "start": 26.04,
+     "end": 26.72
+    },
+    {
+     "id": "w76",
+     "text": "each",
+     "start": 26.84,
+     "end": 26.92
+    },
+    {
+     "id": "w77",
+     "text": "longer",
+     "start": 27.08,
+     "end": 27.36
+    },
+    {
+     "id": "w78",
+     "text": "than",
+     "start": 27.48,
+     "end": 27.6
+    },
+    {
+     "id": "w79",
+     "text": "two",
+     "start": 27.72,
+     "end": 27.88
+    },
+    {
+     "id": "w80",
+     "text": "hundred",
+     "start": 28.04,
+     "end": 28.36
+    },
+    {
+     "id": "w81",
+     "text": "feet.",
+     "start": 28.44,
+     "end": 29.24
+    },
+    {
+     "id": "w82",
+     "text": "The",
+     "start": 29.32,
+     "end": 29.36
+    },
+    {
+     "id": "w83",
+     "text": "cords",
+     "start": 29.4,
+     "end": 29.72
+    },
+    {
+     "id": "w84",
+     "text": "are",
+     "start": 29.8,
+     "end": 29.84
+    },
+    {
+     "id": "w85",
+     "text": "twisted",
+     "start": 29.88,
+     "end": 30.2
+    },
+    {
+     "id": "w86",
+     "text": "into",
+     "start": 30.36,
+     "end": 30.44
+    },
+    {
+     "id": "w87",
+     "text": "ropes,",
+     "start": 30.68,
+     "end": 31.04
+    },
+    {
+     "id": "w88",
+     "text": "and",
+     "start": 31.08,
+     "end": 31.16
+    },
+    {
+     "id": "w89",
+     "text": "the",
+     "start": 31.24,
+     "end": 31.32
+    },
+    {
+     "id": "w90",
+     "text": "ropes",
+     "start": 31.56,
+     "end": 31.72
+    },
+    {
+     "id": "w91",
+     "text": "are",
+     "start": 31.8,
+     "end": 31.88
+    },
+    {
+     "id": "w92",
+     "text": "braided",
+     "start": 31.96,
+     "end": 32.2
+    },
+    {
+     "id": "w93",
+     "text": "into",
+     "start": 32.48,
+     "end": 32.56
+    },
+    {
+     "id": "w94",
+     "text": "six",
+     "start": 32.84,
+     "end": 33.0
+    },
+    {
+     "id": "w95",
+     "text": "giant",
+     "start": 33.08,
+     "end": 33.48
+    },
+    {
+     "id": "w96",
+     "text": "cables.",
+     "start": 33.72,
+     "end": 34.64
+    },
+    {
+     "id": "w97",
+     "text": "One",
+     "start": 34.76,
+     "end": 34.84
+    },
+    {
+     "id": "w98",
+     "text": "blade",
+     "start": 35.0,
+     "end": 35.04
+    },
+    {
+     "id": "w99",
+     "text": "of",
+     "start": 35.08,
+     "end": 35.16
+    },
+    {
+     "id": "w100",
+     "text": "grass",
+     "start": 35.44,
+     "end": 35.52
+    },
+    {
+     "id": "w101",
+     "text": "is",
+     "start": 35.6,
+     "end": 35.68
+    },
+    {
+     "id": "w102",
+     "text": "weak.",
+     "start": 35.92,
+     "end": 36.4
+    },
+    {
+     "id": "w103",
+     "text": "Thousands",
+     "start": 36.8,
+     "end": 36.88
+    },
+    {
+     "id": "w104",
+     "text": "of",
+     "start": 36.96,
+     "end": 37.04
+    },
+    {
+     "id": "w105",
+     "text": "them,",
+     "start": 37.2,
+     "end": 37.48
+    },
+    {
+     "id": "w106",
+     "text": "sharing",
+     "start": 37.6,
+     "end": 37.68
+    },
+    {
+     "id": "w107",
+     "text": "the",
+     "start": 37.72,
+     "end": 37.76
+    },
+    {
+     "id": "w108",
+     "text": "load,",
+     "start": 38.04,
+     "end": 38.44
+    },
+    {
+     "id": "w109",
+     "text": "make",
+     "start": 38.52,
+     "end": 38.56
+    },
+    {
+     "id": "w110",
+     "text": "a",
+     "start": 38.6,
+     "end": 38.68
+    },
+    {
+     "id": "w111",
+     "text": "cable",
+     "start": 38.8,
+     "end": 39.0
+    },
+    {
+     "id": "w112",
+     "text": "that",
+     "start": 39.08,
+     "end": 39.16
+    },
+    {
+     "id": "w113",
+     "text": "can",
+     "start": 39.24,
+     "end": 39.32
+    },
+    {
+     "id": "w114",
+     "text": "hold",
+     "start": 39.48,
+     "end": 39.56
+    },
+    {
+     "id": "w115",
+     "text": "about",
+     "start": 39.84,
+     "end": 39.92
+    },
+    {
+     "id": "w116",
+     "text": "four",
+     "start": 40.08,
+     "end": 40.32
+    },
+    {
+     "id": "w117",
+     "text": "thousand",
+     "start": 40.4,
+     "end": 40.8
+    },
+    {
+     "id": "w118",
+     "text": "pounds.",
+     "start": 40.88,
+     "end": 41.92
+    },
+    {
+     "id": "w119",
+     "text": "Villagers",
+     "start": 42.0,
+     "end": 42.56
+    },
+    {
+     "id": "w120",
+     "text": "drag",
+     "start": 42.72,
+     "end": 42.8
+    },
+    {
+     "id": "w121",
+     "text": "the",
+     "start": 42.88,
+     "end": 42.987
+    },
+    {
+     "id": "w122",
+     "text": "cables",
+     "start": 43.093,
+     "end": 43.28
+    },
+    {
+     "id": "w123",
+     "text": "across",
+     "start": 43.44,
+     "end": 43.72
+    },
+    {
+     "id": "w124",
+     "text": "by",
+     "start": 43.76,
+     "end": 43.84
+    },
+    {
+     "id": "w125",
+     "text": "hand,",
+     "start": 44.12,
+     "end": 44.28
+    },
+    {
+     "id": "w126",
+     "text": "and",
+     "start": 44.36,
+     "end": 44.44
+    },
+    {
+     "id": "w127",
+     "text": "tie",
+     "start": 44.6,
+     "end": 44.68
+    },
+    {
+     "id": "w128",
+     "text": "them",
+     "start": 44.76,
+     "end": 44.84
+    },
+    {
+     "id": "w129",
+     "text": "to",
+     "start": 44.92,
+     "end": 45.0
+    },
+    {
+     "id": "w130",
+     "text": "stone",
+     "start": 45.16,
+     "end": 45.24
+    },
+    {
+     "id": "w131",
+     "text": "bases",
+     "start": 45.52,
+     "end": 45.6
+    },
+    {
+     "id": "w132",
+     "text": "on",
+     "start": 45.68,
+     "end": 45.8
+    },
+    {
+     "id": "w133",
+     "text": "both",
+     "start": 45.92,
+     "end": 45.96
+    },
+    {
+     "id": "w134",
+     "text": "sides.",
+     "start": 46.0,
+     "end": 46.92
+    },
+    {
+     "id": "w135",
+     "text": "The",
+     "start": 46.96,
+     "end": 47.04
+    },
+    {
+     "id": "w136",
+     "text": "lower",
+     "start": 47.2,
+     "end": 47.28
+    },
+    {
+     "id": "w137",
+     "text": "cables",
+     "start": 47.36,
+     "end": 47.76
+    },
+    {
+     "id": "w138",
+     "text": "become",
+     "start": 47.84,
+     "end": 48.0
+    },
+    {
+     "id": "w139",
+     "text": "the",
+     "start": 48.08,
+     "end": 48.28
+    },
+    {
+     "id": "w140",
+     "text": "floor.",
+     "start": 48.48,
+     "end": 48.76
+    },
+    {
+     "id": "w141",
+     "text": "The",
+     "start": 48.8,
+     "end": 48.88
+    },
+    {
+     "id": "w142",
+     "text": "upper",
+     "start": 49.04,
+     "end": 49.2
+    },
+    {
+     "id": "w143",
+     "text": "ones",
+     "start": 49.44,
+     "end": 49.52
+    },
+    {
+     "id": "w144",
+     "text": "become",
+     "start": 49.6,
+     "end": 49.76
+    },
+    {
+     "id": "w145",
+     "text": "the",
+     "start": 49.8,
+     "end": 49.84
+    },
+    {
+     "id": "w146",
+     "text": "handrails.",
+     "start": 50.08,
+     "end": 51.04
+    },
+    {
+     "id": "w147",
+     "text": "Two",
+     "start": 51.28,
+     "end": 51.44
+    },
+    {
+     "id": "w148",
+     "text": "master",
+     "start": 51.72,
+     "end": 51.8
+    },
+    {
+     "id": "w149",
+     "text": "builders",
+     "start": 52.08,
+     "end": 52.2
+    },
+    {
+     "id": "w150",
+     "text": "start",
+     "start": 52.32,
+     "end": 52.4
+    },
+    {
+     "id": "w151",
+     "text": "at",
+     "start": 52.56,
+     "end": 52.64
+    },
+    {
+     "id": "w152",
+     "text": "opposite",
+     "start": 52.72,
+     "end": 53.04
+    },
+    {
+     "id": "w153",
+     "text": "ends,",
+     "start": 53.28,
+     "end": 53.68
+    },
+    {
+     "id": "w154",
+     "text": "tying",
+     "start": 53.84,
+     "end": 53.96
+    },
+    {
+     "id": "w155",
+     "text": "the",
+     "start": 54.0,
+     "end": 54.08
+    },
+    {
+     "id": "w156",
+     "text": "handrails",
+     "start": 54.32,
+     "end": 54.6
+    },
+    {
+     "id": "w157",
+     "text": "to",
+     "start": 54.64,
+     "end": 54.72
+    },
+    {
+     "id": "w158",
+     "text": "the",
+     "start": 54.8,
+     "end": 54.96
+    },
+    {
+     "id": "w159",
+     "text": "floor,",
+     "start": 55.12,
+     "end": 55.2
+    },
+    {
+     "id": "w160",
+     "text": "until",
+     "start": 55.28,
+     "end": 55.36
+    },
+    {
+     "id": "w161",
+     "text": "they",
+     "start": 55.44,
+     "end": 55.52
+    },
+    {
+     "id": "w162",
+     "text": "meet",
+     "start": 55.68,
+     "end": 55.72
+    },
+    {
+     "id": "w163",
+     "text": "in",
+     "start": 55.76,
+     "end": 55.8
+    },
+    {
+     "id": "w164",
+     "text": "the",
+     "start": 55.84,
+     "end": 55.92
+    },
+    {
+     "id": "w165",
+     "text": "middle.",
+     "start": 56.16,
+     "end": 56.84
+    },
+    {
+     "id": "w166",
+     "text": "Four",
+     "start": 56.96,
+     "end": 57.04
+    },
+    {
+     "id": "w167",
+     "text": "communities",
+     "start": 57.2,
+     "end": 57.6
+    },
+    {
+     "id": "w168",
+     "text": "finish",
+     "start": 57.84,
+     "end": 57.88
+    },
+    {
+     "id": "w169",
+     "text": "the",
+     "start": 57.92,
+     "end": 58.0
+    },
+    {
+     "id": "w170",
+     "text": "job",
+     "start": 58.28,
+     "end": 58.32
+    },
+    {
+     "id": "w171",
+     "text": "in",
+     "start": 58.36,
+     "end": 58.44
+    },
+    {
+     "id": "w172",
+     "text": "about",
+     "start": 58.72,
+     "end": 58.84
+    },
+    {
+     "id": "w173",
+     "text": "three",
+     "start": 58.96,
+     "end": 59.04
+    },
+    {
+     "id": "w174",
+     "text": "days.",
+     "start": 59.32,
+     "end": 59.96
+    },
+    {
+     "id": "w175",
+     "text": "But",
+     "start": 60.28,
+     "end": 60.36
+    },
+    {
+     "id": "w176",
+     "text": "grass",
+     "start": 60.64,
+     "end": 60.72
+    },
+    {
+     "id": "w177",
+     "text": "doesn't",
+     "start": 60.8,
+     "end": 61.36
+    },
+    {
+     "id": "w178",
+     "text": "last.",
+     "start": 61.64,
+     "end": 61.72
+    },
+    {
+     "id": "w179",
+     "text": "So",
+     "start": 62.04,
+     "end": 62.12
+    },
+    {
+     "id": "w180",
+     "text": "every",
+     "start": 62.36,
+     "end": 62.64
+    },
+    {
+     "id": "w181",
+     "text": "June,",
+     "start": 62.92,
+     "end": 63.027
+    },
+    {
+     "id": "w182",
+     "text": "the",
+     "start": 63.08,
+     "end": 63.2
+    },
+    {
+     "id": "w183",
+     "text": "old",
+     "start": 63.32,
+     "end": 63.44
+    },
+    {
+     "id": "w184",
+     "text": "bridge",
+     "start": 63.56,
+     "end": 63.64
+    },
+    {
+     "id": "w185",
+     "text": "is",
+     "start": 63.8,
+     "end": 63.88
+    },
+    {
+     "id": "w186",
+     "text": "cut",
+     "start": 64.04,
+     "end": 64.12
+    },
+    {
+     "id": "w187",
+     "text": "loose",
+     "start": 64.2,
+     "end": 64.52
+    },
+    {
+     "id": "w188",
+     "text": "and",
+     "start": 64.6,
+     "end": 64.68
+    },
+    {
+     "id": "w189",
+     "text": "dropped",
+     "start": 64.84,
+     "end": 65.0
+    },
+    {
+     "id": "w190",
+     "text": "into",
+     "start": 65.16,
+     "end": 65.2
+    },
+    {
+     "id": "w191",
+     "text": "the",
+     "start": 65.24,
+     "end": 65.32
+    },
+    {
+     "id": "w192",
+     "text": "river.",
+     "start": 65.6,
+     "end": 65.68
+    },
+    {
+     "id": "w193",
+     "text": "In",
+     "start": 65.76,
+     "end": 65.92
+    },
+    {
+     "id": "w194",
+     "text": "2020,",
+     "start": 66.08,
+     "end": 66.56
+    },
+    {
+     "id": "w195",
+     "text": "during",
+     "start": 66.72,
+     "end": 66.76
+    },
+    {
+     "id": "w196",
+     "text": "the",
+     "start": 66.8,
+     "end": 66.84
+    },
+    {
+     "id": "w197",
+     "text": "pandemic,",
+     "start": 66.88,
+     "end": 67.68
+    },
+    {
+     "id": "w198",
+     "text": "the",
+     "start": 67.76,
+     "end": 67.84
+    },
+    {
+     "id": "w199",
+     "text": "rebuild",
+     "start": 68.0,
+     "end": 68.28
+    },
+    {
+     "id": "w200",
+     "text": "was",
+     "start": 68.4,
+     "end": 68.48
+    },
+    {
+     "id": "w201",
+     "text": "skipped.",
+     "start": 68.56,
+     "end": 69.387
+    },
+    {
+     "id": "w202",
+     "text": "By",
+     "start": 69.44,
+     "end": 69.56
+    },
+    {
+     "id": "w203",
+     "text": "March",
+     "start": 69.68,
+     "end": 69.76
+    },
+    {
+     "id": "w204",
+     "text": "2021,",
+     "start": 70.0,
+     "end": 70.907
+    },
+    {
+     "id": "w205",
+     "text": "the",
+     "start": 70.96,
+     "end": 71.08
+    },
+    {
+     "id": "w206",
+     "text": "bridge",
+     "start": 71.2,
+     "end": 71.28
+    },
+    {
+     "id": "w207",
+     "text": "had",
+     "start": 71.36,
+     "end": 71.44
+    },
+    {
+     "id": "w208",
+     "text": "collapsed.",
+     "start": 71.72,
+     "end": 71.88
+    },
+    {
+     "id": "w209",
+     "text": "Would",
+     "start": 71.96,
+     "end": 72.04
+    },
+    {
+     "id": "w210",
+     "text": "you",
+     "start": 72.12,
+     "end": 72.2
+    },
+    {
+     "id": "w211",
+     "text": "walk",
+     "start": 72.28,
+     "end": 72.36
+    },
+    {
+     "id": "w212",
+     "text": "across",
+     "start": 72.52,
+     "end": 72.68
+    },
+    {
+     "id": "w213",
+     "text": "a",
+     "start": 72.76,
+     "end": 72.88
+    },
+    {
+     "id": "w214",
+     "text": "bridge",
+     "start": 73.0,
+     "end": 73.08
+    },
+    {
+     "id": "w215",
+     "text": "made",
+     "start": 73.16,
+     "end": 73.24
+    },
+    {
+     "id": "w216",
+     "text": "of",
+     "start": 73.32,
+     "end": 73.72
+    },
+    {
+     "id": "w217",
+     "text": "grass?",
+     "start": 74.0,
+     "end": 74.08
+    },
+    {
+     "id": "w218",
+     "text": "Tell",
+     "start": 74.16,
+     "end": 74.24
+    },
+    {
+     "id": "w219",
+     "text": "me",
+     "start": 74.28,
+     "end": 74.32
+    },
+    {
+     "id": "w220",
+     "text": "in",
+     "start": 74.36,
+     "end": 74.4
+    },
+    {
+     "id": "w221",
+     "text": "the",
+     "start": 74.48,
+     "end": 74.72
+    },
+    {
+     "id": "w222",
+     "text": "comments.",
+     "start": 74.96,
+     "end": 75.2
+    }
+   ]
+  }
+ ]
+}
