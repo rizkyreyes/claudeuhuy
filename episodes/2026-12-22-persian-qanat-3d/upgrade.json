@@ -1,9 +1,8 @@
 {
  "unit_m": 0.01,
  "materials": {
-  "Sand": {"tex": "coast_sand_01", "scale": 0.3, "dirt": 0.2},
-  "SoilCut": {"tex": "excavated_soil_wall", "scale": 0.6, "dirt": 0.2},
-  "MountainRock": {"tex": "aerial_rocks_02", "scale": 0.05, "dirt": 0.1},
+  "Sand": {"tex": "sandstone_cracks", "scale": 0.4, "dirt": 0.15},
+  "SoilCut": {"tex": "gravelly_sand", "scale": 1.2, "dirt": 0.2},
   "MudBrick": {"tex": "brown_mud_dry", "scale": 0.8, "dirt": 0.3},
   "RoughWood": {"tex": "rough_wood", "scale": 2.0, "dirt": 0.3},
   "WetField": {"tex": "brown_mud_dry", "scale": 0.5, "dirt": 0.4, "bright": 0.6}

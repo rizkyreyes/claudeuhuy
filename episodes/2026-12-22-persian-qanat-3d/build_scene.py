@@ -694,7 +694,7 @@ random.seed(19)
 WHITE = (1.0, 1.0, 1.0)
 BROWN = (0.36, 0.22, 0.10)
 EMITTERS = []
-WX, WX2, DX, PX = 20000.0, 24000.0, 40000.0, 80000.0
+WX, WX2, DX, PX = 20000.0, 24000.0, 40000.0, 200000.0
 
 # ---------- generic helpers (this episode) ----------
 def noise_mat(name, c1, c2, scale, rough=0.8, bump=0.0, detail=8.0):
@@ -795,7 +795,7 @@ def appear(o, t0, t1=None):
 # ---------- materials ----------
 M_SAND, _ = noise_mat("Sand", (0.78, 0.60, 0.40), (0.70, 0.52, 0.33), 0.003, rough=0.9, bump=0.25)
 M_SOILC, _ = noise_mat("SoilCut", (0.56, 0.41, 0.27), (0.43, 0.31, 0.20), 0.012, rough=0.95, bump=0.3)
-M_ROCKM, _ = noise_mat("MountainRock", (0.47, 0.38, 0.30), (0.36, 0.29, 0.23), 0.004, rough=0.9, bump=0.4)
+M_ROCKM, _ = noise_mat("MountainRock", (0.36, 0.25, 0.17), (0.24, 0.17, 0.12), 0.0015, rough=0.9, bump=0.6)
 M_MUD, _ = noise_mat("MudBrick", (0.74, 0.56, 0.38), (0.66, 0.49, 0.32), 0.03, rough=0.9, bump=0.2)
 M_DARK, _ = mat("OpeningDark", (0.03, 0.025, 0.02), rough=0.9)
 M_WOOD, _ = noise_mat("RoughWood", (0.30, 0.19, 0.10), (0.40, 0.27, 0.15), 0.05, rough=0.8)
@@ -818,7 +818,21 @@ M_VAP, _ = emit_mat("VapourBead", (1.0, 0.92, 0.85), 2.5)
 M_GOLDE, B_GOLDE = emit_mat("GoldGlow", GOLD, 6.0)
 M_WHITEE, _ = emit_mat("WhiteLine", WHITE, 4.0)
 M_RED, _ = emit_mat("RedLine", RED, 8.0)
-M_AQ, MX_AQ = ghost("AquiferGlow", CYAN, 0.0, 2.0)
+def add_glow(name, rgb):
+    m = bpy.data.materials.new(name)
+    try: m.use_nodes = True
+    except Exception: pass
+    nt = m.node_tree; N, L = nt.nodes, nt.links
+    for n in list(N):
+        if n.type != "OUTPUT_MATERIAL": N.remove(n)
+    out = next(n for n in N if n.type == "OUTPUT_MATERIAL")
+    em = N.new("ShaderNodeEmission"); em.inputs["Color"].default_value = (*rgb, 1); em.inputs["Strength"].default_value = 0.0
+    tr = N.new("ShaderNodeBsdfTransparent"); tr.inputs["Color"].default_value = (1, 1, 1, 1); ad = N.new("ShaderNodeAddShader")
+    L.new(tr.outputs[0], ad.inputs[0]); L.new(em.outputs[0], ad.inputs[1]); L.new(ad.outputs[0], out.inputs["Surface"])
+    try: m.blend_method = "BLEND"
+    except Exception: pass
+    return m, em.inputs["Strength"]
+M_AQ, B_AQ = emit_mat("AquiferGlow", CYAN, 1.5); ST_AQ = B_AQ.inputs["Emission Strength"]
 M_REDG, MX_REDG = ghost("GhostRed", RED, 0.45, 2.2)
 M_EVAP, MX_EVAP = ghost("SurfaceWater", CYAN, 0.6, 3.0)
 M_LAMP, _ = emit_mat("LampFlame", (1.0, 0.62, 0.25), 25.0)
@@ -934,11 +948,20 @@ for k in range(14):
     pth = Path([Vector((x, random.uniform(20, 120), z1_ - 2)), Vector((x, 70, z0_))])
     SEEP += beads(f"Seep{k}_", pth, 1, 7.0, M_BEAD, [(0, T_AR), (T_FLOW - 1.0, DUR + 1)], 60.0 + 30 * random.random())
 # aquifer glow overlay on the cut face (water-bearing ground under the mountain foot)
-bm = bmesh.new(); pts = [(x, zwt(x)) for x in range(int(X0M), -399, 100)]
-vs = [bm.verts.new((x, -1.5, z)) for x, z in pts] + [bm.verts.new((-400.0, -1.5, ZB)), bm.verts.new((X0M, -1.5, ZB))]
-bm.faces.new(vs[::-1]); AQ = mesh_obj("AquiferGlow", bm, M_AQ)
-keyval(MX_AQ.inputs[0], [(0, 0.10), (T_AR - 0.05, 0.10), (T_AR, 0.0), (cue("hiding") - 0.1, 0.0), (cue("hiding") + 0.4, 0.42), (cue("so") + 0.8, 0.42),
-                         (cue("so") + 1.6, 0.16), (cue("but"), 0.16)])
+bm = bmesh.new()                                   # water-bearing ground: glowing cyan hatch lines under the water table
+for k in range(1, 15):
+    xs_ = [x for x in range(int(X0M), -399, 50)]
+    seg_pts = [(x, zwt(x) - 70 * k - 25 * math.sin(x * 0.003 + k)) for x in xs_]
+    run = []
+    for x, z in seg_pts:
+        if z > ZB + 40 and z < zg(x) - 40 and not (X_MW - 60 < x < X_DAY and zt(x) - 30 < z < zt(x) + H + 30): run.append(Vector((x, -2.0, z)))
+        else:
+            if len(run) > 1: add_poly(bm, run, 3.5, 5)
+            run = []
+    if len(run) > 1: add_poly(bm, run, 3.5, 5)
+AQ = mesh_obj("AquiferGlow", bm, M_AQ)
+windows(AQ, [(0, T_AR), (cue("hiding") - 0.1, cue("dug") - 0.05), (cue("could2"), DUR + 1)])
+keyval(ST_AQ, [(0, 0.35), (cue("hiding") - 0.1, 0.3), (cue("hiding") + 0.4, 4.0), (cue("so") + 0.8, 4.0), (cue("so") + 1.6, 1.5), (cue("dug"), 1.5), (cue("could2") - 0.1, 0.35)])
 WT = poly_obj("WaterTableLine", [Vector((x, -2.5, zwt(x))) for x in range(int(X0M), -399, 100)], 6.0, M_BEAD, seg=6)
 windows(WT, [(cue("hiding") - 0.1, cue("but") + 1.0)])
 
@@ -958,10 +981,10 @@ def half(bm, keep_back=True):
     return bm
 RINGS = []
 for k, xs in enumerate(SHAFTS + [X_MW]):
-    R_ = 75.0 if xs != X_MW else 105.0; z_ = zg(xs) - 4
+    R_ = 95.0 if xs != X_MW else 115.0; z_ = zg(xs) - 4
     t_on = tdig(xs) + 0.05 if xs != X_MW else T_MW0 + 0.4
-    rb = mesh_obj(f"Ring{k}", half(ring_bm(xs, YT / 2, z_, R_, 38.0)), M_SAND); windows(rb, [(0, T_AR), (t_on, DUR + 1)]); RINGS.append(rb)
-    rf = mesh_obj(f"RingF{k}", half(ring_bm(xs, YT / 2, z_, R_, 38.0), keep_back=False), M_SAND); windows(rf, [(T_SKY0, T_SKY1)])
+    rb = mesh_obj(f"Ring{k}", half(ring_bm(xs, YT / 2, z_, R_, 48.0, zs=0.6)), M_SAND); windows(rb, [(0, T_AR), (t_on, DUR + 1)]); RINGS.append(rb)
+    rf = mesh_obj(f"RingF{k}", half(ring_bm(xs, YT / 2, z_, R_, 48.0, zs=0.6), keep_back=False), M_SAND); windows(rf, [(T_SKY0, T_SKY1)])
 # gold glow rings on the shafts (shaft beat)
 T_SH = cue("shaft")
 GRINGS = []
@@ -1124,11 +1147,16 @@ for j in range(NYg):
     for i in range(NXg): bm.faces.new((grid[j][i], grid[j][i + 1], grid[j + 1][i + 1], grid[j + 1][i]))
 TERRAIN = mesh_obj("DesertFar", bm, M_SAND)
 plane("DesertLeft", -60000, -6900, -20000, 3200, -50, M_SAND)
-plane("DesertRight", 6900, 60000, -20000, 3200, 100, M_SAND)
+M_PIT, _ = noise_mat("PitFloor", (0.12, 0.09, 0.06), (0.08, 0.06, 0.045), 0.002, rough=0.95)
+plane("PitFloor", -60000, 60000, -60000, 0, ZB - 5, M_PIT)
+plane("WhatIfFloor", WX - 6000, WX2 + 6000, -8000, 6000, -760, M_PIT)
+plane("DesertRight", 6900, 15000, -20000, 3200, 100, M_SAND)
 for k in range(9):
-    hb = bmesh.new(); bmesh.ops.create_icosphere(hb, subdivisions=3, radius=1.0)
-    for v in hb.verts: v.co = Vector((v.co.x * random.uniform(5000, 9000), v.co.y * random.uniform(4000, 7000), max(-0.2, v.co.z) * random.uniform(3500, 6500)))
-    o = mesh_obj(f"Mountain{k}", hb, M_ROCKM); o.location = (-9000 - k * 4200 + random.uniform(-1500, 1500), 2000 + k * 3200 + random.uniform(-1500, 1500), 600)
+    hb = bmesh.new(); bmesh.ops.create_icosphere(hb, subdivisions=4, radius=1.0)
+    sx_, sy_, sz_ = random.uniform(5000, 9000), random.uniform(4000, 7000), random.uniform(3500, 6500)
+    for v in hb.verts: v.co = Vector((v.co.x * sx_, v.co.y * sy_, max(-0.2, v.co.z) * sz_))
+    for v in hb.verts: v.co.x *= 0.55; v.co.y *= 0.7; v.co.z *= 1.0 + 0.12 * math.sin(v.co.x * 0.002 + k) * math.cos(v.co.y * 0.003)
+    o = mesh_obj(f"Mountain{k}", hb, M_ROCKM); o.data.shade_smooth(); o.location = (-10500 - k * 3600 + random.uniform(-1200, 1200), 7000 + k * 2600 + random.uniform(-1200, 1200), 400)
 rbm = bmesh.new(); bmesh.ops.create_icosphere(rbm, subdivisions=1, radius=35)
 ROCKI = mesh_obj("RockI", rbm, M_ROCK); ROCKI.location = (0, -90000, 0)
 sbm = bmesh.new(); bmesh.ops.create_cone(sbm, cap_ends=True, segments=7, radius1=45, radius2=8, depth=55)
@@ -1182,7 +1210,12 @@ EMITTERS.append(ST_E)
 # DEEP: the > 300 m mother well (Gonabad), cut open for a dive down
 # =====================================================================================================
 ZD = -31000.0
-M_LAYER, _ = noise_mat("SoilLayers", (0.55, 0.40, 0.26), (0.36, 0.27, 0.18), 0.0006, rough=0.95, bump=0.2, detail=2.0)
+M_LAYER, _ = noise_mat("SoilLayers", (0.58, 0.42, 0.27), (0.38, 0.28, 0.18), 0.004, rough=0.95, bump=0.3)
+_nt = M_LAYER.node_tree; _b = bsdf_of(M_LAYER)
+_w = _nt.nodes.new("ShaderNodeTexWave"); _w.wave_type = "BANDS"; _w.bands_direction = "Z"; _w.inputs["Scale"].default_value = 0.0004; _w.inputs["Distortion"].default_value = 6.0
+_tc = _nt.nodes.new("ShaderNodeTexCoord"); _nt.links.new(_tc.outputs["Object"], _w.inputs["Vector"])
+_mx = _nt.nodes.new("ShaderNodeMix"); _mx.data_type = "RGBA"; _mx.blend_type = "MULTIPLY"; _mx.inputs["Factor"].default_value = 0.55
+_nt.links.new(_b.inputs["Base Color"].links[0].from_socket, _mx.inputs["A"]); _nt.links.new(_w.outputs["Color"], _mx.inputs["B"]); _nt.links.new(_mx.outputs["Result"], _b.inputs["Base Color"])
 box("DeepLeft", DX - 900, DX - 55, 0, YT, ZD - 400, 0, M_LAYER); box("DeepRight", DX + 55, DX + 900, 0, YT, ZD - 400, 0, M_LAYER)
 box("DeepBack", DX - 900, DX + 900, YT, 500, ZD - 400, 0, M_LAYER); box("DeepTop", DX - 3000, DX + 3000, 0, 4000, -10, 0, M_SAND)
 box("DeepBottom", DX - 55, DX + 55, 0, YT, ZD - 400, ZD, M_LAYER)
@@ -1197,27 +1230,28 @@ DL = [point(f"DeepFill{k}", (DX, -400, -k * 4000), 3.0e6, (1.0, 0.85, 0.65), 200
 # =====================================================================================================
 # PLAIN: Gonabad line of craters + many lines (tens of thousands)
 # =====================================================================================================
-plane("PlainSand", PX - 80000, PX + 120000, -30000, 260000, 0, M_SAND)
+plane("PlainSand", PX - 70000, PX + 120000, -30000, 260000, 0, M_SAND)
 bm = bmesh.new()
 for k in range(110):
     y = 1200 + k * 1400 + random.uniform(-80, 80); x = PX + 300 * math.sin(k * 0.12)
-    rb = ring_bm(x, y, 0, 160.0, 70.0, segU=20, segV=8); tmp = bpy.data.meshes.new("tmp"); rb.to_mesh(tmp); rb.free(); bm.from_mesh(tmp); bpy.data.meshes.remove(tmp)
-    add_cyl(bm, 60.0, 4.0, "Z", (x, y, 2.0), seg=12, mi=1)
+    rb = ring_bm(x, y, 0, 240.0, 110.0, segU=20, segV=8); tmp = bpy.data.meshes.new("tmp"); rb.to_mesh(tmp); rb.free(); bm.from_mesh(tmp); bpy.data.meshes.remove(tmp)
+    add_cyl(bm, 110.0, 4.0, "Z", (x, y, 2.0), seg=12, mi=1)
 GLINE = mesh_obj("GonabadLine", bm, [M_SAND, M_DARK])
 bm = bmesh.new(); random.seed(5)
-for ln in range(34):
-    x0 = PX - 60000 + ln * 4200 + random.uniform(-900, 900); ang = random.uniform(-0.25, 0.25); y0 = random.uniform(-5000, 30000); n = random.randint(25, 60)
+for ln in range(30):
+    x0 = PX - 22000 + ln * 1500 + random.uniform(-400, 400); ang = random.uniform(-0.18, 0.18); y0 = random.uniform(-2000, 20000); n = random.randint(25, 45)
     for k in range(n):
-        y = y0 + k * 2200; x = x0 + (y - y0) * math.tan(ang)
-        rb = ring_bm(x, y, 0, 320.0, 150.0, segU=12, segV=6); tmp = bpy.data.meshes.new("tmp"); rb.to_mesh(tmp); rb.free(); bm.from_mesh(tmp); bpy.data.meshes.remove(tmp)
-        add_cyl(bm, 130.0, 4.0, "Z", (x, y, 2.0), seg=8, mi=1)
+        y = y0 + k * 1400; x = x0 + (y - y0) * math.tan(ang)
+        rb = ring_bm(x, y, 0, 300.0, 130.0, segU=12, segV=6); tmp = bpy.data.meshes.new("tmp"); rb.to_mesh(tmp); rb.free(); bm.from_mesh(tmp); bpy.data.meshes.remove(tmp)
+        add_cyl(bm, 150.0, 4.0, "Z", (x, y, 2.0), seg=8, mi=1)
 random.seed(19)
 CFIELD = mesh_obj("CraterField", bm, [M_SAND, M_DARK])
 T_MANY = cue("iran") - 0.02
 windows(CFIELD, [(T_MANY, cue("could2") - 0.02)])
 for k in range(10):
-    hb = bmesh.new(); bmesh.ops.create_icosphere(hb, subdivisions=3, radius=1.0)
-    for v in hb.verts: v.co = Vector((v.co.x * random.uniform(14000, 26000), v.co.y * 9000, max(-0.2, v.co.z) * random.uniform(6000, 11000)))
+    hb = bmesh.new(); bmesh.ops.create_icosphere(hb, subdivisions=4, radius=1.0)
+    sx_, sz_ = random.uniform(14000, 26000), random.uniform(6000, 11000)
+    for v in hb.verts: v.co = Vector((v.co.x * sx_, v.co.y * 9000, max(-0.2, v.co.z) * sz_ * (1 + 0.15 * math.sin(v.co.x * 7 + k))))
     o = mesh_obj(f"PlainMountain{k}", hb, M_ROCKM); o.location = (PX - 70000 + k * 17000 + random.uniform(-4000, 4000), 175000 + random.uniform(-8000, 8000), 0)
 PLAINP = plane("PlainScatterBed", PX - 6000, PX + 6000, -3000, 30000, 1, M_SAND)
 fx.scatter(PLAINP, SHRUBI, density=0.00000006, scale_min=0.6, scale_max=1.5, seed=4)
@@ -1241,8 +1275,8 @@ def sky_mat(name):
     em = N.new("ShaderNodeEmission"); L.new(ramp.outputs[0], em.inputs["Color"]); em.inputs["Strength"].default_value = 1.0
     L.new(em.outputs[0], out.inputs["Surface"]); return m
 SKYM = sky_mat("DesertSky")
-for nm, b in (("SkyBack", (-300000, 400000, 60000, 60010, -5000, 150000)), ("SkyBackPlain", (-100000, 400000, 300000, 300010, -5000, 200000)),
-              ("SkyLeft", (-60000, -59990, -40000, 300000, -5000, 150000)), ("SkyRight", (300000, 300010, -40000, 300000, -5000, 150000))):
+for nm, b in (("SkyBack", (-300000, 400000, 60000, 60010, -5000, 150000)), ("SkyBackPlain", (100000, 400000, 300000, 300010, -5000, 200000)),
+              ("SkyLeft", (-60000, -59990, -40000, 300000, -5000, 150000)), ("SkyRight", (400000, 400010, -40000, 300000, -5000, 150000))):
     o = box(nm, *b, SKYM)
     try: o.visible_shadow = False; o.visible_diffuse = False; o.visible_glossy = False
     except Exception: pass
@@ -1263,16 +1297,16 @@ TGT = bpy.data.objects.new("CamTarget", None); scene.collection.objects.link(TGT
 tc = cam.constraints.new("TRACK_TO"); tc.target = TGT; tc.track_axis = "TRACK_NEGATIVE_Z"; tc.up_axis = "UP_Y"
 cam_d.clip_start = 1.0; cam_d.clip_end = 600000
 fz = lambda x: zt(x)
-def dig_cam(t): x = front_x(t); return (x + 900, -1500, zt(x) + 650)
-def dig_tgt(t): x = front_x(t); return (x - 150, 0, zt(x) + 80)
+def dig_cam(t): x = front_x(t); return (x + 650, -950, zt(x) + 300)
+def dig_tgt(t): x = front_x(t); return (x - 120, 0, zt(x) + 70)
 ZD0, ZD1 = cue("mother2"), cue("it6") - 0.05
 def deep_z(t): return 500.0 + (ZD + 900.0 - 500.0) * ease((t - ZD0) / (ZD1 - ZD0))
 SHOTS = [  # (t, cam loc, target, lens[, "cut"])
     (0.0, (980, -380, zg(600) + 300), (520, 260, zg(600) - 10), 22),                         # hook: low over the sand past a crater ring
     (cue("underground") - 0.2, (760, -900, zg(600) - 60), (480, 0, zt(480) + 70), 22),       # drops to the cut face: glowing tunnel
     (cue("theyre") - 0.01, (300, -820, zt(300) + 200), (-250, 0, zt(-250) + 60), 22),
-    (cue("theyre"), (7600, -4200, 3000), (-1500, 0, 500), 22, "cut"),                        # wide: mountains -> tunnel -> fields + village
-    (T_AR - 0.01, (7200, -3900, 2800), (-1500, 0, 500), 22),
+    (cue("theyre"), (5600, -2900, 1150), (-2200, 0, 150), 20, "cut"),                        # wide: mountains -> tunnel -> fields + village
+    (T_AR - 0.01, (5300, -2750, 1050), (-2200, 0, 150), 20),
     (T_AR, (-2300, -2900, 1700), (-3700, 0, 700), 24, "cut"),                                 # mountain foot + aquifer
     (cue("so") - 0.01, (-2700, -2400, 1450), (-3700, 0, 650), 24),
     (cue("so"), (-3250, -1250, zg(X_MW) + 250), (-3600, 0, zg(X_MW) - 250), 24, "cut"),      # mother well dug
@@ -1294,21 +1328,21 @@ SHOTS = [  # (t, cam loc, target, lens[, "cut"])
     (cue("every"), (-200, -3300, 1500), (-300, 0, 600), 24, "cut"),                          # shafts
     (cue("fresh") - 0.2, (XS_B + 250, -1300, zg(XS_B) + 150), (XS_B - 80, 0, (zg(XS_B) + zt(XS_B)) / 2), 24),
     (cue("from") - 0.01, (XS_B + 200, -1350, zg(XS_B) + 100), (XS_B - 80, 0, (zg(XS_B) + zt(XS_B)) / 2 + 60), 24),
-    (cue("from"), (1500, -3000, 2600), (-500, 400, 700), 24, "cut"),                         # sky: rise to the line of craters
-    (cue("craters") - 0.2, (7600, -1400, 9500), (-3000, 300, 300), 24),
-    (cue("and7") - 0.01, (8000, -1300, 10500), (-3000, 300, 300), 24),
+    (cue("from"), (3000, -3200, 3200), (0, 300, 600), 24, "cut"),                         # sky: rise to the line of craters
+    (cue("craters") - 0.2, (7000, 500, 5200), (-2500, 200, 600), 24),
+    (cue("and7") - 0.01, (7400, 500, 5600), (-2500, 200, 600), 24),
     (cue("and7"), (2200, -2900, 2300), (300, 500, 500), 24, "cut"),                          # sun can't steal it
     (cue("one") - 0.01, (2000, -2700, 2150), (300, 500, 500), 24),
-    (cue("one"), (PX + 700, -2600, 700), (PX, 30000, 0), 30, "cut"),                         # Gonabad: long line of craters
+    (cue("one"), (PX + 900, -2400, 900), (PX, 26000, 0), 28, "cut"),                         # Gonabad: long line of craters
     (cue("mother2") - 0.01, (PX + 500, 3200, 650), (PX, 36000, 0), 30),
-    (ZD0, lambda t: (DX + 120, -1100, deep_z(t) + 300), lambda t: (DX, 0, deep_z(t) - 500), 22, "cut"),   # dive down the mother well
-    (ZD1, lambda t: (DX + 120, -1100, deep_z(t) + 300), lambda t: (DX, 0, deep_z(t) - 500), 22),
+    (ZD0, lambda t: (DX + 120, -950, deep_z(t) + 250), lambda t: (DX, 0, deep_z(t) - 500), 22, "cut"),   # dive down the mother well
+    (ZD1, lambda t: (DX + 120, -950, deep_z(t) + 250), lambda t: (DX, 0, deep_z(t) - 500), 22),
     (cue("it6"), (5000, -1600, 650), (4200, 300, 130), 24, "cut"),                           # still runs today
     (cue("iran") - 0.01, (4800, -1450, 600), (4200, 300, 130), 24),
-    (cue("iran"), (PX + 2000, 30000, 62000), (PX + 2000, 52000, 0), 24, "cut"),              # tens of thousands
-    (cue("could2") - 0.01, (PX + 2000, 26000, 76000), (PX + 2000, 52000, 0), 24),
-    (cue("could2"), (6200, -3000, 2300), (-1200, 0, 600), 22, "cut"),                        # CTA pull-out
-    (DUR, (7600, -4600, 3300), (-1500, 0, 500), 22),
+    (cue("iran"), (PX, -9000, 16000), (PX, 22000, 0), 24, "cut"),              # tens of thousands
+    (cue("could2") - 0.01, (PX, -11000, 21000), (PX, 22000, 0), 24),
+    (cue("could2"), (5000, -2500, 1000), (-2000, 0, 150), 20, "cut"),                        # CTA pull-out
+    (DUR, (6000, -3100, 1250), (-2200, 0, 150), 20),
 ]
 SHOTS.sort(key=lambda s: s[0])
 def ev(p, t): return Vector(p(t)) if callable(p) else Vector(p)
