@@ -1,0 +1,13 @@
+{
+ "slug": "led-bulb-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Most LED bulbs don't die because the light burns out. They die because a tiny part hidden in the base slowly cooks. Under the dome sits a flat board lined with little yellow squares. Each one is a blue LED chip under a yellow coating called phosphor, and blue plus yellow looks white. But those chips can't run on the power from your wall. Packed into the base is a circuit called the driver. It turns the alternating current from your socket into steady direct current. And most drivers have an electrolytic capacitor: a tiny can filled with liquid. LEDs waste far less energy than old bulbs, but what they waste becomes heat, right at the chips. That's why the board is usually aluminum, and the body has metal fins, to pull that heat away. Engineers have measured parts inside LED bulbs hotter than boiling water. And heat dries out that capacitor. A common rule of thumb says every eighteen degrees Fahrenheit hotter cuts its life roughly in half. Now put the bulb in a closed glass dome on your ceiling. The base bakes, the capacitor dries out, and the bulb starts to flicker, or just goes dark. That's why some bulbs say, not for enclosed fixtures. And the years printed on the box? They assume just three hours a day. How long did your last LED bulb really last? Tell me in the comments."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo"
+}
