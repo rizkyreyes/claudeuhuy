@@ -1,0 +1,1414 @@
+{
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "modelId": "eleven_v4_turbo",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Rome has a sewer about two and a half thousand years old, and parts of it still carry water today. It's called the Cloaca Maxima, the greatest drain, and without it, the heart of Rome would have been sitting in water and waste. The Forum lies in a low valley between hills, and streams from those hills ran through it. So, around the sixth century BC, Romans dug a channel to carry that water to the river Tiber. At first, it was open, crossed by little bridges. Later, they covered it with a stone vault and built the city on top. Ancient writers said it was big enough for a wagon loaded with hay. Then the aqueducts arrived, and their fresh water never stopped flowing. Their overflow ran through the public toilets: long stone benches with holes, people side by side, no walls. Under the seats, a stream of running water carried everything down into the sewer. At your feet, a shallow gutter, for rinsing the shared sponge on a stick. But most homes weren't connected. Upstairs, people often emptied chamber pots out the window, into the street. And when the Tiber flooded, the river pushed back up through the drains, into the city. One Roman, Agrippa, even rode through the sewers in a boat to clean them. Would you have used a Roman toilet with no walls? Tell me in the comments.",
+   "wav": "vo.wav",
+   "duration": 75.92,
+   "speechStart": 0,
+   "speechEnd": 76,
+   "words": [
+    {
+     "id": "w0",
+     "text": "Rome",
+     "start": 0,
+     "end": 0.267
+    },
+    {
+     "id": "w1",
+     "text": "has",
+     "start": 0.32,
+     "end": 0.453
+    },
+    {
+     "id": "w2",
+     "text": "a",
+     "start": 0.48,
+     "end": 0.56
+    },
+    {
+     "id": "w3",
+     "text": "sewer",
+     "start": 0.64,
+     "end": 0.96
+    },
+    {
+     "id": "w4",
+     "text": "about",
+     "start": 1.04,
+     "end": 1.44
+    },
+    {
+     "id": "w5",
+     "text": "two",
+     "start": 1.52,
+     "end": 1.6
+    },
+    {
+     "id": "w6",
+     "text": "and",
+     "start": 1.68,
+     "end": 1.72
+    },
+    {
+     "id": "w7",
+     "text": "a",
+     "start": 1.76,
+     "end": 1.84
+    },
+    {
+     "id": "w8",
+     "text": "half",
+     "start": 1.96,
+     "end": 2.08
+    },
+    {
+     "id": "w9",
+     "text": "thousand",
+     "start": 2.24,
+     "end": 2.72
+    },
+    {
+     "id": "w10",
+     "text": "years",
+     "start": 2.88,
+     "end": 3.04
+    },
+    {
+     "id": "w11",
+     "text": "old,",
+     "start": 3.2,
+     "end": 3.68
+    },
+    {
+     "id": "w12",
+     "text": "and",
+     "start": 3.76,
+     "end": 3.84
+    },
+    {
+     "id": "w13",
+     "text": "parts",
+     "start": 3.96,
+     "end": 4.08
+    },
+    {
+     "id": "w14",
+     "text": "of",
+     "start": 4.16,
+     "end": 4.2
+    },
+    {
+     "id": "w15",
+     "text": "it",
+     "start": 4.24,
+     "end": 4.4
+    },
+    {
+     "id": "w16",
+     "text": "still",
+     "start": 4.56,
+     "end": 4.72
+    },
+    {
+     "id": "w17",
+     "text": "carry",
+     "start": 4.8,
+     "end": 5.04
+    },
+    {
+     "id": "w18",
+     "text": "water",
+     "start": 5.2,
+     "end": 5.36
+    },
+    {
+     "id": "w19",
+     "text": "today.",
+     "start": 5.56,
+     "end": 6.24
+    },
+    {
+     "id": "w20",
+     "text": "It's",
+     "start": 6.28,
+     "end": 6.4
+    },
+    {
+     "id": "w21",
+     "text": "called",
+     "start": 6.48,
+     "end": 6.72
+    },
+    {
+     "id": "w22",
+     "text": "the",
+     "start": 6.76,
+     "end": 6.8
+    },
+    {
+     "id": "w23",
+     "text": "Cloaca",
+     "start": 6.88,
+     "end": 7.36
+    },
+    {
+     "id": "w24",
+     "text": "Maxima,",
+     "start": 7.44,
+     "end": 8.24
+    },
+    {
+     "id": "w25",
+     "text": "the",
+     "start": 8.28,
+     "end": 8.32
+    },
+    {
+     "id": "w26",
+     "text": "greatest",
+     "start": 8.48,
+     "end": 8.96
+    },
+    {
+     "id": "w27",
+     "text": "drain,",
+     "start": 9.04,
+     "end": 9.76
+    },
+    {
+     "id": "w28",
+     "text": "and",
+     "start": 9.8,
+     "end": 9.84
+    },
+    {
+     "id": "w29",
+     "text": "without",
+     "start": 9.92,
+     "end": 10.24
+    },
+    {
+     "id": "w30",
+     "text": "it,",
+     "start": 10.4,
+     "end": 10.613
+    },
+    {
+     "id": "w31",
+     "text": "the",
+     "start": 10.667,
+     "end": 10.72
+    },
+    {
+     "id": "w32",
+     "text": "heart",
+     "start": 10.8,
+     "end": 10.88
+    },
+    {
+     "id": "w33",
+     "text": "of",
+     "start": 10.96,
+     "end": 11.04
+    },
+    {
+     "id": "w34",
+     "text": "Rome",
+     "start": 11.12,
+     "end": 11.36
+    },
+    {
+     "id": "w35",
+     "text": "would",
+     "start": 11.4,
+     "end": 11.44
+    },
+    {
+     "id": "w36",
+     "text": "have",
+     "start": 11.48,
+     "end": 11.52
+    },
+    {
+     "id": "w37",
+     "text": "been",
+     "start": 11.6,
+     "end": 11.76
+    },
+    {
+     "id": "w38",
+     "text": "sitting",
+     "start": 11.84,
+     "end": 12.08
+    },
+    {
+     "id": "w39",
+     "text": "in",
+     "start": 12.16,
+     "end": 12.32
+    },
+    {
+     "id": "w40",
+     "text": "water",
+     "start": 12.4,
+     "end": 12.8
+    },
+    {
+     "id": "w41",
+     "text": "and",
+     "start": 12.92,
+     "end": 13.04
+    },
+    {
+     "id": "w42",
+     "text": "waste.",
+     "start": 13.173,
+     "end": 14.08
+    },
+    {
+     "id": "w43",
+     "text": "The",
+     "start": 14.16,
+     "end": 14.24
+    },
+    {
+     "id": "w44",
+     "text": "Forum",
+     "start": 14.4,
+     "end": 14.56
+    },
+    {
+     "id": "w45",
+     "text": "lies",
+     "start": 14.64,
+     "end": 14.88
+    },
+    {
+     "id": "w46",
+     "text": "in",
+     "start": 14.92,
+     "end": 14.96
+    },
+    {
+     "id": "w47",
+     "text": "a",
+     "start": 15.04,
+     "end": 15.12
+    },
+    {
+     "id": "w48",
+     "text": "low",
+     "start": 15.24,
+     "end": 15.36
+    },
+    {
+     "id": "w49",
+     "text": "valley",
+     "start": 15.48,
+     "end": 15.68
+    },
+    {
+     "id": "w50",
+     "text": "between",
+     "start": 15.88,
+     "end": 16.08
+    },
+    {
+     "id": "w51",
+     "text": "hills,",
+     "start": 16.12,
+     "end": 16.773
+    },
+    {
+     "id": "w52",
+     "text": "and",
+     "start": 16.827,
+     "end": 16.88
+    },
+    {
+     "id": "w53",
+     "text": "streams",
+     "start": 16.96,
+     "end": 17.36
+    },
+    {
+     "id": "w54",
+     "text": "from",
+     "start": 17.44,
+     "end": 17.52
+    },
+    {
+     "id": "w55",
+     "text": "those",
+     "start": 17.6,
+     "end": 17.68
+    },
+    {
+     "id": "w56",
+     "text": "hills",
+     "start": 17.76,
+     "end": 18
+    },
+    {
+     "id": "w57",
+     "text": "ran",
+     "start": 18.12,
+     "end": 18.24
+    },
+    {
+     "id": "w58",
+     "text": "through",
+     "start": 18.36,
+     "end": 18.48
+    },
+    {
+     "id": "w59",
+     "text": "it.",
+     "start": 18.76,
+     "end": 19.12
+    },
+    {
+     "id": "w60",
+     "text": "So,",
+     "start": 19.28,
+     "end": 19.48
+    },
+    {
+     "id": "w61",
+     "text": "around",
+     "start": 19.52,
+     "end": 19.76
+    },
+    {
+     "id": "w62",
+     "text": "the",
+     "start": 19.84,
+     "end": 19.92
+    },
+    {
+     "id": "w63",
+     "text": "sixth",
+     "start": 20,
+     "end": 20.16
+    },
+    {
+     "id": "w64",
+     "text": "century",
+     "start": 20.28,
+     "end": 20.56
+    },
+    {
+     "id": "w65",
+     "text": "BC,",
+     "start": 20.64,
+     "end": 21.44
+    },
+    {
+     "id": "w66",
+     "text": "Romans",
+     "start": 21.52,
+     "end": 21.92
+    },
+    {
+     "id": "w67",
+     "text": "dug",
+     "start": 21.973,
+     "end": 22.08
+    },
+    {
+     "id": "w68",
+     "text": "a",
+     "start": 22.16,
+     "end": 22.24
+    },
+    {
+     "id": "w69",
+     "text": "channel",
+     "start": 22.44,
+     "end": 22.64
+    },
+    {
+     "id": "w70",
+     "text": "to",
+     "start": 22.72,
+     "end": 22.8
+    },
+    {
+     "id": "w71",
+     "text": "carry",
+     "start": 22.96,
+     "end": 23.12
+    },
+    {
+     "id": "w72",
+     "text": "that",
+     "start": 23.2,
+     "end": 23.28
+    },
+    {
+     "id": "w73",
+     "text": "water",
+     "start": 23.36,
+     "end": 23.6
+    },
+    {
+     "id": "w74",
+     "text": "to",
+     "start": 23.64,
+     "end": 23.68
+    },
+    {
+     "id": "w75",
+     "text": "the",
+     "start": 23.76,
+     "end": 23.84
+    },
+    {
+     "id": "w76",
+     "text": "river",
+     "start": 23.96,
+     "end": 24.08
+    },
+    {
+     "id": "w77",
+     "text": "Tiber.",
+     "start": 24.16,
+     "end": 25.04
+    },
+    {
+     "id": "w78",
+     "text": "At",
+     "start": 25.12,
+     "end": 25.2
+    },
+    {
+     "id": "w79",
+     "text": "first,",
+     "start": 25.4,
+     "end": 25.64
+    },
+    {
+     "id": "w80",
+     "text": "it",
+     "start": 25.68,
+     "end": 25.72
+    },
+    {
+     "id": "w81",
+     "text": "was",
+     "start": 25.76,
+     "end": 25.84
+    },
+    {
+     "id": "w82",
+     "text": "open,",
+     "start": 25.92,
+     "end": 26.4
+    },
+    {
+     "id": "w83",
+     "text": "crossed",
+     "start": 26.52,
+     "end": 26.72
+    },
+    {
+     "id": "w84",
+     "text": "by",
+     "start": 26.8,
+     "end": 26.88
+    },
+    {
+     "id": "w85",
+     "text": "little",
+     "start": 26.96,
+     "end": 27.04
+    },
+    {
+     "id": "w86",
+     "text": "bridges.",
+     "start": 27.12,
+     "end": 28
+    },
+    {
+     "id": "w87",
+     "text": "Later,",
+     "start": 28.2,
+     "end": 28.44
+    },
+    {
+     "id": "w88",
+     "text": "they",
+     "start": 28.48,
+     "end": 28.64
+    },
+    {
+     "id": "w89",
+     "text": "covered",
+     "start": 28.76,
+     "end": 28.88
+    },
+    {
+     "id": "w90",
+     "text": "it",
+     "start": 28.92,
+     "end": 28.96
+    },
+    {
+     "id": "w91",
+     "text": "with",
+     "start": 29.04,
+     "end": 29.12
+    },
+    {
+     "id": "w92",
+     "text": "a",
+     "start": 29.2,
+     "end": 29.28
+    },
+    {
+     "id": "w93",
+     "text": "stone",
+     "start": 29.44,
+     "end": 29.6
+    },
+    {
+     "id": "w94",
+     "text": "vault",
+     "start": 29.68,
+     "end": 30
+    },
+    {
+     "id": "w95",
+     "text": "and",
+     "start": 30.08,
+     "end": 30.16
+    },
+    {
+     "id": "w96",
+     "text": "built",
+     "start": 30.28,
+     "end": 30.4
+    },
+    {
+     "id": "w97",
+     "text": "the",
+     "start": 30.48,
+     "end": 30.56
+    },
+    {
+     "id": "w98",
+     "text": "city",
+     "start": 30.68,
+     "end": 30.8
+    },
+    {
+     "id": "w99",
+     "text": "on",
+     "start": 30.88,
+     "end": 30.96
+    },
+    {
+     "id": "w100",
+     "text": "top.",
+     "start": 31.04,
+     "end": 31.84
+    },
+    {
+     "id": "w101",
+     "text": "Ancient",
+     "start": 31.96,
+     "end": 32.16
+    },
+    {
+     "id": "w102",
+     "text": "writers",
+     "start": 32.24,
+     "end": 32.64
+    },
+    {
+     "id": "w103",
+     "text": "said",
+     "start": 32.68,
+     "end": 32.72
+    },
+    {
+     "id": "w104",
+     "text": "it",
+     "start": 32.8,
+     "end": 32.84
+    },
+    {
+     "id": "w105",
+     "text": "was",
+     "start": 32.88,
+     "end": 33.12
+    },
+    {
+     "id": "w106",
+     "text": "big",
+     "start": 33.2,
+     "end": 33.28
+    },
+    {
+     "id": "w107",
+     "text": "enough",
+     "start": 33.32,
+     "end": 33.52
+    },
+    {
+     "id": "w108",
+     "text": "for",
+     "start": 33.6,
+     "end": 33.68
+    },
+    {
+     "id": "w109",
+     "text": "a",
+     "start": 33.76,
+     "end": 33.84
+    },
+    {
+     "id": "w110",
+     "text": "wagon",
+     "start": 33.92,
+     "end": 34.32
+    },
+    {
+     "id": "w111",
+     "text": "loaded",
+     "start": 34.48,
+     "end": 34.72
+    },
+    {
+     "id": "w112",
+     "text": "with",
+     "start": 34.8,
+     "end": 34.96
+    },
+    {
+     "id": "w113",
+     "text": "hay.",
+     "start": 35.4,
+     "end": 35.92
+    },
+    {
+     "id": "w114",
+     "text": "Then",
+     "start": 36.04,
+     "end": 36.16
+    },
+    {
+     "id": "w115",
+     "text": "the",
+     "start": 36.24,
+     "end": 36.32
+    },
+    {
+     "id": "w116",
+     "text": "aqueducts",
+     "start": 36.4,
+     "end": 36.88
+    },
+    {
+     "id": "w117",
+     "text": "arrived,",
+     "start": 36.96,
+     "end": 37.467
+    },
+    {
+     "id": "w118",
+     "text": "and",
+     "start": 37.493,
+     "end": 37.52
+    },
+    {
+     "id": "w119",
+     "text": "their",
+     "start": 37.6,
+     "end": 37.76
+    },
+    {
+     "id": "w120",
+     "text": "fresh",
+     "start": 37.88,
+     "end": 38
+    },
+    {
+     "id": "w121",
+     "text": "water",
+     "start": 38.08,
+     "end": 38.48
+    },
+    {
+     "id": "w122",
+     "text": "never",
+     "start": 38.56,
+     "end": 38.8
+    },
+    {
+     "id": "w123",
+     "text": "stopped",
+     "start": 38.88,
+     "end": 39.12
+    },
+    {
+     "id": "w124",
+     "text": "flowing.",
+     "start": 39.2,
+     "end": 40.053
+    },
+    {
+     "id": "w125",
+     "text": "Their",
+     "start": 40.107,
+     "end": 40.16
+    },
+    {
+     "id": "w126",
+     "text": "overflow",
+     "start": 40.24,
+     "end": 40.72
+    },
+    {
+     "id": "w127",
+     "text": "ran",
+     "start": 40.8,
+     "end": 41.04
+    },
+    {
+     "id": "w128",
+     "text": "through",
+     "start": 41.08,
+     "end": 41.12
+    },
+    {
+     "id": "w129",
+     "text": "the",
+     "start": 41.2,
+     "end": 41.28
+    },
+    {
+     "id": "w130",
+     "text": "public",
+     "start": 41.44,
+     "end": 41.6
+    },
+    {
+     "id": "w131",
+     "text": "toilets:",
+     "start": 41.68,
+     "end": 42.48
+    },
+    {
+     "id": "w132",
+     "text": "long",
+     "start": 42.56,
+     "end": 42.88
+    },
+    {
+     "id": "w133",
+     "text": "stone",
+     "start": 42.96,
+     "end": 43.28
+    },
+    {
+     "id": "w134",
+     "text": "benches",
+     "start": 43.36,
+     "end": 43.68
+    },
+    {
+     "id": "w135",
+     "text": "with",
+     "start": 43.76,
+     "end": 43.84
+    },
+    {
+     "id": "w136",
+     "text": "holes,",
+     "start": 43.92,
+     "end": 44.64
+    },
+    {
+     "id": "w137",
+     "text": "people",
+     "start": 44.84,
+     "end": 45.04
+    },
+    {
+     "id": "w138",
+     "text": "side",
+     "start": 45.16,
+     "end": 45.28
+    },
+    {
+     "id": "w139",
+     "text": "by",
+     "start": 45.4,
+     "end": 45.52
+    },
+    {
+     "id": "w140",
+     "text": "side,",
+     "start": 45.68,
+     "end": 46.24
+    },
+    {
+     "id": "w141",
+     "text": "no",
+     "start": 46.32,
+     "end": 46.48
+    },
+    {
+     "id": "w142",
+     "text": "walls.",
+     "start": 46.56,
+     "end": 47.52
+    },
+    {
+     "id": "w143",
+     "text": "Under",
+     "start": 47.6,
+     "end": 47.76
+    },
+    {
+     "id": "w144",
+     "text": "the",
+     "start": 47.84,
+     "end": 47.92
+    },
+    {
+     "id": "w145",
+     "text": "seats,",
+     "start": 48,
+     "end": 48.36
+    },
+    {
+     "id": "w146",
+     "text": "a",
+     "start": 48.4,
+     "end": 48.56
+    },
+    {
+     "id": "w147",
+     "text": "stream",
+     "start": 48.72,
+     "end": 48.88
+    },
+    {
+     "id": "w148",
+     "text": "of",
+     "start": 48.96,
+     "end": 49.04
+    },
+    {
+     "id": "w149",
+     "text": "running",
+     "start": 49.12,
+     "end": 49.36
+    },
+    {
+     "id": "w150",
+     "text": "water",
+     "start": 49.44,
+     "end": 49.76
+    },
+    {
+     "id": "w151",
+     "text": "carried",
+     "start": 49.84,
+     "end": 50.16
+    },
+    {
+     "id": "w152",
+     "text": "everything",
+     "start": 50.24,
+     "end": 50.72
+    },
+    {
+     "id": "w153",
+     "text": "down",
+     "start": 50.84,
+     "end": 50.96
+    },
+    {
+     "id": "w154",
+     "text": "into",
+     "start": 51.08,
+     "end": 51.2
+    },
+    {
+     "id": "w155",
+     "text": "the",
+     "start": 51.24,
+     "end": 51.28
+    },
+    {
+     "id": "w156",
+     "text": "sewer.",
+     "start": 51.36,
+     "end": 52.133
+    },
+    {
+     "id": "w157",
+     "text": "At",
+     "start": 52.187,
+     "end": 52.24
+    },
+    {
+     "id": "w158",
+     "text": "your",
+     "start": 52.32,
+     "end": 52.4
+    },
+    {
+     "id": "w159",
+     "text": "feet,",
+     "start": 52.48,
+     "end": 52.84
+    },
+    {
+     "id": "w160",
+     "text": "a",
+     "start": 52.88,
+     "end": 52.96
+    },
+    {
+     "id": "w161",
+     "text": "shallow",
+     "start": 53.04,
+     "end": 53.36
+    },
+    {
+     "id": "w162",
+     "text": "gutter,",
+     "start": 53.4,
+     "end": 53.893
+    },
+    {
+     "id": "w163",
+     "text": "for",
+     "start": 53.947,
+     "end": 54
+    },
+    {
+     "id": "w164",
+     "text": "rinsing",
+     "start": 54.053,
+     "end": 54.32
+    },
+    {
+     "id": "w165",
+     "text": "the",
+     "start": 54.4,
+     "end": 54.48
+    },
+    {
+     "id": "w166",
+     "text": "shared",
+     "start": 54.64,
+     "end": 54.8
+    },
+    {
+     "id": "w167",
+     "text": "sponge",
+     "start": 54.88,
+     "end": 55.2
+    },
+    {
+     "id": "w168",
+     "text": "on",
+     "start": 55.24,
+     "end": 55.28
+    },
+    {
+     "id": "w169",
+     "text": "a",
+     "start": 55.36,
+     "end": 55.44
+    },
+    {
+     "id": "w170",
+     "text": "stick.",
+     "start": 55.52,
+     "end": 56.453
+    },
+    {
+     "id": "w171",
+     "text": "But",
+     "start": 56.507,
+     "end": 56.56
+    },
+    {
+     "id": "w172",
+     "text": "most",
+     "start": 56.64,
+     "end": 56.88
+    },
+    {
+     "id": "w173",
+     "text": "homes",
+     "start": 57.04,
+     "end": 57.2
+    },
+    {
+     "id": "w174",
+     "text": "weren't",
+     "start": 57.24,
+     "end": 57.36
+    },
+    {
+     "id": "w175",
+     "text": "connected.",
+     "start": 57.44,
+     "end": 58.36
+    },
+    {
+     "id": "w176",
+     "text": "Upstairs,",
+     "start": 58.4,
+     "end": 59
+    },
+    {
+     "id": "w177",
+     "text": "people",
+     "start": 59.04,
+     "end": 59.28
+    },
+    {
+     "id": "w178",
+     "text": "often",
+     "start": 59.36,
+     "end": 59.6
+    },
+    {
+     "id": "w179",
+     "text": "emptied",
+     "start": 59.68,
+     "end": 60
+    },
+    {
+     "id": "w180",
+     "text": "chamber",
+     "start": 60.04,
+     "end": 60.32
+    },
+    {
+     "id": "w181",
+     "text": "pots",
+     "start": 60.4,
+     "end": 60.64
+    },
+    {
+     "id": "w182",
+     "text": "out",
+     "start": 60.72,
+     "end": 60.8
+    },
+    {
+     "id": "w183",
+     "text": "the",
+     "start": 60.88,
+     "end": 60.96
+    },
+    {
+     "id": "w184",
+     "text": "window,",
+     "start": 61.28,
+     "end": 61.64
+    },
+    {
+     "id": "w185",
+     "text": "into",
+     "start": 61.68,
+     "end": 61.84
+    },
+    {
+     "id": "w186",
+     "text": "the",
+     "start": 61.92,
+     "end": 62
+    },
+    {
+     "id": "w187",
+     "text": "street.",
+     "start": 62.08,
+     "end": 62.907
+    },
+    {
+     "id": "w188",
+     "text": "And",
+     "start": 62.933,
+     "end": 62.96
+    },
+    {
+     "id": "w189",
+     "text": "when",
+     "start": 63.04,
+     "end": 63.12
+    },
+    {
+     "id": "w190",
+     "text": "the",
+     "start": 63.16,
+     "end": 63.2
+    },
+    {
+     "id": "w191",
+     "text": "Tiber",
+     "start": 63.28,
+     "end": 63.6
+    },
+    {
+     "id": "w192",
+     "text": "flooded,",
+     "start": 63.64,
+     "end": 64.12
+    },
+    {
+     "id": "w193",
+     "text": "the",
+     "start": 64.16,
+     "end": 64.24
+    },
+    {
+     "id": "w194",
+     "text": "river",
+     "start": 64.4,
+     "end": 64.56
+    },
+    {
+     "id": "w195",
+     "text": "pushed",
+     "start": 64.64,
+     "end": 64.96
+    },
+    {
+     "id": "w196",
+     "text": "back",
+     "start": 65.04,
+     "end": 65.2
+    },
+    {
+     "id": "w197",
+     "text": "up",
+     "start": 65.28,
+     "end": 65.44
+    },
+    {
+     "id": "w198",
+     "text": "through",
+     "start": 65.52,
+     "end": 65.6
+    },
+    {
+     "id": "w199",
+     "text": "the",
+     "start": 65.64,
+     "end": 65.68
+    },
+    {
+     "id": "w200",
+     "text": "drains,",
+     "start": 65.76,
+     "end": 66.28
+    },
+    {
+     "id": "w201",
+     "text": "into",
+     "start": 66.32,
+     "end": 66.56
+    },
+    {
+     "id": "w202",
+     "text": "the",
+     "start": 66.64,
+     "end": 66.72
+    },
+    {
+     "id": "w203",
+     "text": "city.",
+     "start": 67.08,
+     "end": 67.48
+    },
+    {
+     "id": "w204",
+     "text": "One",
+     "start": 67.52,
+     "end": 67.68
+    },
+    {
+     "id": "w205",
+     "text": "Roman,",
+     "start": 67.76,
+     "end": 68.2
+    },
+    {
+     "id": "w206",
+     "text": "Agrippa,",
+     "start": 68.24,
+     "end": 68.987
+    },
+    {
+     "id": "w207",
+     "text": "even",
+     "start": 69.093,
+     "end": 69.2
+    },
+    {
+     "id": "w208",
+     "text": "rode",
+     "start": 69.28,
+     "end": 69.52
+    },
+    {
+     "id": "w209",
+     "text": "through",
+     "start": 69.6,
+     "end": 69.68
+    },
+    {
+     "id": "w210",
+     "text": "the",
+     "start": 69.76,
+     "end": 69.84
+    },
+    {
+     "id": "w211",
+     "text": "sewers",
+     "start": 69.92,
+     "end": 70.16
+    },
+    {
+     "id": "w212",
+     "text": "in",
+     "start": 70.24,
+     "end": 70.36
+    },
+    {
+     "id": "w213",
+     "text": "a",
+     "start": 70.48,
+     "end": 70.587
+    },
+    {
+     "id": "w214",
+     "text": "boat",
+     "start": 70.693,
+     "end": 70.8
+    },
+    {
+     "id": "w215",
+     "text": "to",
+     "start": 70.88,
+     "end": 70.96
+    },
+    {
+     "id": "w216",
+     "text": "clean",
+     "start": 71.12,
+     "end": 71.28
+    },
+    {
+     "id": "w217",
+     "text": "them.",
+     "start": 71.64,
+     "end": 72.053
+    },
+    {
+     "id": "w218",
+     "text": "Would",
+     "start": 72.107,
+     "end": 72.16
+    },
+    {
+     "id": "w219",
+     "text": "you",
+     "start": 72.2,
+     "end": 72.24
+    },
+    {
+     "id": "w220",
+     "text": "have",
+     "start": 72.32,
+     "end": 72.4
+    },
+    {
+     "id": "w221",
+     "text": "used",
+     "start": 72.48,
+     "end": 72.64
+    },
+    {
+     "id": "w222",
+     "text": "a",
+     "start": 72.72,
+     "end": 72.8
+    },
+    {
+     "id": "w223",
+     "text": "Roman",
+     "start": 72.96,
+     "end": 73.12
+    },
+    {
+     "id": "w224",
+     "text": "toilet",
+     "start": 73.2,
+     "end": 73.52
+    },
+    {
+     "id": "w225",
+     "text": "with",
+     "start": 73.64,
+     "end": 73.76
+    },
+    {
+     "id": "w226",
+     "text": "no",
+     "start": 73.84,
+     "end": 74.08
+    },
+    {
+     "id": "w227",
+     "text": "walls?",
+     "start": 74.48,
+     "end": 74.933
+    },
+    {
+     "id": "w228",
+     "text": "Tell",
+     "start": 74.987,
+     "end": 75.04
+    },
+    {
+     "id": "w229",
+     "text": "me",
+     "start": 75.08,
+     "end": 75.12
+    },
+    {
+     "id": "w230",
+     "text": "in",
+     "start": 75.16,
+     "end": 75.2
+    },
+    {
+     "id": "w231",
+     "text": "the",
+     "start": 75.24,
+     "end": 75.28
+    },
+    {
+     "id": "w232",
+     "text": "comments.",
+     "start": 75.52,
+     "end": 76
+    }
+   ]
+  }
+ ]
+}
