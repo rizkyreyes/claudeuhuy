@@ -1681,3 +1681,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - synth_sfx.js (14 WAVs), timeline.js (all C./EV./anchor names exist, 0 labels skipped; 43 duplicate captions dropped; 0 text layers outside the safe box; titles measured with Poppins ExtraBold). Spoken numbers on screen: 200+ FT, ~4,000 LB, 4 COMMUNITIES, 3 DAYS, 2020, MARCH 2021. NEXT: HEAT FROM YOUR FLOOR (3d-93).
 - 3d-90 microwave-magnetron-3d: NEXT changed "WHY FLOORS SQUEAK" (3d-91 moved to Thu 7 Jan) -> "A BRIDGE MADE OF GRASS", editable.json regenerated, publish.md note.
 - Open for the laptop: LISTEN to the 5 VO splices (times in render-notes.md); covers (Google Flow, A suggested); polyhaven fetch; rigid bake; GPU checks in render-notes.md. Sun 27 Dec = Christmas weekend: ask Rizky whether to post.
+
+## 2026-12-07 (laptop) roman-roads-3d
+- Approved cover undefined, scheduled for Thu 17 Dec 2026 PM: TikTok undefined, YT undefined, IG undefined. 
