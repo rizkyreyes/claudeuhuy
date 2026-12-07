@@ -343,3 +343,10 @@
 - Nexlev get_video_transcript on dVjg_BK3G3s + sUdPuk1ud9w.
 - vidIQ (paused per ROUTINE 7 Dec; tie-break only): score_title x2 = 10 credits ("Why LED Bulbs Fail So Fast" 93, "Why LED Bulbs Die Early" 92). Balance 1,069 -> ~1,059.
 - Web (facts): WebFetch blocked (energystar.gov does not resolve); claims via web-search summaries of DOE, ENERGY STAR, LRC/RPI, Analog Devices, KEMET/CDE, FTC pages; disputed items dropped (sources.txt). ambientCG blocked in the cloud (ph-fetch FAIL).
+
+## 2026-12-07 (cloud ~07:00 UTC) — 3d-120 persian-qanat-3d (Nexlev only, vidIQ paused)
+- Nexlev youtube_search shorts US by views "qanat persia water tunnel": top EPWK_B6eiiQ 130K "How Ancient Persians Moved Water Under the Desert!", 9gQ7xArN1Ws 29K, u3HG7cPnUvs 14K, SmiO3dDaed0 10K, rest 0.2-9.6K.
+- Nexlev youtube_search video US by views "how qanat works": NatGeo 8lS_ar5UpiU 364K (2017), farazure 52K, Alireza Raziei 47K.
+- Nexlev faceless_outliers_videos semantic qanat: PT long-form "Persians made ice in the desert" 2.62M (114x), PT qanat long-form 398K (173x), ES 243K (187x), Roman aqueduct Short 3.58M (298x).
+- Transcripts: 9gQ7xArN1Ws (structure model); EPWK_B6eiiQ none; NatGeo mostly Farsi.
+- Web search (WebFetch to whc.unesco.org blocked): UNESCO / WHE / Iranica / Springer / Wikipedia facts, see episode sources.txt.
