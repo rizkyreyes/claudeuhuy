@@ -1731,3 +1731,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - render-next.sh started: 3d-114 led-bulb-3d.
 - Cloud prep trigger NOT fired (paused by Rizky 7 Dec). Comments step skipped (vidIQ paused).
 - Carousel c29 (Wed 9 Dec) not scheduled: TikTok has 20+ scheduled posts (rule <= 9); c28 slot passed (Mon 7 Dec), ask Rizky.
+
+## 2026-12-08 (laptop) dishwasher-3d
+- Approved cover undefined, scheduled for Wed 16 Dec 2026 AM: TikTok undefined, YT undefined, IG undefined. 
