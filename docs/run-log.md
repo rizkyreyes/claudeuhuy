@@ -1746,3 +1746,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 
 ## 2026-12-08 (laptop) roof-layers-3d
 - Approved cover undefined, scheduled for Mon 21 Dec 2026 AM: TikTok undefined, YT undefined, IG undefined. 
+
+## 2026-12-08 (laptop) roman-sewer-3d
+- Approved cover undefined, scheduled for Sat 19 Dec 2026 PM: TikTok undefined, YT undefined, IG undefined. 
