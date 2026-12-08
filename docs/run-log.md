@@ -1725,3 +1725,9 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - 3d-117 water-heater-emergency-water-3d: research, sources, format-scan, script done; VO take 1 = 61.84 s (216 words, v4 read fast), below 70-76 s. Recording a 2nd take (first with --force over take 1, then into a separate folder) was BLOCKED by the session permission check both times; stopped there, nothing recorded twice. Draft take 2 (253 words) in script_take2_draft.json. Row left as "prepping ... (STOPPED: needs Rizky)".
 - ElevenLabs after this run: ~9,700 characters left (reset 21 Dec).
 - Run ended here (blocked on the VO decision; next todo rows also need new VOs).
+
+## 2026-12-08 (laptop ~20:10 WIB) morning run
+- No RunPod pods. 6 episodes already assembled locally (3d-77, 78, 119, 83, 84, 85): QA filmstrips ok, loudness -15.4 to -15.8 LUFS, peak <= -1.0 dBTP -> `rendered`, waiting for Rizky to pick covers (roman-sewer-3d has no covers yet).
+- render-next.sh started: 3d-114 led-bulb-3d.
+- Cloud prep trigger NOT fired (paused by Rizky 7 Dec). Comments step skipped (vidIQ paused).
+- Carousel c29 (Wed 9 Dec) not scheduled: TikTok has 20+ scheduled posts (rule <= 9); c28 slot passed (Mon 7 Dec), ask Rizky.
