@@ -1761,3 +1761,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 
 ## 2026-12-09 (laptop) led-bulb-3d
 - Approved cover undefined, scheduled for Mon 21 Dec 2026 PM: TikTok undefined, YT undefined, IG undefined. 
+
+## 2026-12-09 (laptop) water-meter-leak-3d
+- Approved cover undefined, scheduled for Tue 22 Dec 2026 AM: TikTok undefined, YT undefined, IG undefined. 
