@@ -139,7 +139,7 @@ sound("unscrew", EV.pov_cap_off - 0.1, 0.5); [0, 0.5].forEach(d => sound("drip",
 sound("cappop", EV.cap_pop, 0.65); sound("splash", EV.spill + 0.3, 0.5); sound("splash", EV.spill + 1.5, 0.35); sound("clatter", EV.cap_land, 0.3);
 sound("crack", EV.crack, 0.6); sound("clatter", EV.crack + 0.25, 0.45); sound("dirt", EV.dirt, 0.4); sound("hiss", EV.gas, 0.35);
 // B1 hook (claim on frame 0)
-show(text("A DOOR INTO\nYOUR SEWER", 540, H, 980, 300, 128, WHITE), 0.0, C.its - 0.1, "slam", "impact");
+show(text("A DOOR INTO\nYOUR SEWER", 540, H, 980, 300, 104, WHITE), 0.0, C.its - 0.1, "slam", "impact");
 tracked("CAP", "cap", 0.4, C.its - 0.1, 110, -150, GOLD, "tick");
 tracked("TO THE SEWER LINE", "riser", C.sewer, C.its - 0.1, 110, 150, CYAN, "tick");
 // B2 what it is + the stake
@@ -195,7 +195,7 @@ show(text("WATER STACKS UP\nBEHIND IT", 540, H, 980, 300, 100, RED), C.water - 0
 tracked("CLOG", "clog", C.catches, C.heres - 0.1, -110, 150, RED, "tick");
 // B11 the trick (POV)
 show(text("HERE'S\nTHE TRICK", 540, H, 980, 300, 128, WHITE), C.heres - 0.05, C.open - 0.1, "slam", "impact");
-show(text("OPEN THE CAP\nAND LOOK", 540, H, 980, 300, 112, GOLD), C.open - 0.05, C.if - 0.1, "pop", null);
+show(text("OPEN THE CAP\nAND LOOK", 540, H, 980, 300, 100, GOLD), C.open - 0.05, C.if - 0.1, "pop", null);
 // B12 water standing = clog toward the street
 show(text("WATER\nSTANDING?", 540, H, 980, 300, 128, CYAN), C.if - 0.05, C.the18 - 0.1, "pop", "pop");
 show(text("CLOG IS TOWARD\nTHE STREET", 540, H, 980, 300, 104, GOLD), C.the18 - 0.05, C.if2 - 0.1, "slam", "whoosh");

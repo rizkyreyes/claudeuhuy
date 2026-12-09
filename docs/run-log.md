@@ -1776,3 +1776,4 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - shower-scald-valve-3d rendered + assembled (-15.6 LUFS / -1.7 dBTP), filmstrip OK; cover waits for Flow sign-in. render-next.sh restarted.
 - fire-sprinkler-3d rendered + assembled (-15.7 LUFS / -1.0 dBTP), filmstrip OK; cover waits for Flow sign-in. render-next.sh restarted.
 - hot-water-wait-3d rendered + assembled (-15.6 LUFS / -1.7 dBTP), filmstrip OK (2,920 = counter mid-count to 3,650+); cover waits for Flow sign-in. render-next.sh restarted.
+- sewer-cleanout-3d rendered + assembled (-15.6 LUFS / -1.7 dBTP); 2 titles wrapped to 3-4 lines (A DOOR INTO YOUR SEWER 128->104, OPEN THE CAP AND LOOK 112->100), re-assembled, filmstrip OK; cover waits for Flow sign-in.
