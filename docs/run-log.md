@@ -1774,3 +1774,4 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 ## 2026-12-09 (laptop) gas-meter-regulator-3d
 - Approved cover undefined, scheduled for Wed 23 Dec 2026 PM: TikTok undefined, YT undefined, IG undefined. 
 - shower-scald-valve-3d rendered + assembled (-15.6 LUFS / -1.7 dBTP), filmstrip OK; cover waits for Flow sign-in. render-next.sh restarted.
+- fire-sprinkler-3d rendered + assembled (-15.7 LUFS / -1.0 dBTP), filmstrip OK; cover waits for Flow sign-in. render-next.sh restarted.
