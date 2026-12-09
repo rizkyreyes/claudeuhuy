@@ -1758,3 +1758,6 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Carousels: c29 (Wed 9 Dec, TikTok 3 PM ET) NOT scheduled: TikTok has 20+ scheduled posts (rule: <= 9); no fb/tips.jpg. c28 slot (Mon 7 Dec) already past: asking Rizky.
 - Cloud prep trigger not fired (disabled 7 Dec, scripts paused). vidIQ comments skipped (vidIQ paused).
 - gas-stove-igniter-3d rendered + assembled (-15.6 LUFS / -2.0 dBTP), filmstrip OK; cover waits for Flow sign-in. render-next.sh restarted.
+
+## 2026-12-09 (laptop) led-bulb-3d
+- Approved cover undefined, scheduled for Mon 21 Dec 2026 PM: TikTok undefined, YT undefined, IG undefined. 
