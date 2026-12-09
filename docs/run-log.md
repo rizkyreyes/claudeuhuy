@@ -1749,3 +1749,11 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 
 ## 2026-12-08 (laptop) roman-sewer-3d
 - Approved cover undefined, scheduled for Sat 19 Dec 2026 PM: TikTok undefined, YT undefined, IG undefined. 
+
+## 2026-12-09 (laptop, morning run)
+- No Runpod pods running.
+- Already rendered + assembled overnight (render loop), QA passed today: led-bulb-3d (-15.5 LUFS / -2.3 dBTP), water-meter-leak-3d (-15.5 / -1.4), persian-qanat-3d (-15.5 / -1.5), french-drain-3d (-15.7 / -1.7), gas-meter-regulator-3d (-15.6 / -1.6). Filmstrips OK.
+- Covers NOT made: Google Flow asks for a Google sign-in in the built-in browser (accounts.google.com); waiting for Rizky to sign in. Rows stay `prepped` until covers are done and Rizky picks A/B/C.
+- render-next.sh restarted for gas-stove-igniter-3d.
+- Carousels: c29 (Wed 9 Dec, TikTok 3 PM ET) NOT scheduled: TikTok has 20+ scheduled posts (rule: <= 9); no fb/tips.jpg. c28 slot (Mon 7 Dec) already past: asking Rizky.
+- Cloud prep trigger not fired (disabled 7 Dec, scripts paused). vidIQ comments skipped (vidIQ paused).
