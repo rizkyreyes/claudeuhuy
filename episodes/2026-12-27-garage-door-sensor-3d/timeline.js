@@ -139,12 +139,12 @@ sound("ball", C.break - 0.6, 0.45); sound("ball", C.blocks - 1.2, 0.45);
 sound("bucket", EV.bucket_land, 0.5); sound("thud", EV.hit, 0.65); sound("board", EV.board_drop, 0.55); sound("thud", EV.floor_touch, 0.35); sound("tick", EV.board_touch, 0.5);
 sound("tick", EV.bump, 0.5);
 // B1 hook (claim on frame 0)
-show(text("AN INVISIBLE\nBEAM", 540, H, 980, 300, 132, CYAN), 0.0, C.break - 0.1, "slam", "impact");
+show(text("AN INVISIBLE\nBEAM", 540, H, 980, 300, 104, CYAN), 0.0, C.break - 0.1, "slam", "impact");
 tracked("BEAM", "beam", 0.5, C.break - 0.1, 110, -150, CYAN, "tick");
 show(text("BREAK IT", 540, TOP_Y, 980, 220, 140, RED), C.break - 0.05, C.stops - 0.1, "slam", "deny");
 show(text("STOPS + GOES\nBACK UP", 540, H, 980, 300, 124, GOLD), C.stops - 0.05, C.instead - 0.1, "pop", "whoosh");
 // B2 the stake
-show(text("NOT ON A KID,\nA PET OR YOUR CAR", 540, H, 980, 300, 96, RED), C.instead - 0.05, C.look - 0.1, "pop", "deny");
+show(text("NOT ON A KID,\nA PET OR YOUR CAR", 540, H, 980, 300, 80, RED), C.instead - 0.05, C.look - 0.1, "pop", "deny");
 tracked("CAR", "car", C.instead + 0.3, C.look - 0.1, 110, -150, WHITE, null);
 // B3 the eyes
 show(text("LOOK LOW", 540, TOP_Y, 980, 220, 140, WHITE), C.look - 0.05, C.two - 0.1, "pop", "whoosh");

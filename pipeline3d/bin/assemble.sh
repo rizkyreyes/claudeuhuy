@@ -34,5 +34,11 @@ mkdir -p previews
 TS=$(node -e 'const d=Math.round(require("./timeline.json").duration*1000);console.log(Array.from({length:12},(_,i)=>Math.round(800+i*(d-1300)/11)).join(","))')
 "$TSRCT" filmstrip --project "$P" --timestamps-ms "$TS" --tile-width 180 --tile-height 320 --items-per-row 12 --output previews/filmstrip.png >/dev/null
 "$TSRCT" export --project "$P" --resolution 1080p --fps 30 --output "$NAME.mp4" >/dev/null 2>&1
+# true peak over -1 dBTP (garage-door-sensor hit 0.0, 11 Dec): limit the audio only, video copied
+TP=$(loudness "$NAME.mp4" | awk '/Peak:/{print $2}')
+if awk "BEGIN{exit !($TP > -1.0)}"; then
+  "$FFMPEG" -v error -y -i "$NAME.mp4" -c:v copy -af "aresample=192000,alimiter=limit=0.79:level=false:attack=1:release=50,aresample=48000" -c:a aac -b:a 192k "$NAME.lim.mp4" && mv -f "$NAME.lim.mp4" "$NAME.mp4"
+  echo "peak $TP dBTP -> limited"
+fi
 echo "$EP/$NAME.mp4  $(dur_ms "$NAME.mp4") ms"; loudness "$NAME.mp4"
 echo "filmstrip: $EP/previews/filmstrip.png"
