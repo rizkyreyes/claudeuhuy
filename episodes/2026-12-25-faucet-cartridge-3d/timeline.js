@@ -169,7 +169,7 @@ show(text("DOWN TO\nTHE SPOUT", 540, H, 980, 300, 120, WHITE), C.drop - 0.05, C.
 show(text("PUSH IT DOWN", 540, TOP_Y, 980, 220, 116, WHITE), C.push - 0.05, C.solid - 0.1, "pop", null);
 show(text("SOLID CERAMIC\n= OFF", 540, H, 980, 300, 112, CYAN), C.solid - 0.05, C.older - 0.1, "slam", "impact");
 // B9 the old washer
-show(text("OLD FAUCETS:\nA RUBBER WASHER", 540, H, 980, 300, 100, WHITE), C.older - 0.05, C.every - 0.1, "pop", "whoosh");
+show(text("OLD FAUCETS:\nA RUBBER WASHER", 540, H, 980, 300, 84, WHITE), C.older - 0.05, C.every - 0.1, "pop", "whoosh");
 tracked("WASHER", "v_washer", C.washer2, C.ceramic4 - 0.2, 110, -170, RED, "tick");
 show(text("EVERY SQUEEZE\nWEARS IT OUT", 540, H, 980, 300, 104, RED), C.every - 0.05, C.ceramic4 - 0.1, "pop", "deny");
 show(text("CERAMIC\nBARELY WEARS", 540, H, 980, 300, 116, CYAN), C.ceramic4 - 0.05, C.so2 - 0.1, "slam", "ting");
