@@ -1778,3 +1778,4 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - hot-water-wait-3d rendered + assembled (-15.6 LUFS / -1.7 dBTP), filmstrip OK (2,920 = counter mid-count to 3,650+); cover waits for Flow sign-in. render-next.sh restarted.
 - sewer-cleanout-3d rendered + assembled (-15.6 LUFS / -1.7 dBTP); 2 titles wrapped to 3-4 lines (A DOOR INTO YOUR SEWER 128->104, OPEN THE CAP AND LOOK 112->100), re-assembled, filmstrip OK; cover waits for Flow sign-in.
 - microwave-hot-spots-3d: render.mp4 was cut off (no moov atom), re-encoded from the 2293 frames; assembled (-15.9 LUFS / -1.7 dBTP), filmstrip OK; cover waits for Flow sign-in. render-next.sh restarted (10 Dec 17:55 WIB).
+- microwave-magnetron-3d rendered + assembled (-1.0 dBTP), filmstrip OK (COLD SPOTS wide only during the slam overshoot; at rest x 70-940); cover waits for Flow sign-in. render-next.sh restarted (inca-rope-bridge-3d).
