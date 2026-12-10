@@ -20,8 +20,9 @@ if [ ! -f "$P" ]; then
   "$TSRCT" project create --project "$P" >/dev/null
   for f in "$REPO"/pipeline3d/fonts/*.ttf; do "$TSRCT" project import-font --project "$P" --file "$f" >/dev/null 2>&1; done
   "$TSRCT" project import-asset --project "$P" --file assets/vo/vo.wav --asset-id vo --kind audio >/dev/null
-  for f in sfx/*.wav; do "$TSRCT" project import-asset --project "$P" --file "$f" --asset-id "sfx-$(basename "$f" .wav)" --kind audio >/dev/null; done
 fi
+# every run: a first-run import can drop an asset silently (10-11 Dec); re-importing an existing id just fails
+for f in sfx/*.wav; do "$TSRCT" project import-asset --project "$P" --file "$f" --asset-id "sfx-$(basename "$f" .wav)" --kind audio >/dev/null 2>&1 || true; done
 RMS=$(dur_ms render.mp4); RID="render$(stat -c %Y render.mp4)"     # new asset id whenever the render changes
 "$TSRCT" project import-video --project "$P" --file render.mp4 --asset-id "$RID" >/dev/null 2>&1 || true
 "$TSRCT" project checkout --project "$P" --output editable.json >/dev/null
