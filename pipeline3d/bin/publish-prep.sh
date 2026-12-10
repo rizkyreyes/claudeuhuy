@@ -19,9 +19,14 @@ for CRF in 21 23 25 27; do
     -map "[o]" -map "[a]" -c:v libx264 -crf $CRF -preset slow -c:a aac -b:a 192k -movflags +faststart "$OUT"
   [ "$(stat -c %s "$OUT")" -lt 48000000 ] && break
 done
-cp "$COVER" "$REPO/thumbnails/$BASE.png"
+# thumbnail name = posting day (ET) + am/pm slot from state/queue-3d.md + slug without -3d (Rizky 10 Dec 2026)
+S0="${SLUG%-3d}"; TD=$(grep -E "\| *($SLUG|$S0) *\|" "$REPO/state/queue-3d.md" | head -1 | awk -F'|' '{print $3}' | xargs)
+TDATE=$(date -d "$(echo "$TD" | sed -E 's/ (AM|PM)$//')" +%Y-%m-%d 2>/dev/null || echo "${BASE:0:10}")
+SLOT=$(echo "$TD" | grep -oE '(AM|PM)$' | tr A-Z a-z || true)
+THUMB="$TDATE${SLOT:+-$SLOT}-$S0"
+cp "$COVER" "$REPO/thumbnails/$THUMB.png"
 cd "$REPO"; for i in 1 2 3 4; do timeout 200 git -c core.compression=0 pull -q --rebase --autostash && break; sleep 5; done
-git add "media/$SLUG.mp4" "thumbnails/$BASE.png"
+git add "media/$SLUG.mp4" "thumbnails/$THUMB.png"
 git commit -q -m "$SLUG: upload file with cover $OPT
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
