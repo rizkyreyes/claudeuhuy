@@ -165,13 +165,13 @@ for (let k = 0; k < 7; k++) {
   layers.push(f); if (LAYER_T[k] > TRK_T0) sound("tick", LAYER_T[k], 0.35);
 }
 // B1 hook (claim on frame 0)
-show(text("SIDING IS MADE\nTO LEAK", 540, H, 980, 300, 120, WHITE), 0.0, C.rain - 0.1, "slam", "impact");
+show(text("SIDING IS MADE\nTO LEAK", 540, H, 980, 300, 92, WHITE), 0.0, C.rain - 0.1, "slam", "impact");
 show(text("RAIN GETS\nBEHIND IT", 540, H, 980, 300, 128, BLUE), C.rain - 0.05, C.so - 0.1, "pop", "whoosh");
 tracked("WATER", "wrap", C.gets, C.so - 0.1, 110, 150, CYAN, "tick");
 show(text("BUILT IN\nLAYERS", 540, H, 980, 300, 132, GOLD), C.so - 0.05, C.get - 0.1, "slam", "pop");
 // B2 the stake
 show(text("GET ONE WRONG", 540, TOP_Y, 980, 220, 120, RED), C.get - 0.05, C.the2 - 0.1, "slam", "deny");
-show(text("IT ROTS WHERE\nYOU CAN'T SEE", 540, H, 980, 300, 108, RED), C.the2 - 0.05, C.it3 - 0.1, "pop", "deny");
+show(text("IT ROTS WHERE\nYOU CAN'T SEE", 540, H, 980, 300, 92, RED), C.the2 - 0.05, C.it3 - 0.1, "pop", "deny");
 tracked("ROT", "rot", C.rot, C.it3 - 0.1, 110, -150, RED, "tick");
 // B3 frame
 show(text("THE FRAME", 540, TOP_Y, 980, 220, 132, WHITE), C.it3 - 0.05, C.wood2 - 0.1, "pop", "whoosh");
@@ -215,7 +215,7 @@ tracked("FILM", "film", C.vapor2 + 0.3, C.without - 0.1, 110, -150, BLUE, "tick"
 show(text("WITHOUT IT", 540, TOP_Y, 980, 220, 132, RED), C.without - 0.05, C.moist - 0.1, "slam", "deny");
 show(text("MOIST AIR FROM\nYOUR SHOWER", 540, H, 980, 300, 108, WHITE), C.moist - 0.05, C.hits - 0.1, "pop", "whoosh");
 tracked("SHOWER", "shower", C.shower, C.hits - 0.1, -110, -150, WHITE, null);
-show(text("HITS THE COLD\nSHEATHING", 540, H, 980, 300, 112, CYAN), C.hits - 0.05, C.turns - 0.1, "pop", "pop");
+show(text("HITS THE COLD\nSHEATHING", 540, H, 980, 300, 92, CYAN), C.hits - 0.05, C.turns - 0.1, "pop", "pop");
 tracked("COLD", "cold", C.cold2, C.turns - 0.1, 110, -150, CYAN, "tick");
 show(text("TURNS BACK\nINTO WATER", 540, H, 980, 300, 120, BLUE), C.turns - 0.05, C.thats - 0.1, "pop", "pop");
 tracked("WATER", "drops", C.water3, C.thats - 0.1, 110, 150, BLUE, null);
