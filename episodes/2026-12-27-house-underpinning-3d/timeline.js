@@ -195,7 +195,7 @@ show(text("EVERY PIER\nTESTED", 540, H, 980, 300, 128, CYAN), C.every - 0.05, C.
 tracked("HOUSE LOAD", "gauge", C.house3, C.usually - 0.1, 110, -150, GOLD, "tick");
 // B9 lift together
 show(text("LIFT JACKS,\nALL TOGETHER", 540, H, 980, 300, 108, GOLD), C.hooked - 0.05, C.and8 - 0.1, "pop", "pop");
-show(text("BACK TOWARD\nLEVEL", 540, H, 980, 300, 124, CYAN), C.rises - 0.05, C.the16 - 0.1, "rise", "whoosh");
+show(text("BACK TOWARD\nLEVEL", 540, H, 980, 300, 100, CYAN), C.rises - 0.05, C.the16 - 0.1, "rise", "whoosh");
 tracked("PIERS", "pier", C.then + 0.1, C.and8 - 0.1, 110, 150, CYAN, "tick");
 tracked("JACKS", "jacks", C.jacks, C.and8 - 0.1, -110, -150, GOLD, null);
 // B10 locked, filled, steel legs
