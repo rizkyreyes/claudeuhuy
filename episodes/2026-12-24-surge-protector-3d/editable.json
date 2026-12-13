@@ -2,198 +2,18 @@
  "width": 1080,
  "height": 1920,
  "fps": 30,
- "duration": 74.5,
+ "duration": 76.21,
  "composition": {
   "id": "main",
   "layers": [
    {
     "type": "Text",
-    "id": 239,
-    "name": "Caption - behind your TV?",
-    "blendMode": "normal",
-    "activeRange": {
-     "start": 71100,
-     "duration": 1200
-    },
-    "transform": {
-     "anchorPoint": [
-      440,
-      75
-     ],
-     "position": [
-      510,
-      1395
-     ],
-     "scale": [
-      100,
-      100
-     ],
-     "rotation": 0,
-     "opacity": 100
-    },
-    "sourceText": {
-     "text": "behind your TV?",
-     "fontFamily": "Poppins",
-     "fontStyle": "ExtraBold",
-     "fontSize": 62,
-     "fillColor": [
-      1,
-      1,
-      1,
-      1
-     ],
-     "applyStroke": true,
-     "strokeColor": [
-      0,
-      0,
-      0,
-      1
-     ],
-     "strokeWidth": 10,
-     "strokeOverFill": false,
-     "justification": "center",
-     "boxText": true,
-     "boxPosition": [
-      0,
-      0
-     ],
-     "boxSize": [
-      880,
-      150
-     ],
-     "verticalAlign": "center",
-     "tracking": 0,
-     "leading": 65.10000000000001
-    }
-   },
-   {
-    "type": "Text",
-    "id": 238,
-    "name": "Caption - the surge protector",
-    "blendMode": "normal",
-    "activeRange": {
-     "start": 70260,
-     "duration": 840
-    },
-    "transform": {
-     "anchorPoint": [
-      440,
-      75
-     ],
-     "position": [
-      510,
-      1395
-     ],
-     "scale": [
-      100,
-      100
-     ],
-     "rotation": 0,
-     "opacity": 100
-    },
-    "sourceText": {
-     "text": "the surge protector",
-     "fontFamily": "Poppins",
-     "fontStyle": "ExtraBold",
-     "fontSize": 62,
-     "fillColor": [
-      0.98,
-      0.74,
-      0.27,
-      1
-     ],
-     "applyStroke": true,
-     "strokeColor": [
-      0,
-      0,
-      0,
-      1
-     ],
-     "strokeWidth": 10,
-     "strokeOverFill": false,
-     "justification": "center",
-     "boxText": true,
-     "boxPosition": [
-      0,
-      0
-     ],
-     "boxSize": [
-      880,
-      150
-     ],
-     "verticalAlign": "center",
-     "tracking": 0,
-     "leading": 65.10000000000001
-    }
-   },
-   {
-    "type": "Text",
-    "id": 237,
-    "name": "Caption - new homes.",
-    "blendMode": "normal",
-    "activeRange": {
-     "start": 68540,
-     "duration": 1120
-    },
-    "transform": {
-     "anchorPoint": [
-      440,
-      75
-     ],
-     "position": [
-      510,
-      1395
-     ],
-     "scale": [
-      100,
-      100
-     ],
-     "rotation": 0,
-     "opacity": 100
-    },
-    "sourceText": {
-     "text": "new homes.",
-     "fontFamily": "Poppins",
-     "fontStyle": "ExtraBold",
-     "fontSize": 62,
-     "fillColor": [
-      1,
-      1,
-      1,
-      1
-     ],
-     "applyStroke": true,
-     "strokeColor": [
-      0,
-      0,
-      0,
-      1
-     ],
-     "strokeWidth": 10,
-     "strokeOverFill": false,
-     "justification": "center",
-     "boxText": true,
-     "boxPosition": [
-      0,
-      0
-     ],
-     "boxSize": [
-      880,
-      150
-     ],
-     "verticalAlign": "center",
-     "tracking": 0,
-     "leading": 65.10000000000001
-    }
-   },
-   {
-    "type": "Text",
-    "id": 236,
+    "id": 243,
     "name": "Caption - for a big",
     "blendMode": "normal",
     "activeRange": {
-     "start": 66700,
-     "duration": 560
+     "start": 71380,
+     "duration": 600
     },
     "transform": {
      "anchorPoint": [
@@ -248,12 +68,12 @@
    },
    {
     "type": "Text",
-    "id": 235,
+    "id": 242,
     "name": "Caption - electrical code calls",
     "blendMode": "normal",
     "activeRange": {
-     "start": 65580,
-     "duration": 1120
+     "start": 70240,
+     "duration": 1140
     },
     "transform": {
      "anchorPoint": [
@@ -308,12 +128,192 @@
    },
    {
     "type": "Text",
-    "id": 234,
+    "id": 241,
+    "name": "Caption - to have?",
+    "blendMode": "normal",
+    "activeRange": {
+     "start": 68600,
+     "duration": 845
+    },
+    "transform": {
+     "anchorPoint": [
+      440,
+      75
+     ],
+     "position": [
+      510,
+      1395
+     ],
+     "scale": [
+      100,
+      100
+     ],
+     "rotation": 0,
+     "opacity": 100
+    },
+    "sourceText": {
+     "text": "to have?",
+     "fontFamily": "Poppins",
+     "fontStyle": "ExtraBold",
+     "fontSize": 62,
+     "fillColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "applyStroke": true,
+     "strokeColor": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "strokeWidth": 10,
+     "strokeOverFill": false,
+     "justification": "center",
+     "boxText": true,
+     "boxPosition": [
+      0,
+      0
+     ],
+     "boxSize": [
+      880,
+      150
+     ],
+     "verticalAlign": "center",
+     "tracking": 0,
+     "leading": 65.10000000000001
+    }
+   },
+   {
+    "type": "Text",
+    "id": 240,
+    "name": "Caption - new homes supposed",
+    "blendMode": "normal",
+    "activeRange": {
+     "start": 67720,
+     "duration": 880
+    },
+    "transform": {
+     "anchorPoint": [
+      440,
+      75
+     ],
+     "position": [
+      510,
+      1395
+     ],
+     "scale": [
+      100,
+      100
+     ],
+     "rotation": 0,
+     "opacity": 100
+    },
+    "sourceText": {
+     "text": "new homes supposed",
+     "fontFamily": "Poppins",
+     "fontStyle": "ExtraBold",
+     "fontSize": 62,
+     "fillColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "applyStroke": true,
+     "strokeColor": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "strokeWidth": 10,
+     "strokeOverFill": false,
+     "justification": "center",
+     "boxText": true,
+     "boxPosition": [
+      0,
+      0
+     ],
+     "boxSize": [
+      880,
+      150
+     ],
+     "verticalAlign": "center",
+     "tracking": 0,
+     "leading": 65.10000000000001
+    }
+   },
+   {
+    "type": "Text",
+    "id": 239,
+    "name": "Caption - So what are",
+    "blendMode": "normal",
+    "activeRange": {
+     "start": 66881,
+     "duration": 839
+    },
+    "transform": {
+     "anchorPoint": [
+      440,
+      75
+     ],
+     "position": [
+      510,
+      1395
+     ],
+     "scale": [
+      100,
+      100
+     ],
+     "rotation": 0,
+     "opacity": 100
+    },
+    "sourceText": {
+     "text": "So what are",
+     "fontFamily": "Poppins",
+     "fontStyle": "ExtraBold",
+     "fontSize": 62,
+     "fillColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "applyStroke": true,
+     "strokeColor": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "strokeWidth": 10,
+     "strokeOverFill": false,
+     "justification": "center",
+     "boxText": true,
+     "boxPosition": [
+      0,
+      0
+     ],
+     "boxSize": [
+      880,
+      150
+     ],
+     "verticalAlign": "center",
+     "tracking": 0,
+     "leading": 65.10000000000001
+    }
+   },
+   {
+    "type": "Text",
+    "id": 238,
     "name": "Caption - extra outlets.",
     "blendMode": "normal",
     "activeRange": {
-     "start": 62700,
-     "duration": 1120
+     "start": 64740,
+     "duration": 1009
     },
     "transform": {
      "anchorPoint": [
@@ -368,12 +368,12 @@
    },
    {
     "type": "Text",
-    "id": 233,
+    "id": 237,
     "name": "Caption - at all.",
     "blendMode": "normal",
     "activeRange": {
-     "start": 56140,
-     "duration": 880
+     "start": 58200,
+     "duration": 798
     },
     "transform": {
      "anchorPoint": [
@@ -428,12 +428,12 @@
    },
    {
     "type": "Text",
-    "id": 232,
+    "id": 236,
     "name": "Caption - many strips keep",
     "blendMode": "normal",
     "activeRange": {
-     "start": 53180,
-     "duration": 1040
+     "start": 55367,
+     "duration": 1113
     },
     "transform": {
      "anchorPoint": [
@@ -488,12 +488,12 @@
    },
    {
     "type": "Text",
-    "id": 231,
+    "id": 235,
     "name": "Caption - up,",
     "blendMode": "normal",
     "activeRange": {
-     "start": 52620,
-     "duration": 560
+     "start": 55000,
+     "duration": 367
     },
     "transform": {
      "anchorPoint": [
@@ -548,12 +548,12 @@
    },
    {
     "type": "Text",
-    "id": 230,
+    "id": 234,
     "name": "Caption - When it's used",
     "blendMode": "normal",
     "activeRange": {
-     "start": 51980,
-     "duration": 640
+     "start": 54412,
+     "duration": 588
     },
     "transform": {
      "anchorPoint": [
@@ -608,12 +608,12 @@
    },
    {
     "type": "Text",
-    "id": 229,
+    "id": 233,
     "name": "Caption - it can soak",
     "blendMode": "normal",
     "activeRange": {
-     "start": 49820,
-     "duration": 640
+     "start": 52340,
+     "duration": 600
     },
     "transform": {
      "anchorPoint": [
@@ -668,12 +668,12 @@
    },
    {
     "type": "Text",
-    "id": 228,
+    "id": 232,
     "name": "Caption - how much energy",
     "blendMode": "normal",
     "activeRange": {
-     "start": 49020,
-     "duration": 800
+     "start": 51508,
+     "duration": 832
     },
     "transform": {
      "anchorPoint": [
@@ -728,12 +728,12 @@
    },
    {
     "type": "Text",
-    "id": 227,
+    "id": 231,
     "name": "Caption - the box means:",
     "blendMode": "normal",
     "activeRange": {
-     "start": 47900,
-     "duration": 1120
+     "start": 50600,
+     "duration": 908
     },
     "transform": {
      "anchorPoint": [
@@ -788,12 +788,12 @@
    },
    {
     "type": "Text",
-    "id": 226,
+    "id": 230,
     "name": "Caption - That's what the",
     "blendMode": "normal",
     "activeRange": {
-     "start": 46700,
-     "duration": 480
+     "start": 49294,
+     "duration": 586
     },
     "transform": {
      "anchorPoint": [
@@ -848,12 +848,12 @@
    },
    {
     "type": "Text",
-    "id": 225,
+    "id": 229,
     "name": "Caption - a little more.",
     "blendMode": "normal",
     "activeRange": {
-     "start": 45500,
-     "duration": 1200
+     "start": 48120,
+     "duration": 1159
     },
     "transform": {
      "anchorPoint": [
@@ -908,12 +908,12 @@
    },
    {
     "type": "Text",
-    "id": 224,
+    "id": 228,
     "name": "Caption - switches on or",
     "blendMode": "normal",
     "activeRange": {
-     "start": 40740,
-     "duration": 920
+     "start": 43500,
+     "duration": 880
     },
     "transform": {
      "anchorPoint": [
@@ -968,12 +968,12 @@
    },
    {
     "type": "Text",
-    "id": 223,
+    "id": 227,
     "name": "Caption - like your air",
     "blendMode": "normal",
     "activeRange": {
-     "start": 38940,
-     "duration": 480
+     "start": 41820,
+     "duration": 460
     },
     "transform": {
      "anchorPoint": [
@@ -1028,11 +1028,11 @@
    },
    {
     "type": "Text",
-    "id": 222,
+    "id": 226,
     "name": "Caption - But many start",
     "blendMode": "normal",
     "activeRange": {
-     "start": 35100,
+     "start": 38040,
      "duration": 880
     },
     "transform": {
@@ -1088,12 +1088,12 @@
    },
    {
     "type": "Text",
-    "id": 221,
+    "id": 225,
     "name": "Caption - sure.",
     "blendMode": "normal",
     "activeRange": {
-     "start": 34380,
-     "duration": 720
+     "start": 37340,
+     "duration": 630
     },
     "transform": {
      "anchorPoint": [
@@ -1148,12 +1148,12 @@
    },
    {
     "type": "Text",
-    "id": 220,
+    "id": 224,
     "name": "Caption - Then it goes",
     "blendMode": "normal",
     "activeRange": {
-     "start": 28940,
-     "duration": 640
+     "start": 31775,
+     "duration": 785
     },
     "transform": {
      "anchorPoint": [
@@ -1208,12 +1208,12 @@
    },
    {
     "type": "Text",
-    "id": 219,
+    "id": 223,
     "name": "Caption - your electronics.",
     "blendMode": "normal",
     "activeRange": {
-     "start": 27620,
-     "duration": 1320
+     "start": 30680,
+     "duration": 1010
     },
     "transform": {
      "anchorPoint": [
@@ -1268,12 +1268,12 @@
    },
    {
     "type": "Text",
-    "id": 218,
+    "id": 222,
     "name": "Caption - instead of into",
     "blendMode": "normal",
     "activeRange": {
-     "start": 26940,
-     "duration": 680
+     "start": 29840,
+     "duration": 840
     },
     "transform": {
      "anchorPoint": [
@@ -1328,12 +1328,12 @@
    },
    {
     "type": "Text",
-    "id": 217,
+    "id": 221,
     "name": "Caption - energy dives down",
     "blendMode": "normal",
     "activeRange": {
-     "start": 24780,
-     "duration": 1080
+     "start": 28040,
+     "duration": 1040
     },
     "transform": {
      "anchorPoint": [
@@ -1388,12 +1388,12 @@
    },
    {
     "type": "Text",
-    "id": 216,
+    "id": 220,
     "name": "Caption - and the extra",
     "blendMode": "normal",
     "activeRange": {
-     "start": 24180,
-     "duration": 600
+     "start": 27403,
+     "duration": 637
     },
     "transform": {
      "anchorPoint": [
@@ -1448,11 +1448,11 @@
    },
    {
     "type": "Text",
-    "id": 215,
+    "id": 219,
     "name": "Caption - second it becomes",
     "blendMode": "normal",
     "activeRange": {
-     "start": 22380,
+     "start": 25680,
      "duration": 880
     },
     "transform": {
@@ -1508,12 +1508,12 @@
    },
    {
     "type": "Text",
-    "id": 214,
+    "id": 218,
     "name": "Caption - In a split",
     "blendMode": "normal",
     "activeRange": {
-     "start": 21620,
-     "duration": 760
+     "start": 25011,
+     "duration": 669
     },
     "transform": {
      "anchorPoint": [
@@ -1568,12 +1568,12 @@
    },
    {
     "type": "Text",
-    "id": 213,
+    "id": 217,
     "name": "Caption - But when a",
     "blendMode": "normal",
     "activeRange": {
-     "start": 17953,
-     "duration": 467
+     "start": 21336,
+     "duration": 524
     },
     "transform": {
      "anchorPoint": [
@@ -1628,12 +1628,12 @@
    },
    {
     "type": "Text",
-    "id": 212,
+    "id": 216,
     "name": "Caption - straight to your",
     "blendMode": "normal",
     "activeRange": {
-     "start": 15980,
-     "duration": 480
+     "start": 19240,
+     "duration": 680
     },
     "transform": {
      "anchorPoint": [
@@ -1688,12 +1688,12 @@
    },
    {
     "type": "Text",
-    "id": 211,
+    "id": 215,
     "name": "Caption - so power flows",
     "blendMode": "normal",
     "activeRange": {
-     "start": 15020,
-     "duration": 960
+     "start": 18322,
+     "duration": 918
     },
     "transform": {
      "anchorPoint": [
@@ -1748,12 +1748,12 @@
    },
    {
     "type": "Text",
-    "id": 210,
+    "id": 214,
     "name": "Caption - At the normal",
     "blendMode": "normal",
     "activeRange": {
-     "start": 11820,
-     "duration": 640
+     "start": 15260,
+     "duration": 535
     },
     "transform": {
      "anchorPoint": [
@@ -1808,12 +1808,12 @@
    },
    {
     "type": "Text",
-    "id": 209,
+    "id": 213,
     "name": "Caption - sits a small",
     "blendMode": "normal",
     "activeRange": {
-     "start": 9233,
-     "duration": 747
+     "start": 12640,
+     "duration": 760
     },
     "transform": {
      "anchorPoint": [
@@ -1868,12 +1868,12 @@
    },
    {
     "type": "Text",
-    "id": 208,
+    "id": 212,
     "name": "Caption - wire and the",
     "blendMode": "normal",
     "activeRange": {
-     "start": 7900,
-     "duration": 480
+     "start": 11300,
+     "duration": 580
     },
     "transform": {
      "anchorPoint": [
@@ -1928,12 +1928,12 @@
    },
    {
     "type": "Text",
-    "id": 207,
+    "id": 211,
     "name": "Caption - Inside,",
     "blendMode": "normal",
     "activeRange": {
-     "start": 6660,
-     "duration": 600
+     "start": 9761,
+     "duration": 819
     },
     "transform": {
      "anchorPoint": [
@@ -1988,12 +1988,252 @@
    },
    {
     "type": "Text",
+    "id": 210,
+    "name": "Caption - have.",
+    "blendMode": "normal",
+    "activeRange": {
+     "start": 9000,
+     "duration": 572
+    },
+    "transform": {
+     "anchorPoint": [
+      440,
+      75
+     ],
+     "position": [
+      510,
+      1395
+     ],
+     "scale": [
+      100,
+      100
+     ],
+     "rotation": 0,
+     "opacity": 100
+    },
+    "sourceText": {
+     "text": "have.",
+     "fontFamily": "Poppins",
+     "fontStyle": "ExtraBold",
+     "fontSize": 62,
+     "fillColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "applyStroke": true,
+     "strokeColor": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "strokeWidth": 10,
+     "strokeOverFill": false,
+     "justification": "center",
+     "boxText": true,
+     "boxPosition": [
+      0,
+      0
+     ],
+     "boxSize": [
+      880,
+      150
+     ],
+     "verticalAlign": "center",
+     "tracking": 0,
+     "leading": 65.10000000000001
+    }
+   },
+   {
+    "type": "Text",
+    "id": 209,
+    "name": "Caption - are supposed to",
+    "blendMode": "normal",
+    "activeRange": {
+     "start": 8120,
+     "duration": 880
+    },
+    "transform": {
+     "anchorPoint": [
+      440,
+      75
+     ],
+     "position": [
+      510,
+      1395
+     ],
+     "scale": [
+      100,
+      100
+     ],
+     "rotation": 0,
+     "opacity": 100
+    },
+    "sourceText": {
+     "text": "are supposed to",
+     "fontFamily": "Poppins",
+     "fontStyle": "ExtraBold",
+     "fontSize": 62,
+     "fillColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "applyStroke": true,
+     "strokeColor": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "strokeWidth": 10,
+     "strokeOverFill": false,
+     "justification": "center",
+     "boxText": true,
+     "boxPosition": [
+      0,
+      0
+     ],
+     "boxSize": [
+      880,
+      150
+     ],
+     "verticalAlign": "center",
+     "tracking": 0,
+     "leading": 65.10000000000001
+    }
+   },
+   {
+    "type": "Text",
+    "id": 208,
+    "name": "Caption - what new homes",
+    "blendMode": "normal",
+    "activeRange": {
+     "start": 7380,
+     "duration": 740
+    },
+    "transform": {
+     "anchorPoint": [
+      440,
+      75
+     ],
+     "position": [
+      510,
+      1395
+     ],
+     "scale": [
+      100,
+      100
+     ],
+     "rotation": 0,
+     "opacity": 100
+    },
+    "sourceText": {
+     "text": "what new homes",
+     "fontFamily": "Poppins",
+     "fontStyle": "ExtraBold",
+     "fontSize": 62,
+     "fillColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "applyStroke": true,
+     "strokeColor": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "strokeWidth": 10,
+     "strokeOverFill": false,
+     "justification": "center",
+     "boxText": true,
+     "boxPosition": [
+      0,
+      0
+     ],
+     "boxSize": [
+      880,
+      150
+     ],
+     "verticalAlign": "center",
+     "tracking": 0,
+     "leading": 65.10000000000001
+    }
+   },
+   {
+    "type": "Text",
+    "id": 207,
+    "name": "Caption - Stick around for",
+    "blendMode": "normal",
+    "activeRange": {
+     "start": 6564,
+     "duration": 816
+    },
+    "transform": {
+     "anchorPoint": [
+      440,
+      75
+     ],
+     "position": [
+      510,
+      1395
+     ],
+     "scale": [
+      100,
+      100
+     ],
+     "rotation": 0,
+     "opacity": 100
+    },
+    "sourceText": {
+     "text": "Stick around for",
+     "fontFamily": "Poppins",
+     "fontStyle": "ExtraBold",
+     "fontSize": 62,
+     "fillColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "applyStroke": true,
+     "strokeColor": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "strokeWidth": 10,
+     "strokeOverFill": false,
+     "justification": "center",
+     "boxText": true,
+     "boxPosition": [
+      0,
+      0
+     ],
+     "boxSize": [
+      880,
+      150
+     ],
+     "verticalAlign": "center",
+     "tracking": 0,
+     "leading": 65.10000000000001
+    }
+   },
+   {
+    "type": "Text",
     "id": 206,
     "name": "Caption - it does.",
     "blendMode": "normal",
     "activeRange": {
-     "start": 5500,
-     "duration": 1160
+     "start": 5680,
+     "duration": 841
     },
     "transform": {
      "anchorPoint": [
@@ -2052,7 +2292,7 @@
     "name": "Caption - Your surge protector",
     "blendMode": "normal",
     "activeRange": {
-     "start": 300,
+     "start": 420,
      "duration": 880
     },
     "transform": {
@@ -2112,7 +2352,7 @@
     "name": "Fade out",
     "blendMode": "normal",
     "activeRange": {
-     "start": 73700,
+     "start": 75410,
      "duration": 800
     },
     "transform": {
@@ -2151,7 +2391,7 @@
     "name": "Next tease",
     "blendMode": "normal",
     "activeRange": {
-     "start": 72500,
+     "start": 74210,
      "duration": 2000
     },
     "transform": {
@@ -2208,20 +2448,20 @@
    {
     "type": "Text",
     "id": 202,
-    "name": "Type - TELL ME IN THE COMMENTS",
+    "name": "Type - MORE HIDDEN PARTS OF YOUR HOME",
     "blendMode": "normal",
     "activeRange": {
-     "start": 72250,
-     "duration": 2200
+     "start": 73538,
+     "duration": 2622
     },
     "transform": {
      "anchorPoint": [
       445,
-      150
+      45
      ],
      "position": [
       505,
-      372
+      484
      ],
      "scale": [
       100,
@@ -2231,10 +2471,10 @@
      "opacity": 100
     },
     "sourceText": {
-     "text": "TELL ME IN\nTHE COMMENTS",
+     "text": "MORE HIDDEN PARTS OF YOUR HOME",
      "fontFamily": "Poppins",
      "fontStyle": "ExtraBold",
-     "fontSize": 100,
+     "fontSize": 48,
      "fillColor": [
       0.98,
       0.74,
@@ -2248,7 +2488,7 @@
       0,
       1
      ],
-     "strokeWidth": 6,
+     "strokeWidth": 8,
      "strokeOverFill": false,
      "justification": "center",
      "boxText": true,
@@ -2258,30 +2498,30 @@
      ],
      "boxSize": [
       890,
-      300
+      90
      ],
      "verticalAlign": "center",
      "tracking": -10,
-     "leading": 105
+     "leading": 50.400000000000006
     }
    },
    {
     "type": "Text",
     "id": 201,
-    "name": "Type - HOW OLD IS YOURS?",
+    "name": "Type - FOLLOW",
     "blendMode": "normal",
     "activeRange": {
-     "start": 69610,
-     "duration": 2640
+     "start": 73288,
+     "duration": 2872
     },
     "transform": {
      "anchorPoint": [
       445,
-      150
+      100
      ],
      "position": [
       505,
-      372
+      342
      ],
      "scale": [
       100,
@@ -2291,10 +2531,10 @@
      "opacity": 100
     },
     "sourceText": {
-     "text": "HOW OLD\nIS YOURS?",
+     "text": "FOLLOW",
      "fontFamily": "Poppins",
      "fontStyle": "ExtraBold",
-     "fontSize": 124,
+     "fontSize": 176,
      "fillColor": [
       1,
       1,
@@ -2318,11 +2558,11 @@
      ],
      "boxSize": [
       890,
-      300
+      200
      ],
      "verticalAlign": "center",
      "tracking": -10,
-     "leading": 130.20000000000002
+     "leading": 184.8
     }
    },
    {
@@ -2331,8 +2571,8 @@
     "name": "Label - WHOLE-HOME UNIT",
     "blendMode": "normal",
     "activeRange": {
-     "start": 67020,
-     "duration": 2333
+     "start": 71700,
+     "duration": 1438
     },
     "transform": {
      "anchorPoint": [
@@ -2358,7 +2598,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2333
+       "duration": 1438
       },
       "transform": {
        "anchorPoint": [
@@ -2418,7 +2658,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2333
+       "duration": 1438
       },
       "transform": {
        "anchorPoint": [
@@ -2457,7 +2697,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2333
+       "duration": 1438
       },
       "transform": {
        "anchorPoint": [
@@ -2496,7 +2736,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2333
+       "duration": 1438
       },
       "transform": {
        "anchorPoint": [
@@ -2536,8 +2776,8 @@
     "name": "Type - ONE AT THE MAIN PANEL",
     "blendMode": "normal",
     "activeRange": {
-     "start": 66920,
-     "duration": 2640
+     "start": 71600,
+     "duration": 1638
     },
     "transform": {
      "anchorPoint": [
@@ -2596,8 +2836,8 @@
     "name": "Type - 2020 CODE",
     "blendMode": "normal",
     "activeRange": {
-     "start": 64810,
-     "duration": 1470
+     "start": 69489,
+     "duration": 1531
     },
     "transform": {
      "anchorPoint": [
@@ -2656,8 +2896,8 @@
     "name": "Type - NO DISC",
     "blendMode": "normal",
     "activeRange": {
-     "start": 63770,
-     "duration": 990
+     "start": 65699,
+     "duration": 3740
     },
     "transform": {
      "anchorPoint": [
@@ -2716,8 +2956,8 @@
     "name": "Type - JUST AN EXTENSION CORD",
     "blendMode": "normal",
     "activeRange": {
-     "start": 61450,
-     "duration": 2270
+     "start": 63410,
+     "duration": 2239
     },
     "transform": {
      "anchorPoint": [
@@ -2776,8 +3016,8 @@
     "name": "Type - A PLAIN POWER STRIP?",
     "blendMode": "normal",
     "activeRange": {
-     "start": 59960,
-     "duration": 1200
+     "start": 61848,
+     "duration": 1234
     },
     "transform": {
      "anchorPoint": [
@@ -2836,8 +3076,8 @@
     "name": "Type - LIGHT OFF = DONE",
     "blendMode": "normal",
     "activeRange": {
-     "start": 58090,
-     "duration": 1550
+     "start": 60050,
+     "duration": 1502
     },
     "transform": {
      "anchorPoint": [
@@ -2896,8 +3136,8 @@
     "name": "Label - PROTECTED LIGHT",
     "blendMode": "normal",
     "activeRange": {
-     "start": 57300,
-     "duration": 2167
+     "start": 59520,
+     "duration": 1833
     },
     "transform": {
      "anchorPoint": [
@@ -2923,7 +3163,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2167
+       "duration": 1833
       },
       "transform": {
        "anchorPoint": [
@@ -2931,7 +3171,7 @@
         32
        ],
        "position": [
-        -92.5,
+        -92.89999999999998,
         -170
        ],
        "scale": [
@@ -2983,7 +3223,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2167
+       "duration": 1833
       },
       "transform": {
        "anchorPoint": [
@@ -2991,7 +3231,7 @@
         32
        ],
        "position": [
-        -375,
+        -375.4,
         -170
        ],
        "scale": [
@@ -3022,7 +3262,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2167
+       "duration": 1833
       },
       "transform": {
        "anchorPoint": [
@@ -3061,7 +3301,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2167
+       "duration": 1833
       },
       "transform": {
        "anchorPoint": [
@@ -3101,8 +3341,8 @@
     "name": "Type - NO PROTECTION",
     "blendMode": "normal",
     "activeRange": {
-     "start": 55290,
-     "duration": 1630
+     "start": 57450,
+     "duration": 1478
     },
     "transform": {
      "anchorPoint": [
@@ -3161,8 +3401,8 @@
     "name": "Type - STILL GIVES POWER",
     "blendMode": "normal",
     "activeRange": {
-     "start": 53880,
-     "duration": 1040
+     "start": 56000,
+     "duration": 1160
     },
     "transform": {
      "anchorPoint": [
@@ -3221,8 +3461,8 @@
     "name": "Type - BEFORE IT'S SPENT",
     "blendMode": "normal",
     "activeRange": {
-     "start": 50680,
-     "duration": 1200
+     "start": 53080,
+     "duration": 1232
     },
     "transform": {
      "anchorPoint": [
@@ -3281,8 +3521,8 @@
     "name": "Label - JOULES LEFT",
     "blendMode": "normal",
     "activeRange": {
-     "start": 47180,
-     "duration": 4533
+     "start": 49880,
+     "duration": 4267
     },
     "transform": {
      "anchorPoint": [
@@ -3308,7 +3548,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 4533
+       "duration": 4267
       },
       "transform": {
        "anchorPoint": [
@@ -3368,7 +3608,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 4533
+       "duration": 4267
       },
       "transform": {
        "anchorPoint": [
@@ -3407,7 +3647,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 4533
+       "duration": 4267
       },
       "transform": {
        "anchorPoint": [
@@ -3446,7 +3686,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 4533
+       "duration": 4267
       },
       "transform": {
        "anchorPoint": [
@@ -3486,8 +3726,8 @@
     "name": "Type - THE JOULE NUMBER",
     "blendMode": "normal",
     "activeRange": {
-     "start": 47080,
-     "duration": 1840
+     "start": 49780,
+     "duration": 1628
     },
     "transform": {
      "anchorPoint": [
@@ -3546,8 +3786,8 @@
     "name": "Type - EVERY SPIKE WEARS IT DOWN",
     "blendMode": "normal",
     "activeRange": {
-     "start": 43450,
-     "duration": 3150
+     "start": 46113,
+     "duration": 3081
     },
     "transform": {
      "anchorPoint": [
@@ -3606,8 +3846,8 @@
     "name": "Type - HERE'S THE CATCH",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42330,
-     "duration": 1070
+     "start": 45059,
+     "duration": 1004
     },
     "transform": {
      "anchorPoint": [
@@ -3666,8 +3906,8 @@
     "name": "Type - ON OR OFF",
     "blendMode": "normal",
     "activeRange": {
-     "start": 40690,
-     "duration": 1590
+     "start": 43450,
+     "duration": 1559
     },
     "transform": {
      "anchorPoint": [
@@ -3726,8 +3966,8 @@
     "name": "Label - FRIDGE",
     "blendMode": "normal",
     "activeRange": {
-     "start": 40140,
-     "duration": 1967
+     "start": 42960,
+     "duration": 1867
     },
     "transform": {
      "anchorPoint": [
@@ -3753,7 +3993,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1967
+       "duration": 1867
       },
       "transform": {
        "anchorPoint": [
@@ -3813,7 +4053,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1967
+       "duration": 1867
       },
       "transform": {
        "anchorPoint": [
@@ -3852,7 +4092,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1967
+       "duration": 1867
       },
       "transform": {
        "anchorPoint": [
@@ -3891,7 +4131,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1967
+       "duration": 1867
       },
       "transform": {
        "anchorPoint": [
@@ -3931,8 +4171,8 @@
     "name": "Label - AC",
     "blendMode": "normal",
     "activeRange": {
-     "start": 38380,
-     "duration": 1660
+     "start": 41220,
+     "duration": 1640
     },
     "transform": {
      "anchorPoint": [
@@ -3958,7 +4198,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1660
+       "duration": 1640
       },
       "transform": {
        "anchorPoint": [
@@ -4018,7 +4258,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1660
+       "duration": 1640
       },
       "transform": {
        "anchorPoint": [
@@ -4057,7 +4297,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1660
+       "duration": 1640
       },
       "transform": {
        "anchorPoint": [
@@ -4096,7 +4336,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1660
+       "duration": 1640
       },
       "transform": {
        "anchorPoint": [
@@ -4136,8 +4376,8 @@
     "name": "Type - BIG MOTORS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 38280,
-     "duration": 2360
+     "start": 41120,
+     "duration": 2280
     },
     "transform": {
      "anchorPoint": [
@@ -4196,8 +4436,8 @@
     "name": "Type - INSIDE YOUR HOUSE",
     "blendMode": "normal",
     "activeRange": {
-     "start": 35880,
-     "duration": 1680
+     "start": 38820,
+     "duration": 1529
     },
     "transform": {
      "anchorPoint": [
@@ -4256,8 +4496,8 @@
     "name": "Type - THE POWER COMPANY",
     "blendMode": "normal",
     "activeRange": {
-     "start": 33450,
-     "duration": 1550
+     "start": 36490,
+     "duration": 1450
     },
     "transform": {
      "anchorPoint": [
@@ -4316,8 +4556,8 @@
     "name": "Type - LIGHTNING",
     "blendMode": "normal",
     "activeRange": {
-     "start": 32650,
-     "duration": 750
+     "start": 35640,
+     "duration": 800
     },
     "transform": {
      "anchorPoint": [
@@ -4376,8 +4616,8 @@
     "name": "Type - WHERE DO SPIKES COME FROM?",
     "blendMode": "normal",
     "activeRange": {
-     "start": 30970,
-     "duration": 1630
+     "start": 33931,
+     "duration": 1659
     },
     "transform": {
      "anchorPoint": [
@@ -4436,8 +4676,8 @@
     "name": "Type - BACK TO A WALL",
     "blendMode": "normal",
     "activeRange": {
-     "start": 28890,
-     "duration": 2030
+     "start": 31725,
+     "duration": 2156
     },
     "transform": {
      "anchorPoint": [
@@ -4496,8 +4736,8 @@
     "name": "Type - NOT INTO YOUR TV",
     "blendMode": "normal",
     "activeRange": {
-     "start": 26890,
-     "duration": 1950
+     "start": 29790,
+     "duration": 1885
     },
     "transform": {
      "anchorPoint": [
@@ -4556,8 +4796,8 @@
     "name": "Label - GROUND",
     "blendMode": "normal",
     "activeRange": {
-     "start": 25980,
-     "duration": 2760
+     "start": 29240,
+     "duration": 2335
     },
     "transform": {
      "anchorPoint": [
@@ -4583,7 +4823,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2760
+       "duration": 2335
       },
       "transform": {
        "anchorPoint": [
@@ -4643,7 +4883,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2760
+       "duration": 2335
       },
       "transform": {
        "anchorPoint": [
@@ -4682,7 +4922,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2760
+       "duration": 2335
       },
       "transform": {
        "anchorPoint": [
@@ -4721,7 +4961,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2760
+       "duration": 2335
       },
       "transform": {
        "anchorPoint": [
@@ -4761,8 +5001,8 @@
     "name": "Type - DOWN THE GROUND WIRE",
     "blendMode": "normal",
     "activeRange": {
-     "start": 25210,
-     "duration": 1630
+     "start": 28330,
+     "duration": 1410
     },
     "transform": {
      "anchorPoint": [
@@ -4821,8 +5061,8 @@
     "name": "Type - A SHORTCUT",
     "blendMode": "normal",
     "activeRange": {
-     "start": 23570,
-     "duration": 1590
+     "start": 26730,
+     "duration": 1550
     },
     "transform": {
      "anchorPoint": [
@@ -4881,8 +5121,8 @@
     "name": "Type - RESISTANCE COLLAPSES",
     "blendMode": "normal",
     "activeRange": {
-     "start": 19840,
-     "duration": 1680
+     "start": 23220,
+     "duration": 1691
     },
     "transform": {
      "anchorPoint": [
@@ -4941,8 +5181,8 @@
     "name": "Type - A SPIKE HITS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 18370,
-     "duration": 870
+     "start": 21810,
+     "duration": 725
     },
     "transform": {
      "anchorPoint": [
@@ -5001,8 +5241,8 @@
     "name": "Label - COMPUTER",
     "blendMode": "normal",
     "activeRange": {
-     "start": 16940,
-     "duration": 733
+     "start": 20160,
+     "duration": 667
     },
     "transform": {
      "anchorPoint": [
@@ -5028,7 +5268,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 733
+       "duration": 667
       },
       "transform": {
        "anchorPoint": [
@@ -5088,7 +5328,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 733
+       "duration": 667
       },
       "transform": {
        "anchorPoint": [
@@ -5127,7 +5367,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 733
+       "duration": 667
       },
       "transform": {
        "anchorPoint": [
@@ -5166,7 +5406,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 733
+       "duration": 667
       },
       "transform": {
        "anchorPoint": [
@@ -5206,8 +5446,8 @@
     "name": "Label - TV",
     "blendMode": "normal",
     "activeRange": {
-     "start": 16460,
-     "duration": 1200
+     "start": 19920,
+     "duration": 900
     },
     "transform": {
      "anchorPoint": [
@@ -5233,7 +5473,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1200
+       "duration": 900
       },
       "transform": {
        "anchorPoint": [
@@ -5241,7 +5481,7 @@
         32
        ],
        "position": [
-        2405.7,
+        220,
         170
        ],
        "scale": [
@@ -5293,7 +5533,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1200
+       "duration": 900
       },
       "transform": {
        "anchorPoint": [
@@ -5301,7 +5541,7 @@
         32
        ],
        "position": [
-        2295.7,
+        110,
         170
        ],
        "scale": [
@@ -5332,7 +5572,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1200
+       "duration": 900
       },
       "transform": {
        "anchorPoint": [
@@ -5347,12 +5587,12 @@
         100,
         100
        ],
-       "rotation": 4.235107747200648,
+       "rotation": 57.094757077012105,
        "opacity": 100
       },
       "rect": {
        "size": [
-        2301.9857710246606,
+        202.48456731316585,
         4
        ],
        "fillColor": [
@@ -5371,7 +5611,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1200
+       "duration": 900
       },
       "transform": {
        "anchorPoint": [
@@ -5411,8 +5651,8 @@
     "name": "Type - IT ACTS LIKE A WALL",
     "blendMode": "normal",
     "activeRange": {
-     "start": 13800,
-     "duration": 1280
+     "start": 17200,
+     "duration": 1320
     },
     "transform": {
      "anchorPoint": [
@@ -5471,8 +5711,8 @@
     "name": "Type - 120 V",
     "blendMode": "normal",
     "activeRange": {
-     "start": 12751,
-     "duration": 889
+     "start": 16115,
+     "duration": 965
     },
     "transform": {
      "anchorPoint": [
@@ -5531,8 +5771,8 @@
     "name": "Type - 110 V",
     "blendMode": "normal",
     "activeRange": {
-     "start": 12722,
-     "duration": 28
+     "start": 16084,
+     "duration": 31
     },
     "transform": {
      "anchorPoint": [
@@ -5591,8 +5831,8 @@
     "name": "Type - 100 V",
     "blendMode": "normal",
     "activeRange": {
-     "start": 12694,
-     "duration": 28
+     "start": 16053,
+     "duration": 31
     },
     "transform": {
      "anchorPoint": [
@@ -5651,8 +5891,8 @@
     "name": "Type - 90 V",
     "blendMode": "normal",
     "activeRange": {
-     "start": 12665,
-     "duration": 28
+     "start": 16022,
+     "duration": 31
     },
     "transform": {
      "anchorPoint": [
@@ -5711,8 +5951,8 @@
     "name": "Type - 80 V",
     "blendMode": "normal",
     "activeRange": {
-     "start": 12637,
-     "duration": 28
+     "start": 15991,
+     "duration": 31
     },
     "transform": {
      "anchorPoint": [
@@ -5771,8 +6011,8 @@
     "name": "Type - 70 V",
     "blendMode": "normal",
     "activeRange": {
-     "start": 12609,
-     "duration": 28
+     "start": 15961,
+     "duration": 31
     },
     "transform": {
      "anchorPoint": [
@@ -5831,8 +6071,8 @@
     "name": "Type - 60 V",
     "blendMode": "normal",
     "activeRange": {
-     "start": 12580,
-     "duration": 28
+     "start": 15930,
+     "duration": 31
     },
     "transform": {
      "anchorPoint": [
@@ -5891,8 +6131,8 @@
     "name": "Type - 50 V",
     "blendMode": "normal",
     "activeRange": {
-     "start": 12552,
-     "duration": 28
+     "start": 15899,
+     "duration": 31
     },
     "transform": {
      "anchorPoint": [
@@ -5951,8 +6191,8 @@
     "name": "Type - 40 V",
     "blendMode": "normal",
     "activeRange": {
-     "start": 12524,
-     "duration": 28
+     "start": 15868,
+     "duration": 31
     },
     "transform": {
      "anchorPoint": [
@@ -6011,8 +6251,8 @@
     "name": "Type - 30 V",
     "blendMode": "normal",
     "activeRange": {
-     "start": 12495,
-     "duration": 28
+     "start": 15837,
+     "duration": 31
     },
     "transform": {
      "anchorPoint": [
@@ -6071,8 +6311,8 @@
     "name": "Type - 20 V",
     "blendMode": "normal",
     "activeRange": {
-     "start": 12467,
-     "duration": 28
+     "start": 15807,
+     "duration": 31
     },
     "transform": {
      "anchorPoint": [
@@ -6131,8 +6371,8 @@
     "name": "Type - 10 V",
     "blendMode": "normal",
     "activeRange": {
-     "start": 12438,
-     "duration": 28
+     "start": 15776,
+     "duration": 31
     },
     "transform": {
      "anchorPoint": [
@@ -6191,8 +6431,8 @@
     "name": "Type - 0 V",
     "blendMode": "normal",
     "activeRange": {
-     "start": 12410,
-     "duration": 28
+     "start": 15745,
+     "duration": 31
     },
     "transform": {
      "anchorPoint": [
@@ -6251,8 +6491,8 @@
     "name": "Label - THE DISC",
     "blendMode": "normal",
     "activeRange": {
-     "start": 9980,
-     "duration": 1640
+     "start": 13400,
+     "duration": 1660
     },
     "transform": {
      "anchorPoint": [
@@ -6278,7 +6518,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1640
+       "duration": 1660
       },
       "transform": {
        "anchorPoint": [
@@ -6338,7 +6578,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1640
+       "duration": 1660
       },
       "transform": {
        "anchorPoint": [
@@ -6377,7 +6617,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1640
+       "duration": 1660
       },
       "transform": {
        "anchorPoint": [
@@ -6416,7 +6656,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1640
+       "duration": 1660
       },
       "transform": {
        "anchorPoint": [
@@ -6456,8 +6696,8 @@
     "name": "Type - A VARISTOR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 10730,
-     "duration": 990
+     "start": 14233,
+     "duration": 927
     },
     "transform": {
      "anchorPoint": [
@@ -6516,8 +6756,8 @@
     "name": "Label - GROUND",
     "blendMode": "normal",
     "activeRange": {
-     "start": 8380,
-     "duration": 3240
+     "start": 11880,
+     "duration": 3180
     },
     "transform": {
      "anchorPoint": [
@@ -6543,7 +6783,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 3240
+       "duration": 3180
       },
       "transform": {
        "anchorPoint": [
@@ -6551,7 +6791,7 @@
         32
        ],
        "position": [
-        -40.20000000000002,
+        -244,
         170
        ],
        "scale": [
@@ -6603,7 +6843,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 3240
+       "duration": 3180
       },
       "transform": {
        "anchorPoint": [
@@ -6611,7 +6851,7 @@
         32
        ],
        "position": [
-        -174.20000000000002,
+        -378,
         170
        ],
        "scale": [
@@ -6642,7 +6882,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 3240
+       "duration": 3180
       },
       "transform": {
        "anchorPoint": [
@@ -6657,12 +6897,12 @@
         100,
         100
        ],
-       "rotation": 90,
+       "rotation": 122.90524292298792,
        "opacity": 100
       },
       "rect": {
        "size": [
-        170,
+        202.48456731316585,
         4
        ],
        "fillColor": [
@@ -6681,7 +6921,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 3240
+       "duration": 3180
       },
       "transform": {
        "anchorPoint": [
@@ -6721,8 +6961,8 @@
     "name": "Label - HOT",
     "blendMode": "normal",
     "activeRange": {
-     "start": 7700,
-     "duration": 1467
+     "start": 11080,
+     "duration": 1500
     },
     "transform": {
      "anchorPoint": [
@@ -6748,7 +6988,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1467
+       "duration": 1500
       },
       "transform": {
        "anchorPoint": [
@@ -6808,7 +7048,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1467
+       "duration": 1500
       },
       "transform": {
        "anchorPoint": [
@@ -6847,7 +7087,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1467
+       "duration": 1500
       },
       "transform": {
        "anchorPoint": [
@@ -6886,7 +7126,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1467
+       "duration": 1500
       },
       "transform": {
        "anchorPoint": [
@@ -6926,8 +7166,8 @@
     "name": "Type - IT WEARS OUT",
     "blendMode": "normal",
     "activeRange": {
-     "start": 4210,
-     "duration": 2350
+     "start": 4390,
+     "duration": 5271
     },
     "transform": {
      "anchorPoint": [
@@ -6986,8 +7226,8 @@
     "name": "Label - THE PART",
     "blendMode": "normal",
     "activeRange": {
-     "start": 2600,
-     "duration": 1020
+     "start": 2562,
+     "duration": 1244
     },
     "transform": {
      "anchorPoint": [
@@ -7013,7 +7253,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1020
+       "duration": 1244
       },
       "transform": {
        "anchorPoint": [
@@ -7073,7 +7313,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1020
+       "duration": 1244
       },
       "transform": {
        "anchorPoint": [
@@ -7112,7 +7352,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1020
+       "duration": 1244
       },
       "transform": {
        "anchorPoint": [
@@ -7151,7 +7391,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1020
+       "duration": 1244
       },
       "transform": {
        "anchorPoint": [
@@ -7192,7 +7432,7 @@
     "blendMode": "normal",
     "activeRange": {
      "start": 0,
-     "duration": 3920
+     "duration": 4080
     },
     "transform": {
      "anchorPoint": [
@@ -7252,13 +7492,13 @@
     "blendMode": "normal",
     "activeRange": {
      "start": 0,
-     "duration": 74500
+     "duration": 76210
     },
     "sourceRange": {
      "start": 0,
-     "duration": 74500
+     "duration": 76210
     },
-    "sourceIntrinsicDuration": 74500,
+    "sourceIntrinsicDuration": 76210,
     "volume": 0,
     "transform": {
      "anchorPoint": [
@@ -7285,16 +7525,16 @@
     "type": "Audio",
     "id": 2000,
     "name": "VO - Liam (Eleven v4 Turbo)",
-    "windowMs": 73120,
+    "windowMs": 75040,
     "activeRange": {
      "start": 300,
-     "duration": 73120
+     "duration": 75040
     },
     "sourceRange": {
      "start": 0,
-     "duration": 73120
+     "duration": 75040
     },
-    "sourceIntrinsicDuration": 73120,
+    "sourceIntrinsicDuration": 75040,
     "source": {
      "assetId": "vo"
     },
@@ -7308,11 +7548,11 @@
     "windowMs": 76000,
     "activeRange": {
      "start": 0,
-     "duration": 74500
+     "duration": 76000
     },
     "sourceRange": {
      "start": 0,
-     "duration": 74500
+     "duration": 76000
     },
     "sourceIntrinsicDuration": 76000,
     "source": {
@@ -7324,6 +7564,26 @@
    {
     "type": "Audio",
     "id": 2002,
+    "name": "Bed - ambient pad (loop)",
+    "windowMs": 76000,
+    "activeRange": {
+     "start": 75000,
+     "duration": 1210
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 1210
+    },
+    "sourceIntrinsicDuration": 76000,
+    "source": {
+     "assetId": "sfx-pad-bed"
+    },
+    "volume": 0.4,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2003,
     "name": "SFX - room @0.00",
     "windowMs": 4000,
     "activeRange": {
@@ -7343,7 +7603,7 @@
    },
    {
     "type": "Audio",
-    "id": 2003,
+    "id": 2004,
     "name": "SFX - impact @0.00",
     "windowMs": 450,
     "activeRange": {
@@ -7363,7 +7623,7 @@
    },
    {
     "type": "Audio",
-    "id": 2004,
+    "id": 2005,
     "name": "SFX - thunder @0.05",
     "windowMs": 2600,
     "activeRange": {
@@ -7383,7 +7643,7 @@
    },
    {
     "type": "Audio",
-    "id": 2005,
+    "id": 2006,
     "name": "SFX - zap @1.70",
     "windowMs": 500,
     "activeRange": {
@@ -7403,11 +7663,11 @@
    },
    {
     "type": "Audio",
-    "id": 2006,
-    "name": "SFX - studio @2.00",
+    "id": 2007,
+    "name": "SFX - studio @1.96",
     "windowMs": 4000,
     "activeRange": {
-     "start": 2000,
+     "start": 1962,
      "duration": 4000
     },
     "sourceRange": {
@@ -7423,11 +7683,11 @@
    },
    {
     "type": "Audio",
-    "id": 2007,
-    "name": "SFX - mains @2.00",
+    "id": 2008,
+    "name": "SFX - mains @1.96",
     "windowMs": 3000,
     "activeRange": {
-     "start": 2000,
+     "start": 1962,
      "duration": 3000
     },
     "sourceRange": {
@@ -7443,11 +7703,11 @@
    },
    {
     "type": "Audio",
-    "id": 2008,
-    "name": "SFX - lid @2.15",
+    "id": 2009,
+    "name": "SFX - lid @2.13",
     "windowMs": 350,
     "activeRange": {
-     "start": 2150,
+     "start": 2131,
      "duration": 350
     },
     "sourceRange": {
@@ -7463,11 +7723,11 @@
    },
    {
     "type": "Audio",
-    "id": 2009,
-    "name": "SFX - tick @2.65",
+    "id": 2010,
+    "name": "SFX - tick @2.61",
     "windowMs": 65,
     "activeRange": {
-     "start": 2650,
+     "start": 2612,
      "duration": 65
     },
     "sourceRange": {
@@ -7483,11 +7743,11 @@
    },
    {
     "type": "Audio",
-    "id": 2010,
-    "name": "SFX - zap @2.70",
+    "id": 2011,
+    "name": "SFX - zap @2.74",
     "windowMs": 500,
     "activeRange": {
-     "start": 2700,
+     "start": 2740,
      "duration": 500
     },
     "sourceRange": {
@@ -7503,11 +7763,11 @@
    },
    {
     "type": "Audio",
-    "id": 2011,
-    "name": "SFX - crackle @2.75",
+    "id": 2012,
+    "name": "SFX - crackle @2.79",
     "windowMs": 1200,
     "activeRange": {
-     "start": 2750,
+     "start": 2790,
      "duration": 1200
     },
     "sourceRange": {
@@ -7523,11 +7783,11 @@
    },
    {
     "type": "Audio",
-    "id": 2012,
-    "name": "SFX - deny @4.21",
+    "id": 2013,
+    "name": "SFX - deny @4.39",
     "windowMs": 600,
     "activeRange": {
-     "start": 4210,
+     "start": 4390,
      "duration": 600
     },
     "sourceRange": {
@@ -7543,11 +7803,11 @@
    },
    {
     "type": "Audio",
-    "id": 2013,
-    "name": "SFX - crackle @4.36",
+    "id": 2014,
+    "name": "SFX - crackle @4.50",
     "windowMs": 1200,
     "activeRange": {
-     "start": 4360,
+     "start": 4496,
      "duration": 1200
     },
     "sourceRange": {
@@ -7563,11 +7823,11 @@
    },
    {
     "type": "Audio",
-    "id": 2014,
-    "name": "SFX - mains @4.90",
+    "id": 2015,
+    "name": "SFX - mains @4.86",
     "windowMs": 3000,
     "activeRange": {
-     "start": 4900,
+     "start": 4862,
      "duration": 3000
     },
     "sourceRange": {
@@ -7583,11 +7843,11 @@
    },
    {
     "type": "Audio",
-    "id": 2015,
-    "name": "SFX - studio @5.90",
+    "id": 2016,
+    "name": "SFX - studio @5.86",
     "windowMs": 4000,
     "activeRange": {
-     "start": 5900,
+     "start": 5862,
      "duration": 4000
     },
     "sourceRange": {
@@ -7603,31 +7863,11 @@
    },
    {
     "type": "Audio",
-    "id": 2016,
-    "name": "SFX - tick @7.75",
-    "windowMs": 65,
-    "activeRange": {
-     "start": 7750,
-     "duration": 65
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 65
-    },
-    "sourceIntrinsicDuration": 65,
-    "source": {
-     "assetId": "sfx-ui-dry-click"
-    },
-    "volume": 0.5,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
     "id": 2017,
-    "name": "SFX - mains @7.80",
+    "name": "SFX - mains @7.76",
     "windowMs": 3000,
     "activeRange": {
-     "start": 7800,
+     "start": 7762,
      "duration": 3000
     },
     "sourceRange": {
@@ -7644,30 +7884,10 @@
    {
     "type": "Audio",
     "id": 2018,
-    "name": "SFX - tick @8.43",
-    "windowMs": 65,
-    "activeRange": {
-     "start": 8430,
-     "duration": 65
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 65
-    },
-    "sourceIntrinsicDuration": 65,
-    "source": {
-     "assetId": "sfx-ui-dry-click"
-    },
-    "volume": 0.5,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2019,
-    "name": "SFX - studio @9.80",
+    "name": "SFX - studio @9.76",
     "windowMs": 4000,
     "activeRange": {
-     "start": 9800,
+     "start": 9762,
      "duration": 4000
     },
     "sourceRange": {
@@ -7683,11 +7903,31 @@
    },
    {
     "type": "Audio",
+    "id": 2019,
+    "name": "SFX - mains @10.66",
+    "windowMs": 3000,
+    "activeRange": {
+     "start": 10662,
+     "duration": 3000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 3000
+    },
+    "sourceIntrinsicDuration": 3000,
+    "source": {
+     "assetId": "sfx-mains-hum"
+    },
+    "volume": 0.16,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
     "id": 2020,
-    "name": "SFX - tick @10.03",
+    "name": "SFX - tick @11.13",
     "windowMs": 65,
     "activeRange": {
-     "start": 10030,
+     "start": 11130,
      "duration": 65
     },
     "sourceRange": {
@@ -7704,10 +7944,50 @@
    {
     "type": "Audio",
     "id": 2021,
-    "name": "SFX - mains @10.70",
+    "name": "SFX - tick @11.93",
+    "windowMs": 65,
+    "activeRange": {
+     "start": 11930,
+     "duration": 65
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 65
+    },
+    "sourceIntrinsicDuration": 65,
+    "source": {
+     "assetId": "sfx-ui-dry-click"
+    },
+    "volume": 0.5,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2022,
+    "name": "SFX - tick @13.45",
+    "windowMs": 65,
+    "activeRange": {
+     "start": 13450,
+     "duration": 65
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 65
+    },
+    "sourceIntrinsicDuration": 65,
+    "source": {
+     "assetId": "sfx-ui-dry-click"
+    },
+    "volume": 0.5,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2023,
+    "name": "SFX - mains @13.56",
     "windowMs": 3000,
     "activeRange": {
-     "start": 10700,
+     "start": 13562,
      "duration": 3000
     },
     "sourceRange": {
@@ -7723,11 +8003,31 @@
    },
    {
     "type": "Audio",
-    "id": 2022,
-    "name": "SFX - pop @10.73",
+    "id": 2024,
+    "name": "SFX - studio @13.66",
+    "windowMs": 4000,
+    "activeRange": {
+     "start": 13662,
+     "duration": 4000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 4000
+    },
+    "sourceIntrinsicDuration": 4000,
+    "source": {
+     "assetId": "sfx-studio-hum"
+    },
+    "volume": 0.17,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2025,
+    "name": "SFX - pop @14.23",
     "windowMs": 180,
     "activeRange": {
-     "start": 10730,
+     "start": 14233,
      "duration": 180
     },
     "sourceRange": {
@@ -7743,71 +8043,11 @@
    },
    {
     "type": "Audio",
-    "id": 2023,
-    "name": "SFX - tick @12.41",
-    "windowMs": 65,
-    "activeRange": {
-     "start": 12410,
-     "duration": 65
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 65
-    },
-    "sourceIntrinsicDuration": 65,
-    "source": {
-     "assetId": "sfx-ui-dry-click"
-    },
-    "volume": 0.35,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2024,
-    "name": "SFX - tick @12.47",
-    "windowMs": 65,
-    "activeRange": {
-     "start": 12467,
-     "duration": 65
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 65
-    },
-    "sourceIntrinsicDuration": 65,
-    "source": {
-     "assetId": "sfx-ui-dry-click"
-    },
-    "volume": 0.35,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2025,
-    "name": "SFX - tick @12.52",
-    "windowMs": 65,
-    "activeRange": {
-     "start": 12524,
-     "duration": 65
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 65
-    },
-    "sourceIntrinsicDuration": 65,
-    "source": {
-     "assetId": "sfx-ui-dry-click"
-    },
-    "volume": 0.35,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
     "id": 2026,
-    "name": "SFX - tick @12.58",
+    "name": "SFX - tick @15.74",
     "windowMs": 65,
     "activeRange": {
-     "start": 12580,
+     "start": 15745,
      "duration": 65
     },
     "sourceRange": {
@@ -7824,10 +8064,10 @@
    {
     "type": "Audio",
     "id": 2027,
-    "name": "SFX - tick @12.64",
+    "name": "SFX - tick @15.81",
     "windowMs": 65,
     "activeRange": {
-     "start": 12637,
+     "start": 15807,
      "duration": 65
     },
     "sourceRange": {
@@ -7844,10 +8084,10 @@
    {
     "type": "Audio",
     "id": 2028,
-    "name": "SFX - tick @12.69",
+    "name": "SFX - tick @15.87",
     "windowMs": 65,
     "activeRange": {
-     "start": 12694,
+     "start": 15868,
      "duration": 65
     },
     "sourceRange": {
@@ -7864,10 +8104,70 @@
    {
     "type": "Audio",
     "id": 2029,
-    "name": "SFX - ping @12.78",
+    "name": "SFX - tick @15.93",
+    "windowMs": 65,
+    "activeRange": {
+     "start": 15930,
+     "duration": 65
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 65
+    },
+    "sourceIntrinsicDuration": 65,
+    "source": {
+     "assetId": "sfx-ui-dry-click"
+    },
+    "volume": 0.35,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2030,
+    "name": "SFX - tick @15.99",
+    "windowMs": 65,
+    "activeRange": {
+     "start": 15991,
+     "duration": 65
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 65
+    },
+    "sourceIntrinsicDuration": 65,
+    "source": {
+     "assetId": "sfx-ui-dry-click"
+    },
+    "volume": 0.35,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2031,
+    "name": "SFX - tick @16.05",
+    "windowMs": 65,
+    "activeRange": {
+     "start": 16053,
+     "duration": 65
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 65
+    },
+    "sourceIntrinsicDuration": 65,
+    "source": {
+     "assetId": "sfx-ui-dry-click"
+    },
+    "volume": 0.35,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2032,
+    "name": "SFX - ping @16.15",
     "windowMs": 480,
     "activeRange": {
-     "start": 12779,
+     "start": 16145,
      "duration": 480
     },
     "sourceRange": {
@@ -7883,11 +8183,11 @@
    },
    {
     "type": "Audio",
-    "id": 2030,
-    "name": "SFX - mains @13.60",
+    "id": 2033,
+    "name": "SFX - mains @16.46",
     "windowMs": 3000,
     "activeRange": {
-     "start": 13600,
+     "start": 16462,
      "duration": 3000
     },
     "sourceRange": {
@@ -7903,31 +8203,11 @@
    },
    {
     "type": "Audio",
-    "id": 2031,
-    "name": "SFX - studio @13.70",
-    "windowMs": 4000,
-    "activeRange": {
-     "start": 13700,
-     "duration": 4000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 4000
-    },
-    "sourceIntrinsicDuration": 4000,
-    "source": {
-     "assetId": "sfx-studio-hum"
-    },
-    "volume": 0.17,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2032,
-    "name": "SFX - impact @13.80",
+    "id": 2034,
+    "name": "SFX - impact @17.20",
     "windowMs": 450,
     "activeRange": {
-     "start": 13800,
+     "start": 17200,
      "duration": 450
     },
     "sourceRange": {
@@ -7943,11 +8223,31 @@
    },
    {
     "type": "Audio",
-    "id": 2033,
-    "name": "SFX - room @14.88",
+    "id": 2035,
+    "name": "SFX - studio @17.56",
     "windowMs": 4000,
     "activeRange": {
-     "start": 14880,
+     "start": 17562,
+     "duration": 4000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 4000
+    },
+    "sourceIntrinsicDuration": 4000,
+    "source": {
+     "assetId": "sfx-studio-hum"
+    },
+    "volume": 0.17,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2036,
+    "name": "SFX - room @18.19",
+    "windowMs": 4000,
+    "activeRange": {
+     "start": 18193,
      "duration": 4000
     },
     "sourceRange": {
@@ -7963,11 +8263,11 @@
    },
    {
     "type": "Audio",
-    "id": 2034,
-    "name": "SFX - tick @16.51",
+    "id": 2037,
+    "name": "SFX - tick @19.97",
     "windowMs": 65,
     "activeRange": {
-     "start": 16510,
+     "start": 19970,
      "duration": 65
     },
     "sourceRange": {
@@ -7983,11 +8283,11 @@
    },
    {
     "type": "Audio",
-    "id": 2035,
-    "name": "SFX - tick @16.99",
+    "id": 2038,
+    "name": "SFX - tick @20.21",
     "windowMs": 65,
     "activeRange": {
-     "start": 16990,
+     "start": 20210,
      "duration": 65
     },
     "sourceRange": {
@@ -8003,11 +8303,11 @@
    },
    {
     "type": "Audio",
-    "id": 2036,
-    "name": "SFX - studio @17.65",
+    "id": 2039,
+    "name": "SFX - studio @20.83",
     "windowMs": 4000,
     "activeRange": {
-     "start": 17653,
+     "start": 20827,
      "duration": 4000
     },
     "sourceRange": {
@@ -8023,71 +8323,11 @@
    },
    {
     "type": "Audio",
-    "id": 2037,
-    "name": "SFX - mains @17.65",
-    "windowMs": 3000,
-    "activeRange": {
-     "start": 17653,
-     "duration": 3000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 3000
-    },
-    "sourceIntrinsicDuration": 3000,
-    "source": {
-     "assetId": "sfx-mains-hum"
-    },
-    "volume": 0.16,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2038,
-    "name": "SFX - impact @18.37",
-    "windowMs": 450,
-    "activeRange": {
-     "start": 18370,
-     "duration": 450
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 450
-    },
-    "sourceIntrinsicDuration": 450,
-    "source": {
-     "assetId": "sfx-ui-soft-impact"
-    },
-    "volume": 0.75,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2039,
-    "name": "SFX - whoosh @19.84",
-    "windowMs": 500,
-    "activeRange": {
-     "start": 19840,
-     "duration": 500
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 500
-    },
-    "sourceIntrinsicDuration": 500,
-    "source": {
-     "assetId": "sfx-ui-air-whoosh"
-    },
-    "volume": 0.5,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
     "id": 2040,
-    "name": "SFX - mains @20.55",
+    "name": "SFX - mains @20.83",
     "windowMs": 3000,
     "activeRange": {
-     "start": 20553,
+     "start": 20827,
      "duration": 3000
     },
     "sourceRange": {
@@ -8104,150 +8344,30 @@
    {
     "type": "Audio",
     "id": 2041,
-    "name": "SFX - studio @21.55",
-    "windowMs": 4000,
+    "name": "SFX - impact @21.81",
+    "windowMs": 450,
     "activeRange": {
-     "start": 21553,
-     "duration": 4000
+     "start": 21810,
+     "duration": 450
     },
     "sourceRange": {
      "start": 0,
-     "duration": 4000
+     "duration": 450
     },
-    "sourceIntrinsicDuration": 4000,
+    "sourceIntrinsicDuration": 450,
     "source": {
-     "assetId": "sfx-studio-hum"
+     "assetId": "sfx-ui-soft-impact"
     },
-    "volume": 0.17,
+    "volume": 0.75,
     "captionsEnabled": false
    },
    {
     "type": "Audio",
     "id": 2042,
-    "name": "SFX - zap @21.95",
+    "name": "SFX - whoosh @23.22",
     "windowMs": 500,
     "activeRange": {
-     "start": 21950,
-     "duration": 500
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 500
-    },
-    "sourceIntrinsicDuration": 500,
-    "source": {
-     "assetId": "sfx-elec-zap"
-    },
-    "volume": 0.45,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2043,
-    "name": "SFX - crackle @22.00",
-    "windowMs": 1200,
-    "activeRange": {
-     "start": 22000,
-     "duration": 1200
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 1200
-    },
-    "sourceIntrinsicDuration": 1200,
-    "source": {
-     "assetId": "sfx-mov-crackle"
-    },
-    "volume": 0.35,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2044,
-    "name": "SFX - mains @23.45",
-    "windowMs": 3000,
-    "activeRange": {
-     "start": 23453,
-     "duration": 3000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 3000
-    },
-    "sourceIntrinsicDuration": 3000,
-    "source": {
-     "assetId": "sfx-mains-hum"
-    },
-    "volume": 0.16,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2045,
-    "name": "SFX - pop @23.57",
-    "windowMs": 180,
-    "activeRange": {
-     "start": 23570,
-     "duration": 180
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 180
-    },
-    "sourceIntrinsicDuration": 180,
-    "source": {
-     "assetId": "sfx-ui-soft-pop"
-    },
-    "volume": 0.55,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2046,
-    "name": "SFX - zap @23.62",
-    "windowMs": 500,
-    "activeRange": {
-     "start": 23620,
-     "duration": 500
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 500
-    },
-    "sourceIntrinsicDuration": 500,
-    "source": {
-     "assetId": "sfx-elec-zap"
-    },
-    "volume": 0.45,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2047,
-    "name": "SFX - crackle @23.67",
-    "windowMs": 1200,
-    "activeRange": {
-     "start": 23670,
-     "duration": 1200
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 1200
-    },
-    "sourceIntrinsicDuration": 1200,
-    "source": {
-     "assetId": "sfx-mov-crackle"
-    },
-    "volume": 0.35,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2048,
-    "name": "SFX - whoosh @25.21",
-    "windowMs": 500,
-    "activeRange": {
-     "start": 25210,
+     "start": 23220,
      "duration": 500
     },
     "sourceRange": {
@@ -8263,31 +8383,11 @@
    },
    {
     "type": "Audio",
-    "id": 2049,
-    "name": "SFX - studio @25.45",
-    "windowMs": 4000,
-    "activeRange": {
-     "start": 25453,
-     "duration": 4000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 4000
-    },
-    "sourceIntrinsicDuration": 4000,
-    "source": {
-     "assetId": "sfx-studio-hum"
-    },
-    "volume": 0.17,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2050,
-    "name": "SFX - mains @26.35",
+    "id": 2043,
+    "name": "SFX - mains @23.73",
     "windowMs": 3000,
     "activeRange": {
-     "start": 26353,
+     "start": 23727,
      "duration": 3000
     },
     "sourceRange": {
@@ -8303,31 +8403,91 @@
    },
    {
     "type": "Audio",
-    "id": 2051,
-    "name": "SFX - deny @26.89",
-    "windowMs": 600,
+    "id": 2044,
+    "name": "SFX - studio @24.73",
+    "windowMs": 4000,
     "activeRange": {
-     "start": 26890,
-     "duration": 600
+     "start": 24727,
+     "duration": 4000
     },
     "sourceRange": {
      "start": 0,
-     "duration": 600
+     "duration": 4000
     },
-    "sourceIntrinsicDuration": 600,
+    "sourceIntrinsicDuration": 4000,
     "source": {
-     "assetId": "sfx-deny-thud"
+     "assetId": "sfx-studio-hum"
     },
-    "volume": 0.32,
+    "volume": 0.17,
     "captionsEnabled": false
    },
    {
     "type": "Audio",
-    "id": 2052,
-    "name": "SFX - pop @28.89",
+    "id": 2045,
+    "name": "SFX - zap @25.41",
+    "windowMs": 500,
+    "activeRange": {
+     "start": 25411,
+     "duration": 500
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 500
+    },
+    "sourceIntrinsicDuration": 500,
+    "source": {
+     "assetId": "sfx-elec-zap"
+    },
+    "volume": 0.45,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2046,
+    "name": "SFX - crackle @25.46",
+    "windowMs": 1200,
+    "activeRange": {
+     "start": 25461,
+     "duration": 1200
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 1200
+    },
+    "sourceIntrinsicDuration": 1200,
+    "source": {
+     "assetId": "sfx-mov-crackle"
+    },
+    "volume": 0.35,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2047,
+    "name": "SFX - mains @26.63",
+    "windowMs": 3000,
+    "activeRange": {
+     "start": 26627,
+     "duration": 3000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 3000
+    },
+    "sourceIntrinsicDuration": 3000,
+    "source": {
+     "assetId": "sfx-mains-hum"
+    },
+    "volume": 0.16,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2048,
+    "name": "SFX - pop @26.73",
     "windowMs": 180,
     "activeRange": {
-     "start": 28890,
+     "start": 26730,
      "duration": 180
     },
     "sourceRange": {
@@ -8343,11 +8503,91 @@
    },
    {
     "type": "Audio",
+    "id": 2049,
+    "name": "SFX - zap @26.78",
+    "windowMs": 500,
+    "activeRange": {
+     "start": 26780,
+     "duration": 500
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 500
+    },
+    "sourceIntrinsicDuration": 500,
+    "source": {
+     "assetId": "sfx-elec-zap"
+    },
+    "volume": 0.45,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2050,
+    "name": "SFX - crackle @26.83",
+    "windowMs": 1200,
+    "activeRange": {
+     "start": 26830,
+     "duration": 1200
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 1200
+    },
+    "sourceIntrinsicDuration": 1200,
+    "source": {
+     "assetId": "sfx-mov-crackle"
+    },
+    "volume": 0.35,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2051,
+    "name": "SFX - whoosh @28.33",
+    "windowMs": 500,
+    "activeRange": {
+     "start": 28330,
+     "duration": 500
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 500
+    },
+    "sourceIntrinsicDuration": 500,
+    "source": {
+     "assetId": "sfx-ui-air-whoosh"
+    },
+    "volume": 0.5,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2052,
+    "name": "SFX - studio @28.63",
+    "windowMs": 4000,
+    "activeRange": {
+     "start": 28627,
+     "duration": 4000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 4000
+    },
+    "sourceIntrinsicDuration": 4000,
+    "source": {
+     "assetId": "sfx-studio-hum"
+    },
+    "volume": 0.17,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
     "id": 2053,
-    "name": "SFX - mains @29.25",
+    "name": "SFX - mains @29.53",
     "windowMs": 3000,
     "activeRange": {
-     "start": 29253,
+     "start": 29527,
      "duration": 3000
     },
     "sourceRange": {
@@ -8364,110 +8604,30 @@
    {
     "type": "Audio",
     "id": 2054,
-    "name": "SFX - studio @29.35",
-    "windowMs": 4000,
+    "name": "SFX - deny @29.79",
+    "windowMs": 600,
     "activeRange": {
-     "start": 29353,
-     "duration": 4000
+     "start": 29790,
+     "duration": 600
     },
     "sourceRange": {
      "start": 0,
-     "duration": 4000
+     "duration": 600
     },
-    "sourceIntrinsicDuration": 4000,
+    "sourceIntrinsicDuration": 600,
     "source": {
-     "assetId": "sfx-studio-hum"
+     "assetId": "sfx-deny-thud"
     },
-    "volume": 0.17,
+    "volume": 0.32,
     "captionsEnabled": false
    },
    {
     "type": "Audio",
     "id": 2055,
-    "name": "SFX - room @30.72",
-    "windowMs": 4000,
-    "activeRange": {
-     "start": 30720,
-     "duration": 4000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 4000
-    },
-    "sourceIntrinsicDuration": 4000,
-    "source": {
-     "assetId": "sfx-room-tone"
-    },
-    "volume": 0.17,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2056,
-    "name": "SFX - whoosh @30.97",
-    "windowMs": 500,
-    "activeRange": {
-     "start": 30970,
-     "duration": 500
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 500
-    },
-    "sourceIntrinsicDuration": 500,
-    "source": {
-     "assetId": "sfx-ui-air-whoosh"
-    },
-    "volume": 0.5,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2057,
-    "name": "SFX - thunder @32.70",
-    "windowMs": 2600,
-    "activeRange": {
-     "start": 32700,
-     "duration": 2600
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 2600
-    },
-    "sourceIntrinsicDuration": 2600,
-    "source": {
-     "assetId": "sfx-thunder"
-    },
-    "volume": 0.65,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2058,
-    "name": "SFX - sparks @32.75",
-    "windowMs": 1000,
-    "activeRange": {
-     "start": 32750,
-     "duration": 1000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 1000
-    },
-    "sourceIntrinsicDuration": 1000,
-    "source": {
-     "assetId": "sfx-sparks"
-    },
-    "volume": 0.45,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2059,
-    "name": "SFX - pop @33.45",
+    "name": "SFX - pop @31.72",
     "windowMs": 180,
     "activeRange": {
-     "start": 33450,
+     "start": 31725,
      "duration": 180
     },
     "sourceRange": {
@@ -8483,11 +8643,51 @@
    },
    {
     "type": "Audio",
-    "id": 2060,
-    "name": "SFX - room @34.62",
+    "id": 2056,
+    "name": "SFX - mains @32.43",
+    "windowMs": 3000,
+    "activeRange": {
+     "start": 32427,
+     "duration": 3000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 3000
+    },
+    "sourceIntrinsicDuration": 3000,
+    "source": {
+     "assetId": "sfx-mains-hum"
+    },
+    "volume": 0.16,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2057,
+    "name": "SFX - studio @32.53",
     "windowMs": 4000,
     "activeRange": {
-     "start": 34620,
+     "start": 32527,
+     "duration": 4000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 4000
+    },
+    "sourceIntrinsicDuration": 4000,
+    "source": {
+     "assetId": "sfx-studio-hum"
+    },
+    "volume": 0.17,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2058,
+    "name": "SFX - room @33.76",
+    "windowMs": 4000,
+    "activeRange": {
+     "start": 33756,
      "duration": 4000
     },
     "sourceRange": {
@@ -8503,51 +8703,91 @@
    },
    {
     "type": "Audio",
-    "id": 2061,
-    "name": "SFX - impact @35.88",
-    "windowMs": 450,
+    "id": 2059,
+    "name": "SFX - whoosh @33.93",
+    "windowMs": 500,
     "activeRange": {
-     "start": 35880,
-     "duration": 450
+     "start": 33931,
+     "duration": 500
     },
     "sourceRange": {
      "start": 0,
-     "duration": 450
+     "duration": 500
     },
-    "sourceIntrinsicDuration": 450,
+    "sourceIntrinsicDuration": 500,
     "source": {
-     "assetId": "sfx-ui-soft-impact"
-    },
-    "volume": 0.75,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2062,
-    "name": "SFX - tick @38.43",
-    "windowMs": 65,
-    "activeRange": {
-     "start": 38430,
-     "duration": 65
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 65
-    },
-    "sourceIntrinsicDuration": 65,
-    "source": {
-     "assetId": "sfx-ui-dry-click"
+     "assetId": "sfx-ui-air-whoosh"
     },
     "volume": 0.5,
     "captionsEnabled": false
    },
    {
     "type": "Audio",
+    "id": 2060,
+    "name": "SFX - thunder @35.69",
+    "windowMs": 2600,
+    "activeRange": {
+     "start": 35690,
+     "duration": 2600
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 2600
+    },
+    "sourceIntrinsicDuration": 2600,
+    "source": {
+     "assetId": "sfx-thunder"
+    },
+    "volume": 0.65,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2061,
+    "name": "SFX - sparks @35.74",
+    "windowMs": 1000,
+    "activeRange": {
+     "start": 35740,
+     "duration": 1000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 1000
+    },
+    "sourceIntrinsicDuration": 1000,
+    "source": {
+     "assetId": "sfx-sparks"
+    },
+    "volume": 0.45,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2062,
+    "name": "SFX - pop @36.49",
+    "windowMs": 180,
+    "activeRange": {
+     "start": 36490,
+     "duration": 180
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 180
+    },
+    "sourceIntrinsicDuration": 180,
+    "source": {
+     "assetId": "sfx-ui-soft-pop"
+    },
+    "volume": 0.55,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
     "id": 2063,
-    "name": "SFX - room @38.52",
+    "name": "SFX - room @37.66",
     "windowMs": 4000,
     "activeRange": {
-     "start": 38520,
+     "start": 37656,
      "duration": 4000
     },
     "sourceRange": {
@@ -8564,170 +8804,10 @@
    {
     "type": "Audio",
     "id": 2064,
-    "name": "SFX - motor @39.26",
-    "windowMs": 1500,
-    "activeRange": {
-     "start": 39260,
-     "duration": 1500
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 1500
-    },
-    "sourceIntrinsicDuration": 1500,
-    "source": {
-     "assetId": "sfx-motor-start"
-    },
-    "volume": 0.5,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2065,
-    "name": "SFX - motor @40.14",
-    "windowMs": 1500,
-    "activeRange": {
-     "start": 40140,
-     "duration": 1500
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 1500
-    },
-    "sourceIntrinsicDuration": 1500,
-    "source": {
-     "assetId": "sfx-motor-start"
-    },
-    "volume": 0.45,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2066,
-    "name": "SFX - tick @40.19",
-    "windowMs": 65,
-    "activeRange": {
-     "start": 40190,
-     "duration": 65
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 65
-    },
-    "sourceIntrinsicDuration": 65,
-    "source": {
-     "assetId": "sfx-ui-dry-click"
-    },
-    "volume": 0.5,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2067,
-    "name": "SFX - zap @40.66",
-    "windowMs": 500,
-    "activeRange": {
-     "start": 40660,
-     "duration": 500
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 500
-    },
-    "sourceIntrinsicDuration": 500,
-    "source": {
-     "assetId": "sfx-elec-zap"
-    },
-    "volume": 0.3,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2068,
-    "name": "SFX - pop @40.69",
-    "windowMs": 180,
-    "activeRange": {
-     "start": 40690,
-     "duration": 180
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 180
-    },
-    "sourceIntrinsicDuration": 180,
-    "source": {
-     "assetId": "sfx-ui-soft-pop"
-    },
-    "volume": 0.55,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2069,
-    "name": "SFX - zap @41.14",
-    "windowMs": 500,
-    "activeRange": {
-     "start": 41140,
-     "duration": 500
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 500
-    },
-    "sourceIntrinsicDuration": 500,
-    "source": {
-     "assetId": "sfx-elec-zap"
-    },
-    "volume": 0.3,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2070,
-    "name": "SFX - studio @42.08",
-    "windowMs": 4000,
-    "activeRange": {
-     "start": 42080,
-     "duration": 4000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 4000
-    },
-    "sourceIntrinsicDuration": 4000,
-    "source": {
-     "assetId": "sfx-studio-hum"
-    },
-    "volume": 0.17,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2071,
-    "name": "SFX - mains @42.08",
-    "windowMs": 3000,
-    "activeRange": {
-     "start": 42080,
-     "duration": 3000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 3000
-    },
-    "sourceIntrinsicDuration": 3000,
-    "source": {
-     "assetId": "sfx-mains-hum"
-    },
-    "volume": 0.14,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2072,
-    "name": "SFX - impact @42.33",
+    "name": "SFX - impact @38.82",
     "windowMs": 450,
     "activeRange": {
-     "start": 42330,
+     "start": 38820,
      "duration": 450
     },
     "sourceRange": {
@@ -8743,11 +8823,131 @@
    },
    {
     "type": "Audio",
-    "id": 2073,
-    "name": "SFX - zap @43.60",
+    "id": 2065,
+    "name": "SFX - tick @41.27",
+    "windowMs": 65,
+    "activeRange": {
+     "start": 41270,
+     "duration": 65
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 65
+    },
+    "sourceIntrinsicDuration": 65,
+    "source": {
+     "assetId": "sfx-ui-dry-click"
+    },
+    "volume": 0.5,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2066,
+    "name": "SFX - room @41.56",
+    "windowMs": 4000,
+    "activeRange": {
+     "start": 41556,
+     "duration": 4000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 4000
+    },
+    "sourceIntrinsicDuration": 4000,
+    "source": {
+     "assetId": "sfx-room-tone"
+    },
+    "volume": 0.17,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2067,
+    "name": "SFX - motor @42.08",
+    "windowMs": 1500,
+    "activeRange": {
+     "start": 42080,
+     "duration": 1500
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 1500
+    },
+    "sourceIntrinsicDuration": 1500,
+    "source": {
+     "assetId": "sfx-motor-start"
+    },
+    "volume": 0.5,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2068,
+    "name": "SFX - motor @42.96",
+    "windowMs": 1500,
+    "activeRange": {
+     "start": 42960,
+     "duration": 1500
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 1500
+    },
+    "sourceIntrinsicDuration": 1500,
+    "source": {
+     "assetId": "sfx-motor-start"
+    },
+    "volume": 0.45,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2069,
+    "name": "SFX - tick @43.01",
+    "windowMs": 65,
+    "activeRange": {
+     "start": 43010,
+     "duration": 65
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 65
+    },
+    "sourceIntrinsicDuration": 65,
+    "source": {
+     "assetId": "sfx-ui-dry-click"
+    },
+    "volume": 0.5,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2070,
+    "name": "SFX - pop @43.45",
+    "windowMs": 180,
+    "activeRange": {
+     "start": 43450,
+     "duration": 180
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 180
+    },
+    "sourceIntrinsicDuration": 180,
+    "source": {
+     "assetId": "sfx-ui-soft-pop"
+    },
+    "volume": 0.55,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2071,
+    "name": "SFX - zap @43.48",
     "windowMs": 500,
     "activeRange": {
-     "start": 43600,
+     "start": 43480,
      "duration": 500
     },
     "sourceRange": {
@@ -8758,76 +8958,56 @@
     "source": {
      "assetId": "sfx-elec-zap"
     },
-    "volume": 0.45,
+    "volume": 0.3,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2072,
+    "name": "SFX - zap @43.96",
+    "windowMs": 500,
+    "activeRange": {
+     "start": 43960,
+     "duration": 500
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 500
+    },
+    "sourceIntrinsicDuration": 500,
+    "source": {
+     "assetId": "sfx-elec-zap"
+    },
+    "volume": 0.3,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2073,
+    "name": "SFX - studio @44.80",
+    "windowMs": 4000,
+    "activeRange": {
+     "start": 44805,
+     "duration": 4000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 4000
+    },
+    "sourceIntrinsicDuration": 4000,
+    "source": {
+     "assetId": "sfx-studio-hum"
+    },
+    "volume": 0.17,
     "captionsEnabled": false
    },
    {
     "type": "Audio",
     "id": 2074,
-    "name": "SFX - crackle @43.65",
-    "windowMs": 1200,
-    "activeRange": {
-     "start": 43650,
-     "duration": 1200
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 1200
-    },
-    "sourceIntrinsicDuration": 1200,
-    "source": {
-     "assetId": "sfx-mov-crackle"
-    },
-    "volume": 0.4,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2075,
-    "name": "SFX - zap @44.38",
-    "windowMs": 500,
-    "activeRange": {
-     "start": 44380,
-     "duration": 500
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 500
-    },
-    "sourceIntrinsicDuration": 500,
-    "source": {
-     "assetId": "sfx-elec-zap"
-    },
-    "volume": 0.45,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2076,
-    "name": "SFX - crackle @44.43",
-    "windowMs": 1200,
-    "activeRange": {
-     "start": 44430,
-     "duration": 1200
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 1200
-    },
-    "sourceIntrinsicDuration": 1200,
-    "source": {
-     "assetId": "sfx-mov-crackle"
-    },
-    "volume": 0.4,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2077,
-    "name": "SFX - mains @44.98",
+    "name": "SFX - mains @44.80",
     "windowMs": 3000,
     "activeRange": {
-     "start": 44980,
+     "start": 44805,
      "duration": 3000
     },
     "sourceRange": {
@@ -8843,11 +9023,71 @@
    },
    {
     "type": "Audio",
-    "id": 2078,
-    "name": "SFX - zap @45.66",
+    "id": 2075,
+    "name": "SFX - impact @45.06",
+    "windowMs": 450,
+    "activeRange": {
+     "start": 45059,
+     "duration": 450
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 450
+    },
+    "sourceIntrinsicDuration": 450,
+    "source": {
+     "assetId": "sfx-ui-soft-impact"
+    },
+    "volume": 0.75,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2076,
+    "name": "SFX - zap @46.27",
     "windowMs": 500,
     "activeRange": {
-     "start": 45660,
+     "start": 46272,
+     "duration": 500
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 500
+    },
+    "sourceIntrinsicDuration": 500,
+    "source": {
+     "assetId": "sfx-elec-zap"
+    },
+    "volume": 0.45,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2077,
+    "name": "SFX - crackle @46.32",
+    "windowMs": 1200,
+    "activeRange": {
+     "start": 46322,
+     "duration": 1200
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 1200
+    },
+    "sourceIntrinsicDuration": 1200,
+    "source": {
+     "assetId": "sfx-mov-crackle"
+    },
+    "volume": 0.4,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2078,
+    "name": "SFX - zap @47.02",
+    "windowMs": 500,
+    "activeRange": {
+     "start": 47020,
      "duration": 500
     },
     "sourceRange": {
@@ -8864,10 +9104,10 @@
    {
     "type": "Audio",
     "id": 2079,
-    "name": "SFX - crackle @45.71",
+    "name": "SFX - crackle @47.07",
     "windowMs": 1200,
     "activeRange": {
-     "start": 45710,
+     "start": 47070,
      "duration": 1200
     },
     "sourceRange": {
@@ -8884,70 +9124,10 @@
    {
     "type": "Audio",
     "id": 2080,
-    "name": "SFX - studio @45.98",
-    "windowMs": 4000,
-    "activeRange": {
-     "start": 45980,
-     "duration": 4000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 4000
-    },
-    "sourceIntrinsicDuration": 4000,
-    "source": {
-     "assetId": "sfx-studio-hum"
-    },
-    "volume": 0.17,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2081,
-    "name": "SFX - ping @47.08",
-    "windowMs": 480,
-    "activeRange": {
-     "start": 47080,
-     "duration": 480
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 480
-    },
-    "sourceIntrinsicDuration": 480,
-    "source": {
-     "assetId": "sfx-ui-clear-ping"
-    },
-    "volume": 0.45,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2082,
-    "name": "SFX - tick @47.23",
-    "windowMs": 65,
-    "activeRange": {
-     "start": 47230,
-     "duration": 65
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 65
-    },
-    "sourceIntrinsicDuration": 65,
-    "source": {
-     "assetId": "sfx-ui-dry-click"
-    },
-    "volume": 0.5,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2083,
-    "name": "SFX - mains @47.88",
+    "name": "SFX - mains @47.70",
     "windowMs": 3000,
     "activeRange": {
-     "start": 47880,
+     "start": 47705,
      "duration": 3000
     },
     "sourceRange": {
@@ -8963,11 +9143,51 @@
    },
    {
     "type": "Audio",
-    "id": 2084,
-    "name": "SFX - studio @49.88",
+    "id": 2081,
+    "name": "SFX - zap @48.36",
+    "windowMs": 500,
+    "activeRange": {
+     "start": 48360,
+     "duration": 500
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 500
+    },
+    "sourceIntrinsicDuration": 500,
+    "source": {
+     "assetId": "sfx-elec-zap"
+    },
+    "volume": 0.45,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2082,
+    "name": "SFX - crackle @48.41",
+    "windowMs": 1200,
+    "activeRange": {
+     "start": 48410,
+     "duration": 1200
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 1200
+    },
+    "sourceIntrinsicDuration": 1200,
+    "source": {
+     "assetId": "sfx-mov-crackle"
+    },
+    "volume": 0.4,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2083,
+    "name": "SFX - studio @48.70",
     "windowMs": 4000,
     "activeRange": {
-     "start": 49880,
+     "start": 48705,
      "duration": 4000
     },
     "sourceRange": {
@@ -8983,31 +9203,51 @@
    },
    {
     "type": "Audio",
-    "id": 2085,
-    "name": "SFX - deny @50.68",
-    "windowMs": 600,
+    "id": 2084,
+    "name": "SFX - ping @49.78",
+    "windowMs": 480,
     "activeRange": {
-     "start": 50680,
-     "duration": 600
+     "start": 49780,
+     "duration": 480
     },
     "sourceRange": {
      "start": 0,
-     "duration": 600
+     "duration": 480
     },
-    "sourceIntrinsicDuration": 600,
+    "sourceIntrinsicDuration": 480,
     "source": {
-     "assetId": "sfx-deny-thud"
+     "assetId": "sfx-ui-clear-ping"
     },
-    "volume": 0.32,
+    "volume": 0.45,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2085,
+    "name": "SFX - tick @49.93",
+    "windowMs": 65,
+    "activeRange": {
+     "start": 49930,
+     "duration": 65
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 65
+    },
+    "sourceIntrinsicDuration": 65,
+    "source": {
+     "assetId": "sfx-ui-dry-click"
+    },
+    "volume": 0.5,
     "captionsEnabled": false
    },
    {
     "type": "Audio",
     "id": 2086,
-    "name": "SFX - mains @50.78",
+    "name": "SFX - mains @50.60",
     "windowMs": 3000,
     "activeRange": {
-     "start": 50780,
+     "start": 50605,
      "duration": 3000
     },
     "sourceRange": {
@@ -9024,50 +9264,10 @@
    {
     "type": "Audio",
     "id": 2087,
-    "name": "SFX - crackle @51.83",
-    "windowMs": 1200,
-    "activeRange": {
-     "start": 51830,
-     "duration": 1200
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 1200
-    },
-    "sourceIntrinsicDuration": 1200,
-    "source": {
-     "assetId": "sfx-mov-crackle"
-    },
-    "volume": 0.35,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2088,
-    "name": "SFX - mains @53.68",
-    "windowMs": 3000,
-    "activeRange": {
-     "start": 53680,
-     "duration": 3000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 3000
-    },
-    "sourceIntrinsicDuration": 3000,
-    "source": {
-     "assetId": "sfx-mains-hum"
-    },
-    "volume": 0.14,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2089,
-    "name": "SFX - studio @53.78",
+    "name": "SFX - studio @52.60",
     "windowMs": 4000,
     "activeRange": {
-     "start": 53780,
+     "start": 52605,
      "duration": 4000
     },
     "sourceRange": {
@@ -9083,51 +9283,11 @@
    },
    {
     "type": "Audio",
-    "id": 2090,
-    "name": "SFX - pop @53.88",
-    "windowMs": 180,
-    "activeRange": {
-     "start": 53880,
-     "duration": 180
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 180
-    },
-    "sourceIntrinsicDuration": 180,
-    "source": {
-     "assetId": "sfx-ui-soft-pop"
-    },
-    "volume": 0.55,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2091,
-    "name": "SFX - buzz @54.58",
-    "windowMs": 1000,
-    "activeRange": {
-     "start": 54580,
-     "duration": 1000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 1000
-    },
-    "sourceIntrinsicDuration": 1000,
-    "source": {
-     "assetId": "sfx-power-buzz"
-    },
-    "volume": 0.35,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2092,
-    "name": "SFX - deny @55.29",
+    "id": 2088,
+    "name": "SFX - deny @53.08",
     "windowMs": 600,
     "activeRange": {
-     "start": 55290,
+     "start": 53080,
      "duration": 600
     },
     "sourceRange": {
@@ -9143,91 +9303,11 @@
    },
    {
     "type": "Audio",
-    "id": 2093,
-    "name": "SFX - room @56.72",
-    "windowMs": 4000,
-    "activeRange": {
-     "start": 56720,
-     "duration": 4000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 4000
-    },
-    "sourceIntrinsicDuration": 4000,
-    "source": {
-     "assetId": "sfx-room-tone"
-    },
-    "volume": 0.17,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2094,
-    "name": "SFX - tick @57.35",
-    "windowMs": 65,
-    "activeRange": {
-     "start": 57350,
-     "duration": 65
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 65
-    },
-    "sourceIntrinsicDuration": 65,
-    "source": {
-     "assetId": "sfx-ui-dry-click"
-    },
-    "volume": 0.5,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2095,
-    "name": "SFX - click @58.14",
-    "windowMs": 200,
-    "activeRange": {
-     "start": 58140,
-     "duration": 200
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 200
-    },
-    "sourceIntrinsicDuration": 200,
-    "source": {
-     "assetId": "sfx-click-off"
-    },
-    "volume": 0.55,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2096,
-    "name": "SFX - studio @59.44",
-    "windowMs": 4000,
-    "activeRange": {
-     "start": 59440,
-     "duration": 4000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 4000
-    },
-    "sourceIntrinsicDuration": 4000,
-    "source": {
-     "assetId": "sfx-studio-hum"
-    },
-    "volume": 0.17,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2097,
-    "name": "SFX - mains @59.44",
+    "id": 2089,
+    "name": "SFX - mains @53.50",
     "windowMs": 3000,
     "activeRange": {
-     "start": 59440,
+     "start": 53505,
      "duration": 3000
     },
     "sourceRange": {
@@ -9243,31 +9323,31 @@
    },
    {
     "type": "Audio",
-    "id": 2098,
-    "name": "SFX - whoosh @59.96",
-    "windowMs": 500,
+    "id": 2090,
+    "name": "SFX - crackle @54.26",
+    "windowMs": 1200,
     "activeRange": {
-     "start": 59960,
-     "duration": 500
+     "start": 54259,
+     "duration": 1200
     },
     "sourceRange": {
      "start": 0,
-     "duration": 500
+     "duration": 1200
     },
-    "sourceIntrinsicDuration": 500,
+    "sourceIntrinsicDuration": 1200,
     "source": {
-     "assetId": "sfx-ui-air-whoosh"
+     "assetId": "sfx-mov-crackle"
     },
-    "volume": 0.5,
+    "volume": 0.35,
     "captionsEnabled": false
    },
    {
     "type": "Audio",
-    "id": 2099,
-    "name": "SFX - pop @61.45",
+    "id": 2091,
+    "name": "SFX - pop @56.00",
     "windowMs": 180,
     "activeRange": {
-     "start": 61450,
+     "start": 56000,
      "duration": 180
     },
     "sourceRange": {
@@ -9283,11 +9363,171 @@
    },
    {
     "type": "Audio",
-    "id": 2100,
-    "name": "SFX - mains @62.34",
+    "id": 2092,
+    "name": "SFX - mains @56.40",
     "windowMs": 3000,
     "activeRange": {
-     "start": 62340,
+     "start": 56405,
+     "duration": 3000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 3000
+    },
+    "sourceIntrinsicDuration": 3000,
+    "source": {
+     "assetId": "sfx-mains-hum"
+    },
+    "volume": 0.14,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2093,
+    "name": "SFX - studio @56.50",
+    "windowMs": 4000,
+    "activeRange": {
+     "start": 56505,
+     "duration": 4000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 4000
+    },
+    "sourceIntrinsicDuration": 4000,
+    "source": {
+     "assetId": "sfx-studio-hum"
+    },
+    "volume": 0.17,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2094,
+    "name": "SFX - buzz @56.82",
+    "windowMs": 1000,
+    "activeRange": {
+     "start": 56820,
+     "duration": 1000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 1000
+    },
+    "sourceIntrinsicDuration": 1000,
+    "source": {
+     "assetId": "sfx-power-buzz"
+    },
+    "volume": 0.35,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2095,
+    "name": "SFX - deny @57.45",
+    "windowMs": 600,
+    "activeRange": {
+     "start": 57450,
+     "duration": 600
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 600
+    },
+    "sourceIntrinsicDuration": 600,
+    "source": {
+     "assetId": "sfx-deny-thud"
+    },
+    "volume": 0.32,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2096,
+    "name": "SFX - room @58.77",
+    "windowMs": 4000,
+    "activeRange": {
+     "start": 58771,
+     "duration": 4000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 4000
+    },
+    "sourceIntrinsicDuration": 4000,
+    "source": {
+     "assetId": "sfx-room-tone"
+    },
+    "volume": 0.17,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2097,
+    "name": "SFX - tick @59.57",
+    "windowMs": 65,
+    "activeRange": {
+     "start": 59570,
+     "duration": 65
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 65
+    },
+    "sourceIntrinsicDuration": 65,
+    "source": {
+     "assetId": "sfx-ui-dry-click"
+    },
+    "volume": 0.5,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2098,
+    "name": "SFX - click @60.10",
+    "windowMs": 200,
+    "activeRange": {
+     "start": 60100,
+     "duration": 200
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 200
+    },
+    "sourceIntrinsicDuration": 200,
+    "source": {
+     "assetId": "sfx-click-off"
+    },
+    "volume": 0.55,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2099,
+    "name": "SFX - studio @61.34",
+    "windowMs": 4000,
+    "activeRange": {
+     "start": 61337,
+     "duration": 4000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 4000
+    },
+    "sourceIntrinsicDuration": 4000,
+    "source": {
+     "assetId": "sfx-studio-hum"
+    },
+    "volume": 0.17,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2100,
+    "name": "SFX - mains @61.34",
+    "windowMs": 3000,
+    "activeRange": {
+     "start": 61337,
      "duration": 3000
     },
     "sourceRange": {
@@ -9304,10 +9544,70 @@
    {
     "type": "Audio",
     "id": 2101,
-    "name": "SFX - studio @63.34",
+    "name": "SFX - whoosh @61.85",
+    "windowMs": 500,
+    "activeRange": {
+     "start": 61848,
+     "duration": 500
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 500
+    },
+    "sourceIntrinsicDuration": 500,
+    "source": {
+     "assetId": "sfx-ui-air-whoosh"
+    },
+    "volume": 0.5,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2102,
+    "name": "SFX - pop @63.41",
+    "windowMs": 180,
+    "activeRange": {
+     "start": 63410,
+     "duration": 180
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 180
+    },
+    "sourceIntrinsicDuration": 180,
+    "source": {
+     "assetId": "sfx-ui-soft-pop"
+    },
+    "volume": 0.55,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2103,
+    "name": "SFX - mains @64.24",
+    "windowMs": 3000,
+    "activeRange": {
+     "start": 64237,
+     "duration": 3000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 3000
+    },
+    "sourceIntrinsicDuration": 3000,
+    "source": {
+     "assetId": "sfx-mains-hum"
+    },
+    "volume": 0.14,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2104,
+    "name": "SFX - studio @65.24",
     "windowMs": 4000,
     "activeRange": {
-     "start": 63340,
+     "start": 65237,
      "duration": 4000
     },
     "sourceRange": {
@@ -9323,71 +9623,11 @@
    },
    {
     "type": "Audio",
-    "id": 2102,
-    "name": "SFX - impact @63.77",
-    "windowMs": 450,
-    "activeRange": {
-     "start": 63770,
-     "duration": 450
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 450
-    },
-    "sourceIntrinsicDuration": 450,
-    "source": {
-     "assetId": "sfx-ui-soft-impact"
-    },
-    "volume": 0.75,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2103,
-    "name": "SFX - deny @63.82",
-    "windowMs": 600,
-    "activeRange": {
-     "start": 63820,
-     "duration": 600
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 600
-    },
-    "sourceIntrinsicDuration": 600,
-    "source": {
-     "assetId": "sfx-deny-thud"
-    },
-    "volume": 0.25,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2104,
-    "name": "SFX - deny @64.06",
-    "windowMs": 600,
-    "activeRange": {
-     "start": 64060,
-     "duration": 600
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 600
-    },
-    "sourceIntrinsicDuration": 600,
-    "source": {
-     "assetId": "sfx-deny-thud"
-    },
-    "volume": 0.25,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
     "id": 2105,
-    "name": "SFX - impact @64.81",
+    "name": "SFX - impact @65.70",
     "windowMs": 450,
     "activeRange": {
-     "start": 64810,
+     "start": 65699,
      "duration": 450
     },
     "sourceRange": {
@@ -9404,10 +9644,50 @@
    {
     "type": "Audio",
     "id": 2106,
-    "name": "SFX - mains @65.24",
+    "name": "SFX - deny @65.75",
+    "windowMs": 600,
+    "activeRange": {
+     "start": 65749,
+     "duration": 600
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 600
+    },
+    "sourceIntrinsicDuration": 600,
+    "source": {
+     "assetId": "sfx-deny-thud"
+    },
+    "volume": 0.25,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2107,
+    "name": "SFX - deny @66.06",
+    "windowMs": 600,
+    "activeRange": {
+     "start": 66060,
+     "duration": 600
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 600
+    },
+    "sourceIntrinsicDuration": 600,
+    "source": {
+     "assetId": "sfx-deny-thud"
+    },
+    "volume": 0.25,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2108,
+    "name": "SFX - mains @67.14",
     "windowMs": 3000,
     "activeRange": {
-     "start": 65240,
+     "start": 67137,
      "duration": 3000
     },
     "sourceRange": {
@@ -9423,51 +9703,11 @@
    },
    {
     "type": "Audio",
-    "id": 2107,
-    "name": "SFX - ping @66.92",
-    "windowMs": 480,
-    "activeRange": {
-     "start": 66920,
-     "duration": 480
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 480
-    },
-    "sourceIntrinsicDuration": 480,
-    "source": {
-     "assetId": "sfx-ui-clear-ping"
-    },
-    "volume": 0.45,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2108,
-    "name": "SFX - tick @67.07",
-    "windowMs": 65,
-    "activeRange": {
-     "start": 67070,
-     "duration": 65
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 65
-    },
-    "sourceIntrinsicDuration": 65,
-    "source": {
-     "assetId": "sfx-ui-dry-click"
-    },
-    "volume": 0.5,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
     "id": 2109,
-    "name": "SFX - studio @67.24",
+    "name": "SFX - studio @69.14",
     "windowMs": 4000,
     "activeRange": {
-     "start": 67240,
+     "start": 69137,
      "duration": 4000
     },
     "sourceRange": {
@@ -9484,30 +9724,30 @@
    {
     "type": "Audio",
     "id": 2110,
-    "name": "SFX - zap @67.56",
-    "windowMs": 500,
+    "name": "SFX - impact @69.49",
+    "windowMs": 450,
     "activeRange": {
-     "start": 67560,
-     "duration": 500
+     "start": 69489,
+     "duration": 450
     },
     "sourceRange": {
      "start": 0,
-     "duration": 500
+     "duration": 450
     },
-    "sourceIntrinsicDuration": 500,
+    "sourceIntrinsicDuration": 450,
     "source": {
-     "assetId": "sfx-elec-zap"
+     "assetId": "sfx-ui-soft-impact"
     },
-    "volume": 0.35,
+    "volume": 0.75,
     "captionsEnabled": false
    },
    {
     "type": "Audio",
     "id": 2111,
-    "name": "SFX - mains @68.14",
+    "name": "SFX - mains @70.04",
     "windowMs": 3000,
     "activeRange": {
-     "start": 68140,
+     "start": 70037,
      "duration": 3000
     },
     "sourceRange": {
@@ -9524,50 +9764,10 @@
    {
     "type": "Audio",
     "id": 2112,
-    "name": "SFX - room @69.36",
-    "windowMs": 4000,
-    "activeRange": {
-     "start": 69360,
-     "duration": 4000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 4000
-    },
-    "sourceIntrinsicDuration": 4000,
-    "source": {
-     "assetId": "sfx-room-tone"
-    },
-    "volume": 0.17,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2113,
-    "name": "SFX - impact @69.61",
-    "windowMs": 450,
-    "activeRange": {
-     "start": 69610,
-     "duration": 450
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 450
-    },
-    "sourceIntrinsicDuration": 450,
-    "source": {
-     "assetId": "sfx-ui-soft-impact"
-    },
-    "volume": 0.75,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2114,
-    "name": "SFX - ping @72.25",
+    "name": "SFX - ping @71.60",
     "windowMs": 480,
     "activeRange": {
-     "start": 72250,
+     "start": 71600,
      "duration": 480
     },
     "sourceRange": {
@@ -9583,16 +9783,116 @@
    },
    {
     "type": "Audio",
-    "id": 2115,
-    "name": "SFX - room @73.26",
-    "windowMs": 4000,
+    "id": 2113,
+    "name": "SFX - tick @71.75",
+    "windowMs": 65,
     "activeRange": {
-     "start": 73260,
-     "duration": 1240
+     "start": 71750,
+     "duration": 65
     },
     "sourceRange": {
      "start": 0,
-     "duration": 1240
+     "duration": 65
+    },
+    "sourceIntrinsicDuration": 65,
+    "source": {
+     "assetId": "sfx-ui-dry-click"
+    },
+    "volume": 0.5,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2114,
+    "name": "SFX - zap @72.34",
+    "windowMs": 500,
+    "activeRange": {
+     "start": 72340,
+     "duration": 500
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 500
+    },
+    "sourceIntrinsicDuration": 500,
+    "source": {
+     "assetId": "sfx-elec-zap"
+    },
+    "volume": 0.35,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2115,
+    "name": "SFX - mains @72.94",
+    "windowMs": 3000,
+    "activeRange": {
+     "start": 72937,
+     "duration": 3000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 3000
+    },
+    "sourceIntrinsicDuration": 3000,
+    "source": {
+     "assetId": "sfx-mains-hum"
+    },
+    "volume": 0.14,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2116,
+    "name": "SFX - studio @73.04",
+    "windowMs": 4000,
+    "activeRange": {
+     "start": 73037,
+     "duration": 3173
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 3173
+    },
+    "sourceIntrinsicDuration": 4000,
+    "source": {
+     "assetId": "sfx-studio-hum"
+    },
+    "volume": 0.17,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2117,
+    "name": "SFX - ping @73.29",
+    "windowMs": 480,
+    "activeRange": {
+     "start": 73288,
+     "duration": 480
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 480
+    },
+    "sourceIntrinsicDuration": 480,
+    "source": {
+     "assetId": "sfx-ui-clear-ping"
+    },
+    "volume": 0.45,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2118,
+    "name": "SFX - room @73.53",
+    "windowMs": 4000,
+    "activeRange": {
+     "start": 73535,
+     "duration": 2675
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 2675
     },
     "sourceIntrinsicDuration": 4000,
     "source": {

@@ -431,14 +431,14 @@ B_GRAINP.inputs["Emission Color"].default_value = (*CYAN, 1)
 def burn(m_, t_on, t_hook=None):
     b = bsdf_of(m_)
     keys = [(0, (0.22, 0.30, 0.46))]
-    if t_hook: keys += [(t_hook, (0.22, 0.30, 0.46)), (t_hook + 0.25, (0.04, 0.035, 0.03)), (6.6, (0.04, 0.035, 0.03)), (6.7, (0.22, 0.30, 0.46))]
+    if t_hook: keys += [(t_hook, (0.22, 0.30, 0.46)), (t_hook + 0.25, (0.04, 0.035, 0.03)), (cue("inside2") - 0.06, (0.04, 0.035, 0.03)), (cue("inside2") + 0.04, (0.22, 0.30, 0.46))]   # reset just after the cut (was 6.6/6.7 s)
     keys += [(t_on - 0.05, (0.22, 0.30, 0.46)), (t_on + 0.25, (0.04, 0.035, 0.03)), (DUR, (0.04, 0.035, 0.03))]
     for t_, rgb in keys: b.inputs["Base Color"].default_value = (*rgb, 1); b.inputs["Base Color"].keyframe_insert("default_value", frame=F(t_))
 def bsdf_of(m_): return next(n for n in m_.node_tree.nodes if n.type == "BSDF_PRINCIPLED")
 burn(GB[0], T_HITS[0], t_hook=cue("wears") + 0.1); burn(GB[1], T_HITS[1]); burn(GB[2], T_HITS[2])
 box("DGaugeBack", DX + 82, DX + 96, -2, 2, -60, 60, M_GAUGEBG, bevel=0.5)
 D_G = box("DGauge", -5, 5, -2.6, -2.0, 0, 116, M_GAUGE); D_G.location = (DX + 89, 0, -58)
-GLEV = PW([(0, 1.0), (cue("wears"), 1.0), (cue("wears") + 0.3, 0.85), (6.6, 0.85), (6.7, 1.0), (T_HITS[0], 1.0), (T_HITS[0] + 0.3, 0.78), (T_HITS[1], 0.78), (T_HITS[1] + 0.3, 0.56),
+GLEV = PW([(0, 1.0), (cue("wears"), 1.0), (cue("wears") + 0.3, 0.85), (cue("inside2") - 0.06, 0.85), (cue("inside2") + 0.04, 1.0), (T_HITS[0], 1.0), (T_HITS[0] + 0.3, 0.78), (T_HITS[1], 0.78), (T_HITS[1] + 0.3, 0.56),
            (T_HITS[2], 0.56), (T_HITS[2] + 0.3, 0.36), (cue("soak"), 0.36), (cue("spent") + 0.2, 0.0), (DUR, 0.0)])
 bake_scale(D_G, lambda t: (1, 1, max(0.002, GLEV(t))))
 ring_burst("DHit", (DX, -3, 0), [4.2, cue("collapses")] + T_HITS, R0=10, R1=95, dur=0.5, m_=M_REDRING, axis="Y")
@@ -511,8 +511,8 @@ P_GW = [Vector(p) for p in [(PX + 30, 4, 140), (PX + 30, 4, 100), (PX + 30, 6, 4
 wire("PGroundWire", P_GW, 0.5, M_WIRE_G)
 P_SV = [Vector(p) for p in [(PX, 5, 260), (PX, 5, 176), (PX, 1, 168), (PX + 15, 3, 150), (PX + 24, 4, 148), (PX + 30, 4, 140), (PX + 30, 4, 100), (PX + 30, 6, 40)]]
 wire("PService", [P_SV[0], P_SV[1]], 1.4, M_BLACK)
-beads("PSpk", P_SV, 10, 1.4, M_SPK, [(cue("main") - 0.2, cue("how2") - 0.2)], 90.0)
-glow(B_SPD, [(0, 0.0), (cue("big2") - 0.1, 0.0), (cue("big2") + 0.1, 1.2), (cue("homes"), 1.2), (cue("how2"), 0.0)])
+beads("PSpk", P_SV, 10, 1.4, M_SPK, [(cue("main") - 0.2, cue("follow") - 0.2)], 90.0)
+glow(B_SPD, [(0, 0.0), (cue("big2") - 0.1, 0.0), (cue("big2") + 0.1, 1.2), (cue("follow"), 1.2), (cue("follow"), 0.0)])
 B_SPD.inputs["Emission Color"].default_value = (*GOLD, 1)
 
 # =====================================================================================================
@@ -580,8 +580,8 @@ SHOTS = [
     (c("no2") - 0.3, (XP - 45, -85, 14), (XP - 55, 0, 9), 32),
     (c("the14") - 0.3, (XP - 45, -80, 14), (XP - 55, 0, 9), 32),
     (c("the14") - 0.3, (PX + 45, -150, 150), (PX + 10, 0, 140), 30, "cut"),                    # P: the panel + whole-home unit
-    (c("how2") - 0.3, (PX + 35, -120, 148), (PX + 15, 0, 145), 32),
-    (c("how2") - 0.3, (60, -40, 35), (112, 62, 4), 30, "cut"),                                 # CTA: behind the TV, slow pull back
+    (c("follow") - 0.3, (PX + 35, -120, 148), (PX + 15, 0, 145), 32),
+    (c("follow") - 0.3, (60, -40, 35), (112, 62, 4), 30, "cut"),                                 # CTA: behind the TV, slow pull back
     (DUR, (-40, -170, 80), (40, 100, 40), 28),
 ]
 SHOTS.sort(key=lambda s: s[0])

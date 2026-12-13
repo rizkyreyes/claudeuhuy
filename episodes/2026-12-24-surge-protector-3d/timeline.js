@@ -185,11 +185,11 @@ show(text("JUST AN\nEXTENSION CORD", 540, H, 980, 300, 104, WHITE), C.just - 0.0
 show(text("NO DISC", 540, TOP_Y, 980, 220, 132, RED), C.no2 - 0.05, C.the14 - 0.1, "slam", "impact");
 // B9 the panel
 show(text("2020 CODE", 540, TOP_Y, 980, 220, 124, GOLD), C.the14 - 0.05, C.calls - 0.1, "slam", "impact");
-show(text("ONE AT THE\nMAIN PANEL", 540, H, 980, 300, 116, WHITE), C.big2 - 0.1, C.how2 - 0.1, "pop", "ping");
-tracked("WHOLE-HOME UNIT", "p_spd", C.big2, C.how2 - 0.2, -110, 170, GOLD, "tick");
-// CTA
-show(text("HOW OLD\nIS YOURS?", 540, H, 980, 300, 124, WHITE), C.how2 - 0.05, C.tell - 0.05, "pop", "impact");
-show(text("TELL ME IN\nTHE COMMENTS", 540, H, 980, 300, 100, GOLD), C.tell - 0.05, TL.duration - 0.05, "pop", "ping");
+show(text("ONE AT THE\nMAIN PANEL", 540, H, 980, 300, 116, WHITE), C.big2 - 0.1, C.follow - 0.1, "pop", "ping");
+tracked("WHOLE-HOME UNIT", "p_spd", C.big2, C.follow - 0.2, -110, 170, GOLD, "tick");
+// CTA (Rizky 10 Dec 2026: open loop + spoken FOLLOW line; the viewer question moved to the captions in publish.md)
+show(text("FOLLOW", 540, H - 30, 980, 200, 176, WHITE), C.follow - 0.05, TL.duration - 0.05, "pop", "ping");
+show(text("MORE HIDDEN PARTS OF YOUR HOME", 540, H + 112, 980, 90, 48, GOLD), C.follow + 0.2, TL.duration - 0.05, "rise", null);
 { const nx = text("NEXT: HOW A HEATED FLOOR WORKS", 540, 1240, 900, 70, 40, WHITE, BODY, { stroke: 8, tracking: 10, name: "Next tease" });
   const t0 = TL.duration - 2.0; nx.activeRange = R(ms(t0), DUR - ms(t0)); kf(nx.id, "opacity", [[0, 0], [150, 100]]); layers.push(nx); TITLES.push({ t0, t1: TL.duration, text: nx.sourceText.text }); }
 { const fo = rect("Fade out", 1080, 1920, [0, 0, 0, 1], { pos: [540, 960], anchor: [540, 960] }); const t0 = TL.duration - 0.8;
