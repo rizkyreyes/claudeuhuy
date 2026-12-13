@@ -414,7 +414,7 @@ T_FLY0, T_BOLT = c("makers") - 0.05, c("bolt") + 0.15         # blocks fly in an
 T_LOOSE, T_CRACK = c("bolt2"), c("cracks") + 0.1
 T_ROCK = (c("rocks"), c("and9"))
 T_SPLIT = c("spread2")
-STUDIO = [(c("same") - 0.05, c("the15") - 0.05), (c("why") - 0.05, c("if") - 0.05), (c("some") - 0.05, c("has") - 0.05)]
+STUDIO = [(c("same") - 0.05, c("the15") - 0.05), (c("why") - 0.05, c("if") - 0.05), (c("that2") - 0.05, c("follow") - 0.05)]
 T_DROP = c("why") + 0.15
 
 # spin speed (rev/s, visual: real spin is up to ~1,200 rpm) and imbalance amplitude (cm, before the cabinet clamps it)
@@ -427,7 +427,7 @@ def omega_room(t):
     if t < c("if") - 0.05: return 1.6
     if t < c("stops"): return 1.4
     if t < c("tries"): return 1.4 * (1 - ease((t - c("stops")) / 0.5))
-    if t < c("has") - 0.05: return 1.6 * ease((t - c("tries")) / 0.8) if t < c("but") else 1.6
+    if t < c("follow") - 0.05: return 1.6 * ease((t - c("tries")) / 0.8) if t < c("but") else 1.6
     return 1.2
 def amp_room(t):
     if t < T_PREV[0]: return 0.5
@@ -442,7 +442,7 @@ def amp_room(t):
     if t < c("but") - 0.05: return 0.4
     if t < T_CRACK: return 0.6
     if t < c("loud") - 0.05: return 0.6 + 2.0 * ease((t - T_CRACK) / 0.8)
-    if t < c("has") - 0.05: return 7.0
+    if t < c("follow") - 0.05: return 7.0
     return 0.4
 CLX, CLZ = 4.0, 2.6          # clearance tub <-> cabinet (x), tub <-> base (z)
 _phi, PHI = 0.0, []
@@ -463,7 +463,7 @@ def banging(t): u = u_of(phi_room(t)) * amp_room(t); return abs(u.x) > CLX or u.
 def walk_room(t):
     """Cabinet offset when the washer walks (preview, light tub, failure); resets on the next cut."""
     v = Vector((0, 0, 0)); yaw = 0.0
-    for t0, t1, dx in ((c("shake"), T_PREV[1], -24.0), (c("walk"), c("so2") - 0.05, -32.0), (c("starts"), c("some") - 0.05, -20.0)):
+    for t0, t1, dx in ((c("shake"), T_PREV[1], -24.0), (c("walk"), c("so2") - 0.05, -32.0), (c("starts"), c("that2") - 0.05, -20.0)):
         if t0 <= t < t1:
             p = clamp01((t - t0) / max(0.5, (t1 - t0)))
             v = Vector((dx * p, -0.25 * abs(dx) * p, 0)); yaw = math.radians(2.0) * math.sin(9 * t)
@@ -556,16 +556,16 @@ box("RBasketB", -150, -90, -60, -20, 0, 32, M_BASKET, bevel=2)
 for i in range(4): sphere(f"RBasketTowel{i}", 1.0, M_TOWEL if i % 2 else M_TOWEL2, loc=(-140 + 14 * i, -40 + 4 * (i % 2), 33)).scale = (11, 13, 5)
 
 # x-ray: cabinet panels (most of the video), tub + drum (whenever we look inside)
-XR_CAB = [(c("block") - 0.1, c("has") - 0.05)]
+XR_CAB = [(c("block") - 0.1, c("follow") - 0.05)]
 ks = [(0.0, 1.0)]
 for t0, t1 in XR_CAB: ks += [(t0, 1.0), (t0 + 0.5, 0.1), (t1 - 0.05, 0.1), (t1, 1.0)]
 alpha_keys(B_ENAMEL, ks)
-alpha_keys(B_TUB, [(0, 1.0), (c("the4") - 0.1, 1.0), (c("the4") + 0.4, 0.28), (c("has") - 0.1, 0.28), (c("has"), 1.0)])
-windows(WR["glass"], [(0, c("now") - 0.1), (c("has") - 0.05, DUR)])         # door glass off while we look inside
+alpha_keys(B_TUB, [(0, 1.0), (c("the4") - 0.1, 1.0), (c("the4") + 0.4, 0.28), (c("follow") - 0.1, 0.28), (c("follow"), 1.0)])
+windows(WR["glass"], [(0, c("now") - 0.1), (c("follow") - 0.05, DUR)])         # door glass off while we look inside
 IN_L, IN_LD = point("RDrumLight", (0, -14, 0), 0.0, (0.85, 0.92, 1.0), radius=6.0); par(IN_L, WR["tub"])
-glow_l = [(0, 0.0), (c("now") - 0.1, 0.0), (c("now") + 0.3, 1.0), (c("has") - 0.1, 1.0), (c("has"), 0.0)]
+glow_l = [(0, 0.0), (c("now") - 0.1, 0.0), (c("now") + 0.3, 1.0), (c("follow") - 0.1, 1.0), (c("follow"), 0.0)]
 for t_, v_ in glow_l: IN_LD.energy = 400.0 * v_; IN_LD.keyframe_insert("energy", frame=F(t_))
-alpha_keys(B_DRUM, [(0, 1.0), (c("now") - 0.1, 1.0), (c("now") + 0.4, 0.45), (c("has") - 0.1, 0.45), (c("has"), 1.0)])
+alpha_keys(B_DRUM, [(0, 1.0), (c("now") - 0.1, 1.0), (c("now") + 0.4, 0.45), (c("follow") - 0.1, 0.45), (c("follow"), 1.0)])
 
 # motion: cabinet walk, tub offset, drum angle
 cab_v = [walk_room(t) for t in TS]
@@ -585,7 +585,7 @@ for k in range(5):
 bake_scale(WR["lump"], lambda t: Vector((9, 10, 6.5)) * max(0.02, pop(t, c("one"), 0.3)))
 windows(WR["lump"], [(c("one"), T_SPLIT)])
 for k, b in enumerate(WR["blobs"]):
-    windows(b, [(T_SPLIT, c("has") - 0.05)])
+    windows(b, [(T_SPLIT, c("follow") - 0.05)])
 glow(B_LUMP, [(0, 0.0), (c("heavy") - 0.1, 0.0), (c("heavy") + 0.2, 3.0), (c("whips"), 0.6), (c("too"), 0.6), (c("big") + 0.1, 3.5), (T_SPLIT, 0.0), (DUR, 0.0)])
 
 # concrete lifecycle: shown in the hook, gone for the "why" build-up, flies in on "makers ... bolt", top block cracks later
@@ -606,7 +606,7 @@ bake_loc(LOOSE, lambda t: lb0 + Vector((0, -3.0 * (1 - ease((t - c("straight")) 
 bake(LOOSE, "rotation_euler", 1, [6 * math.pi * (1 - ease((t - c("straight")) / 0.45)) if t < T_LOOSE else -4 * math.pi * ease((t - T_LOOSE) / 0.9) for t in TS])
 glow(B_BOLT, [(0, 0.0), (T_LOOSE - 0.1, 0.0), (T_LOOSE + 0.2, 0.0), (DUR, 0.0)])
 M_BOLTR, B_BOLTR = mat("BoltLoose", (0.75, 0.76, 0.78), 0.25, 1.0, emit_rgb=RED); LOOSE.data.materials[0] = M_BOLTR
-glow(B_BOLTR, [(0, 0.0), (T_LOOSE - 0.1, 0.0), (T_LOOSE + 0.2, 5.0), (c("some") - 0.1, 5.0), (c("some"), 0.0), (DUR, 0.0)])
+glow(B_BOLTR, [(0, 0.0), (T_LOOSE - 0.1, 0.0), (T_LOOSE + 0.2, 5.0), (c("that2") - 0.1, 5.0), (c("that2"), 0.0), (DUR, 0.0)])
 glow(B_CONC, [(0, 0.0), (c("block") - 0.1, 0.0), (c("block") + 0.2, 0.35), (c("purpose") + 0.4, 0.15), (T_PREV[0], 0.0),
               (c("concrete2") - 0.1, 0.0), (c("concrete2") + 0.2, 0.35), (c("pounds") + 0.4, 0.35), (c("same") + 0.2, 0.0), (c("heavier") - 0.1, 0.0), (c("heavier") + 0.2, 0.4), (c("the15") - 0.1, 0.2), (c("the15"), 0.0),
               (c("concrete3") - 0.1, 0.0), (c("concrete3") + 0.2, 0.3), (c("if"), 0.0), (DUR, 0.0)])
@@ -624,7 +624,7 @@ for i in range(4):
         sh.location = TW; sh.rotation_euler = (random.uniform(-0.03, 0.03), random.uniform(-0.03, 0.03), 0)
         SHARDS.append(sh)
 fx.rigid(SHARDS, passive=[WR["shell"]], mass=0.6, friction=0.5, bounce=0.25)
-for sh in SHARDS: windows(sh, [(T_CRACK, c("some") - 0.05)])
+for sh in SHARDS: windows(sh, [(T_CRACK, c("that2") - 0.05)])
 BASE_PASSIVE = [o for o in WR["cab"].children if o.name == "RBase"]
 fx.rigid([], passive=BASE_PASSIVE + [bpy.data.objects["RFloor"]], mass=1.0)
 try:
@@ -646,7 +646,7 @@ glow(B_SPRING, [(0, 0.0), (c("springs") - 0.1, 0.0), (c("springs") + 0.2, 3.0), 
 glow(B_DAMP, [(0, 0.0), (c("dampers") - 0.1, 0.0), (c("dampers") + 0.2, 3.0), (c("so") + 0.3, 0.3), (c("dampers2") - 0.1, 0.3), (c("dampers2") + 0.2, 3.0), (c("cabinet2"), 0.0), (DUR, 0.0)])
 BANGS, prev = [], False
 for t in TS:
-    b = banging(t) and (T_PREV[0] < t < T_PREV[1] or c("a3") < t < c("so2") or c("loud") < t < c("some"))
+    b = banging(t) and (T_PREV[0] < t < T_PREV[1] or c("a3") < t < c("so2") or c("loud") < t < c("that2"))
     if b and not prev and (not BANGS or t - BANGS[-1] > 0.28): BANGS.append(round(t, 3))
     prev = b
 ring_burst("RBangRing", (0, -31, TZ), BANGS[::2][:18], R0=6, R1=34, dur=0.35, m_=M_REDRING, axis="Y")
@@ -655,12 +655,12 @@ ring_burst("RFiftyRing", (0, -10, TZ + TR + 4), [c("fiftyfive")], R0=4, R1=30, d
 
 # dust from the feet while the washer walks (particles)
 FEET_E = disc_mesh("RFeetDust", 30.0, M_INVIS, (0, -10, 0.3)); par(FEET_E, WR["cab"])
-pm_ = fx.particles(FEET_E, "dust", F(c("shake")), F(c("some")), count=500)
+pm_ = fx.particles(FEET_E, "dust", F(c("shake")), F(c("that2")), count=500)
 if pm_:
     ps = pm_.particle_system.settings; ps.normal_factor = 25; ps.factor_random = 1.2; ps.particle_size = 0.45; ps.size_random = 0.7; ps.lifetime = 30
     ps.effector_weights.gravity = 0.05; ps.instance_object.data.materials[0] = M_DUST
 FEET_E.show_instancer_for_render = False
-windows(FEET_E, [(c("shake"), T_PREV[1]), (c("walk"), c("so2") - 0.05), (c("starts"), c("some") - 0.05)])
+windows(FEET_E, [(c("shake"), T_PREV[1]), (c("walk"), c("so2") - 0.05), (c("starts"), c("that2") - 0.05)])
 ROOM_OBJS = [o for o in scene.objects if o.name.startswith("R") and o.type in ("MESH", "CURVE") and o.parent is None and not o.name.startswith(("RShard", "RTowelIn"))]
 
 # =====================================================================================================
@@ -795,10 +795,10 @@ SHOTS = [
     (c("or") - 0.1, (-46, -66, 108), (0, 0, 74), 34, "cut"),                                    # the block cracks
     (c("loud") - 0.1, (-44, -64, 104), (0, 0, 72), 34),
     (c("loud") - 0.1, (-120, -235, 105), (-20, 0, 45), 28, "cut"),                              # banging, walking
-    (c("some") - 0.1, (-130, -228, 100), (-26, 0, 45), 28),
-    (c("some") - 0.1, (SX + 40, -150, 52), (SX, -10, 12), 34, "cut"),                           # hollow plastic block fills with water
-    (c("has") - 0.1, (SX + 30, -135, 46), (SX, -10, 10), 35),
-    (c("has") - 0.1, (-70, -175, 92), (0, 0, 46), 30, "cut"),                                   # CTA: the washer, slow pull back
+    (c("that2") - 0.1, (-130, -228, 100), (-26, 0, 45), 28),
+    (c("that2") - 0.1, (SX + 40, -150, 52), (SX, -10, 12), 34, "cut"),                           # hollow plastic block fills with water
+    (c("follow") - 0.1, (SX + 30, -135, 46), (SX, -10, 10), 35),
+    (c("follow") - 0.1, (-70, -175, 92), (0, 0, 46), 30, "cut"),                                   # CTA: the washer, slow pull back
     (DUR, (-115, -260, 118), (0, 0, 48), 30),
 ]
 SHOTS.sort(key=lambda s: s[0])
@@ -859,7 +859,7 @@ prefs.keyframe_new_interpolation_type = "BEZIER"
 linearize_all()
 # ================= simulations =================
 if "--no-rigid-bake" in ARGS: print("[fx] bake_rigid deferred")
-else: fx.bake_rigid(max(1, F(T_DROP) - 3), min(FRAMES, F(c("some")) + 2))
+else: fx.bake_rigid(max(1, F(T_DROP) - 3), min(FRAMES, F(c("that2")) + 2))
 if FLUID_BAKE: fx.bake_fluid(FL_DOM)
 else: print("[fx] bake_fluid deferred to the laptop (--bake-fluid): water filling the hollow plastic block ~70-72 s; cloud stills use the animated water box")
 
@@ -876,7 +876,7 @@ for fr in range(1, FRAMES + 1):
         p = world_to_camera_view(scene, cam, Vector(p_(t) if callable(p_) else p_))
         anchors[k].append([round(p.x * 1080, 1), round((1 - p.y) * 1920, 1)] if p.z > 0 else [-9999, -9999])
 events = {"cuts": [round(s[0], 3) for s in SHOTS if len(s) > 4], "bangs": BANGS, "preview": [round(T_PREV[0], 3), round(T_PREV[1], 3)],
-          "spin": [0.0, round(c("whips"), 3), round(c("the15"), 3), round(c("if"), 3), round(c("tries"), 3), round(c("has"), 3)],
+          "spin": [0.0, round(c("whips"), 3), round(c("the15"), 3), round(c("if"), 3), round(c("tries"), 3), round(c("follow"), 3)],
           "stop": [round(c("behind"), 3), round(c("so2"), 3), round(c("stops"), 3)], "towels": [round(c("load") + 0.15 * k + 0.7, 3) for k in range(5)],
           "lump": round(c("one"), 3), "fly": round(T_FLY0, 3), "land": round(T_BOLT, 3), "bolts": round(c("straight"), 3),
           "rock": [round(T_ROCK[0], 3), round(T_ROCK[1], 3)], "split": round(T_SPLIT, 3), "loose": round(T_LOOSE, 3), "crack": round(T_CRACK, 3),

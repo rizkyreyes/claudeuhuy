@@ -128,10 +128,10 @@ Object.assign(SFXF, {
   puff: { file: "dust-puff", ms: 600, vol: 0.4 }, rock: { file: "drum-rock", ms: 1100, vol: 0.4 },
 });
 // ---- beds: room tone in the laundry room, studio hum at the studio; washer spin whenever the drum turns ----
-let tb = 0; const ST = [[C.same - 0.05, C.the15 - 0.05], [C.why - 0.05, C.if - 0.05], [C.some - 0.05, C.has - 0.05]];
+let tb = 0; const ST = [[C.same - 0.05, C.the15 - 0.05], [C.why - 0.05, C.if - 0.05], [C.that2 - 0.05, C.follow - 0.05]];
 for (const [a, b] of ST) { bed("room", tb, a, 0.17, 3.9); bed("studio", a, b, 0.17, 3.9); tb = b; }
 bed("room", tb, TL.duration - 0.8, 0.17, 3.9);
-const SPIN = [[0, C.behind - 0.1], [C.whips, C.so2 - 0.1], [C.same, C.the15 - 0.1], [C.the15, C.why - 0.1], [C.if, C.stops + 0.3], [C.tries, C.some - 0.1], [C.has, TL.duration - 0.6]];
+const SPIN = [[0, C.behind - 0.1], [C.whips, C.so2 - 0.1], [C.same, C.the15 - 0.1], [C.the15, C.why - 0.1], [C.if, C.stops + 0.3], [C.tries, C.that2 - 0.1], [C.follow, TL.duration - 0.6]];
 for (const [a, b] of SPIN) bed("spin", a, b, 0.24, 3.9);
 // ---- foley on the events ----
 EV.bangs.forEach(t => sound("bang", t, 0.5));
@@ -195,17 +195,17 @@ show(text("TRIES AGAIN", 540, TOP_Y, 980, 220, 128, WHITE), C.and9 - 0.05, C.tha
 show(text("NOT A FAULT", 540, TOP_Y, 980, 220, 136, GOLD), C.that - 0.05, C.but - 0.1, "slam", "ping");
 // B9 failure: a loose bolt, a cracked block
 show(text("A BOLT WORKS\nLOOSE", 540, H, 980, 300, 124, RED), C.bolt2 - 0.05, C.or - 0.1, "pop", null);
-tracked("LOOSE BOLT", "r_bolt", C.bolt2 + 0.05, C.or - 0.15, 110, -150, RED, "tick");
+tracked("LOOSE BOLT", "r_bolt", C.if2 + 0.05, C.or - 0.15, 110, -150, RED, "tick");
 show(text("THE BLOCK\nCRACKS", 540, H, 980, 300, 136, RED), C.or - 0.05, C.loud - 0.1, "slam", null);
 show(text("LOUD BANGING", 540, TOP_Y, 980, 220, 124, RED), C.loud - 0.05, C.and10 - 0.1, "slam", "impact");
-show(text("THE WASHER\nWALKS", 540, H, 980, 300, 136, RED), C.and10 - 0.05, C.some - 0.1, "pop", null);
+show(text("THE WASHER\nWALKS", 540, H, 980, 300, 136, RED), C.and10 - 0.05, C.that2 - 0.1, "pop", null);
 // B10 the hollow plastic block
 show(text("HOLLOW PLASTIC\nBLOCK", 540, H, 980, 300, 112, CYAN), C.hollow - 0.05, C.gets - 0.1, "pop", "whoosh");
-small("TESTED BY ENGINEERS", C.some, C.gets - 0.1, WHITE);
-show(text("FILLED WITH WATER\nAT HOME", 540, H, 980, 300, 100, CYAN), C.gets - 0.05, C.has - 0.1, "pop", null);
-// CTA
-show(text("HAS YOUR WASHER\nWALKED AWAY?", 540, H, 980, 300, 104, WHITE), C.has - 0.05, C.tell - 0.05, "pop", "impact");
-show(text("TELL ME IN\nTHE COMMENTS", 540, H, 980, 300, 100, GOLD), C.tell - 0.05, TL.duration - 0.05, "pop", "ping");
+small("TESTED BY ENGINEERS", C.that2, C.gets - 0.1, WHITE);
+show(text("FILLED WITH WATER\nAT HOME", 540, H, 980, 300, 100, CYAN), C.gets - 0.05, C.follow - 0.1, "pop", null);
+// CTA (Rizky 10 Dec 2026: open loop + spoken FOLLOW line; the viewer question moved to the captions in publish.md)
+show(text("FOLLOW", 540, H - 30, 980, 200, 176, WHITE), C.follow - 0.05, TL.duration - 0.05, "pop", "ping");
+show(text("MORE HIDDEN PARTS OF YOUR HOME", 540, H + 112, 980, 90, 48, GOLD), C.follow + 0.2, TL.duration - 0.05, "rise", null);
 { const nx = text("NEXT: WHY RETAINING WALLS FALL", 540, 1240, 900, 70, 40, WHITE, BODY, { stroke: 8, tracking: 10, name: "Next tease" });
   const t0 = TL.duration - 2.0; nx.activeRange = R(ms(t0), DUR - ms(t0)); kf(nx.id, "opacity", [[0, 0], [150, 100]]); layers.push(nx); TITLES.push({ t0, t1: TL.duration, text: nx.sourceText.text }); }
 { const fo = rect("Fade out", 1080, 1920, [0, 0, 0, 1], { pos: [540, 960], anchor: [540, 960] }); const t0 = TL.duration - 0.8;
