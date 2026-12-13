@@ -951,10 +951,10 @@ glow(B_GRID, [(cue("mesh") - 0.1, 0.0), (cue("mesh") + 0.2, 1.4), (cue("so3"), 0
 MASS = box("HeavyBlockGhost", row_x(6) - 155, row_x(0), -0.75, -0.55, ZB0, ZU, M_MASS)
 ghost_keys(E_MASS, X_MASS, [(0, 0.0, GOLD), (cue("becomes") - 0.1, 0.0, GOLD), (cue("becomes") + 0.3, 0.16, GOLD), (cue("block2") + 0.3, 0.2, GOLD), (cue("in4") - 0.2, 0.0, GOLD)])
 # 4-ft height mark (bottom of the pad up 122 cm) on "four feet"
-DIM4 = vbracket("Dim4ft", row_x(0) + 22, ZPAD0, ZPAD0 + 122.0); windows(DIM4, [(cue("four2") - 0.15, cue("is2"))])
+DIM4 = vbracket("Dim4ft", row_x(0) + 22, ZPAD0, ZPAD0 + 122.0); windows(DIM4, [(cue("four2") - 0.15, cue("follow"))])
 M_TOPL = emit_mat("FourFtLine", GOLD, 3.0)[0]
 TOPL = mesh_obj("FourFtLine", (lambda bm: (add_seg(bm, (row_x(0) - 40, -3.2, ZPAD0 + 122), (row_x(0) + 30, -3.2, ZPAD0 + 122), 0.6, 6), bm)[1])(bmesh.new()), M_TOPL)
-windows(TOPL, [(cue("four2") - 0.15, cue("is2"))])
+windows(TOPL, [(cue("four2") - 0.15, cue("follow"))])
 for row in BLOCKS:
     for b_ in row: windows(b_, [(T_SO, DUR + 1)])
 windows(PAD, [(T_SO, DUR + 1)])
@@ -1075,8 +1075,8 @@ SHOTS = [
     (cue("taller"), S((-80, -620, -20), (-60, 0, -95)), (-60, 0, -95), 27, "cut"),                         # geogrid + one heavy block
     (cue("in4") - 0.01, S((-70, -580, -25), (-55, 0, -95)), (-55, 0, -95), 27),
     (cue("in4"), S((120, -560, -40), (40, 0, -100)), (40, 0, -100), 28, "cut"),                            # over 4 ft: permit (and often an engineer)
-    (cue("is2") - 0.01, (110, -600, -30), (40, 0, -100), 28),
-    (cue("is2"), (-120, -820, 330), (-120, 120, -100), 24, "cut"),                         # CTA: the whole yard, house up the slope
+    (cue("follow") - 0.01, (110, -600, -30), (40, 0, -100), 28),
+    (cue("follow"), (-120, -820, 330), (-120, 120, -100), 24, "cut"),                         # CTA: the whole yard, house up the slope
     (DUR, (-140, -980, 400), (-140, 120, -100), 24),
 ]
 SHOTS.sort(key=lambda s: s[0])
