@@ -204,14 +204,13 @@ small("ENGINEERS CALL IT", C.engineers - 0.05, C.heave - 0.1, WHITE);
 // B13 fixes
 show(text("DEEPER\nFOOTINGS", 540, H, 980, 300, 124, CYAN), C.deeper - 0.1, C.a5 - 0.1, "pop", "whoosh");
 show(text("ROOT\nBARRIER", 540, H, 980, 300, 128, GOLD), C.root - 0.05, C.or - 0.1, "slam", null);
-show(text("EVENLY MOIST\nSOIL", 540, H, 980, 300, 116, CYAN), C.evenly - 0.05, C.is - 0.1, "pop", "ping");
-small("THE FIXES", C.fixes - 0.05, C.deeper - 0.15, WHITE);
+show(text("EVENLY MOIST\nSOIL", 540, H, 980, 300, 116, CYAN), C.evenly - 0.05, C.follow2 - 0.1, "pop", "ping");
+small("WHAT STOPS IT", C.what2 - 0.05, C.deeper - 0.15, WHITE);
 tracked("PIERS", "pier", C.deeper + 0.1, C.or - 0.1, 110, 140, CYAN, null);
 tracked("BARRIER", "barrier", C.barrier, C.evenly + 0.6, -110, 150, GOLD, null);
-// CTA
-show(text("A BIG TREE CLOSER\nTHAN IT IS TALL?", 540, H, 980, 300, 92, WHITE), C.is - 0.05, C.tell - 0.05, "pop", "impact");
-show(text("TELL ME IN\nTHE COMMENTS", 540, H, 980, 300, 100, GOLD), C.tell - 0.05, TL.duration - 0.05, "pop", "ping");
-sound("whoosh", C.closer, 0.4); sound("ping", C.tall, 0.35);
+// CTA (Rizky 10 Dec 2026: open loop + spoken FOLLOW line; the viewer question moved to the captions in publish.md)
+show(text("FOLLOW", 540, H - 30, 980, 200, 176, WHITE), C.follow2 - 0.05, TL.duration - 0.05, "pop", "ping");
+show(text("WHAT'S UNDER YOUR HOUSE", 540, H + 112, 980, 90, 48, GOLD), C.follow2 + 0.2, TL.duration - 0.05, "rise", null);
 { const nx = text("NEXT: THE CAPPED PIPE IN YOUR YARD", 540, 1240, 900, 70, 40, WHITE, BODY, { stroke: 8, tracking: 10, name: "Next tease" });
   const t0 = TL.duration - 2.0; nx.activeRange = R(ms(t0), DUR - ms(t0)); kf(nx.id, "opacity", [[0, 0], [150, 100]]); layers.push(nx); TITLES.push({ t0, t1: TL.duration, text: nx.sourceText.text }); }
 { const fo = rect("Fade out", 1080, 1920, [0, 0, 0, 1], { pos: [540, 960], anchor: [540, 960] }); const t0 = TL.duration - 0.8;

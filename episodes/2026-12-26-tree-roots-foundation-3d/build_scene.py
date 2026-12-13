@@ -861,7 +861,7 @@ def grow_tube(name, pts, r0, r1, m_, t0, t1, wins_end=None, sm=2, nseg=None, kee
 # ---------- events (all from words) ----------
 T_DRINK, T_K, T_TREE, T_DRY, T_SHR, T_REST = cue("it2"), cue("clay2"), cue("a2"), cue("in"), cue("the6"), cue("the8")
 T_CRK, T_RAIN, T_RST, T_DMG, T_TWIST, T_SOAK = cue("cracks"), cue("when"), cue("roots4"), cue("the15"), cue("heres"), cue("the19")
-T_FIX, T_CTA = cue("so"), cue("is")
+T_FIX, T_CTA = cue("so"), cue("follow2")
 T_TEAR, T_CUT, T_LIFT = cue("tears"), cue("down"), cue("lift")
 T_FALL0, T_FALL1 = T_CUT - 0.35, T_CUT + 0.75
 # tilt of the left part of the house, degrees (+ = left side sinks, - = left side lifted by heave)
@@ -1196,15 +1196,15 @@ for j in range(7):
 # ---------- CTA: the tree's height laid down toward the house ----------
 TH = 960.0
 RULV = cyl("HeightRuler", 2.6, 1.0, "Z", (0, 0, 0.5), M_DIM, seg=12); RULV.location = (TXX + 50, -40, 0)
-bake(RULV, "scale", 2, [max(0.01, TH * ease((t - cue("big2") + 0.1) / 0.7)) for t in TS])
-def rul_rot(t): return DEG(90) * ease((t - cue("closer")) / 0.9)
+bake(RULV, "scale", 2, [max(0.01, TH * ease((t - cue("follow2") + 0.1) / 0.7)) for t in TS])
+def rul_rot(t): return DEG(90) * ease((t - cue("hiding")) / 0.9)
 bake_fn(RULV, "rotation_euler", 1, rul_rot)
-windows(RULV, [(cue("big2") - 0.1, DUR + 1)])
+windows(RULV, [(cue("follow2") - 0.1, DUR + 1)])
 ARC = []
 for j in range(18):
     a0, a1 = DEG(90) * j / 18, DEG(90) * (j + 0.6) / 18
     o = seg_obj(f"HeightArc{j}", (TXX + 50 + TH * math.sin(a0), -40, TH * math.cos(a0)), (TXX + 50 + TH * math.sin(a1), -40, TH * math.cos(a1)), 1.6, M_DIM)
-    windows(o, [(cue("closer") + 0.9 * j / 18, DUR + 1)]); ARC.append(o)
+    windows(o, [(cue("hiding") + 0.9 * j / 18, DUR + 1)]); ARC.append(o)
 
 # ================= (K) clay platelets + clay vs sand =================
 KX = 6000.0
