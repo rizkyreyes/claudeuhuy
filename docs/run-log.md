@@ -1785,3 +1785,9 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - garage-door-sensor-3d rendered; true peak 0.0 dBTP -> assemble.sh now limits audio when peak > -1 (now -15.4 LUFS / -2.0 dBTP); titles AN INVISIBLE BEAM 132->104 and NOT ON A KID... 96->80 (were 3 lines); filmstrip OK; cover waits for Flow sign-in. render-next.sh restarted.
 - wall-layers-3d rendered + assembled (-15.7 LUFS / -1.7 dBTP); 3 titles were 3-4 lines (SIDING IS MADE TO LEAK 120, IT ROTS WHERE YOU CAN'T SEE 108, HITS THE COLD SHEATHING 112 -> all 92), filmstrip OK; note: white titles on the white siding/drywall shots read weak. Cover waits for Flow sign-in. render-next.sh restarted.
 - house-underpinning-3d rendered + assembled (-15.6 LUFS / -1.1 dBTP); BACK TOWARD LEVEL 124->100 (was 3 lines), filmstrip OK; cover waits for Flow sign-in. render-next.sh restarted.
+
+## 2026-12-13 (laptop) radiant-floor-heat-3d
+- Queue rows 3d-93/95/96/106 had notes inside the episode column, so render-next.sh skipped them; moved the notes out.
+- radiant-floor-heat-3d rendered + assembled (72.3 s, -15.3 LUFS / -1.1 dB peak); 4 titles were 3 lines (A FLOOR THAT HEATS THE HOUSE 104->76, HIDDEN IN THE CONCRETE 108->92, MUCH HOTTER WATER 116->100, WITHIN ABOUT 1 DEGREE 112->96), filmstrip OK; cover waits for Flow sign-in. render-next.sh restarted.
+- Carousels c25-c27 set posted, media removed; c28/c29 still `ready` with past slots (7 + 9 Dec): waiting on Rizky.
+- Cloud prep not triggered (paused since 7 Dec). Comments step skipped (vidIQ paused).

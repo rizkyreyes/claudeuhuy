@@ -147,10 +147,10 @@ sound("clock", EV.clock[0], 0.4); sound("clock", EV.clock[2], 0.35);
 EV.arrows_stop.forEach(t => sound("deny", t, 0.22)); sound("ping", EV.foam_flash + 0.1, 0.4);
 [0.35, 0.5, 0.62].forEach(d => sound("thunk", EV.logs + d, 0.45)); sound("whoosh", EV.fire_up - 0.1, 0.4);
 // B1 hook
-show(text("A FLOOR THAT\nHEATS THE HOUSE", 540, H, 980, 300, 104, WHITE), 0.0, C.eightyfive - 0.1, "slam", "impact");
+show(text("A FLOOR THAT\nHEATS THE HOUSE", 540, H, 980, 300, 76, WHITE), 0.0, C.eightyfive - 0.1, "slam", "impact");
 counter(70, 85, C.eightyfive, C.hidden - 0.1, n => `UNDER ${n}°F`, 540, TOP_Y, 980, 220, 112, GOLD, 2, 1);
 // B2 the layers + PEX
-show(text("HIDDEN IN\nTHE CONCRETE", 540, H, 980, 300, 108, WHITE), C.hidden - 0.05, C.loops - 0.1, "pop", "whoosh");
+show(text("HIDDEN IN\nTHE CONCRETE", 540, H, 980, 300, 92, WHITE), C.hidden - 0.05, C.loops - 0.1, "pop", "whoosh");
 tracked("TILE", "r_tile", K[0] + 0.15, K[1] - 0.1, 110, -170, WHITE, "tick");
 tracked("CONCRETE SLAB", "r_slab", K[0] + 0.45, K[1] - 0.1, 110, 170, GOLD, "tick");
 tracked("FOAM", "r_foam", K[0] + 0.75, K[1] - 0.1, -110, 170, CYAN, "tick");
@@ -164,7 +164,7 @@ tracked("MANIFOLD", "r_manifold", C.manifold, K[3] - 0.1, 110, 170, WHITE, "tick
 show(text("A ROW OF\nVALVES", 540, H, 980, 300, 116, WHITE), C.a5 - 0.05, C.sends - 0.1, "pop", "whoosh");
 show(text("INTO EACH\nLOOP", 540, H, 980, 300, 120, GOLD), C.sends - 0.05, K[4] - 0.05, "slam", "impact");
 // B4 cooler water
-show(text("MUCH HOTTER\nWATER", 540, H, 980, 300, 116, RED), C.oldstyle - 0.05, C.these - 0.1, "slam", "impact");
+show(text("MUCH HOTTER\nWATER", 540, H, 980, 300, 100, RED), C.oldstyle - 0.05, C.these - 0.1, "slam", "impact");
 tracked("OLD RADIATOR", "rad", K[4] + 0.2, K[5] - 0.1, 110, 170, RED, "tick");
 counter(85, 125, C.eightyfive2, C.because - 0.1, n => n === 85 ? "85°F" : `85-${n}°F`, 540, TOP_Y, 980, 220, 120, GOLD, 2, 5);
 show(text("THE FLOOR IS\nTHE RADIATOR", 540, H, 980, 300, 108, GOLD), C.whole2 - 0.1, K[7] - 0.05, "pop", "impact");
@@ -181,7 +181,7 @@ show(text("COLD TOES", 540, TOP_Y, 980, 220, 124, CYAN), C.toes - 0.1, C.in2 - 0
 show(text("ONE UNIVERSITY\nTEST", 540, H, 980, 300, 108, WHITE), C.in2 - 0.05, C.two - 0.1, "pop", "pop");
 tracked("2 FT", "c_low", C.two, C.stayed - 0.1, -110, -170, GOLD, null);
 tracked("18 FT", "c_high", C.eighteen, C.stayed - 0.1, -110, 170, GOLD, null);
-show(text("WITHIN ABOUT\n1 DEGREE", 540, H, 980, 300, 112, GOLD), C.within - 0.05, K[10] - 0.05, "slam", "impact");
+show(text("WITHIN ABOUT\n1 DEGREE", 540, H, 980, 300, 96, GOLD), C.within - 0.05, K[10] - 0.05, "slam", "impact");
 // B7 slow
 show(text("CONCRETE\nIS SLOW", 540, H, 980, 300, 120, WHITE), C.catch - 0.05, C.a7 - 0.1, "pop", "whoosh");
 show(text("HOURS TO\nWARM UP", 540, H, 980, 300, 120, CYAN), C.many - 0.1, C.but - 0.1, "pop", "pop");
