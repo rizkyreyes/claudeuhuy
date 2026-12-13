@@ -146,7 +146,7 @@ sound("drill", EV.screw[0], 0.4); for (let k = 0; k < 6; k++) sound("chip", EV.c
 show(text("A NAIL SLIDING\nIN ITS HOLE", 540, H, 980, 300, 112, WHITE), 0.0, C.under - 0.1, "slam", "impact");
 tracked("NAIL", "x_nail", K[0] + 0.1, K[1] - 0.1, 110, 170, GOLD, "tick");
 // B2 the layers
-tracked("FINISH FLOOR", "h_finish", C.boards, C.subfloor + 0.9, 110, -170, WHITE, "tick");
+tracked("FINISH FLOOR", "h_finish", C.boards - 0.25, C.subfloor + 0.9, 110, -170, WHITE, "tick");
 show(text("THE SUBFLOOR", 540, TOP_Y, 980, 220, 116, GOLD), C.subfloor - 0.05, C.joists - 0.1, "pop", "pop");
 tracked("SUBFLOOR", "h_subfloor", C.subfloor + 0.2, K[2] - 0.15, -110, 170, GOLD, "tick");
 show(text("JOISTS HOLD\nUP THE ROOM", 540, H, 980, 300, 112, WHITE), C.joists - 0.05, C.as - 0.1, "pop", "whoosh");
@@ -193,10 +193,11 @@ show(text("IT CAN'T\nMOVE", 540, H, 980, 300, 124, WHITE), C.cant - 0.1, C.no - 
 // B10 payoff
 show(text("NO MOVEMENT", 540, TOP_Y, 980, 220, 112, WHITE), C.no - 0.05, C.no2 - 0.05, "pop", "tick");
 show(text("NO RUBBING", 540, TOP_Y, 980, 220, 112, WHITE), C.no2 - 0.05, C.no3 - 0.05, "pop", "tick");
-show(text("NO SOUND", 540, TOP_Y, 980, 220, 128, GREEN), C.no3 - 0.05, C.does - 0.1, "slam", "ping");
-// CTA
-show(text("ONE STEP THAT\nGIVES YOU AWAY?", 540, H, 980, 300, 100, WHITE), C.does - 0.05, C.tell - 0.05, "pop", "impact");
-show(text("TELL ME IN\nTHE COMMENTS", 540, H, 980, 300, 100, GOLD), C.tell - 0.05, TL.duration - 0.05, "pop", "ping");
+show(text("NO SOUND", 540, TOP_Y, 980, 220, 128, GREEN), C.no3 - 0.05, C.thats2 - 0.1, "slam", "ping");
+show(text("THE FIX\nTHAT LASTS", 540, H, 980, 300, 124, GREEN), C.thats2 - 0.05, C.follow - 0.1, "pop", null);
+// CTA (Rizky 10 Dec 2026: open loop + spoken FOLLOW line; the viewer question moved to the captions in publish.md)
+show(text("FOLLOW", 540, H - 30, 980, 200, 176, WHITE), C.follow - 0.05, TL.duration - 0.05, "pop", "ping");
+show(text("MORE HIDDEN PARTS OF YOUR HOME", 540, H + 112, 980, 90, 48, GOLD), C.follow + 0.2, TL.duration - 0.05, "rise", null);
 { const nx = text("NEXT: WHAT A SURGE PROTECTOR DOES", 540, 1240, 900, 70, 40, WHITE, BODY, { stroke: 8, tracking: 10, name: "Next tease" });
   const t0 = TL.duration - 2.0; nx.activeRange = R(ms(t0), DUR - ms(t0)); kf(nx.id, "opacity", [[0, 0], [150, 100]]); layers.push(nx); TITLES.push({ t0, t1: TL.duration, text: nx.sourceText.text }); }
 { const fo = rect("Fade out", 1080, 1920, [0, 0, 0, 1], { pos: [540, 960], anchor: [540, 960] }); const t0 = TL.duration - 0.8;

@@ -333,7 +333,8 @@ XJW, XJH, XST, XFT = J_W * S4, 98.0, SUB_T * S4, FIN_T * S4
 NAIL_X = -3.0; NAIL2_X = 3.6
 # gap (unpressed) and press (0..1) over time
 T_GAP_OPEN = (cue("gap") - 0.2, cue("joist") + 0.1)
-GAP = PW([(0, 2.0), (4.8, 2.0), (4.9, 0.0), (T_GAP_OPEN[0], 0.0), (T_GAP_OPEN[1], 2.0), (cue("shrinks2"), 2.0), (cue("grow") + 0.1, 3.2), (DUR, 3.2)])
+GAP = PW([(0, 2.0), (cue("under") + 0.1, 2.0), (cue("under") + 0.2, 0.0),   # hook reset just after the cut (was 4.8/4.9 s; 13 Dec: promise line moved "Under")
+          (T_GAP_OPEN[0], 0.0), (T_GAP_OPEN[1], 2.0), (cue("shrinks2"), 2.0), (cue("grow") + 0.1, 3.2), (DUR, 3.2)])
 def press_fn(t):
     ev_ = [(2.55, 2.85, 3.05, 3.35), (3.45, 3.75, 3.95, 4.25),                                      # hook: two slides
            (cue("bends"), cue("gap2"), cue("springs"), cue("springs") + 0.35),                        # the slow step
@@ -387,7 +388,7 @@ drift_beads("XDry", 26, (XX - 160, XX + 160, -3, -1, -60, XST + XFT), 45, M_BEAD
 drift_beads("XDryW", 30, (XX - 160, XX + 160, -3, -1, -60, XST + XFT), 45, M_BEAD, cue("air") + 0.1, cue("grow") + 0.6, r=0.9, seed=8)
 # the step pad on the floor at 4x
 X_PAD = sole("XPad", 108, 40, 4.0, M_PAD)
-pad_up = PW([(0, 30.0), (2.4, 30.0), (2.5, 0.0), (4.4, 0.0),
+pad_up = PW([(0, 30.0), (2.4, 30.0), (2.5, 0.0), (cue("under") - 0.3, 0.0),
              (cue("now") - 0.1, 60.0), (cue("step") + 0.05, 60.0), (cue("on") + 0.05, 0.0), (cue("lift"), 0.0), (cue("foot") + 0.1, 40.0), (cue("wood2") - 0.25, 40.0),
              (cue("wood2") - 0.02, 0.0), (cue("wood2") + 0.55, 0.0), (cue("wood2") + 0.8, 25.0), (cue("every") - 0.22, 25.0), (cue("every") - 0.02, 0.0),
              (cue("every") + 0.55, 0.0), (cue("every") + 0.8, 25.0), (cue("squeak2") - 0.3, 25.0), (cue("squeak2") - 0.1, 0.0), (cue("squeak2") + 0.6, 0.0), (cue("squeak2") + 0.9, 40.0),
@@ -395,7 +396,7 @@ pad_up = PW([(0, 30.0), (2.4, 30.0), (2.5, 0.0), (4.4, 0.0),
              (cue("no2") + 0.2, 25.0), (cue("no3") - 0.05, 0.0), (DUR, 0.0)])
 X_PAD.location = (XX + 22, -14, 0)
 bake_loc(X_PAD, lambda t: Vector((XX + 22, -14, XST + XFT + (60 if t >= T_FIN_OFF else 0) * 0 + (-XFT if t >= T_FIN_OFF + 0.5 else 0) - GAP(t) * press_fn(t) + pad_up(t))))
-windows(X_PAD, [(2.4, 4.75), (cue("now") - 0.1, cue("and6") - 0.05), (cue("so3") - 0.35, DUR)])
+windows(X_PAD, [(2.4, cue("under") + 0.05), (cue("now") - 0.1, cue("and6") - 0.05), (cue("so3") - 0.35, DUR)])
 # B7: another nail is hammered in, then works loose
 X_NAIL2 = empty("XNail2", (XX + NAIL2_X, 0, 0))
 cyl("XNail2Shank", 0.8, 27.0, (0, 0, -24.0 + 13.5), M_STEEL2, X_NAIL2, seg=20)
@@ -590,8 +591,8 @@ SHOTS = [
     (c("then") - 0.3, (XX + 30, -160, 40), (XX + 3, 0, 5), 30, "cut"),                         # X: the screw drives in
     (c("threads") - 0.2, (XX + 12, -95, 4), (XX + 4, 0, -4), 32),
     (c("so3") - 0.3, (XX + 45, -165, 32), (XX + 8, 0, 4), 30),
-    (c("does") - 0.3, (XX + 60, -200, 40), (XX + 8, 0, 4), 30),
-    (c("does") - 0.3, (-60, -70, 32), (30, 200, 20), 26, "cut"),                             # CTA: the hallway, snow outside, slow pull back
+    (c("thats2") - 0.3, (XX + 60, -200, 40), (XX + 8, 0, 4), 30),
+    (c("thats2") - 0.3, (-60, -70, 32), (30, 200, 20), 26, "cut"),                             # CTA: the hallway, snow outside, slow pull back
     (DUR, (-80, -110, 45), (30, 220, 30), 26),
 ]
 SHOTS.sort(key=lambda s: s[0])
