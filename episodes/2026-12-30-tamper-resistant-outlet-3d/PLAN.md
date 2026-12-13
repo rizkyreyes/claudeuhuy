@@ -21,3 +21,6 @@ Colours: gold = the shutter / "TR", cyan = metal contacts live / path open, red 
 | 14 | 72.3-77.1 | do | CTA | real outlet macro, TR glows gold, slow pull-out, fade | question title + "TELL ME IN THE COMMENTS"; "NEXT: WHY YOUR ATTIC HAS HOLES" last 2 s | pop + ping, pad out |
 
 Gates: hook moves in frame 1 (plug already travelling); every spoken number on screen as counter (120, 2,400, 2008); no dead air > 1.2 s (longest VO gap 0.44 s); camera cuts every 2-5 s.
+
+
+CTA (13 Dec 2026): "Follow for more hidden parts of your home." at 73.72 s, FOLLOW + MORE HIDDEN PARTS OF YOUR HOME; promise "Keep watching for an easy fix.", closed by "So here's that easy fix: line it up straight, and push both prongs evenly.".

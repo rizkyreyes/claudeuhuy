@@ -753,7 +753,7 @@ glow(B_SHR, [(0, 0.0), (XRAY[0][0] + 0.2, 0.0), (XRAY[0][0] + 0.6, 1.3), (T_PIN 
              (XRAY[1][0] + 0.2, 0.0), (XRAY[1][0] + 0.5, 1.3), (XRAY[1][1] - 0.1, 1.3), (XRAY[1][1], 0.0)])
 glowc(B_SHR, [(0, 0.0, GOLD), (T_PIN - 0.03, 1.3, GOLD), (T_PIN + 0.03, 3.0, RED), (T_PIN + 0.9, 1.3, GOLD)])
 glow(B_BRASS, [(0, 0.0), (cue("hundred") - 0.05, 0.0), (cue("hundred") + 0.25, 2.5), (cue("youll") - 0.2, 2.5), (cue("youll"), 0.0)])
-glow(B_TR, [(0, 0.0)] + pulse(cue("t"), 2.2, hold=cue("behind2") - cue("t") - 0.9, down=0.4) + [(cue("do") - 0.01, 0.0), (cue("letters2"), 2.4), (DUR, 2.4)])
+glow(B_TR, [(0, 0.0)] + pulse(cue("t"), 2.2, hold=cue("behind2") - cue("t") - 0.9, down=0.4) + [(cue("follow") - 0.01, 0.0), (cue("more"), 2.4), (DUR, 2.4)])
 LIGHTUP = [("O0", cue("since")), ("Hero", cue("thousand")), ("O1", cue("national")), ("O2", cue("required"))]
 for nm, t0 in LIGHTUP: glow(PLATE_MATS[nm], [(0, 0.0), (t0 - 0.02, 0.0), (t0 + 0.15, 5.0), (cue("and5") - 0.2, 5.0), (cue("and5"), 0.0)])
 
@@ -970,8 +970,8 @@ SHOTS = [
     (cue("line"), (GX, -96, GZ + 2), W(0, -0.2), 35, "cut"),                             # straight + even
     (T_SEAT_R - 0.6, (GX, -88, GZ), W(0, -0.4), 35),
     (T_SEAT_R - 0.6 + 0.001, (9.5, -19.5, 31.0), (0.2, -1.5, 28.8), 40, "cut"),          # the real plug seats flush
-    (cue("do") - 0.01, (8.5, -18, 30.6), (0.2, -1.5, 28.8), 40),
-    (cue("do"), (0, -10.5, 30.9), (0, 0, 30.2), 48, "cut"),                              # CTA: the two letters
+    (cue("follow") - 0.01, (8.5, -18, 30.6), (0.2, -1.5, 28.8), 40),
+    (cue("follow"), (0, -10.5, 30.9), (0, 0, 30.2), 48, "cut"),                              # CTA: the two letters
     (DUR, (5.5, -30, 33.5), (0, 0, 30.0), 42),
 ]
 SHOTS.sort(key=lambda s: s[0])

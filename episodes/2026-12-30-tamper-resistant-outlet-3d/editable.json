@@ -2,258 +2,18 @@
  "width": 1080,
  "height": 1920,
  "fps": 30,
- "duration": 77.14,
+ "duration": 76.64,
  "composition": {
   "id": "main",
   "layers": [
    {
     "type": "Text",
-    "id": 260,
-    "name": "Caption - little letters?",
-    "blendMode": "normal",
-    "activeRange": {
-     "start": 74140,
-     "duration": 987
-    },
-    "transform": {
-     "anchorPoint": [
-      440,
-      75
-     ],
-     "position": [
-      510,
-      1395
-     ],
-     "scale": [
-      100,
-      100
-     ],
-     "rotation": 0,
-     "opacity": 100
-    },
-    "sourceText": {
-     "text": "little letters?",
-     "fontFamily": "Poppins",
-     "fontStyle": "ExtraBold",
-     "fontSize": 62,
-     "fillColor": [
-      1,
-      1,
-      1,
-      1
-     ],
-     "applyStroke": true,
-     "strokeColor": [
-      0,
-      0,
-      0,
-      1
-     ],
-     "strokeWidth": 10,
-     "strokeOverFill": false,
-     "justification": "center",
-     "boxText": true,
-     "boxPosition": [
-      0,
-      0
-     ],
-     "boxSize": [
-      880,
-      150
-     ],
-     "verticalAlign": "center",
-     "tracking": 0,
-     "leading": 65.10000000000001
-    }
-   },
-   {
-    "type": "Text",
     "id": 259,
-    "name": "Caption - have those two",
-    "blendMode": "normal",
-    "activeRange": {
-     "start": 73580,
-     "duration": 560
-    },
-    "transform": {
-     "anchorPoint": [
-      440,
-      75
-     ],
-     "position": [
-      510,
-      1395
-     ],
-     "scale": [
-      100,
-      100
-     ],
-     "rotation": 0,
-     "opacity": 100
-    },
-    "sourceText": {
-     "text": "have those two",
-     "fontFamily": "Poppins",
-     "fontStyle": "ExtraBold",
-     "fontSize": 62,
-     "fillColor": [
-      1,
-      1,
-      1,
-      1
-     ],
-     "applyStroke": true,
-     "strokeColor": [
-      0,
-      0,
-      0,
-      1
-     ],
-     "strokeWidth": 10,
-     "strokeOverFill": false,
-     "justification": "center",
-     "boxText": true,
-     "boxPosition": [
-      0,
-      0
-     ],
-     "boxSize": [
-      880,
-      150
-     ],
-     "verticalAlign": "center",
-     "tracking": 0,
-     "leading": 65.10000000000001
-    }
-   },
-   {
-    "type": "Text",
-    "id": 258,
-    "name": "Caption - in your house",
-    "blendMode": "normal",
-    "activeRange": {
-     "start": 72980,
-     "duration": 600
-    },
-    "transform": {
-     "anchorPoint": [
-      440,
-      75
-     ],
-     "position": [
-      510,
-      1395
-     ],
-     "scale": [
-      100,
-      100
-     ],
-     "rotation": 0,
-     "opacity": 100
-    },
-    "sourceText": {
-     "text": "in your house",
-     "fontFamily": "Poppins",
-     "fontStyle": "ExtraBold",
-     "fontSize": 62,
-     "fillColor": [
-      1,
-      1,
-      1,
-      1
-     ],
-     "applyStroke": true,
-     "strokeColor": [
-      0,
-      0,
-      0,
-      1
-     ],
-     "strokeWidth": 10,
-     "strokeOverFill": false,
-     "justification": "center",
-     "boxText": true,
-     "boxPosition": [
-      0,
-      0
-     ],
-     "boxSize": [
-      880,
-      150
-     ],
-     "verticalAlign": "center",
-     "tracking": 0,
-     "leading": 65.10000000000001
-    }
-   },
-   {
-    "type": "Text",
-    "id": 257,
-    "name": "Caption - Do the outlets",
-    "blendMode": "normal",
-    "activeRange": {
-     "start": 72433,
-     "duration": 547
-    },
-    "transform": {
-     "anchorPoint": [
-      440,
-      75
-     ],
-     "position": [
-      510,
-      1395
-     ],
-     "scale": [
-      100,
-      100
-     ],
-     "rotation": 0,
-     "opacity": 100
-    },
-    "sourceText": {
-     "text": "Do the outlets",
-     "fontFamily": "Poppins",
-     "fontStyle": "ExtraBold",
-     "fontSize": 62,
-     "fillColor": [
-      1,
-      1,
-      1,
-      1
-     ],
-     "applyStroke": true,
-     "strokeColor": [
-      0,
-      0,
-      0,
-      1
-     ],
-     "strokeWidth": 10,
-     "strokeOverFill": false,
-     "justification": "center",
-     "boxText": true,
-     "boxPosition": [
-      0,
-      0
-     ],
-     "boxSize": [
-      880,
-      150
-     ],
-     "verticalAlign": "center",
-     "tracking": 0,
-     "leading": 65.10000000000001
-    }
-   },
-   {
-    "type": "Text",
-    "id": 256,
     "name": "Caption - prongs evenly.",
     "blendMode": "normal",
     "activeRange": {
-     "start": 71020,
-     "duration": 1413
+     "start": 72391,
+     "duration": 1327
     },
     "transform": {
      "anchorPoint": [
@@ -308,12 +68,12 @@
    },
    {
     "type": "Text",
-    "id": 255,
+    "id": 258,
     "name": "Caption - and push both",
     "blendMode": "normal",
     "activeRange": {
-     "start": 70247,
-     "duration": 773
+     "start": 71451,
+     "duration": 940
     },
     "transform": {
      "anchorPoint": [
@@ -368,12 +128,12 @@
    },
    {
     "type": "Text",
-    "id": 254,
-    "name": "Caption - Line it up",
+    "id": 257,
+    "name": "Caption - So here's that",
     "blendMode": "normal",
     "activeRange": {
-     "start": 69180,
-     "duration": 480
+     "start": 68664,
+     "duration": 931
     },
     "transform": {
      "anchorPoint": [
@@ -392,7 +152,7 @@
      "opacity": 100
     },
     "sourceText": {
-     "text": "Line it up",
+     "text": "So here's that",
      "fontFamily": "Poppins",
      "fontStyle": "ExtraBold",
      "fontSize": 62,
@@ -428,12 +188,12 @@
    },
    {
     "type": "Text",
-    "id": 253,
+    "id": 256,
     "name": "Caption - To the outlet,",
     "blendMode": "normal",
     "activeRange": {
-     "start": 65820,
-     "duration": 827
+     "start": 65290,
+     "duration": 834
     },
     "transform": {
      "anchorPoint": [
@@ -488,12 +248,12 @@
    },
    {
     "type": "Text",
-    "id": 252,
+    "id": 255,
     "name": "Caption - or with a",
     "blendMode": "normal",
     "activeRange": {
-     "start": 62220,
-     "duration": 480
+     "start": 61910,
+     "duration": 360
     },
     "transform": {
      "anchorPoint": [
@@ -548,12 +308,12 @@
    },
    {
     "type": "Text",
-    "id": 251,
+    "id": 254,
     "name": "Caption - Push at an",
     "blendMode": "normal",
     "activeRange": {
-     "start": 61180,
-     "duration": 480
+     "start": 60807,
+     "duration": 563
     },
     "transform": {
      "anchorPoint": [
@@ -608,12 +368,12 @@
    },
    {
     "type": "Text",
-    "id": 250,
+    "id": 253,
     "name": "Caption - you.",
     "blendMode": "normal",
     "activeRange": {
-     "start": 60820,
-     "duration": 360
+     "start": 60256,
+     "duration": 551
     },
     "transform": {
      "anchorPoint": [
@@ -668,12 +428,12 @@
    },
    {
     "type": "Text",
-    "id": 249,
+    "id": 252,
     "name": "Caption - these outlets in",
     "blendMode": "normal",
     "activeRange": {
-     "start": 57260,
-     "duration": 720
+     "start": 57062,
+     "duration": 780
     },
     "transform": {
      "anchorPoint": [
@@ -728,12 +488,12 @@
    },
    {
     "type": "Text",
-    "id": 248,
+    "id": 251,
     "name": "Caption - according to the",
     "blendMode": "normal",
     "activeRange": {
-     "start": 47380,
-     "duration": 480
+     "start": 47326,
+     "duration": 500
     },
     "transform": {
      "anchorPoint": [
@@ -788,12 +548,12 @@
    },
    {
     "type": "Text",
-    "id": 247,
+    "id": 250,
     "name": "Caption - outlets,",
     "blendMode": "normal",
     "activeRange": {
-     "start": 46620,
-     "duration": 760
+     "start": 46686,
+     "duration": 640
     },
     "transform": {
      "anchorPoint": [
@@ -848,12 +608,12 @@
    },
    {
     "type": "Text",
-    "id": 246,
+    "id": 249,
     "name": "Caption - sticking things into",
     "blendMode": "normal",
     "activeRange": {
-     "start": 45780,
-     "duration": 840
+     "start": 45806,
+     "duration": 880
     },
     "transform": {
      "anchorPoint": [
@@ -908,12 +668,12 @@
    },
    {
     "type": "Text",
-    "id": 245,
+    "id": 248,
     "name": "Caption - with a key",
     "blendMode": "normal",
     "activeRange": {
-     "start": 32980,
-     "duration": 480
+     "start": 33394,
+     "duration": 460
     },
     "transform": {
      "anchorPoint": [
@@ -968,12 +728,12 @@
    },
    {
     "type": "Text",
-    "id": 244,
+    "id": 247,
     "name": "Caption - so the prongs",
     "blendMode": "normal",
     "activeRange": {
-     "start": 29220,
-     "duration": 680
+     "start": 29748,
+     "duration": 780
     },
     "transform": {
      "anchorPoint": [
@@ -1028,12 +788,12 @@
    },
    {
     "type": "Text",
-    "id": 243,
+    "id": 246,
     "name": "Caption - way,",
     "blendMode": "normal",
     "activeRange": {
-     "start": 28820,
-     "duration": 400
+     "start": 29508,
+     "duration": 240
     },
     "transform": {
      "anchorPoint": [
@@ -1088,12 +848,12 @@
    },
    {
     "type": "Text",
-    "id": 242,
+    "id": 245,
     "name": "Caption - out of the",
     "blendMode": "normal",
     "activeRange": {
-     "start": 28380,
-     "duration": 440
+     "start": 28988,
+     "duration": 520
     },
     "transform": {
      "anchorPoint": [
@@ -1148,12 +908,12 @@
    },
    {
     "type": "Text",
-    "id": 241,
+    "id": 244,
     "name": "Caption - and the ramps",
     "blendMode": "normal",
     "activeRange": {
-     "start": 26900,
-     "duration": 760
+     "start": 27568,
+     "duration": 480
     },
     "transform": {
      "anchorPoint": [
@@ -1208,12 +968,12 @@
    },
    {
     "type": "Text",
-    "id": 240,
+    "id": 243,
     "name": "Caption - on a slanted",
     "blendMode": "normal",
     "activeRange": {
-     "start": 24500,
-     "duration": 680
+     "start": 25268,
+     "duration": 660
     },
     "transform": {
      "anchorPoint": [
@@ -1268,12 +1028,12 @@
    },
    {
     "type": "Text",
-    "id": 239,
+    "id": 242,
     "name": "Caption - Each prong lands",
     "blendMode": "normal",
     "activeRange": {
-     "start": 23660,
-     "duration": 840
+     "start": 24362,
+     "duration": 906
     },
     "transform": {
      "anchorPoint": [
@@ -1328,12 +1088,12 @@
    },
    {
     "type": "Text",
-    "id": 238,
+    "id": 241,
     "name": "Caption - same moment.",
     "blendMode": "normal",
     "activeRange": {
-     "start": 22660,
-     "duration": 1000
+     "start": 23371,
+     "duration": 991
     },
     "transform": {
      "anchorPoint": [
@@ -1388,12 +1148,12 @@
    },
    {
     "type": "Text",
-    "id": 237,
+    "id": 240,
     "name": "Caption - push at the",
     "blendMode": "normal",
     "activeRange": {
-     "start": 22100,
-     "duration": 560
+     "start": 22751,
+     "duration": 620
     },
     "transform": {
      "anchorPoint": [
@@ -1448,12 +1208,12 @@
    },
    {
     "type": "Text",
-    "id": 236,
+    "id": 239,
     "name": "Caption - flat slots sits",
     "blendMode": "normal",
     "activeRange": {
-     "start": 15740,
-     "duration": 1040
+     "start": 16674,
+     "duration": 1060
     },
     "transform": {
      "anchorPoint": [
@@ -1508,12 +1268,12 @@
    },
    {
     "type": "Text",
-    "id": 235,
+    "id": 238,
     "name": "Caption - Behind the two",
     "blendMode": "normal",
     "activeRange": {
-     "start": 15020,
-     "duration": 720
+     "start": 15959,
+     "duration": 715
     },
     "transform": {
      "anchorPoint": [
@@ -1568,12 +1328,12 @@
    },
    {
     "type": "Text",
-    "id": 234,
+    "id": 237,
     "name": "Caption - R,",
     "blendMode": "normal",
     "activeRange": {
-     "start": 12700,
-     "duration": 560
+     "start": 13859,
+     "duration": 699
     },
     "transform": {
      "anchorPoint": [
@@ -1628,12 +1388,12 @@
    },
    {
     "type": "Text",
-    "id": 233,
+    "id": 236,
     "name": "Caption - the face: T",
     "blendMode": "normal",
     "activeRange": {
-     "start": 11340,
-     "duration": 1360
+     "start": 12884,
+     "duration": 975
     },
     "transform": {
      "anchorPoint": [
@@ -1688,12 +1448,12 @@
    },
    {
     "type": "Text",
-    "id": 232,
+    "id": 235,
     "name": "Caption - You'll even see",
     "blendMode": "normal",
     "activeRange": {
-     "start": 10020,
-     "duration": 680
+     "start": 11449,
+     "duration": 675
     },
     "transform": {
      "anchorPoint": [
@@ -1748,12 +1508,12 @@
    },
    {
     "type": "Text",
-    "id": 231,
+    "id": 234,
     "name": "Caption - a toddler with",
     "blendMode": "normal",
     "activeRange": {
-     "start": 6660,
-     "duration": 653
+     "start": 8269,
+     "duration": 660
     },
     "transform": {
      "anchorPoint": [
@@ -1808,12 +1568,12 @@
    },
    {
     "type": "Text",
-    "id": 230,
+    "id": 233,
     "name": "Caption - It's there so",
     "blendMode": "normal",
     "activeRange": {
-     "start": 5980,
-     "duration": 680
+     "start": 7649,
+     "duration": 620
     },
     "transform": {
      "anchorPoint": [
@@ -1868,12 +1628,12 @@
    },
    {
     "type": "Text",
-    "id": 229,
+    "id": 232,
     "name": "Caption - Behind the slots",
     "blendMode": "normal",
     "activeRange": {
-     "start": 3260,
-     "duration": 760
+     "start": 4885,
+     "duration": 828
     },
     "transform": {
      "anchorPoint": [
@@ -1928,12 +1688,132 @@
    },
    {
     "type": "Text",
-    "id": 228,
+    "id": 231,
+    "name": "Caption - an easy fix.",
+    "blendMode": "normal",
+    "activeRange": {
+     "start": 3845,
+     "duration": 1040
+    },
+    "transform": {
+     "anchorPoint": [
+      440,
+      75
+     ],
+     "position": [
+      510,
+      1395
+     ],
+     "scale": [
+      100,
+      100
+     ],
+     "rotation": 0,
+     "opacity": 100
+    },
+    "sourceText": {
+     "text": "an easy fix.",
+     "fontFamily": "Poppins",
+     "fontStyle": "ExtraBold",
+     "fontSize": 62,
+     "fillColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "applyStroke": true,
+     "strokeColor": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "strokeWidth": 10,
+     "strokeOverFill": false,
+     "justification": "center",
+     "boxText": true,
+     "boxPosition": [
+      0,
+      0
+     ],
+     "boxSize": [
+      880,
+      150
+     ],
+     "verticalAlign": "center",
+     "tracking": 0,
+     "leading": 65.10000000000001
+    }
+   },
+   {
+    "type": "Text",
+    "id": 230,
+    "name": "Caption - Keep watching for",
+    "blendMode": "normal",
+    "activeRange": {
+     "start": 2960,
+     "duration": 885
+    },
+    "transform": {
+     "anchorPoint": [
+      440,
+      75
+     ],
+     "position": [
+      510,
+      1395
+     ],
+     "scale": [
+      100,
+      100
+     ],
+     "rotation": 0,
+     "opacity": 100
+    },
+    "sourceText": {
+     "text": "Keep watching for",
+     "fontFamily": "Poppins",
+     "fontStyle": "ExtraBold",
+     "fontSize": 62,
+     "fillColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "applyStroke": true,
+     "strokeColor": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "strokeWidth": 10,
+     "strokeOverFill": false,
+     "justification": "center",
+     "boxText": true,
+     "boxPosition": [
+      0,
+      0
+     ],
+     "boxSize": [
+      880,
+      150
+     ],
+     "verticalAlign": "center",
+     "tracking": 0,
+     "leading": 65.10000000000001
+    }
+   },
+   {
+    "type": "Text",
+    "id": 229,
     "name": "Caption - hard to plug",
     "blendMode": "normal",
     "activeRange": {
-     "start": 1180,
-     "duration": 720
+     "start": 1320,
+     "duration": 580
     },
     "transform": {
      "anchorPoint": [
@@ -1988,12 +1868,12 @@
    },
    {
     "type": "Text",
-    "id": 227,
+    "id": 228,
     "name": "Caption - New outlets aren't",
     "blendMode": "normal",
     "activeRange": {
-     "start": 300,
-     "duration": 880
+     "start": 420,
+     "duration": 900
     },
     "transform": {
      "anchorPoint": [
@@ -2048,11 +1928,11 @@
    },
    {
     "type": "Rect",
-    "id": 226,
+    "id": 227,
     "name": "Fade out",
     "blendMode": "normal",
     "activeRange": {
-     "start": 76340,
+     "start": 75840,
      "duration": 800
     },
     "transform": {
@@ -2087,11 +1967,11 @@
    },
    {
     "type": "Text",
-    "id": 225,
+    "id": 226,
     "name": "Next tease",
     "blendMode": "normal",
     "activeRange": {
-     "start": 75140,
+     "start": 74640,
      "duration": 2000
     },
     "transform": {
@@ -2147,21 +2027,21 @@
    },
    {
     "type": "Text",
-    "id": 224,
-    "name": "Type - TELL ME IN THE COMMENTS",
+    "id": 225,
+    "name": "Type - MORE HIDDEN PARTS OF YOUR HOME",
     "blendMode": "normal",
     "activeRange": {
-     "start": 75077,
-     "duration": 2013
+     "start": 73918,
+     "duration": 2672
     },
     "transform": {
      "anchorPoint": [
       445,
-      150
+      45
      ],
      "position": [
       505,
-      372
+      484
      ],
      "scale": [
       100,
@@ -2171,10 +2051,10 @@
      "opacity": 100
     },
     "sourceText": {
-     "text": "TELL ME IN\nTHE COMMENTS",
+     "text": "MORE HIDDEN PARTS OF YOUR HOME",
      "fontFamily": "Poppins",
      "fontStyle": "ExtraBold",
-     "fontSize": 100,
+     "fontSize": 48,
      "fillColor": [
       0.98,
       0.74,
@@ -2188,7 +2068,7 @@
       0,
       1
      ],
-     "strokeWidth": 6,
+     "strokeWidth": 8,
      "strokeOverFill": false,
      "justification": "center",
      "boxText": true,
@@ -2198,30 +2078,30 @@
      ],
      "boxSize": [
       890,
-      300
+      90
      ],
      "verticalAlign": "center",
      "tracking": -10,
-     "leading": 105
+     "leading": 50.400000000000006
     }
    },
    {
     "type": "Text",
-    "id": 223,
-    "name": "Type - DO YOURS SAY TR?",
+    "id": 224,
+    "name": "Type - FOLLOW",
     "blendMode": "normal",
     "activeRange": {
-     "start": 72383,
-     "duration": 2694
+     "start": 73668,
+     "duration": 2922
     },
     "transform": {
      "anchorPoint": [
       445,
-      150
+      100
      ],
      "position": [
       505,
-      372
+      342
      ],
      "scale": [
       100,
@@ -2231,10 +2111,10 @@
      "opacity": 100
     },
     "sourceText": {
-     "text": "DO YOURS\nSAY TR?",
+     "text": "FOLLOW",
      "fontFamily": "Poppins",
      "fontStyle": "ExtraBold",
-     "fontSize": 124,
+     "fontSize": 176,
      "fillColor": [
       1,
       1,
@@ -2258,21 +2138,21 @@
      ],
      "boxSize": [
       890,
-      300
+      200
      ],
      "verticalAlign": "center",
      "tracking": -10,
-     "leading": 130.20000000000002
+     "leading": 184.8
     }
    },
    {
     "type": "Text",
-    "id": 222,
+    "id": 223,
     "name": "Type - STRAIGHT + EVEN",
     "blendMode": "normal",
     "activeRange": {
-     "start": 69560,
-     "duration": 2773
+     "start": 70971,
+     "duration": 2647
     },
     "transform": {
      "anchorPoint": [
@@ -2327,12 +2207,72 @@
    },
    {
     "type": "Text",
+    "id": 222,
+    "name": "Note - THE EASY FIX",
+    "blendMode": "normal",
+    "activeRange": {
+     "start": 68614,
+     "duration": 2357
+    },
+    "transform": {
+     "anchorPoint": [
+      425,
+      35
+     ],
+     "position": [
+      525,
+      1240
+     ],
+     "scale": [
+      100,
+      100
+     ],
+     "rotation": 0,
+     "opacity": 100
+    },
+    "sourceText": {
+     "text": "THE EASY FIX",
+     "fontFamily": "Poppins",
+     "fontStyle": "ExtraBold",
+     "fontSize": 40,
+     "fillColor": [
+      0.35,
+      1,
+      0.45,
+      1
+     ],
+     "applyStroke": true,
+     "strokeColor": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "strokeWidth": 8,
+     "strokeOverFill": false,
+     "justification": "center",
+     "boxText": true,
+     "boxPosition": [
+      0,
+      0
+     ],
+     "boxSize": [
+      850,
+      70
+     ],
+     "verticalAlign": "center",
+     "tracking": 20,
+     "leading": 42
+    }
+   },
+   {
+    "type": "Text",
     "id": 221,
     "name": "Type - LOCKED",
     "blendMode": "normal",
     "activeRange": {
-     "start": 67930,
-     "duration": 1150
+     "start": 67428,
+     "duration": 1136
     },
     "transform": {
      "anchorPoint": [
@@ -2391,8 +2331,8 @@
     "name": "Type - LOOKS LIKE A PAPERCLIP",
     "blendMode": "normal",
     "activeRange": {
-     "start": 66680,
-     "duration": 1200
+     "start": 66204,
+     "duration": 1174
     },
     "transform": {
      "anchorPoint": [
@@ -2451,8 +2391,8 @@
     "name": "Label - RAMP",
     "blendMode": "normal",
     "activeRange": {
-     "start": 64460,
-     "duration": 1260
+     "start": 64150,
+     "duration": 1040
     },
     "transform": {
      "anchorPoint": [
@@ -2478,7 +2418,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1260
+       "duration": 1040
       },
       "transform": {
        "anchorPoint": [
@@ -2538,7 +2478,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1260
+       "duration": 1040
       },
       "transform": {
        "anchorPoint": [
@@ -2577,7 +2517,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1260
+       "duration": 1040
       },
       "transform": {
        "anchorPoint": [
@@ -2616,7 +2556,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1260
+       "duration": 1040
       },
       "transform": {
        "anchorPoint": [
@@ -2656,8 +2596,8 @@
     "name": "Type - ONE SIDE HITS FIRST",
     "blendMode": "normal",
     "activeRange": {
-     "start": 63690,
-     "duration": 2030
+     "start": 63260,
+     "duration": 1930
     },
     "transform": {
      "anchorPoint": [
@@ -2716,7 +2656,7 @@
     "name": "Type - BENT PRONG",
     "blendMode": "normal",
     "activeRange": {
-     "start": 62650,
+     "start": 62220,
      "duration": 990
     },
     "transform": {
@@ -2776,8 +2716,8 @@
     "name": "Type - AT AN ANGLE",
     "blendMode": "normal",
     "activeRange": {
-     "start": 61510,
-     "duration": 610
+     "start": 61220,
+     "duration": 590
     },
     "transform": {
      "anchorPoint": [
@@ -2836,8 +2776,8 @@
     "name": "Type - WHY YOUR PLUG FIGHTS YOU",
     "blendMode": "normal",
     "activeRange": {
-     "start": 59130,
-     "duration": 1950
+     "start": 58886,
+     "duration": 1821
     },
     "transform": {
      "anchorPoint": [
@@ -2896,8 +2836,8 @@
     "name": "Type - REQUIRED IN NEW HOMES",
     "blendMode": "normal",
     "activeRange": {
-     "start": 56650,
-     "duration": 2297
+     "start": 56532,
+     "duration": 2063
     },
     "transform": {
      "anchorPoint": [
@@ -2956,8 +2896,8 @@
     "name": "Note - NATIONAL ELECTRICAL CODE",
     "blendMode": "normal",
     "activeRange": {
-     "start": 55220,
-     "duration": 1380
+     "start": 55062,
+     "duration": 1420
     },
     "transform": {
      "anchorPoint": [
@@ -3016,7 +2956,7 @@
     "name": "Type - SINCE 2008",
     "blendMode": "normal",
     "activeRange": {
-     "start": 54387,
+     "start": 54229,
      "duration": 733
     },
     "transform": {
@@ -3076,7 +3016,7 @@
     "name": "Type - SINCE 2007",
     "blendMode": "normal",
     "activeRange": {
-     "start": 54353,
+     "start": 54195,
      "duration": 33
     },
     "transform": {
@@ -3136,7 +3076,7 @@
     "name": "Type - SINCE 2006",
     "blendMode": "normal",
     "activeRange": {
-     "start": 54320,
+     "start": 54162,
      "duration": 33
     },
     "transform": {
@@ -3196,7 +3136,7 @@
     "name": "Type - SINCE 2005",
     "blendMode": "normal",
     "activeRange": {
-     "start": 54287,
+     "start": 54129,
      "duration": 33
     },
     "transform": {
@@ -3256,7 +3196,7 @@
     "name": "Type - SINCE 2004",
     "blendMode": "normal",
     "activeRange": {
-     "start": 54253,
+     "start": 54095,
      "duration": 33
     },
     "transform": {
@@ -3316,7 +3256,7 @@
     "name": "Type - SINCE 2003",
     "blendMode": "normal",
     "activeRange": {
-     "start": 54220,
+     "start": 54062,
      "duration": 33
     },
     "transform": {
@@ -3376,7 +3316,7 @@
     "name": "Type - SINCE 2002",
     "blendMode": "normal",
     "activeRange": {
-     "start": 54187,
+     "start": 54029,
      "duration": 33
     },
     "transform": {
@@ -3436,7 +3376,7 @@
     "name": "Type - SINCE 2001",
     "blendMode": "normal",
     "activeRange": {
-     "start": 54153,
+     "start": 53995,
      "duration": 33
     },
     "transform": {
@@ -3496,7 +3436,7 @@
     "name": "Type - SINCE 2000",
     "blendMode": "normal",
     "activeRange": {
-     "start": 54120,
+     "start": 53962,
      "duration": 33
     },
     "transform": {
@@ -3556,8 +3496,8 @@
     "name": "Type - SHUTTER: ALWAYS THERE",
     "blendMode": "normal",
     "activeRange": {
-     "start": 51490,
-     "duration": 2030
+     "start": 51325,
+     "duration": 1892
     },
     "transform": {
      "anchorPoint": [
@@ -3616,8 +3556,8 @@
     "name": "Label - PLASTIC CAP",
     "blendMode": "normal",
     "activeRange": {
-     "start": 49640,
-     "duration": 890
+     "start": 49533,
+     "duration": 918
     },
     "transform": {
      "anchorPoint": [
@@ -3643,7 +3583,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 890
+       "duration": 918
       },
       "transform": {
        "anchorPoint": [
@@ -3703,7 +3643,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 890
+       "duration": 918
       },
       "transform": {
        "anchorPoint": [
@@ -3742,7 +3682,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 890
+       "duration": 918
       },
       "transform": {
        "anchorPoint": [
@@ -3781,7 +3721,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 890
+       "duration": 918
       },
       "transform": {
        "anchorPoint": [
@@ -3821,8 +3761,8 @@
     "name": "Type - CAPS GET PULLED OUT",
     "blendMode": "normal",
     "activeRange": {
-     "start": 49490,
-     "duration": 1950
+     "start": 49383,
+     "duration": 1892
     },
     "transform": {
      "anchorPoint": [
@@ -3881,8 +3821,8 @@
     "name": "Note - ELECTRICAL SAFETY FOUNDATION (ESFI)",
     "blendMode": "normal",
     "activeRange": {
-     "start": 47380,
-     "duration": 2060
+     "start": 47326,
+     "duration": 2007
     },
     "transform": {
      "anchorPoint": [
@@ -3941,8 +3881,8 @@
     "name": "Type - BADLY SHOCKED OR BURNED",
     "blendMode": "normal",
     "activeRange": {
-     "start": 44290,
-     "duration": 2990
+     "start": 44256,
+     "duration": 2970
     },
     "transform": {
      "anchorPoint": [
@@ -4001,8 +3941,8 @@
     "name": "Type - 2,400 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42970,
-     "duration": 1270
+     "start": 42868,
+     "duration": 1338
     },
     "transform": {
      "anchorPoint": [
@@ -4061,7 +4001,7 @@
     "name": "Type - 2,300 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42950,
+     "start": 42848,
      "duration": 20
     },
     "transform": {
@@ -4121,7 +4061,7 @@
     "name": "Type - 2,200 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42930,
+     "start": 42828,
      "duration": 20
     },
     "transform": {
@@ -4181,7 +4121,7 @@
     "name": "Type - 2,100 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42910,
+     "start": 42808,
      "duration": 20
     },
     "transform": {
@@ -4241,7 +4181,7 @@
     "name": "Type - 2,000 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42890,
+     "start": 42788,
      "duration": 20
     },
     "transform": {
@@ -4301,7 +4241,7 @@
     "name": "Type - 1,900 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42870,
+     "start": 42768,
      "duration": 20
     },
     "transform": {
@@ -4361,7 +4301,7 @@
     "name": "Type - 1,800 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42850,
+     "start": 42748,
      "duration": 20
     },
     "transform": {
@@ -4421,7 +4361,7 @@
     "name": "Type - 1,700 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42830,
+     "start": 42728,
      "duration": 20
     },
     "transform": {
@@ -4481,7 +4421,7 @@
     "name": "Type - 1,600 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42810,
+     "start": 42708,
      "duration": 20
     },
     "transform": {
@@ -4541,7 +4481,7 @@
     "name": "Type - 1,500 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42790,
+     "start": 42688,
      "duration": 20
     },
     "transform": {
@@ -4601,7 +4541,7 @@
     "name": "Type - 1,400 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42770,
+     "start": 42668,
      "duration": 20
     },
     "transform": {
@@ -4661,7 +4601,7 @@
     "name": "Type - 1,300 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42750,
+     "start": 42648,
      "duration": 20
     },
     "transform": {
@@ -4721,7 +4661,7 @@
     "name": "Type - 1,200 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42730,
+     "start": 42628,
      "duration": 20
     },
     "transform": {
@@ -4781,7 +4721,7 @@
     "name": "Type - 1,100 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42710,
+     "start": 42608,
      "duration": 20
     },
     "transform": {
@@ -4841,7 +4781,7 @@
     "name": "Type - 1,000 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42690,
+     "start": 42588,
      "duration": 20
     },
     "transform": {
@@ -4901,7 +4841,7 @@
     "name": "Type - 900 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42670,
+     "start": 42568,
      "duration": 20
     },
     "transform": {
@@ -4961,7 +4901,7 @@
     "name": "Type - 800 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42650,
+     "start": 42548,
      "duration": 20
     },
     "transform": {
@@ -5021,7 +4961,7 @@
     "name": "Type - 700 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42630,
+     "start": 42528,
      "duration": 20
     },
     "transform": {
@@ -5081,7 +5021,7 @@
     "name": "Type - 600 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42610,
+     "start": 42508,
      "duration": 20
     },
     "transform": {
@@ -5141,7 +5081,7 @@
     "name": "Type - 500 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42590,
+     "start": 42488,
      "duration": 20
     },
     "transform": {
@@ -5201,7 +5141,7 @@
     "name": "Type - 400 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42570,
+     "start": 42468,
      "duration": 20
     },
     "transform": {
@@ -5261,7 +5201,7 @@
     "name": "Type - 300 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42550,
+     "start": 42448,
      "duration": 20
     },
     "transform": {
@@ -5321,7 +5261,7 @@
     "name": "Type - 200 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42530,
+     "start": 42428,
      "duration": 20
     },
     "transform": {
@@ -5381,7 +5321,7 @@
     "name": "Type - 100 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42510,
+     "start": 42408,
      "duration": 20
     },
     "transform": {
@@ -5441,7 +5381,7 @@
     "name": "Type - 0 KIDS A YEAR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 42490,
+     "start": 42388,
      "duration": 20
     },
     "transform": {
@@ -5501,8 +5441,8 @@
     "name": "Type - THAT MATTERS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 40890,
-     "duration": 1550
+     "start": 40928,
+     "duration": 1410
     },
     "transform": {
      "anchorPoint": [
@@ -5561,8 +5501,8 @@
     "name": "Type - CONTACT STAYS COVERED",
     "blendMode": "normal",
     "activeRange": {
-     "start": 39090,
-     "duration": 1750
+     "start": 39318,
+     "duration": 1560
     },
     "transform": {
      "anchorPoint": [
@@ -5621,8 +5561,8 @@
     "name": "Note - ON MANY DESIGNS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 36780,
-     "duration": 2260
+     "start": 36972,
+     "duration": 2296
     },
     "transform": {
      "anchorPoint": [
@@ -5681,8 +5621,8 @@
     "name": "Type - TIPS + JAMS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 38090,
-     "duration": 950
+     "start": 38158,
+     "duration": 1110
     },
     "transform": {
      "anchorPoint": [
@@ -5741,8 +5681,8 @@
     "name": "Type - ONE RAMP CAN'T MOVE IT",
     "blendMode": "normal",
     "activeRange": {
-     "start": 34690,
-     "duration": 3350
+     "start": 35044,
+     "duration": 3064
     },
     "transform": {
      "anchorPoint": [
@@ -5801,8 +5741,8 @@
     "name": "Label - PAPERCLIP",
     "blendMode": "normal",
     "activeRange": {
-     "start": 33820,
-     "duration": 820
+     "start": 34147,
+     "duration": 847
     },
     "transform": {
      "anchorPoint": [
@@ -5828,7 +5768,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 820
+       "duration": 847
       },
       "transform": {
        "anchorPoint": [
@@ -5888,7 +5828,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 820
+       "duration": 847
       },
       "transform": {
        "anchorPoint": [
@@ -5927,7 +5867,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 820
+       "duration": 847
       },
       "transform": {
        "anchorPoint": [
@@ -5966,7 +5906,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 820
+       "duration": 847
       },
       "transform": {
        "anchorPoint": [
@@ -6006,8 +5946,8 @@
     "name": "Type - NOW TRY ONE SLOT",
     "blendMode": "normal",
     "activeRange": {
-     "start": 31650,
-     "duration": 2070
+     "start": 31998,
+     "duration": 2049
     },
     "transform": {
      "anchorPoint": [
@@ -6066,8 +6006,8 @@
     "name": "Type - METAL CONTACTS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 29850,
-     "duration": 1750
+     "start": 30478,
+     "duration": 1470
     },
     "transform": {
      "anchorPoint": [
@@ -6126,8 +6066,8 @@
     "name": "Type - SHUTTER SLIDES ASIDE",
     "blendMode": "normal",
     "activeRange": {
-     "start": 27610,
-     "duration": 1510
+     "start": 27998,
+     "duration": 1650
     },
     "transform": {
      "anchorPoint": [
@@ -6186,8 +6126,8 @@
     "name": "Type - PUSH TOGETHER",
     "blendMode": "normal",
     "activeRange": {
-     "start": 25930,
-     "duration": 1630
+     "start": 26508,
+     "duration": 1440
     },
     "transform": {
      "anchorPoint": [
@@ -6246,8 +6186,8 @@
     "name": "Label - RAMP",
     "blendMode": "normal",
     "activeRange": {
-     "start": 24640,
-     "duration": 1240
+     "start": 25488,
+     "duration": 970
     },
     "transform": {
      "anchorPoint": [
@@ -6273,7 +6213,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1240
+       "duration": 970
       },
       "transform": {
        "anchorPoint": [
@@ -6333,7 +6273,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1240
+       "duration": 970
       },
       "transform": {
        "anchorPoint": [
@@ -6372,7 +6312,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1240
+       "duration": 970
       },
       "transform": {
        "anchorPoint": [
@@ -6411,7 +6351,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1240
+       "duration": 970
       },
       "transform": {
        "anchorPoint": [
@@ -6451,8 +6391,8 @@
     "name": "Type - BOTH PRONGS AT ONCE",
     "blendMode": "normal",
     "activeRange": {
-     "start": 21250,
-     "duration": 2310
+     "start": 21941,
+     "duration": 2321
     },
     "transform": {
      "anchorPoint": [
@@ -6511,8 +6451,8 @@
     "name": "Type - ONLY OPENS WHEN...",
     "blendMode": "normal",
     "activeRange": {
-     "start": 20250,
-     "duration": 950
+     "start": 21021,
+     "duration": 870
     },
     "transform": {
      "anchorPoint": [
@@ -6571,8 +6511,8 @@
     "name": "Label - SPRING",
     "blendMode": "normal",
     "activeRange": {
-     "start": 19160,
-     "duration": 880
+     "start": 20154,
+     "duration": 602
     },
     "transform": {
      "anchorPoint": [
@@ -6598,7 +6538,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 880
+       "duration": 602
       },
       "transform": {
        "anchorPoint": [
@@ -6658,7 +6598,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 880
+       "duration": 602
       },
       "transform": {
        "anchorPoint": [
@@ -6697,7 +6637,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 880
+       "duration": 602
       },
       "transform": {
        "anchorPoint": [
@@ -6736,7 +6676,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 880
+       "duration": 602
       },
       "transform": {
        "anchorPoint": [
@@ -6776,8 +6716,8 @@
     "name": "Type - HELD BY A SPRING",
     "blendMode": "normal",
     "activeRange": {
-     "start": 18370,
-     "duration": 1670
+     "start": 19187,
+     "duration": 1569
     },
     "transform": {
      "anchorPoint": [
@@ -6836,8 +6776,8 @@
     "name": "Label - SHUTTER",
     "blendMode": "normal",
     "activeRange": {
-     "start": 17740,
-     "duration": 2300
+     "start": 18714,
+     "duration": 2042
     },
     "transform": {
      "anchorPoint": [
@@ -6863,7 +6803,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2300
+       "duration": 2042
       },
       "transform": {
        "anchorPoint": [
@@ -6923,7 +6863,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2300
+       "duration": 2042
       },
       "transform": {
        "anchorPoint": [
@@ -6962,7 +6902,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2300
+       "duration": 2042
       },
       "transform": {
        "anchorPoint": [
@@ -7001,7 +6941,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2300
+       "duration": 2042
       },
       "transform": {
        "anchorPoint": [
@@ -7041,8 +6981,8 @@
     "name": "Type - PLASTIC SHUTTER",
     "blendMode": "normal",
     "activeRange": {
-     "start": 17210,
-     "duration": 1110
+     "start": 18204,
+     "duration": 933
     },
     "transform": {
      "anchorPoint": [
@@ -7101,8 +7041,8 @@
     "name": "Label - CONTACTS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 15620,
-     "duration": 1540
+     "start": 16559,
+     "duration": 1595
     },
     "transform": {
      "anchorPoint": [
@@ -7128,7 +7068,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1540
+       "duration": 1595
       },
       "transform": {
        "anchorPoint": [
@@ -7188,7 +7128,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1540
+       "duration": 1595
       },
       "transform": {
        "anchorPoint": [
@@ -7227,7 +7167,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1540
+       "duration": 1595
       },
       "transform": {
        "anchorPoint": [
@@ -7266,7 +7206,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1540
+       "duration": 1595
       },
       "transform": {
        "anchorPoint": [
@@ -7306,8 +7246,8 @@
     "name": "Type - TAMPER RESISTANT",
     "blendMode": "normal",
     "activeRange": {
-     "start": 13370,
-     "duration": 1550
+     "start": 14789,
+     "duration": 1070
     },
     "transform": {
      "anchorPoint": [
@@ -7366,8 +7306,8 @@
     "name": "Type - TR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 12170,
-     "duration": 1150
+     "start": 13454,
+     "duration": 1285
     },
     "transform": {
      "anchorPoint": [
@@ -7426,8 +7366,8 @@
     "name": "Type - LOOK FOR 2 LETTERS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 10650,
-     "duration": 1470
+     "start": 12074,
+     "duration": 1330
     },
     "transform": {
      "anchorPoint": [
@@ -7486,8 +7426,8 @@
     "name": "Type - 120 VOLTS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 8857,
-     "duration": 1063
+     "start": 10494,
+     "duration": 855
     },
     "transform": {
      "anchorPoint": [
@@ -7546,8 +7486,8 @@
     "name": "Type - 110 VOLTS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 8823,
-     "duration": 34
+     "start": 10466,
+     "duration": 27
     },
     "transform": {
      "anchorPoint": [
@@ -7606,8 +7546,8 @@
     "name": "Type - 100 VOLTS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 8789,
-     "duration": 34
+     "start": 10439,
+     "duration": 27
     },
     "transform": {
      "anchorPoint": [
@@ -7666,8 +7606,8 @@
     "name": "Type - 90 VOLTS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 8755,
-     "duration": 34
+     "start": 10412,
+     "duration": 27
     },
     "transform": {
      "anchorPoint": [
@@ -7726,8 +7666,8 @@
     "name": "Type - 80 VOLTS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 8721,
-     "duration": 34
+     "start": 10384,
+     "duration": 27
     },
     "transform": {
      "anchorPoint": [
@@ -7786,8 +7726,8 @@
     "name": "Type - 70 VOLTS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 8687,
-     "duration": 34
+     "start": 10357,
+     "duration": 27
     },
     "transform": {
      "anchorPoint": [
@@ -7846,8 +7786,8 @@
     "name": "Type - 60 VOLTS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 8654,
-     "duration": 34
+     "start": 10330,
+     "duration": 27
     },
     "transform": {
      "anchorPoint": [
@@ -7906,8 +7846,8 @@
     "name": "Type - 50 VOLTS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 8620,
-     "duration": 34
+     "start": 10302,
+     "duration": 27
     },
     "transform": {
      "anchorPoint": [
@@ -7966,8 +7906,8 @@
     "name": "Type - 40 VOLTS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 8586,
-     "duration": 34
+     "start": 10275,
+     "duration": 27
     },
     "transform": {
      "anchorPoint": [
@@ -8026,8 +7966,8 @@
     "name": "Type - 30 VOLTS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 8552,
-     "duration": 34
+     "start": 10248,
+     "duration": 27
     },
     "transform": {
      "anchorPoint": [
@@ -8086,8 +8026,8 @@
     "name": "Type - 20 VOLTS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 8518,
-     "duration": 34
+     "start": 10221,
+     "duration": 27
     },
     "transform": {
      "anchorPoint": [
@@ -8146,8 +8086,8 @@
     "name": "Type - 10 VOLTS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 8484,
-     "duration": 34
+     "start": 10193,
+     "duration": 27
     },
     "transform": {
      "anchorPoint": [
@@ -8206,8 +8146,8 @@
     "name": "Type - 0 VOLTS",
     "blendMode": "normal",
     "activeRange": {
-     "start": 8450,
-     "duration": 34
+     "start": 10166,
+     "duration": 27
     },
     "transform": {
      "anchorPoint": [
@@ -8266,8 +8206,8 @@
     "name": "Label - HAIRPIN",
     "blendMode": "normal",
     "activeRange": {
-     "start": 7120,
-     "duration": 1280
+     "start": 8749,
+     "duration": 1367
     },
     "transform": {
      "anchorPoint": [
@@ -8293,7 +8233,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1280
+       "duration": 1367
       },
       "transform": {
        "anchorPoint": [
@@ -8353,7 +8293,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1280
+       "duration": 1367
       },
       "transform": {
        "anchorPoint": [
@@ -8392,7 +8332,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1280
+       "duration": 1367
       },
       "transform": {
        "anchorPoint": [
@@ -8431,7 +8371,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 1280
+       "duration": 1367
       },
       "transform": {
        "anchorPoint": [
@@ -8471,8 +8411,8 @@
     "name": "Label - SHUTTER",
     "blendMode": "normal",
     "activeRange": {
-     "start": 3560,
-     "duration": 2320
+     "start": 5185,
+     "duration": 2364
     },
     "transform": {
      "anchorPoint": [
@@ -8498,7 +8438,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2320
+       "duration": 2364
       },
       "transform": {
        "anchorPoint": [
@@ -8558,7 +8498,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2320
+       "duration": 2364
       },
       "transform": {
        "anchorPoint": [
@@ -8597,7 +8537,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2320
+       "duration": 2364
       },
       "transform": {
        "anchorPoint": [
@@ -8636,7 +8576,7 @@
       "blendMode": "normal",
       "activeRange": {
        "start": 0,
-       "duration": 2320
+       "duration": 2364
       },
       "transform": {
        "anchorPoint": [
@@ -8676,8 +8616,8 @@
     "name": "Type - A TINY LOCKED DOOR",
     "blendMode": "normal",
     "activeRange": {
-     "start": 4450,
-     "duration": 1430
+     "start": 6243,
+     "duration": 1306
     },
     "transform": {
      "anchorPoint": [
@@ -8737,7 +8677,7 @@
     "blendMode": "normal",
     "activeRange": {
      "start": 0,
-     "duration": 3160
+     "duration": 4785
     },
     "transform": {
      "anchorPoint": [
@@ -8797,13 +8737,13 @@
     "blendMode": "normal",
     "activeRange": {
      "start": 0,
-     "duration": 77140
+     "duration": 76640
     },
     "sourceRange": {
      "start": 0,
-     "duration": 77140
+     "duration": 76640
     },
-    "sourceIntrinsicDuration": 77140,
+    "sourceIntrinsicDuration": 76640,
     "volume": 0,
     "transform": {
      "anchorPoint": [
@@ -8830,16 +8770,16 @@
     "type": "Audio",
     "id": 2000,
     "name": "VO - Liam (Eleven v4 Turbo)",
-    "windowMs": 75840,
+    "windowMs": 75525,
     "activeRange": {
      "start": 300,
-     "duration": 75840
+     "duration": 75525
     },
     "sourceRange": {
      "start": 0,
-     "duration": 75840
+     "duration": 75525
     },
-    "sourceIntrinsicDuration": 75840,
+    "sourceIntrinsicDuration": 75525,
     "source": {
      "assetId": "vo"
     },
@@ -8873,11 +8813,11 @@
     "windowMs": 76000,
     "activeRange": {
      "start": 75000,
-     "duration": 2140
+     "duration": 1640
     },
     "sourceRange": {
      "start": 0,
-     "duration": 2140
+     "duration": 1640
     },
     "sourceIntrinsicDuration": 76000,
     "source": {
@@ -8929,10 +8869,10 @@
    {
     "type": "Audio",
     "id": 2005,
-    "name": "SFX - thunk @1.05",
+    "name": "SFX - thunk @1.14",
     "windowMs": 700,
     "activeRange": {
-     "start": 1050,
+     "start": 1136,
      "duration": 700
     },
     "sourceRange": {
@@ -8949,10 +8889,10 @@
    {
     "type": "Audio",
     "id": 2006,
-    "name": "SFX - deny @1.07",
+    "name": "SFX - deny @1.16",
     "windowMs": 600,
     "activeRange": {
-     "start": 1070,
+     "start": 1156,
      "duration": 600
     },
     "sourceRange": {
@@ -8969,10 +8909,10 @@
    {
     "type": "Audio",
     "id": 2007,
-    "name": "SFX - thunk @1.30",
+    "name": "SFX - thunk @1.41",
     "windowMs": 700,
     "activeRange": {
-     "start": 1300,
+     "start": 1410,
      "duration": 700
     },
     "sourceRange": {
@@ -8989,10 +8929,10 @@
    {
     "type": "Audio",
     "id": 2008,
-    "name": "SFX - thunk @1.85",
+    "name": "SFX - thunk @1.84",
     "windowMs": 700,
     "activeRange": {
-     "start": 1850,
+     "start": 1844,
      "duration": 700
     },
     "sourceRange": {
@@ -9009,26 +8949,6 @@
    {
     "type": "Audio",
     "id": 2009,
-    "name": "SFX - tick @3.61",
-    "windowMs": 65,
-    "activeRange": {
-     "start": 3610,
-     "duration": 65
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 65
-    },
-    "sourceIntrinsicDuration": 65,
-    "source": {
-     "assetId": "sfx-ui-dry-click"
-    },
-    "volume": 0.5,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2010,
     "name": "SFX - roomair @3.90",
     "windowMs": 4000,
     "activeRange": {
@@ -9048,11 +8968,31 @@
    },
    {
     "type": "Audio",
+    "id": 2010,
+    "name": "SFX - tick @5.23",
+    "windowMs": 65,
+    "activeRange": {
+     "start": 5235,
+     "duration": 65
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 65
+    },
+    "sourceIntrinsicDuration": 65,
+    "source": {
+     "assetId": "sfx-ui-dry-click"
+    },
+    "volume": 0.5,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
     "id": 2011,
-    "name": "SFX - whoosh @4.45",
+    "name": "SFX - whoosh @6.24",
     "windowMs": 500,
     "activeRange": {
-     "start": 4450,
+     "start": 6243,
      "duration": 500
     },
     "sourceRange": {
@@ -9069,10 +9009,10 @@
    {
     "type": "Audio",
     "id": 2012,
-    "name": "SFX - hum @5.98",
+    "name": "SFX - hum @7.65",
     "windowMs": 3000,
     "activeRange": {
-     "start": 5980,
+     "start": 7649,
      "duration": 3000
     },
     "sourceRange": {
@@ -9089,26 +9029,6 @@
    {
     "type": "Audio",
     "id": 2013,
-    "name": "SFX - tick @7.17",
-    "windowMs": 65,
-    "activeRange": {
-     "start": 7170,
-     "duration": 65
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 65
-    },
-    "sourceIntrinsicDuration": 65,
-    "source": {
-     "assetId": "sfx-ui-dry-click"
-    },
-    "volume": 0.5,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2014,
     "name": "SFX - roomair @7.80",
     "windowMs": 4000,
     "activeRange": {
@@ -9128,11 +9048,31 @@
    },
    {
     "type": "Audio",
+    "id": 2014,
+    "name": "SFX - tick @8.80",
+    "windowMs": 65,
+    "activeRange": {
+     "start": 8799,
+     "duration": 65
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 65
+    },
+    "sourceIntrinsicDuration": 65,
+    "source": {
+     "assetId": "sfx-ui-dry-click"
+    },
+    "volume": 0.5,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
     "id": 2015,
-    "name": "SFX - mtick @7.93",
+    "name": "SFX - mtick @9.49",
     "windowMs": 300,
     "activeRange": {
-     "start": 7930,
+     "start": 9486,
      "duration": 300
     },
     "sourceRange": {
@@ -9149,10 +9089,10 @@
    {
     "type": "Audio",
     "id": 2016,
-    "name": "SFX - deny @7.96",
+    "name": "SFX - deny @9.52",
     "windowMs": 600,
     "activeRange": {
-     "start": 7960,
+     "start": 9516,
      "duration": 600
     },
     "sourceRange": {
@@ -9169,10 +9109,10 @@
    {
     "type": "Audio",
     "id": 2017,
-    "name": "SFX - tick @8.45",
+    "name": "SFX - tick @10.17",
     "windowMs": 65,
     "activeRange": {
-     "start": 8450,
+     "start": 10166,
      "duration": 65
     },
     "sourceRange": {
@@ -9189,10 +9129,10 @@
    {
     "type": "Audio",
     "id": 2018,
-    "name": "SFX - tick @8.52",
+    "name": "SFX - tick @10.22",
     "windowMs": 65,
     "activeRange": {
-     "start": 8518,
+     "start": 10221,
      "duration": 65
     },
     "sourceRange": {
@@ -9209,10 +9149,10 @@
    {
     "type": "Audio",
     "id": 2019,
-    "name": "SFX - tick @8.59",
+    "name": "SFX - tick @10.28",
     "windowMs": 65,
     "activeRange": {
-     "start": 8586,
+     "start": 10275,
      "duration": 65
     },
     "sourceRange": {
@@ -9229,10 +9169,10 @@
    {
     "type": "Audio",
     "id": 2020,
-    "name": "SFX - tick @8.65",
+    "name": "SFX - tick @10.33",
     "windowMs": 65,
     "activeRange": {
-     "start": 8654,
+     "start": 10330,
      "duration": 65
     },
     "sourceRange": {
@@ -9249,10 +9189,10 @@
    {
     "type": "Audio",
     "id": 2021,
-    "name": "SFX - tick @8.72",
+    "name": "SFX - tick @10.38",
     "windowMs": 65,
     "activeRange": {
-     "start": 8721,
+     "start": 10384,
      "duration": 65
     },
     "sourceRange": {
@@ -9269,10 +9209,10 @@
    {
     "type": "Audio",
     "id": 2022,
-    "name": "SFX - tick @8.79",
+    "name": "SFX - tick @10.44",
     "windowMs": 65,
     "activeRange": {
-     "start": 8789,
+     "start": 10439,
      "duration": 65
     },
     "sourceRange": {
@@ -9289,30 +9229,10 @@
    {
     "type": "Audio",
     "id": 2023,
-    "name": "SFX - hum @8.88",
-    "windowMs": 3000,
-    "activeRange": {
-     "start": 8880,
-     "duration": 3000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 3000
-    },
-    "sourceIntrinsicDuration": 3000,
-    "source": {
-     "assetId": "sfx-mains-hum"
-    },
-    "volume": 0.2,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2024,
-    "name": "SFX - ping @8.89",
+    "name": "SFX - ping @10.52",
     "windowMs": 480,
     "activeRange": {
-     "start": 8891,
+     "start": 10521,
      "duration": 480
     },
     "sourceRange": {
@@ -9328,27 +9248,27 @@
    },
    {
     "type": "Audio",
-    "id": 2025,
-    "name": "SFX - pop @10.65",
-    "windowMs": 180,
+    "id": 2024,
+    "name": "SFX - hum @10.55",
+    "windowMs": 3000,
     "activeRange": {
-     "start": 10650,
-     "duration": 180
+     "start": 10549,
+     "duration": 3000
     },
     "sourceRange": {
      "start": 0,
-     "duration": 180
+     "duration": 3000
     },
-    "sourceIntrinsicDuration": 180,
+    "sourceIntrinsicDuration": 3000,
     "source": {
-     "assetId": "sfx-ui-soft-pop"
+     "assetId": "sfx-mains-hum"
     },
-    "volume": 0.55,
+    "volume": 0.2,
     "captionsEnabled": false
    },
    {
     "type": "Audio",
-    "id": 2026,
+    "id": 2025,
     "name": "SFX - roomair @11.70",
     "windowMs": 4000,
     "activeRange": {
@@ -9368,11 +9288,31 @@
    },
    {
     "type": "Audio",
+    "id": 2026,
+    "name": "SFX - pop @12.07",
+    "windowMs": 180,
+    "activeRange": {
+     "start": 12074,
+     "duration": 180
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 180
+    },
+    "sourceIntrinsicDuration": 180,
+    "source": {
+     "assetId": "sfx-ui-soft-pop"
+    },
+    "volume": 0.55,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
     "id": 2027,
-    "name": "SFX - impact @12.17",
+    "name": "SFX - impact @13.45",
     "windowMs": 450,
     "activeRange": {
-     "start": 12170,
+     "start": 13454,
      "duration": 450
     },
     "sourceRange": {
@@ -9389,10 +9329,10 @@
    {
     "type": "Audio",
     "id": 2028,
-    "name": "SFX - ping @13.37",
+    "name": "SFX - ping @14.79",
     "windowMs": 480,
     "activeRange": {
-     "start": 13370,
+     "start": 14789,
      "duration": 480
     },
     "sourceRange": {
@@ -9409,10 +9349,10 @@
    {
     "type": "Audio",
     "id": 2029,
-    "name": "SFX - studio @15.02",
+    "name": "SFX - studio @15.96",
     "windowMs": 4000,
     "activeRange": {
-     "start": 15020,
+     "start": 15959,
      "duration": 4000
     },
     "sourceRange": {
@@ -9429,10 +9369,10 @@
    {
     "type": "Audio",
     "id": 2030,
-    "name": "SFX - whoosh @15.02",
+    "name": "SFX - whoosh @15.96",
     "windowMs": 500,
     "activeRange": {
-     "start": 15020,
+     "start": 15959,
      "duration": 500
     },
     "sourceRange": {
@@ -9449,10 +9389,10 @@
    {
     "type": "Audio",
     "id": 2031,
-    "name": "SFX - tick @15.67",
+    "name": "SFX - tick @16.61",
     "windowMs": 65,
     "activeRange": {
-     "start": 15670,
+     "start": 16609,
      "duration": 65
     },
     "sourceRange": {
@@ -9469,10 +9409,10 @@
    {
     "type": "Audio",
     "id": 2032,
-    "name": "SFX - pop @17.21",
+    "name": "SFX - pop @18.20",
     "windowMs": 180,
     "activeRange": {
-     "start": 17210,
+     "start": 18204,
      "duration": 180
     },
     "sourceRange": {
@@ -9489,10 +9429,10 @@
    {
     "type": "Audio",
     "id": 2033,
-    "name": "SFX - studio @18.92",
+    "name": "SFX - studio @19.86",
     "windowMs": 4000,
     "activeRange": {
-     "start": 18920,
+     "start": 19859,
      "duration": 4000
     },
     "sourceRange": {
@@ -9509,10 +9449,10 @@
    {
     "type": "Audio",
     "id": 2034,
-    "name": "SFX - boing @19.26",
+    "name": "SFX - boing @20.25",
     "windowMs": 600,
     "activeRange": {
-     "start": 19260,
+     "start": 20254,
      "duration": 600
     },
     "sourceRange": {
@@ -9529,10 +9469,10 @@
    {
     "type": "Audio",
     "id": 2035,
-    "name": "SFX - whoosh @20.25",
+    "name": "SFX - whoosh @21.02",
     "windowMs": 500,
     "activeRange": {
-     "start": 20250,
+     "start": 21021,
      "duration": 500
     },
     "sourceRange": {
@@ -9549,10 +9489,10 @@
    {
     "type": "Audio",
     "id": 2036,
-    "name": "SFX - click @20.59",
+    "name": "SFX - click @21.36",
     "windowMs": 250,
     "activeRange": {
-     "start": 20590,
+     "start": 21361,
      "duration": 250
     },
     "sourceRange": {
@@ -9569,10 +9509,10 @@
    {
     "type": "Audio",
     "id": 2037,
-    "name": "SFX - impact @21.25",
+    "name": "SFX - impact @21.94",
     "windowMs": 450,
     "activeRange": {
-     "start": 21250,
+     "start": 21941,
      "duration": 450
     },
     "sourceRange": {
@@ -9589,10 +9529,10 @@
    {
     "type": "Audio",
     "id": 2038,
-    "name": "SFX - studio @22.82",
+    "name": "SFX - studio @23.76",
     "windowMs": 4000,
     "activeRange": {
-     "start": 22820,
+     "start": 23759,
      "duration": 4000
     },
     "sourceRange": {
@@ -9609,10 +9549,10 @@
    {
     "type": "Audio",
     "id": 2039,
-    "name": "SFX - mtick @24.57",
+    "name": "SFX - mtick @25.37",
     "windowMs": 300,
     "activeRange": {
-     "start": 24570,
+     "start": 25373,
      "duration": 300
     },
     "sourceRange": {
@@ -9629,10 +9569,10 @@
    {
     "type": "Audio",
     "id": 2040,
-    "name": "SFX - tick @24.69",
+    "name": "SFX - tick @25.54",
     "windowMs": 65,
     "activeRange": {
-     "start": 24690,
+     "start": 25538,
      "duration": 65
     },
     "sourceRange": {
@@ -9649,10 +9589,10 @@
    {
     "type": "Audio",
     "id": 2041,
-    "name": "SFX - pop @25.93",
+    "name": "SFX - pop @26.51",
     "windowMs": 180,
     "activeRange": {
-     "start": 25930,
+     "start": 26508,
      "duration": 180
     },
     "sourceRange": {
@@ -9669,10 +9609,10 @@
    {
     "type": "Audio",
     "id": 2042,
-    "name": "SFX - slide @25.98",
+    "name": "SFX - slide @26.56",
     "windowMs": 500,
     "activeRange": {
-     "start": 25980,
+     "start": 26558,
      "duration": 500
     },
     "sourceRange": {
@@ -9689,10 +9629,10 @@
    {
     "type": "Audio",
     "id": 2043,
-    "name": "SFX - boing @26.08",
+    "name": "SFX - boing @26.66",
     "windowMs": 600,
     "activeRange": {
-     "start": 26080,
+     "start": 26658,
      "duration": 600
     },
     "sourceRange": {
@@ -9709,10 +9649,10 @@
    {
     "type": "Audio",
     "id": 2044,
-    "name": "SFX - studio @26.72",
+    "name": "SFX - studio @27.66",
     "windowMs": 4000,
     "activeRange": {
-     "start": 26720,
+     "start": 27659,
      "duration": 4000
     },
     "sourceRange": {
@@ -9729,10 +9669,10 @@
    {
     "type": "Audio",
     "id": 2045,
-    "name": "SFX - hum @29.30",
+    "name": "SFX - hum @29.92",
     "windowMs": 3000,
     "activeRange": {
-     "start": 29300,
+     "start": 29921,
      "duration": 3000
     },
     "sourceRange": {
@@ -9749,10 +9689,10 @@
    {
     "type": "Audio",
     "id": 2046,
-    "name": "SFX - seat @29.30",
+    "name": "SFX - seat @29.92",
     "windowMs": 450,
     "activeRange": {
-     "start": 29300,
+     "start": 29921,
      "duration": 450
     },
     "sourceRange": {
@@ -9769,10 +9709,10 @@
    {
     "type": "Audio",
     "id": 2047,
-    "name": "SFX - ping @29.85",
+    "name": "SFX - ping @30.48",
     "windowMs": 480,
     "activeRange": {
-     "start": 29850,
+     "start": 30478,
      "duration": 480
     },
     "sourceRange": {
@@ -9789,10 +9729,10 @@
    {
     "type": "Audio",
     "id": 2048,
-    "name": "SFX - studio @30.62",
+    "name": "SFX - studio @31.56",
     "windowMs": 4000,
     "activeRange": {
-     "start": 30620,
+     "start": 31559,
      "duration": 4000
     },
     "sourceRange": {
@@ -9809,10 +9749,10 @@
    {
     "type": "Audio",
     "id": 2049,
-    "name": "SFX - whoosh @31.65",
+    "name": "SFX - whoosh @32.00",
     "windowMs": 500,
     "activeRange": {
-     "start": 31650,
+     "start": 31998,
      "duration": 500
     },
     "sourceRange": {
@@ -9829,10 +9769,10 @@
    {
     "type": "Audio",
     "id": 2050,
-    "name": "SFX - click @31.95",
+    "name": "SFX - click @32.30",
     "windowMs": 250,
     "activeRange": {
-     "start": 31950,
+     "start": 32298,
      "duration": 250
     },
     "sourceRange": {
@@ -9849,10 +9789,10 @@
    {
     "type": "Audio",
     "id": 2051,
-    "name": "SFX - boing @31.95",
+    "name": "SFX - boing @32.30",
     "windowMs": 600,
     "activeRange": {
-     "start": 31950,
+     "start": 32298,
      "duration": 600
     },
     "sourceRange": {
@@ -9869,10 +9809,10 @@
    {
     "type": "Audio",
     "id": 2052,
-    "name": "SFX - tick @33.87",
+    "name": "SFX - tick @34.20",
     "windowMs": 65,
     "activeRange": {
-     "start": 33870,
+     "start": 34197,
      "duration": 65
     },
     "sourceRange": {
@@ -9889,10 +9829,10 @@
    {
     "type": "Audio",
     "id": 2053,
-    "name": "SFX - mtick @33.92",
+    "name": "SFX - mtick @34.25",
     "windowMs": 300,
     "activeRange": {
-     "start": 33920,
+     "start": 34250,
      "duration": 300
     },
     "sourceRange": {
@@ -9909,30 +9849,10 @@
    {
     "type": "Audio",
     "id": 2054,
-    "name": "SFX - studio @34.52",
-    "windowMs": 4000,
-    "activeRange": {
-     "start": 34520,
-     "duration": 4000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 4000
-    },
-    "sourceIntrinsicDuration": 4000,
-    "source": {
-     "assetId": "sfx-studio-hum"
-    },
-    "volume": 0.18,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2055,
-    "name": "SFX - pop @34.69",
+    "name": "SFX - pop @35.04",
     "windowMs": 180,
     "activeRange": {
-     "start": 34690,
+     "start": 35044,
      "duration": 180
     },
     "sourceRange": {
@@ -9948,11 +9868,31 @@
    },
    {
     "type": "Audio",
+    "id": 2055,
+    "name": "SFX - studio @35.46",
+    "windowMs": 4000,
+    "activeRange": {
+     "start": 35459,
+     "duration": 4000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 4000
+    },
+    "sourceIntrinsicDuration": 4000,
+    "source": {
+     "assetId": "sfx-studio-hum"
+    },
+    "volume": 0.18,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
     "id": 2056,
-    "name": "SFX - click @35.34",
+    "name": "SFX - click @35.55",
     "windowMs": 250,
     "activeRange": {
-     "start": 35340,
+     "start": 35554,
      "duration": 250
     },
     "sourceRange": {
@@ -9969,30 +9909,10 @@
    {
     "type": "Audio",
     "id": 2057,
-    "name": "SFX - studio @38.42",
-    "windowMs": 4000,
-    "activeRange": {
-     "start": 38420,
-     "duration": 4000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 4000
-    },
-    "sourceIntrinsicDuration": 4000,
-    "source": {
-     "assetId": "sfx-studio-hum"
-    },
-    "volume": 0.18,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2058,
-    "name": "SFX - jam @38.62",
+    "name": "SFX - jam @38.85",
     "windowMs": 500,
     "activeRange": {
-     "start": 38620,
+     "start": 38848,
      "duration": 500
     },
     "sourceRange": {
@@ -10008,11 +9928,11 @@
    },
    {
     "type": "Audio",
-    "id": 2059,
-    "name": "SFX - deny @38.65",
+    "id": 2058,
+    "name": "SFX - deny @38.88",
     "windowMs": 600,
     "activeRange": {
-     "start": 38650,
+     "start": 38878,
      "duration": 600
     },
     "sourceRange": {
@@ -10028,11 +9948,31 @@
    },
    {
     "type": "Audio",
+    "id": 2059,
+    "name": "SFX - studio @39.36",
+    "windowMs": 4000,
+    "activeRange": {
+     "start": 39359,
+     "duration": 4000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 4000
+    },
+    "sourceIntrinsicDuration": 4000,
+    "source": {
+     "assetId": "sfx-studio-hum"
+    },
+    "volume": 0.18,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
     "id": 2060,
-    "name": "SFX - impact @40.89",
+    "name": "SFX - impact @40.93",
     "windowMs": 450,
     "activeRange": {
-     "start": 40890,
+     "start": 40928,
      "duration": 450
     },
     "sourceRange": {
@@ -10049,10 +9989,10 @@
    {
     "type": "Audio",
     "id": 2061,
-    "name": "SFX - roomair @40.94",
+    "name": "SFX - roomair @40.98",
     "windowMs": 4000,
     "activeRange": {
-     "start": 40940,
+     "start": 40978,
      "duration": 4000
     },
     "sourceRange": {
@@ -10069,10 +10009,10 @@
    {
     "type": "Audio",
     "id": 2062,
-    "name": "SFX - tick @42.49",
+    "name": "SFX - tick @42.39",
     "windowMs": 65,
     "activeRange": {
-     "start": 42490,
+     "start": 42388,
      "duration": 65
     },
     "sourceRange": {
@@ -10089,10 +10029,10 @@
    {
     "type": "Audio",
     "id": 2063,
-    "name": "SFX - tick @42.55",
+    "name": "SFX - tick @42.45",
     "windowMs": 65,
     "activeRange": {
-     "start": 42550,
+     "start": 42448,
      "duration": 65
     },
     "sourceRange": {
@@ -10109,10 +10049,10 @@
    {
     "type": "Audio",
     "id": 2064,
-    "name": "SFX - tick @42.61",
+    "name": "SFX - tick @42.51",
     "windowMs": 65,
     "activeRange": {
-     "start": 42610,
+     "start": 42508,
      "duration": 65
     },
     "sourceRange": {
@@ -10129,10 +10069,10 @@
    {
     "type": "Audio",
     "id": 2065,
-    "name": "SFX - tick @42.67",
+    "name": "SFX - tick @42.57",
     "windowMs": 65,
     "activeRange": {
-     "start": 42670,
+     "start": 42568,
      "duration": 65
     },
     "sourceRange": {
@@ -10149,10 +10089,10 @@
    {
     "type": "Audio",
     "id": 2066,
-    "name": "SFX - tick @42.73",
+    "name": "SFX - tick @42.63",
     "windowMs": 65,
     "activeRange": {
-     "start": 42730,
+     "start": 42628,
      "duration": 65
     },
     "sourceRange": {
@@ -10169,10 +10109,10 @@
    {
     "type": "Audio",
     "id": 2067,
-    "name": "SFX - tick @42.79",
+    "name": "SFX - tick @42.69",
     "windowMs": 65,
     "activeRange": {
-     "start": 42790,
+     "start": 42688,
      "duration": 65
     },
     "sourceRange": {
@@ -10189,10 +10129,10 @@
    {
     "type": "Audio",
     "id": 2068,
-    "name": "SFX - tick @42.85",
+    "name": "SFX - tick @42.75",
     "windowMs": 65,
     "activeRange": {
-     "start": 42850,
+     "start": 42748,
      "duration": 65
     },
     "sourceRange": {
@@ -10209,10 +10149,10 @@
    {
     "type": "Audio",
     "id": 2069,
-    "name": "SFX - tick @42.91",
+    "name": "SFX - tick @42.81",
     "windowMs": 65,
     "activeRange": {
-     "start": 42910,
+     "start": 42808,
      "duration": 65
     },
     "sourceRange": {
@@ -10229,10 +10169,10 @@
    {
     "type": "Audio",
     "id": 2070,
-    "name": "SFX - ping @42.99",
+    "name": "SFX - ping @42.89",
     "windowMs": 480,
     "activeRange": {
-     "start": 42990,
+     "start": 42888,
      "duration": 480
     },
     "sourceRange": {
@@ -10249,10 +10189,10 @@
    {
     "type": "Audio",
     "id": 2071,
-    "name": "SFX - deny @44.29",
+    "name": "SFX - deny @44.26",
     "windowMs": 600,
     "activeRange": {
-     "start": 44290,
+     "start": 44256,
      "duration": 600
     },
     "sourceRange": {
@@ -10269,10 +10209,10 @@
    {
     "type": "Audio",
     "id": 2072,
-    "name": "SFX - roomair @44.84",
+    "name": "SFX - roomair @44.88",
     "windowMs": 4000,
     "activeRange": {
-     "start": 44840,
+     "start": 44878,
      "duration": 4000
     },
     "sourceRange": {
@@ -10289,10 +10229,10 @@
    {
     "type": "Audio",
     "id": 2073,
-    "name": "SFX - roomair @48.74",
+    "name": "SFX - roomair @48.78",
     "windowMs": 4000,
     "activeRange": {
-     "start": 48740,
+     "start": 48778,
      "duration": 4000
     },
     "sourceRange": {
@@ -10309,10 +10249,10 @@
    {
     "type": "Audio",
     "id": 2074,
-    "name": "SFX - cappop @50.58",
+    "name": "SFX - cappop @50.50",
     "windowMs": 350,
     "activeRange": {
-     "start": 50580,
+     "start": 50501,
      "duration": 350
     },
     "sourceRange": {
@@ -10329,10 +10269,10 @@
    {
     "type": "Audio",
     "id": 2075,
-    "name": "SFX - clatter @51.13",
+    "name": "SFX - clatter @51.03",
     "windowMs": 900,
     "activeRange": {
-     "start": 51135,
+     "start": 51033,
      "duration": 900
     },
     "sourceRange": {
@@ -10349,10 +10289,10 @@
    {
     "type": "Audio",
     "id": 2076,
-    "name": "SFX - ping @51.49",
+    "name": "SFX - ping @51.33",
     "windowMs": 480,
     "activeRange": {
-     "start": 51490,
+     "start": 51325,
      "duration": 480
     },
     "sourceRange": {
@@ -10369,10 +10309,10 @@
    {
     "type": "Audio",
     "id": 2077,
-    "name": "SFX - roomair @52.64",
+    "name": "SFX - roomair @52.68",
     "windowMs": 4000,
     "activeRange": {
-     "start": 52640,
+     "start": 52678,
      "duration": 4000
     },
     "sourceRange": {
@@ -10389,10 +10329,10 @@
    {
     "type": "Audio",
     "id": 2078,
-    "name": "SFX - light @53.98",
+    "name": "SFX - light @53.82",
     "windowMs": 350,
     "activeRange": {
-     "start": 53980,
+     "start": 53822,
      "duration": 350
     },
     "sourceRange": {
@@ -10409,10 +10349,10 @@
    {
     "type": "Audio",
     "id": 2079,
-    "name": "SFX - tick @54.12",
+    "name": "SFX - tick @53.96",
     "windowMs": 65,
     "activeRange": {
-     "start": 54120,
+     "start": 53962,
      "duration": 65
     },
     "sourceRange": {
@@ -10429,10 +10369,10 @@
    {
     "type": "Audio",
     "id": 2080,
-    "name": "SFX - tick @54.19",
+    "name": "SFX - tick @54.03",
     "windowMs": 65,
     "activeRange": {
-     "start": 54187,
+     "start": 54029,
      "duration": 65
     },
     "sourceRange": {
@@ -10449,10 +10389,10 @@
    {
     "type": "Audio",
     "id": 2081,
-    "name": "SFX - tick @54.25",
+    "name": "SFX - tick @54.10",
     "windowMs": 65,
     "activeRange": {
-     "start": 54253,
+     "start": 54095,
      "duration": 65
     },
     "sourceRange": {
@@ -10469,10 +10409,10 @@
    {
     "type": "Audio",
     "id": 2082,
-    "name": "SFX - tick @54.32",
+    "name": "SFX - tick @54.16",
     "windowMs": 65,
     "activeRange": {
-     "start": 54320,
+     "start": 54162,
      "duration": 65
     },
     "sourceRange": {
@@ -10489,10 +10429,10 @@
    {
     "type": "Audio",
     "id": 2083,
-    "name": "SFX - light @54.38",
+    "name": "SFX - light @54.22",
     "windowMs": 350,
     "activeRange": {
-     "start": 54380,
+     "start": 54222,
      "duration": 350
     },
     "sourceRange": {
@@ -10509,10 +10449,10 @@
    {
     "type": "Audio",
     "id": 2084,
-    "name": "SFX - ping @54.42",
+    "name": "SFX - ping @54.26",
     "windowMs": 480,
     "activeRange": {
-     "start": 54420,
+     "start": 54262,
      "duration": 480
     },
     "sourceRange": {
@@ -10529,10 +10469,10 @@
    {
     "type": "Audio",
     "id": 2085,
-    "name": "SFX - light @55.34",
+    "name": "SFX - light @55.18",
     "windowMs": 350,
     "activeRange": {
-     "start": 55340,
+     "start": 55182,
      "duration": 350
     },
     "sourceRange": {
@@ -10549,30 +10489,10 @@
    {
     "type": "Audio",
     "id": 2086,
-    "name": "SFX - roomair @56.54",
-    "windowMs": 4000,
-    "activeRange": {
-     "start": 56540,
-     "duration": 4000
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 4000
-    },
-    "sourceIntrinsicDuration": 4000,
-    "source": {
-     "assetId": "sfx-room-air"
-    },
-    "volume": 0.18,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2087,
-    "name": "SFX - pop @56.65",
+    "name": "SFX - pop @56.53",
     "windowMs": 180,
     "activeRange": {
-     "start": 56650,
+     "start": 56532,
      "duration": 180
     },
     "sourceRange": {
@@ -10588,11 +10508,31 @@
    },
    {
     "type": "Audio",
+    "id": 2087,
+    "name": "SFX - roomair @56.58",
+    "windowMs": 4000,
+    "activeRange": {
+     "start": 56578,
+     "duration": 4000
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 4000
+    },
+    "sourceIntrinsicDuration": 4000,
+    "source": {
+     "assetId": "sfx-room-air"
+    },
+    "volume": 0.18,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
     "id": 2088,
-    "name": "SFX - light @56.70",
+    "name": "SFX - light @56.58",
     "windowMs": 350,
     "activeRange": {
-     "start": 56700,
+     "start": 56582,
      "duration": 350
     },
     "sourceRange": {
@@ -10609,10 +10549,10 @@
    {
     "type": "Audio",
     "id": 2089,
-    "name": "SFX - studio @59.05",
+    "name": "SFX - studio @58.70",
     "windowMs": 4000,
     "activeRange": {
-     "start": 59047,
+     "start": 58695,
      "duration": 4000
     },
     "sourceRange": {
@@ -10629,10 +10569,10 @@
    {
     "type": "Audio",
     "id": 2090,
-    "name": "SFX - impact @59.13",
+    "name": "SFX - impact @58.89",
     "windowMs": 450,
     "activeRange": {
-     "start": 59130,
+     "start": 58886,
      "duration": 450
     },
     "sourceRange": {
@@ -10649,10 +10589,10 @@
    {
     "type": "Audio",
     "id": 2091,
-    "name": "SFX - pop @61.51",
+    "name": "SFX - pop @61.22",
     "windowMs": 180,
     "activeRange": {
-     "start": 61510,
+     "start": 61220,
      "duration": 180
     },
     "sourceRange": {
@@ -10669,10 +10609,10 @@
    {
     "type": "Audio",
     "id": 2092,
-    "name": "SFX - pop @62.65",
+    "name": "SFX - pop @62.22",
     "windowMs": 180,
     "activeRange": {
-     "start": 62650,
+     "start": 62220,
      "duration": 180
     },
     "sourceRange": {
@@ -10689,10 +10629,10 @@
    {
     "type": "Audio",
     "id": 2093,
-    "name": "SFX - studio @62.95",
+    "name": "SFX - studio @62.59",
     "windowMs": 4000,
     "activeRange": {
-     "start": 62947,
+     "start": 62595,
      "duration": 4000
     },
     "sourceRange": {
@@ -10709,10 +10649,10 @@
    {
     "type": "Audio",
     "id": 2094,
-    "name": "SFX - thunk @64.30",
+    "name": "SFX - thunk @63.91",
     "windowMs": 700,
     "activeRange": {
-     "start": 64300,
+     "start": 63910,
      "duration": 700
     },
     "sourceRange": {
@@ -10729,10 +10669,10 @@
    {
     "type": "Audio",
     "id": 2095,
-    "name": "SFX - studio @66.85",
+    "name": "SFX - studio @66.50",
     "windowMs": 4000,
     "activeRange": {
-     "start": 66847,
+     "start": 66495,
      "duration": 4000
     },
     "sourceRange": {
@@ -10749,10 +10689,10 @@
    {
     "type": "Audio",
     "id": 2096,
-    "name": "SFX - jam @68.66",
+    "name": "SFX - jam @68.10",
     "windowMs": 500,
     "activeRange": {
-     "start": 68660,
+     "start": 68104,
      "duration": 500
     },
     "sourceRange": {
@@ -10769,10 +10709,10 @@
    {
     "type": "Audio",
     "id": 2097,
-    "name": "SFX - deny @68.69",
+    "name": "SFX - deny @68.13",
     "windowMs": 600,
     "activeRange": {
-     "start": 68690,
+     "start": 68134,
      "duration": 600
     },
     "sourceRange": {
@@ -10789,50 +10729,10 @@
    {
     "type": "Audio",
     "id": 2098,
-    "name": "SFX - ping @69.56",
-    "windowMs": 480,
-    "activeRange": {
-     "start": 69560,
-     "duration": 480
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 480
-    },
-    "sourceIntrinsicDuration": 480,
-    "source": {
-     "assetId": "sfx-ui-clear-ping"
-    },
-    "volume": 0.45,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2099,
-    "name": "SFX - slide @70.46",
-    "windowMs": 500,
-    "activeRange": {
-     "start": 70460,
-     "duration": 500
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 500
-    },
-    "sourceIntrinsicDuration": 500,
-    "source": {
-     "assetId": "sfx-shutter-slide"
-    },
-    "volume": 0.5,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2100,
-    "name": "SFX - studio @70.75",
+    "name": "SFX - studio @70.40",
     "windowMs": 4000,
     "activeRange": {
-     "start": 70747,
+     "start": 70395,
      "duration": 4000
     },
     "sourceRange": {
@@ -10848,16 +10748,56 @@
    },
    {
     "type": "Audio",
-    "id": 2101,
-    "name": "SFX - roomair @71.40",
-    "windowMs": 4000,
+    "id": 2099,
+    "name": "SFX - ping @70.97",
+    "windowMs": 480,
     "activeRange": {
-     "start": 71400,
-     "duration": 4000
+     "start": 70971,
+     "duration": 480
     },
     "sourceRange": {
      "start": 0,
-     "duration": 4000
+     "duration": 480
+    },
+    "sourceIntrinsicDuration": 480,
+    "source": {
+     "assetId": "sfx-ui-clear-ping"
+    },
+    "volume": 0.45,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2100,
+    "name": "SFX - slide @71.79",
+    "windowMs": 500,
+    "activeRange": {
+     "start": 71791,
+     "duration": 500
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 500
+    },
+    "sourceIntrinsicDuration": 500,
+    "source": {
+     "assetId": "sfx-shutter-slide"
+    },
+    "volume": 0.5,
+    "captionsEnabled": false
+   },
+   {
+    "type": "Audio",
+    "id": 2101,
+    "name": "SFX - roomair @72.77",
+    "windowMs": 4000,
+    "activeRange": {
+     "start": 72771,
+     "duration": 3869
+    },
+    "sourceRange": {
+     "start": 0,
+     "duration": 3869
     },
     "sourceIntrinsicDuration": 4000,
     "source": {
@@ -10869,10 +10809,10 @@
    {
     "type": "Audio",
     "id": 2102,
-    "name": "SFX - seat @71.60",
+    "name": "SFX - seat @73.02",
     "windowMs": 450,
     "activeRange": {
-     "start": 71600,
+     "start": 73024,
      "duration": 450
     },
     "sourceRange": {
@@ -10889,30 +10829,10 @@
    {
     "type": "Audio",
     "id": 2103,
-    "name": "SFX - impact @72.38",
-    "windowMs": 450,
-    "activeRange": {
-     "start": 72383,
-     "duration": 450
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 450
-    },
-    "sourceIntrinsicDuration": 450,
-    "source": {
-     "assetId": "sfx-ui-soft-impact"
-    },
-    "volume": 0.75,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2104,
-    "name": "SFX - ping @75.08",
+    "name": "SFX - ping @73.67",
     "windowMs": 480,
     "activeRange": {
-     "start": 75077,
+     "start": 73668,
      "duration": 480
     },
     "sourceRange": {
@@ -10924,26 +10844,6 @@
      "assetId": "sfx-ui-clear-ping"
     },
     "volume": 0.45,
-    "captionsEnabled": false
-   },
-   {
-    "type": "Audio",
-    "id": 2105,
-    "name": "SFX - roomair @75.30",
-    "windowMs": 4000,
-    "activeRange": {
-     "start": 75300,
-     "duration": 1840
-    },
-    "sourceRange": {
-     "start": 0,
-     "duration": 1840
-    },
-    "sourceIntrinsicDuration": 4000,
-    "source": {
-     "assetId": "sfx-room-air"
-    },
-    "volume": 0.18,
     "captionsEnabled": false
    }
   ]

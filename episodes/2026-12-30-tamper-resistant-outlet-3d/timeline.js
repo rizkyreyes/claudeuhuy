@@ -194,12 +194,13 @@ show(text("BENT\nPRONG", 540, H, 980, 300, 128, RED), C.bent - 0.05, C.one3 - 0.
 show(text("ONE SIDE\nHITS FIRST", 540, H, 980, 300, 120, RED), C.one3 - 0.05, C.to3 - 0.1, "pop", null);
 tracked("RAMP", "rampL", C.ramp3 - 0.2, C.to3 - 0.1, -110, -170, RED, null);
 show(text("LOOKS LIKE\nA PAPERCLIP", 540, H, 980, 300, 112, RED), C.looks - 0.1, C.so4 - 0.1, "pop", null);
-show(text("LOCKED", 540, TOP_Y, 980, 220, 150, RED), C.so4 - 0.05, C.line - 0.1, "slam", null);
+show(text("LOCKED", 540, TOP_Y, 980, 220, 150, RED), C.so4 - 0.05, C.so5 - 0.1, "slam", null);
+small("THE EASY FIX", C.so5 - 0.05, C.straight - 0.1, GREEN);
 // B13 the fix
-show(text("STRAIGHT\n+ EVEN", 540, H, 980, 300, 132, GREEN), C.straight - 0.1, C.do - 0.1, "slam", "ping");
-// CTA
-show(text("DO YOURS\nSAY TR?", 540, H, 980, 300, 124, WHITE), C.do - 0.05, C.tell - 0.05, "pop", "impact");
-show(text("TELL ME IN\nTHE COMMENTS", 540, H, 980, 300, 100, GOLD), C.tell - 0.05, TL.duration - 0.05, "pop", "ping");
+show(text("STRAIGHT\n+ EVEN", 540, H, 980, 300, 132, GREEN), C.straight - 0.1, C.follow - 0.1, "slam", "ping");
+// CTA (Rizky 10 Dec 2026: open loop + spoken FOLLOW line; the viewer question moved to the captions in publish.md)
+show(text("FOLLOW", 540, H - 30, 980, 200, 176, WHITE), C.follow - 0.05, TL.duration - 0.05, "pop", "ping");
+show(text("MORE HIDDEN PARTS OF YOUR HOME", 540, H + 112, 980, 90, 48, GOLD), C.follow + 0.2, TL.duration - 0.05, "rise", null);
 { const nx = text("NEXT: WHY YOUR ATTIC HAS HOLES", 540, 1240, 900, 70, 40, WHITE, BODY, { stroke: 8, tracking: 10, name: "Next tease" });
   const t0 = TL.duration - 2.0; nx.activeRange = R(ms(t0), DUR - ms(t0)); kf(nx.id, "opacity", [[0, 0], [150, 100]]); layers.push(nx); TITLES.push({ t0, t1: TL.duration, text: nx.sourceText.text }); }
 { const fo = rect("Fade out", 1080, 1920, [0, 0, 0, 1], { pos: [540, 960], anchor: [540, 960] }); const t0 = TL.duration - 0.8;
