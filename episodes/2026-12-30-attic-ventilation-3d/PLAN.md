@@ -31,3 +31,6 @@ Gates: hook moves in frame 1 (camera already pushing, snow falling); the only sp
 fx: hdri (winter dusk light), glare (glowing vents, heat, beads), particles (falling snow; ice-chunk snow puff), rigid (ice chunks off the dam), scatter (snow mounds + pine trees on the lawn), Cycles. Mantaflow not used (beads read better than a sim for air and thin meltwater). Shake: opener 0-2.7 s, ice-dam failure 52.8-54.3 s only (upgrade.json).
 
 Build notes (cloud 6 Dec, resumed run): the section roof starts at the cut plane (y = 0); the front rake overhang only shows with the front gable shell (opener + CTA). Frost/mold shots look up at the deck underside from just in front of the cut. Extensions (blender.org) are blocked in the cloud: fx.extensions + shake only warn here; the laptop has them (upgrade.json shake windows 0-2.6 s and 52.8-54.3 s).
+
+
+CTA (13 Dec 2026): "Follow for more hidden parts of your home." at 74.39 s, FOLLOW + MORE HIDDEN PARTS OF YOUR HOME; promise "Keep watching for this sneaky vent mistake.", closed by "That sneaky mistake? A gable vent next to a ridge vent can steal its air and skip the soffits.".

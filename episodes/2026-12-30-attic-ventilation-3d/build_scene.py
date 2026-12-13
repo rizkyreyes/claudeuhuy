@@ -45,8 +45,8 @@ CUES = [("your","Your"),("attic","attic"),("ice","ice"),("cold","cold"),("winter
   ("shingles","shingles"),("leaks","leaks"),("ceilings","ceilings"),("walls","walls"),("a2","A"),("cold4","cold"),("keeps","keeps"),("frozen","frozen"),("two","Two"),
   ("rules","rules"),("work","work"),("keep","Keep"),("insulation2","insulation"),("off","off"),("soffits","soffits"),("baffle","baffle"),("holds","holds"),
   ("channel","channel"),("inch","inch"),("deep","deep"),("and","And"),("dont","don't"),("mix","mix"),("exhaust","exhaust"),("vents2","vents"),("gable","gable"),
-  ("vent","vent"),("ridge3","ridge"),("steal","steal"),("skip","skip"),("soffits2","soffits"),("do","Do"),("icicles","icicles"),("roof3","roof"),("tell","Tell"),
-  ("comments","comments")]
+  ("vent","vent"),("ridge3","ridge"),("steal","steal"),("skip","skip"),("soffits2","soffits"),("follow","Follow"),("more","more"),("hidden","hidden"),
+  ("home","home")]   # 13 Dec 2026: spoken follow line replaces the question + "Tell me in the comments."
 C = {}
 for name, word in CUES: C[name] = TA(word)
 C["end"] = DUR
@@ -845,7 +845,7 @@ prism("BackGable", [(0, 270), (800, 270), (XR, RZ - 6)], 1000, 1015, M_SHEA)
 GVENT = empty("GableVentGrp")
 par(box("GableVentFrame", 368, 432, 990, 996, 410, 462, M_GVENT), GVENT)
 for k in range(5): par(box(f"GableLouver{k}", 372, 428, 986, 991, 414 + 10 * k, 418 + 10 * k, M_GVENT), GVENT)
-windows(GVENT, [(cue("gable") - 0.05, cue("do"))])
+windows(GVENT, [(cue("gable") - 0.05, cue("follow"))])
 glow(B_GVENT, [(0, 0.0), (cue("gable"), 0.0), (cue("gable") + 0.2, 3.0), (cue("steal") + 0.8, 1.5)])
 FRONT = empty("FrontShell")
 par(prism("FrontGable", [(-2, 0), (802, 0), (802, 270), (860, 270), (XR, RZ + 4), (-60, 270), (-2, 270)], -16, 0, M_SIDING), FRONT)
@@ -856,9 +856,9 @@ for s in ("L", "R"):
              rl(f"RakeSnow{s}", 0, UL - SLOT, -40, 0, 0, 1, M_SNOW, s)]
     bake_loc(RAKE[-1], lambda t: (0, 0, 4.5)); bake_scale(RAKE[-1], lambda t: (1, 1, 12.0 if t < cue("now") else 26.0))
 RAKE.append(box("RakeCap", 362, 438, -40, 0, RZ - 13, RZ + 11, M_SHING))
-for o in RAKE: windows(o, [(0, cue("winter") + 0.25), (cue("do"), DUR + 1)])
-bake_loc(FRONT, lambda t: (0, -650.0 * ease((t - cue("winter")) / 0.9) if t < cue("do") else 0.0, 0))
-windows(FRONT, [(0, cue("winter") + 0.95), (cue("do"), DUR + 1)])
+for o in RAKE: windows(o, [(0, cue("winter") + 0.25), (cue("follow"), DUR + 1)])
+bake_loc(FRONT, lambda t: (0, -650.0 * ease((t - cue("winter")) / 0.9) if t < cue("follow") else 0.0, 0))
+windows(FRONT, [(0, cue("winter") + 0.95), (cue("follow"), DUR + 1)])
 # ---------- outside: snowy ground, pines, falling snow, dusk sky ----------
 box("GroundSnowW", -4000, -2, -4000, 6000, -2, 6, M_GSNOW); box("GroundSnowE", 802, 5000, -4000, 6000, -2, 6, M_GSNOW)
 box("GroundSnowS", -2, 802, -4000, -16, -2, 6, M_GSNOW); box("GroundSnowN", -2, 802, 1015, 6000, -2, 6, M_GSNOW)
@@ -894,7 +894,7 @@ bake_loc(SNOWR, lambda t: (0, 0, 4.5)); bake_scale(SNOWR, lambda t: (1, 1, snow_
 def dam_g(t):
     if cue("freezes") - 0.05 < t < cue("two"):
         return 0.01 + 0.99 * ease((t - cue("freezes")) / (cue("ice2") + 0.3 - cue("freezes")))
-    return 1.0 if t >= cue("do") else 0.01
+    return 1.0 if t >= cue("follow") else 0.01
 DAM = rl("IceDam", 2, 80, Y0, Y1, 0, 1, M_ICE)
 bm = bmesh.new(); prof = [(2, 0), (80, 0), (80, 24), (50, 36), (16, 30), (2, 18)]
 a_ = [bm.verts.new((u, Y0, v)) for u, v in prof]; b_ = [bm.verts.new((u, Y1, v)) for u, v in prof]
@@ -902,7 +902,7 @@ bm.faces.new(a_); bm.faces.new(list(reversed(b_)))
 for i in range(len(prof)): j = (i + 1) % len(prof); bm.faces.new([a_[i], a_[j], b_[j], b_[i]])
 bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(DAM.data); bm.free()
 bake_loc(DAM, lambda t: (0, 0, 4.5 + 0.0)); bake_scale(DAM, lambda t: (1, 1, max(0.01, dam_g(t))))
-windows(DAM, [(cue("freezes") - 0.05, cue("two")), (cue("do"), DUR + 1)])
+windows(DAM, [(cue("freezes") - 0.05, cue("two")), (cue("follow"), DUR + 1)])
 POOL = rl("PoolWater", 80, 190, Y0, Y1, 0, 1, M_POOL)
 bake_loc(POOL, lambda t: (0, 0, 4.5)); bake_scale(POOL, lambda t: (1, 1, max(0.01, 18.0 * ease((t - cue("water2")) / (cue("behind") + 0.3 - cue("water2"))))))
 windows(POOL, [(cue("water2") - 0.05, cue("two"))])
@@ -912,8 +912,8 @@ for k, y in enumerate(range(-30, 960, 70)):
     bm = bmesh.new(); bmesh.ops.create_cone(bm, cap_ends=True, segments=10, radius1=3.2, radius2=0.2, depth=1.0)
     for v in bm.verts: v.co.z -= 0.5
     o = mesh_obj(f"Icicle{k}", bm, M_ICE); o.location = (-61.5, y + random.uniform(-15, 15), 268); ICICLES.append(o)
-    bake_scale(o, lambda t, L0=L0: (1, 1, max(0.01, L0 * (1.0 if t >= cue("do") else ease((t - cue("freezes")) / (cue("dam") - cue("freezes")))))))
-    windows(o, [(cue("freezes"), cue("two")), (cue("do"), DUR + 1)])
+    bake_scale(o, lambda t, L0=L0: (1, 1, max(0.01, L0 * (1.0 if t >= cue("follow") else ease((t - cue("freezes")) / (cue("dam") - cue("freezes")))))))
+    windows(o, [(cue("freezes"), cue("two")), (cue("follow"), DUR + 1)])
 # ice chunks break off the dam and fall (rigid body)
 CHUNKS = []
 for k in range(6):
@@ -976,15 +976,15 @@ for s in ("L", "R"):
     beads2(f"ColdAir{s}", cold, 7, 2.6, M_COLD, FLOW[s], FLOWD)
     hw = [w for w in FLOW[s] if w[0] != cue("baffle") + 0.55]
     beads2(f"HotAir{s}", hot, 7, 2.6, M_HOT, hw, FLOWD)
-GABLEB = beads2("GableAir", [(XR, 985, 436), (XR, 700, 470), (XR, 300, 505), (XR, 60, RZ - 4), (XR, 10, RZ + 9)], 9, 3.0, M_HOT, [(cue("gable") + 0.3, cue("do"))], integ(lambda t: 260.0))
+GABLEB = beads2("GableAir", [(XR, 985, 436), (XR, 700, 470), (XR, 300, 505), (XR, 60, RZ - 4), (XR, 10, RZ + 9)], 9, 3.0, M_HOT, [(cue("gable") + 0.3, cue("follow"))], integ(lambda t: 260.0))
 glowc(B_SOFL, [(0, 0.0, CYAN), (cue("holes") - 0.05, 0.0, CYAN), (cue("holes") + 0.15, 3.0, CYAN), (cue("roof") + 0.5, 0.6, CYAN), (cue("soffit") - 0.01, 0.6, CYAN),
                (cue("soffit") + 0.2, 3.5, CYAN), (cue("up"), 0.6, CYAN), (cue("a2") - 0.01, 0.6, CYAN), (cue("a2") + 0.2, 3.0, RED), (cue("two"), 0.3, RED), (cue("baffle") + 0.5, 0.3, RED),
-               (cue("baffle") + 0.7, 1.5, CYAN), (cue("skip") - 0.01, 1.5, CYAN), (cue("skip") + 0.15, 3.5, RED), (cue("do"), 0.0, RED)])
+               (cue("baffle") + 0.7, 1.5, CYAN), (cue("skip") - 0.01, 1.5, CYAN), (cue("skip") + 0.15, 3.5, RED), (cue("follow"), 0.0, RED)])
 glowc(B_SOFR, [(0, 0.0, CYAN), (cue("holes") - 0.05, 0.0, CYAN), (cue("holes") + 0.15, 3.0, CYAN), (cue("roof") + 0.5, 0.6, CYAN), (cue("soffit") - 0.01, 0.6, CYAN),
                (cue("soffit") + 0.2, 3.5, CYAN), (cue("up"), 0.6, CYAN), (cue("a2") - 0.01, 0.6, CYAN), (cue("a2") + 0.2, 2.5, CYAN), (cue("two"), 0.6, CYAN),
-               (cue("skip") - 0.01, 0.6, CYAN), (cue("skip") + 0.15, 3.5, RED), (cue("do"), 0.0, RED)])
+               (cue("skip") - 0.01, 0.6, CYAN), (cue("skip") + 0.15, 3.5, RED), (cue("follow"), 0.0, RED)])
 glow(B_SLOT, [(0, 0.0), (cue("roof") - 0.05, 0.0), (cue("roof") + 0.15, 4.0), (cue("way") + 0.5, 1.0), (cue("cut") - 0.01, 1.0), (cue("cut") + 0.15, 5.0),
-              (cue("cap") + 0.5, 1.5), (cue("gable") - 0.01, 1.5), (cue("gable") + 0.3, 4.0), (cue("do"), 0.0)])
+              (cue("cap") + 0.5, 1.5), (cue("gable") - 0.01, 1.5), (cue("gable") + 0.3, 4.0), (cue("follow"), 0.0)])
 # ---------- warm roof -> melt -> ice dam -> leak ----------
 keyval(WARM, hard([(0, 0.0), (cue("warm3") - 0.1, 0.0), (cue("roof2") + 0.4, 1.2), (cue("two") - 0.01, 1.2), (cue("two") + 0.3, 0.0)]))
 MELTB = beads2("MeltRun", [tuple(RP(420, 6, BY)), tuple(RP(250, 6, BY)), tuple(RP(85, 6, BY))], 10, 2.2, M_DROP,
@@ -1072,7 +1072,7 @@ SHOTS = [  # (t, cam loc, target, lens[, "cut"])
     (cue("two"), *ATTIC, "cut"),
     (cue("keep"), (25, -210, 300), (20, 0, 302), 30, "cut"),                            # rule 1: baffle
     (cue("and"), (400, -900, 430), (400, 500, 430), 24, "cut"),                         # rule 2: gable vent
-    (cue("do"), (-820, -1320, 270), (380, 200, 320), 26, "cut"),                        # CTA
+    (cue("follow"), (-820, -1320, 270), (380, 200, 320), 26, "cut"),                        # CTA
     (DUR, (-1020, -1620, 320), (380, 200, 320), 26),
 ]
 SHOTS.sort(key=lambda s: s[0])
@@ -1160,7 +1160,7 @@ events = {"cuts": [round(s[0], 3) for s in SHOTS if len(s) > 4], "front_slide": 
           "seals": round(cue("sealing"), 3), "snow_build": RR(cue("snow") - 0.2, cue("snow") + 0.7), "melt": RR(cue("melts2"), cue("thats")),
           "dam_grow": RR(cue("freezes"), cue("ice2") + 0.3), "pool": RR(cue("water2"), cue("behind") + 0.3), "chunks": round(cue("behind"), 3),
           "creep": RR(cue("under2"), cue("a2")), "leak": RR(cue("leaks"), cue("a2")), "baffle_slide": RR(cue("baffle"), cue("baffle") + 0.55),
-          "inch": round(cue("inch"), 3), "gable_open": round(cue("gable"), 3), "soffit_red": round(cue("skip"), 3), "front_back": round(cue("do"), 3)}
+          "inch": round(cue("inch"), 3), "gable_open": round(cue("gable"), 3), "soffit_red": round(cue("skip"), 3), "front_back": round(cue("follow"), 3)}
 json.dump({"fps": FPS, "frames": FRAMES, "duration": DUR, "vo_offset": VO, "cues": C, "events": events, "anchors": anchors},
           open(os.path.join(HERE, "timeline.json"), "w"))
 print("EVENTS", events, "DUR", DUR, "FRAMES", FRAMES)

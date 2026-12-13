@@ -127,7 +127,7 @@ Object.assign(SFXF, {
 });
 const ORANGE = [1, 0.55, 0.2, 1];
 // ambience: winter wind outside (opener + CTA), room tone in the section, heat hum under the warm roof
-bed("wind", 0, C.holes + 0.3, 0.3, 3.9); bed("roomair", C.holes, C.do, 0.16, 3.9); bed("wind", C.do - 0.2, TL.duration - 0.5, 0.28, 3.9);
+bed("wind", 0, C.holes + 0.3, 0.3, 3.9); bed("roomair", C.holes, C.follow, 0.16, 3.9); bed("wind", C.follow - 0.2, TL.duration - 0.5, 0.28, 3.9);
 bed("wind", C.now, C.a2, 0.14, 3.9);
 bed("heat", C.warm3, C.two, 0.22, 2.9);
 bed("shower", C.showers - 0.1, C.it - 0.3, 0.26, 2.9); bed("bubble", C.cooking - 0.1, C.it - 0.3, 0.24, 2.9);
@@ -159,7 +159,7 @@ tracked("AIR IN", "soffitL", C.soffit + 0.1, C.up - 0.1, 110, 170, CYAN, null);
 // B5 exhaust
 tracked("SLOT", "slot", C.slot - 0.05, C.ridge - 0.1, 110, 170, GOLD, "tick");
 show(text("RIDGE\nVENT", 540, H, 980, 300, 128, GOLD), C.ridge - 0.05, C.warm - 0.1, "pop", "pop");
-tracked("RIDGE CAP", "ridge", EV.cap_land + 0.1, C.warm - 0.1, -110, -170, WHITE, null);
+tracked("RIDGE CAP", "ridge", Math.min(EV.cap_land + 0.1, C.warm - 0.75), C.warm - 0.1, -110, -170, WHITE, null);
 // B6 how the air moves
 show(text("WARM AIR\nRISES", 540, H, 980, 300, 124, GOLD), C.warm - 0.05, C.out - 0.1, "pop", "whoosh");
 show(text("WARM AIR\nOUT", 540, H, 980, 300, 124, GOLD), C.out - 0.05, C.pulls - 0.1, "pop", null);
@@ -169,12 +169,12 @@ show(text("WHY?", 540, TOP_Y, 980, 220, 160, WHITE), C.why - 0.05, C.because - 0
 show(text("YOUR HOUSE\nMAKES WATER", 540, H, 980, 300, 112, CYAN), C.because - 0.05, C.warm2 - 0.1, "pop", "whoosh");
 tracked("SHOWERS", "shower", C.showers - 0.05, C.warm2 - 0.1, 110, -170, WHITE, "tick");
 tracked("COOKING", "pot", C.cooking - 0.05, C.warm2 - 0.1, -110, -170, WHITE, "tick");
-tracked("BREATHING", "sofa", C.breathing - 0.05, C.warm2 - 0.1, -110, -170, WHITE, "tick");
+tracked("BREATHING", "sofa", Math.min(C.breathing - 0.05, C.warm2 - 0.75), C.warm2 - 0.1, -110, -170, WHITE, "tick");
 // B8 the leak paths
 show(text("WARM, DAMP\nAIR SNEAKS UP", 540, H, 980, 300, 104, WHITE), C.warm2 - 0.05, C.it - 0.1, "pop", "whoosh");
 tracked("LIGHT FIXTURE", "light", C.light - 0.05, C.it - 0.1, 110, 170, RED, "tick");
 tracked("PIPE", "pipe", C.pipes - 0.05, C.it - 0.1, -110, 170, RED, "tick");
-tracked("ATTIC HATCH", "hatch", C.hatch - 0.05, C.it - 0.1, -110, 170, RED, "tick");
+tracked("ATTIC HATCH", "hatch", Math.min(C.hatch - 0.05, C.it - 0.75), C.it - 0.1, -110, 170, RED, "tick");
 // B9 frost
 show(text("COLD ROOF\nBOARDS", 540, H, 980, 300, 124, CYAN), C.cold3 - 0.05, C.frost - 0.1, "pop", "pop");
 show(text("FROST", 540, TOP_Y, 980, 220, 170, WHITE), C.frost - 0.05, C.when - 0.1, "slam", "impact");
@@ -205,14 +205,14 @@ show(text("2 RULES", 540, TOP_Y, 980, 220, 150, GOLD), C.two - 0.05, C.keep - 0.
 show(text("1: KEEP THE\nSOFFITS CLEAR", 540, H, 980, 300, 104, GOLD), C.keep - 0.05, C.inch - 0.1, "pop", "pop");
 tracked("BAFFLE", "baffle", C.baffle, C.inch - 0.1, -110, 170, GOLD, "tick");
 counter(0, 1, C.inch - 0.05, C.and - 0.1, n => `${n} INCH`, 540, TOP_Y, 980, 220, 150, CYAN, 1, 1);
-tracked("AIR CHANNEL", "channel", C.inch + 0.1, C.and - 0.1, 110, 170, CYAN, null);
+tracked("AIR CHANNEL", "channel", C.channel - 0.05, C.and - 0.1, 110, 170, CYAN, null);
 show(text("2: DON'T MIX\nEXHAUST VENTS", 540, H, 980, 300, 104, RED), C.dont - 0.1, C.gable - 0.1, "pop", "pop");
-tracked("GABLE VENT", "gable", C.gable - 0.05, C.do - 0.1, 110, 170, GOLD, "tick");
+tracked("GABLE VENT", "gable", C.gable - 0.05, C.follow - 0.1, 110, 170, GOLD, "tick");
 show(text("STEALS\nTHE AIR", 540, H, 980, 300, 128, RED), C.steal - 0.05, C.skip - 0.1, "pop", null);
-show(text("SOFFITS\nSKIPPED", 540, H, 980, 300, 128, RED), C.skip - 0.05, C.do - 0.1, "slam", null);
-// CTA
-show(text("ICICLES ON\nYOUR ROOF?", 540, H, 980, 300, 116, WHITE), C.do - 0.05, C.tell - 0.05, "pop", "impact");
-show(text("TELL ME IN\nTHE COMMENTS", 540, H, 980, 300, 100, GOLD), C.tell - 0.05, TL.duration - 0.05, "pop", "ping");
+show(text("SOFFITS\nSKIPPED", 540, H, 980, 300, 128, RED), C.skip - 0.05, C.follow - 0.1, "slam", null);
+// CTA (Rizky 10 Dec 2026: open loop + spoken FOLLOW line; the viewer question moved to the captions in publish.md)
+show(text("FOLLOW", 540, H - 30, 980, 200, 176, WHITE), C.follow - 0.05, TL.duration - 0.05, "pop", "ping");
+show(text("MORE HIDDEN PARTS OF YOUR HOME", 540, H + 112, 980, 90, 48, GOLD), C.follow + 0.2, TL.duration - 0.05, "rise", null);
 { const nx = text("NEXT: HIDDEN EMERGENCY WATER", 540, 1240, 900, 70, 40, WHITE, BODY, { stroke: 8, tracking: 10, name: "Next tease" });
   const t0 = TL.duration - 2.0; nx.activeRange = R(ms(t0), DUR - ms(t0)); kf(nx.id, "opacity", [[0, 0], [150, 100]]); layers.push(nx); TITLES.push({ t0, t1: TL.duration, text: nx.sourceText.text }); }
 { const fo = rect("Fade out", 1080, 1920, [0, 0, 0, 1], { pos: [540, 960], anchor: [540, 960] }); const t0 = TL.duration - 0.8;
