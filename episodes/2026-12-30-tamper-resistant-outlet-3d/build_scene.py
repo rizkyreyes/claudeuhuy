@@ -775,11 +775,12 @@ pb_ = mesh_obj("PlugRBody", bm, M_RUBBER, parent=PLUGR); bv = pb_.modifiers.new(
 for x in (-0.635, 0.635):
     box(f"PlugRBlade{x}", x - 0.08, x + 0.08, -0.2, 1.6, -0.32 + (0.0 if x > 0 else -0.04), 0.32 + (0.0 if x > 0 else 0.04), M_BLADE, parent=PLUGR)
 cord = poly_obj("PlugRCord", chaikin([(0, -2.8, 0), (0, -6, -0.4), (0, -9, -2.5), (0, -11, -8), (0, -12, -22), (0, -13, -40)], 3), 0.38, M_RUBBER, seg=12); par(cord, PLUGR)
-R_Y = PW([(0, -12.0), (T_JAM, -2.05), (1.30, -2.22), (1.45, -2.05), (1.85, -2.25), (2.0, -2.05), (3.3, -2.05),
+R_Y = PW([(0, -12.0), (T_JAM, -2.05), (1.30, -2.22), (1.45, -2.05), (1.85, -2.25), (2.0, -2.05), (cue("behind") + 0.04, -2.05),   # hook hold until just after the cut (was 3.3 s; 13 Dec promise line moved "Behind")
+         
           (T_SEAT_R - 0.55, -5.0), (T_SEAT_R, -0.75), (DUR, -0.75)])
 bake_loc(PLUGR, lambda t: (0.0, R_Y(t), HLZ + 0.35))
-bake_fn(PLUGR, "rotation_euler", 2, lambda t: math.radians(11.0) if t < 3.4 else 0.0)
-windows(PLUGR, [(0, 3.32), (T_SEAT_R - 0.6, DUR)])
+bake_fn(PLUGR, "rotation_euler", 2, lambda t: math.radians(11.0) if t < cue("behind") + 0.14 else 0.0)
+windows(PLUGR, [(0, cue("behind") + 0.06), (T_SEAT_R - 0.6, DUR)])
 
 # ---------- the old outlet's plastic cap (pulled out, falls: rigid) ----------
 bm = bmesh.new(); add_box(bm, -1.15, 1.15, -0.3, 0.0, -0.8, 0.8)
