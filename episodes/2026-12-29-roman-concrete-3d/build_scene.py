@@ -344,10 +344,10 @@ c = cue
 # =====================================================================================================
 # materials
 # =====================================================================================================
-M_ROMAN = pbr("rock_wall_08", 1.0, 0.4, "RomanPier")                   # weathered Roman marine concrete (tuff-rich conglomerate look)
-M_RBLOCK = pbr("rock_wall_08", 2.2, 0.25, "RomanBlock", bright=1.15)    # hero block + lab cylinders
-M_MODERN = pbr("brushed_concrete", 0.8, 0.45, "ModernConcrete")
-M_SAND = pbr("gravelly_sand", 0.6, 0.3, "Seabed")
+M_ROMAN = pbr("rough_concrete", 0.8, 0.5, "RomanPier", bright=0.85)                   # weathered Roman marine concrete (tuff-rich conglomerate look)
+M_RBLOCK = pbr("rough_concrete", 2.0, 0.3, "RomanBlock", bright=0.9)    # hero block + lab cylinders
+M_MODERN = pbr("concrete_wall_008", 0.7, 0.45, "ModernConcrete")
+M_SAND = pbr("gravelly_sand", 2.5, 0.2, "Seabed", bright=1.3)
 M_WOOD = pbr("rough_wood", 1.5, 0.35, "TroughWood")
 M_MIX = pbr("sandstone_cracks", 2.0, 0.3, "AshMortar", bright=0.8)
 B_MIX = bsdf_of(M_MIX); B_MIX.inputs["Emission Color"].default_value = (1.0, 0.42, 0.12, 1); B_MIX.inputs["Emission Strength"].default_value = 0.0
@@ -357,18 +357,17 @@ M_PUMICE, _ = mat("Pumice", (0.52, 0.5, 0.45), 0.9)
 M_CLAST, B_CLAST = mat("LimeClast", (0.93, 0.92, 0.88), 0.6, emit_rgb=GOLD)
 M_LIME, _ = mat("LimeChunk", (0.95, 0.95, 0.92), 0.7)
 M_ASH, _ = mat("Ash", (0.28, 0.25, 0.24), 0.95)
-M_CALC, B_CALC = mat("Calcite", (0.97, 0.97, 1.0), 0.15, emit_rgb=(0.85, 0.95, 1.0)); B_CALC.inputs["Emission Strength"].default_value = 0.6
-B_CALC.inputs["Transmission Weight"].default_value = 0.5
-M_PLATE, B_PLATE = mat("SeaCrystal", (0.7, 0.95, 1.0), 0.2, emit_rgb=CYAN); B_PLATE.inputs["Emission Strength"].default_value = 1.2
+M_CALC, B_CALC = mat("Calcite", (0.97, 0.97, 1.0), 0.15, emit_rgb=(0.85, 0.95, 1.0)); B_CALC.inputs["Emission Strength"].default_value = 1.6
+M_PLATE, B_PLATE = mat("SeaCrystal", (0.7, 0.95, 1.0), 0.2, emit_rgb=CYAN); B_PLATE.inputs["Emission Strength"].default_value = 3.0
 M_CRACK, _ = mat("CrackDark", (0.015, 0.013, 0.012), 0.9)
-M_REDC, B_REDC = emat("CrackRed", RED, 5.0)
+M_REDC, B_REDC = emat("CrackRed", RED, 3.0)
 M_WATER, B_WATER = mat("WaterBead", (0.45, 0.75, 1.0), 0.05, emit_rgb=BLUE); B_WATER.inputs["Emission Strength"].default_value = 2.0
 M_CAWATER, B_CAWATER = emat("CalciumWater", CYAN, 3.0)
 M_STEEL, B_STEEL = mat("Rebar", (0.42, 0.43, 0.45), 0.35, metallic=1.0, emit_rgb=ORANGE)
 M_GREENR, _ = emat("GreenRing", GREEN, 6.0)
 M_GOLDR, _ = emat("GoldRing", GOLD, 6.0)
 M_ORANGER, _ = emat("RustRing", ORANGE, 5.0)
-M_BACK, _ = mat("Backdrop", (0.035, 0.038, 0.045), 0.8)
+M_BACK, _ = mat("Backdrop", (0.012, 0.013, 0.016), 0.9)
 M_PLATE_LAB, _ = mat("LabPlate", (0.07, 0.075, 0.08), 0.3, metallic=0.3)
 M_DISH, B_DISH = glass("Dish", tint=(0.9, 0.95, 1.0), rough=0.1)
 M_VOLC, B_VOLC = mat("Volcano", (0.05, 0.045, 0.045), 0.9, emit_rgb=(1.0, 0.3, 0.08))
@@ -424,8 +423,18 @@ try:
     mp.inputs["Location"].default_value[0] = 0.0; mp.inputs["Location"].keyframe_insert("default_value", index=0, frame=1)
     mp.inputs["Location"].default_value[0] = 0.25 * DUR; mp.inputs["Location"].keyframe_insert("default_value", index=0, frame=FRAMES)
 except Exception as e: print("[scene] waves skipped", e)
+# deep-water colour: absorption volume in both sea boxes (light only travels a few metres)
+try:
+    nt = M_SEA.node_tree; va = nt.nodes.new("ShaderNodeVolumeAbsorption"); va.inputs["Color"].default_value = (0.25, 0.62, 0.66, 1); va.inputs["Density"].default_value = 0.002
+    nt.links.new(va.outputs[0], next(n for n in nt.nodes if n.type == "OUTPUT_MATERIAL").inputs["Volume"])
+except Exception as e: print("[scene] sea volume skipped", e)
+# underwater tint plate in front of the pier's cut face (reads as looking through sea water)
+M_UWT, B_UWT = mat("UnderwaterTint", (0.06, 0.32, 0.4), 0.2, emit_rgb=(0.1, 0.45, 0.55)); B_UWT.inputs["Alpha"].default_value = 0.17; B_UWT.inputs["Emission Strength"].default_value = 0.15
+UWT = box("HUnderwaterTint", -420, 420, -160, -159.6, -400, -1, M_UWT)
+try: UWT.visible_shadow = False
+except Exception: pass
 # sky card behind the harbor + seawall (emission gradient: warm horizon -> blue), no shadows
-SKY = box("HSky", -6000, 6000, 3000, 3010, -500, 4000, mat("SkyTmp", (0, 0, 0), 1.0)[0])
+SKY = box("HSky", -9000, 9000, 3000, 3010, -500, 4000, mat("SkyTmp", (0, 0, 0), 1.0)[0])
 try:
     sm = bpy.data.materials.new("Sky"); sm.use_nodes = True; nt = sm.node_tree; N = nt.nodes; N.clear(); L = nt.links
     tc = N.new("ShaderNodeTexCoord"); sep = N.new("ShaderNodeSeparateXYZ"); ramp = N.new("ShaderNodeValToRGB"); em = N.new("ShaderNodeEmission"); out = N.new("ShaderNodeOutputMaterial")
@@ -445,20 +454,20 @@ for k in range(22):
 PLATES = []
 for k in range(46):
     x, z = rnd.uniform(-125, 125), rnd.uniform(-340, -50)
-    o = box(f"HPlate{k}", -2.6, 2.6, -0.5, 0.5, -0.25, 0.25, M_PLATE); o.location = (x, -151.4, z); o.rotation_euler = (0, rnd.uniform(0, 3.14), 0)
+    o = box(f"HPlate{k}", -4.5, 4.5, -0.9, 0.9, -0.4, 0.4, M_PLATE); o.location = (x, -151.4, z); o.rotation_euler = (0, rnd.uniform(0, 3.14), 0)
     tk = c("crystals2") + (c("together") - c("crystals2")) * k / 45; grow_in(o, tk, 0.3); PLATES.append(o)
-glow(B_PLATE, [(0, 1.2), (c("lock") - 0.05, 1.2), (c("lock") + 0.25, 6.0), (c("together") + 0.6, 1.6)])
+glow(B_PLATE, [(0, 3.0), (c("lock") - 0.05, 3.0), (c("lock") + 0.25, 8.0), (c("together") + 0.6, 3.5)])
 ring_burst("HLockRing", (0, -152, -200), [c("lock")], R0=10, R1=150, dur=0.7, m_=M_GOLDR)
 ring_burst("HStandRing", (0, -152, 120), [c("roman3") + 0.1], R0=10, R1=200, dur=0.8, m_=M_GOLDR, axis="Z")
 
 # =====================================================================================================
 # (M) modern reinforced seawall at x = 1500 (own sea box)
 # =====================================================================================================
-MX = 1500
-MSEA = box("MSea", MX - 650, MX + 650, -100, 2000, -400, 0, M_SEA)
+MX = -6000
+MSEA = box("MSea", MX - 650, MX + 650, -100, 500, -400, 0, M_SEA)
 try: MSEA.visible_shadow = False
 except Exception: pass
-box("MSeabed", MX - 650, MX + 650, -100, 2000, -470, -400, M_SAND)
+box("MSeabed", MX - 650, MX + 650, -100, 500, -470, -400, M_SAND)
 MBODY = box("MWallBody", MX - 150, MX + 150, -80, 80, -400, 150, M_MODERN, bevel=1.0)
 # rebar grid just behind the cover (cover = 20 cm in front of the body)
 BARS_V, BARS_H = [], []
@@ -479,13 +488,14 @@ glow(B_STEEL, [(0, 0.0), (T_STEEL, 0.0), (T_STEEL + 0.25, 1.8), (T_STEEL + 1.0, 
 # cover concrete: left half is the cutaway (hidden from the reveal on), right half is a grid of chunks that splits off at "splits"
 COVER_FULL = box("MCoverFull", MX - 150, MX + 150, -100.6, -80, -400, 150, M_MODERN, bevel=1.0)
 windows(COVER_FULL, [(0, T_STEEL)])
-box("MCoverRightLow", MX, MX + 150, -100.6, -80, -400, -60, M_MODERN, bevel=1.0)
+CRL = box("MCoverRightLow", MX, MX + 150, -100.6, -80, -400, -60, M_MODERN, bevel=1.0)
+windows(CRL, [(T_STEEL, DUR)])
 CHUNKS = []
 rnd = random.Random(31)
 for i in range(3):
     for j in range(5):
         x0, z0 = MX + 50 * i, -60 + 42 * j
-        o = box(f"MChunk{i}{j}", x0 + 0.3, x0 + 49.7, -100.6, -80, z0 + 0.3, z0 + 41.7, M_MODERN, bevel=1.0); set_origin(o)
+        o = box(f"MChunk{i}{j}", x0 + 0.05, x0 + 49.95, -100.6, -80, z0 + 0.05, z0 + 41.95, M_MODERN, bevel=0.3); set_origin(o)
         p0 = o.location.copy(); tk = T_SPLIT + 0.06 * (i * 5 + j) % 0.6 + rnd.uniform(0, 0.15)
         dv = Vector((rnd.uniform(-8, 8), -rnd.uniform(25, 55), rnd.uniform(-5, 10)))
         bake_loc(o, lambda t, p0=p0, tk=tk, dv=dv: p0 + dv * ease((t - tk) / 0.5) + Vector((0, 0, -120 * clamp01((t - tk - 0.3) / 1.2) ** 2)))
@@ -505,7 +515,8 @@ for k, x in enumerate([MX - 78, MX - 26, MX + 26]):
 # the "crumble" beat (8.3-11.6 s): cracks on the intact wall + 8 spalled pieces fall into the sea (rigid body)
 for k in range(4):
     z = 40 + 25 * k
-    crack(f"MOldCrack{k}", jag((MX - 140 + 30 * k, -101, 150), (MX - 120 + 50 * k, -101, z - 60), 7, 6, (1, 0, 0), 80 + k), 0.6, M_REDC, c("crumble") - 0.5 + 0.12 * k, 0.5)
+    oc = crack(f"MOldCrack{k}", jag((MX - 140 + 30 * k, -101, 150), (MX - 120 + 50 * k, -101, z - 60), 7, 6, (1, 0, 0), 80 + k), 0.6, M_REDC, c("crumble") - 0.5 + 0.12 * k, 0.5)
+    windows(oc, [(c("crumble") - 0.5 + 0.12 * k, c("stick"))])
 SPALLS = []
 for k in range(8):
     o = rock(f"MSpall{k}", rnd.uniform(4, 7), M_MODERN, (MX - 130 + 34 * k, -104, 140 - rnd.uniform(0, 30)), (1, 0.5, 0.8), seed=90 + k)
@@ -540,7 +551,7 @@ HC = jag((BX - 45, -40.5, 60), (BX - 52, -40.5, -20), 14, 2.4, (1, 0, 0), 5)
 crack("BHookCrackDark", HC, 0.7, M_CRACK, 0.0, 0.01)
 HCR = crack("BHookCrackRed", HC, 0.75, M_REDC, 0.0, 0.01)
 windows(HCR, [(0, c("cracks") + 0.4)])
-crystal_line("BHookXtal", HC, 30, c("heals") - 0.3, c("cracks") + 0.3, 1.4, seed=6)
+crystal_line("BHookXtal", HC, 34, c("heals") - 0.5, c("cracks") + 0.2, 2.2, seed=6)
 ring_burst("BHookRing", (BX - 48, -41, 20), [c("cracks") + 0.3], R0=4, R1=60, dur=0.6, m_=M_GOLDR)
 # main crack (33.8-45.3 s): runs down from the top into the main clast
 MC = jag((BX + 30, -40.5, 60), (BX + 20, -40.5, 6), 9, 2.5, (1, 0, 0), 9) + jag((BX + 20, -40.5, 4), (BX + 12, -40.5, -40), 7, 2.5, (1, 0, 0), 10)[1:]
@@ -551,7 +562,7 @@ windows(MCR, [(T_CR0, c("sealed") + 0.3)])
 bake_scale(CL0, lambda t: (lambda s: (s, 0.45 * s, 0.85 * s))(1.0 - 0.75 * ease((t - c("dissolves")) / 1.3)))
 beads("BWater", MC, 14, 0.9, M_WATER, [(c("water3") - 0.1, c("that3"))], 16.0)
 beads("BCaWater", MC, 16, 0.95, M_CAWATER, [(c("that3"), c("grow") + 0.3)], 12.0)
-crystal_line("BMainXtal", MC, 46, c("crystals") - 0.2, c("sealed"), 1.5, seed=12)
+crystal_line("BMainXtal", MC, 72, c("crystals") - 0.2, c("sealed"), 2.2, seed=12)
 ring_burst("BSealRing", (BX + 20, -41, 5), [c("sealed") + 0.05], R0=4, R1=70, dur=0.7, m_=M_GOLDR)
 ring_burst("BClastRing", (BX + 20, -41, 5), [c("lump") + 0.05], R0=3, R1=30, dur=0.55, m_=M_REDRING)
 
@@ -559,16 +570,18 @@ ring_burst("BClastRing", (BX + 20, -41, 5), [c("lump") + 0.05], R0=3, R1=30, dur
 # (K) hot-mix trough at x = 4500 (16-20 s ingredients, 26.6-33.7 s quicklime heat)
 # =====================================================================================================
 KX = 4500
-backdrop("KBack", KX, y=2600, w=6000, h=2600, z0=-600)
 box("KGround", KX - 900, KX + 900, -400, 2000, -22, -20, M_SAND)
 for nm, b_ in (("KTF", (-130, 130, -70, -62, -20, 45)), ("KTB", (-130, 130, 62, 70, -20, 45)), ("KTL", (-130, -122, -70, 70, -20, 45)),
                ("KTR", (122, 130, -70, 70, -20, 45)), ("KTBot", (-130, 130, -70, 70, -20, -12))):
     box(nm, KX + b_[0], KX + b_[1], b_[2], b_[3], b_[4], b_[5], M_WOOD, bevel=0.8)
 MIX = box("KMix", KX - 122, KX + 122, -62, 62, -12, 28, M_MIX)
 KSTEAM = box("KSteamEmitter", KX - 110, KX + 110, -50, 50, 28.5, 29, M_MIX); KSTEAM.hide_render = False
-try: KSTEAM.visible_camera = False; KSTEAM.visible_shadow = False
-except Exception: pass
-fx.particles(KSTEAM, "dust", F(c("water2")), F(c("years2")), count=900)
+PM = fx.particles(KSTEAM, "dust", F(c("water2")), F(c("years2")), count=1400)
+try:
+    ps = PM.particle_system.settings; ps.particle_size = 2.2; ps.size_random = 0.7; ps.normal_factor = 35.0; ps.effector_weights.gravity = 0.0; ps.lifetime = 45
+    sm_ = bpy.data.materials.get("fx_dust"); bs_ = sm_.node_tree.nodes.get("Principled BSDF"); bs_.inputs["Base Color"].default_value = (0.9, 0.9, 0.92, 1)
+    bs_.inputs["Alpha"].default_value = 0.35; bs_.inputs["Emission Color"].default_value = (1, 0.8, 0.6, 1); bs_.inputs["Emission Strength"].default_value = 0.3
+except Exception as e: print("[fx] steam tune skipped", e)
 glow(B_MIX, [(0, 0.0), (c("water2") - 0.05, 0.0), (c("water2") + 0.8, 2.6), (c("heat") + 0.3, 3.2), (c("dissolved") + 0.4, 1.2), (c("years2") + 0.3, 0.0)])
 K_MIXCL = [sphere(f"KMixClast{k}", random.Random(k).uniform(2.5, 4.0), M_CLAST, (KX - 100 + 22 * k, -30 + 13 * (k % 4), 28.5), sub=1) for k in range(10)]
 for k, o in enumerate(K_MIXCL): o.scale = (1, 1, 0.55); windows(o, [(c("heat") - 0.2, DUR)])
@@ -588,7 +601,6 @@ for nm, t0, t1 in (("KPourA", c("water") - 0.1, c("ash") + 0.2), ("KPourB", c("w
     beads(nm, [(KX + 60, -10, 250), (KX + 55, -8, 120), (KX + 40, 0, 30)], 18, 1.6, M_WATER, [(t0, t1)], 260.0)
 # volcano far behind (generic silhouette), its crater glows on "Naples"
 VOL = cyl("KVolcano", 900, 650, (KX + 300, 2300, 300), M_VOLC, seg=40, r2=140)
-glow(B_VOLC, [(0, 0.0), (c("volcanic") - 0.1, 0.0), (c("volcanic") + 0.3, 1.0), (c("naples") + 0.6, 0.4)])
 VOLCAP = cyl("KVolcanoCap", 135, 8, (KX + 300, 2300, 626), emat("Crater", (1.0, 0.35, 0.08), 0.0)[0], seg=32)
 glow(bsdf_of(VOLCAP.data.materials[0]), [(0, 0.0), (c("volcanic") - 0.1, 0.0), (c("volcanic") + 0.3, 12.0), (c("inside2"), 4.0)])
 
@@ -609,7 +621,7 @@ LRA = crack("LCrackRedA", LCA, 0.65, M_REDC, c("lab") - 0.3, 0.5); windows(LRA, 
 LRB = crack("LCrackRedB", LCB, 0.65, M_REDC, c("lab") - 0.3, 0.5)
 beads("LWaterA", LCA + [(LX - 57, -20, -18)], 10, 0.9, M_WATER, [(c("cracked") - 0.1, c("weeks") + 0.1)], 18.0)
 beads("LWaterB", LCB + [(LX + 53, -20, -18)], 10, 0.9, M_WATER, [(c("cracked") - 0.1, c("in8"))], 18.0)
-crystal_line("LXtalA", LCA, 22, c("sealed2") - 0.3, c("weeks"), 1.1, seed=73)
+crystal_line("LXtalA", LCA, 24, c("sealed2") - 0.3, c("weeks"), 1.6, seed=73)
 ring_burst("LOkRing", (LX - 55, -20, 5), [c("weeks") + 0.05], R0=4, R1=45, dur=0.6, m_=M_GREENR)
 ring_burst("LBadRing", (LX + 55, -20, 5), [c("never2") + 0.05], R0=4, R1=45, dur=0.6, m_=M_REDRING)
 
@@ -644,27 +656,27 @@ SHOTS = [
     (c("decades") + 0.1, (MX - 230, -460, 110), (MX, -100, 40), 32),
     (c("stick") - 0.1, (MX - 120, -430, 60), (MX, -100, 40), 34),                           # open loop: what's inside?
     (c("inside") + 0.2, (MX - 60, -330, 50), (MX, -100, 40), 36),
-    (c("the3") - 0.1, (KX - 380, -560, 260), (KX, 100, 40), 26, "cut"),                     # recipe: trough + volcano
-    (c("ash") - 0.2, (KX - 220, -620, 200), (KX + 150, 800, 140), 26),
-    (c("naples") + 0.5, (KX - 160, -640, 180), (KX + 250, 1200, 220), 26),
+    (c("the3") - 0.1, (KX - 300, -430, 230), (KX, 0, 30), 28, "cut"),                     # recipe: trough + volcano
+    (c("ash") - 0.2, (KX - 220, -520, 170), (KX + 120, 600, 120), 26),
+    (c("naples") + 0.5, (KX - 170, -560, 160), (KX + 250, 1300, 240), 26),
     (c("inside2") - 0.15, (BX - 10, -240, 10), (BX + 10, -40, 0), 40, "cut"),               # the white lumps
     (c("in3") - 0.1, (BX + 10, -140, 6), (BX + 18, -40, 4), 50),
     (c("secret") + 0.3, (BX + 15, -120, 6), (BX + 20, -40, 5), 52),
-    (c("the5") - 0.1, (KX - 260, -330, 200), (KX, 0, 20), 30, "cut"),                       # hot mixing
-    (c("hot") - 0.2, (KX - 160, -260, 130), (KX, 0, 25), 32),
-    (c("that") - 0.1, (KX - 60, -200, 110), (KX, 0, 28), 36),
+    (c("the5") - 0.1, (KX - 230, -380, 240), (KX, 0, 25), 30, "cut"),                       # hot mixing
+    (c("hot") - 0.2, (KX - 170, -330, 190), (KX, 0, 30), 32),
+    (c("that") - 0.1, (KX - 90, -290, 160), (KX + 10, 0, 30), 34),
     (c("years2") - 0.15, (BX + 40, -220, 40), (BX + 25, -40, 25), 40, "cut"),               # crack runs into a lump
     (c("lump") - 0.2, (BX + 30, -110, 10), (BX + 20, -40, 6), 50),
     (c("water3") + 0.3, (BX + 26, -95, 8), (BX + 20, -40, 5), 54),
     (c("calciumrich") - 0.2, (BX + 10, -105, 12), (BX + 22, -40, 10), 52),
     (c("which2"), (BX + 30, -150, 20), (BX + 22, -40, 12), 46),
     (c("sealed") + 0.3, (BX + 40, -200, 26), (BX + 20, -40, 12), 42),
-    (c("in6") - 0.1, (LX - 20, -260, 40), (LX, 0, 5), 36, "cut"),                           # lab: with vs without quicklime
-    (c("samples2") - 0.1, (LX + 20, -240, 34), (LX + 15, 0, 5), 36),
-    (c("in8") - 0.15, (-260, -700, -150), (0, -150, -200), 30, "cut"),                      # in the sea: the pier's cut face underwater
-    (c("seawater2") - 0.2, (-150, -520, -180), (0, -150, -200), 32),
-    (c("new") - 0.1, (-60, -420, -200), (0, -150, -200), 36),
-    (c("together") + 0.2, (-20, -470, -190), (0, -150, -190), 32),
+    (c("in6") - 0.1, (LX - 20, -380, 50), (LX, 0, 5), 40, "cut"),                           # lab: with vs without quicklime
+    (c("samples2") - 0.1, (LX + 20, -340, 40), (LX + 10, 0, 5), 42),
+    (c("in8") - 0.15, (-420, -1000, -120), (0, -150, -200), 28, "cut"),                      # in the sea: the pier's cut face underwater
+    (c("seawater2") - 0.2, (-200, -640, -180), (0, -150, -200), 30),
+    (c("new") - 0.1, (-90, -520, -200), (0, -150, -200), 30),
+    (c("together") + 0.2, (-60, -560, -190), (0, -150, -190), 30),
     (c("modern3") - 0.15, (MX - 300, -520, 80), (MX, -100, 30), 30, "cut"),                 # modern wall hides steel
     (c("steel") - 0.2, (MX - 160, -380, 60), (MX - 20, -100, 40), 34),
     (c("rust") - 0.2, (MX - 60, -300, 60), (MX + 20, -100, 40), 36),
@@ -737,7 +749,7 @@ print("[fx] fluid not used: water here is beads seeping through a crack and a wa
 # ================= export =================
 AP = {"h_pier": (150, -150, 90), "h_sea": (-150, -152, -60), "h_xtal": (60, -152, -150), "h_soak": (-100, -152, -250),
       "m_wall": (MX + 150, -101, 120), "m_steel": (MX - 78, -92, 60), "m_rust": (MX - 26, -92, 20), "m_crack": (MX + 100, -101, 60),
-      "b_clast": (BX + 20, -42, 5), "b_crack": (BX + 27, -41, 40), "b_xtal": (BX + 16, -41, -20), "b_hook": (BX - 48, -41, 30), "b_agg": (BX - 75, -41, -35),
+      "b_clast": (BX + 20, -42, 5), "b_crack": (BX + 27, -41, 40), "b_xtal": (BX + 25, -41, 28), "b_hook": (BX - 48, -41, 30), "b_agg": (BX - 75, -41, -35),
       "k_lime": (KX - 60, -40, 32), "k_water": (KX + 55, -8, 140), "k_ash": (KX + 80, 30, 32), "k_volcano": (KX + 300, 2300, 640), "k_mix": (KX + 100, -62, 20),
       "l_with": (LX - 55, -18, 32), "l_without": (LX + 55, -18, 32)}
 anchors = {k: [] for k in AP}
