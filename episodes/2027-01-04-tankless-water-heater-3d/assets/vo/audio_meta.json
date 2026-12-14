@@ -1,0 +1,1444 @@
+{
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "modelId": "eleven_v4_turbo",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "A tankless water heater lights a fire every time you open a hot tap. Keep watching for the one thing that quietly kills it. No tank of hot water waiting. Just a cold box on the wall. Open the tap, and cold water rushes in past a small flow sensor. Once enough is moving, the board wakes up. A fan clears the chamber, an igniter sparks, and the gas valve opens. The burner roars to life, up to two hundred thousand BTUs an hour. That's several times the burner under a typical tank. Right above the flames, the water snakes through a copper coil called the heat exchanger. A few seconds later, it comes out hot. An outlet sensor reads the temperature, and the board turns the flame up or down to match. Close the tap, and the flame goes out. No tank losing heat all day. So what kills it? Hard water. It carries dissolved calcium, and when it gets hot, some comes out as rock-hard scale. It builds up right where it's hottest, inside those thin copper tubes. Layer by layer, the passages narrow. Less heat gets through, the coil runs hotter, and the unit can overheat and shut down. The fix: once a year, pump vinegar or descaler through the coil for about an hour, using the service valves underneath. In hard-water homes, maybe twice a year. Follow for more hidden parts of your home.",
+   "wav": "vo.wav",
+   "duration": 74.64,
+   "speechStart": 0,
+   "speechEnd": 74.72,
+   "words": [
+    {
+     "id": "w0",
+     "text": "A",
+     "start": 0,
+     "end": 0.08
+    },
+    {
+     "id": "w1",
+     "text": "tankless",
+     "start": 0.16,
+     "end": 0.52
+    },
+    {
+     "id": "w2",
+     "text": "water",
+     "start": 0.56,
+     "end": 0.688
+    },
+    {
+     "id": "w3",
+     "text": "heater",
+     "start": 0.688,
+     "end": 0.88
+    },
+    {
+     "id": "w4",
+     "text": "lights",
+     "start": 0.96,
+     "end": 1.36
+    },
+    {
+     "id": "w5",
+     "text": "a",
+     "start": 1.38,
+     "end": 1.4
+    },
+    {
+     "id": "w6",
+     "text": "fire",
+     "start": 1.42,
+     "end": 1.84
+    },
+    {
+     "id": "w7",
+     "text": "every",
+     "start": 1.9,
+     "end": 2.272
+    },
+    {
+     "id": "w8",
+     "text": "time",
+     "start": 2.304,
+     "end": 2.48
+    },
+    {
+     "id": "w9",
+     "text": "you",
+     "start": 2.52,
+     "end": 2.64
+    },
+    {
+     "id": "w10",
+     "text": "open",
+     "start": 2.72,
+     "end": 2.92
+    },
+    {
+     "id": "w11",
+     "text": "a",
+     "start": 2.95,
+     "end": 2.98
+    },
+    {
+     "id": "w12",
+     "text": "hot",
+     "start": 3.01,
+     "end": 3.12
+    },
+    {
+     "id": "w13",
+     "text": "tap.",
+     "start": 3.24,
+     "end": 3.52
+    },
+    {
+     "id": "w14",
+     "text": "Keep",
+     "start": 3.573,
+     "end": 4.16
+    },
+    {
+     "id": "w15",
+     "text": "watching",
+     "start": 4.18,
+     "end": 4.512
+    },
+    {
+     "id": "w16",
+     "text": "for",
+     "start": 4.56,
+     "end": 4.72
+    },
+    {
+     "id": "w17",
+     "text": "the",
+     "start": 4.8,
+     "end": 4.88
+    },
+    {
+     "id": "w18",
+     "text": "one",
+     "start": 4.96,
+     "end": 5.04
+    },
+    {
+     "id": "w19",
+     "text": "thing",
+     "start": 5.12,
+     "end": 5.552
+    },
+    {
+     "id": "w20",
+     "text": "that",
+     "start": 5.584,
+     "end": 5.8
+    },
+    {
+     "id": "w21",
+     "text": "quietly",
+     "start": 5.83,
+     "end": 6.192
+    },
+    {
+     "id": "w22",
+     "text": "kills",
+     "start": 6.256,
+     "end": 6.608
+    },
+    {
+     "id": "w23",
+     "text": "it.",
+     "start": 6.656,
+     "end": 6.8
+    },
+    {
+     "id": "w24",
+     "text": "No",
+     "start": 6.88,
+     "end": 7.04
+    },
+    {
+     "id": "w25",
+     "text": "tank",
+     "start": 7.44,
+     "end": 7.76
+    },
+    {
+     "id": "w26",
+     "text": "of",
+     "start": 7.8,
+     "end": 7.88
+    },
+    {
+     "id": "w27",
+     "text": "hot",
+     "start": 7.92,
+     "end": 8.08
+    },
+    {
+     "id": "w28",
+     "text": "water",
+     "start": 8.16,
+     "end": 8.368
+    },
+    {
+     "id": "w29",
+     "text": "waiting.",
+     "start": 8.416,
+     "end": 8.823
+    },
+    {
+     "id": "w30",
+     "text": "Just",
+     "start": 8.869,
+     "end": 9.28
+    },
+    {
+     "id": "w31",
+     "text": "a",
+     "start": 9.3,
+     "end": 9.32
+    },
+    {
+     "id": "w32",
+     "text": "cold",
+     "start": 9.34,
+     "end": 9.64
+    },
+    {
+     "id": "w33",
+     "text": "box",
+     "start": 9.67,
+     "end": 9.76
+    },
+    {
+     "id": "w34",
+     "text": "on",
+     "start": 9.88,
+     "end": 9.96
+    },
+    {
+     "id": "w35",
+     "text": "the",
+     "start": 10,
+     "end": 10.16
+    },
+    {
+     "id": "w36",
+     "text": "wall.",
+     "start": 10.2,
+     "end": 10.64
+    },
+    {
+     "id": "w37",
+     "text": "Open",
+     "start": 10.72,
+     "end": 11.04
+    },
+    {
+     "id": "w38",
+     "text": "the",
+     "start": 11.06,
+     "end": 11.12
+    },
+    {
+     "id": "w39",
+     "text": "tap,",
+     "start": 11.2,
+     "end": 11.44
+    },
+    {
+     "id": "w40",
+     "text": "and",
+     "start": 11.493,
+     "end": 11.64
+    },
+    {
+     "id": "w41",
+     "text": "cold",
+     "start": 11.68,
+     "end": 11.92
+    },
+    {
+     "id": "w42",
+     "text": "water",
+     "start": 11.98,
+     "end": 12.304
+    },
+    {
+     "id": "w43",
+     "text": "rushes",
+     "start": 12.368,
+     "end": 12.72
+    },
+    {
+     "id": "w44",
+     "text": "in",
+     "start": 12.76,
+     "end": 12.88
+    },
+    {
+     "id": "w45",
+     "text": "past",
+     "start": 12.96,
+     "end": 13.28
+    },
+    {
+     "id": "w46",
+     "text": "a",
+     "start": 13.32,
+     "end": 13.36
+    },
+    {
+     "id": "w47",
+     "text": "small",
+     "start": 13.4,
+     "end": 13.792
+    },
+    {
+     "id": "w48",
+     "text": "flow",
+     "start": 13.824,
+     "end": 14
+    },
+    {
+     "id": "w49",
+     "text": "sensor.",
+     "start": 14.04,
+     "end": 14.6
+    },
+    {
+     "id": "w50",
+     "text": "Once",
+     "start": 14.72,
+     "end": 15.04
+    },
+    {
+     "id": "w51",
+     "text": "enough",
+     "start": 15.08,
+     "end": 15.28
+    },
+    {
+     "id": "w52",
+     "text": "is",
+     "start": 15.32,
+     "end": 15.4
+    },
+    {
+     "id": "w53",
+     "text": "moving,",
+     "start": 15.44,
+     "end": 15.96
+    },
+    {
+     "id": "w54",
+     "text": "the",
+     "start": 16,
+     "end": 16.12
+    },
+    {
+     "id": "w55",
+     "text": "board",
+     "start": 16.16,
+     "end": 16.384
+    },
+    {
+     "id": "w56",
+     "text": "wakes",
+     "start": 16.408,
+     "end": 16.64
+    },
+    {
+     "id": "w57",
+     "text": "up.",
+     "start": 16.66,
+     "end": 16.72
+    },
+    {
+     "id": "w58",
+     "text": "A",
+     "start": 16.8,
+     "end": 17
+    },
+    {
+     "id": "w59",
+     "text": "fan",
+     "start": 17.2,
+     "end": 17.36
+    },
+    {
+     "id": "w60",
+     "text": "clears",
+     "start": 17.44,
+     "end": 17.824
+    },
+    {
+     "id": "w61",
+     "text": "the",
+     "start": 17.856,
+     "end": 17.96
+    },
+    {
+     "id": "w62",
+     "text": "chamber,",
+     "start": 18,
+     "end": 18.336
+    },
+    {
+     "id": "w63",
+     "text": "an",
+     "start": 18.384,
+     "end": 18.48
+    },
+    {
+     "id": "w64",
+     "text": "igniter",
+     "start": 18.72,
+     "end": 19.04
+    },
+    {
+     "id": "w65",
+     "text": "sparks,",
+     "start": 19.1,
+     "end": 19.54
+    },
+    {
+     "id": "w66",
+     "text": "and",
+     "start": 19.64,
+     "end": 19.867
+    },
+    {
+     "id": "w67",
+     "text": "the",
+     "start": 19.893,
+     "end": 19.92
+    },
+    {
+     "id": "w68",
+     "text": "gas",
+     "start": 20,
+     "end": 20.08
+    },
+    {
+     "id": "w69",
+     "text": "valve",
+     "start": 20.2,
+     "end": 20.453
+    },
+    {
+     "id": "w70",
+     "text": "opens.",
+     "start": 20.507,
+     "end": 21.28
+    },
+    {
+     "id": "w71",
+     "text": "The",
+     "start": 21.36,
+     "end": 21.573
+    },
+    {
+     "id": "w72",
+     "text": "burner",
+     "start": 21.627,
+     "end": 21.86
+    },
+    {
+     "id": "w73",
+     "text": "roars",
+     "start": 21.89,
+     "end": 22.28
+    },
+    {
+     "id": "w74",
+     "text": "to",
+     "start": 22.32,
+     "end": 22.427
+    },
+    {
+     "id": "w75",
+     "text": "life,",
+     "start": 22.48,
+     "end": 22.82
+    },
+    {
+     "id": "w76",
+     "text": "up",
+     "start": 22.92,
+     "end": 23.12
+    },
+    {
+     "id": "w77",
+     "text": "to",
+     "start": 23.147,
+     "end": 23.187
+    },
+    {
+     "id": "w78",
+     "text": "two",
+     "start": 23.2,
+     "end": 23.44
+    },
+    {
+     "id": "w79",
+     "text": "hundred",
+     "start": 23.52,
+     "end": 23.92
+    },
+    {
+     "id": "w80",
+     "text": "thousand",
+     "start": 23.96,
+     "end": 24.427
+    },
+    {
+     "id": "w81",
+     "text": "BTUs",
+     "start": 24.48,
+     "end": 24.88
+    },
+    {
+     "id": "w82",
+     "text": "an",
+     "start": 24.96,
+     "end": 25.08
+    },
+    {
+     "id": "w83",
+     "text": "hour.",
+     "start": 25.12,
+     "end": 25.5
+    },
+    {
+     "id": "w84",
+     "text": "That's",
+     "start": 25.64,
+     "end": 26.053
+    },
+    {
+     "id": "w85",
+     "text": "several",
+     "start": 26.067,
+     "end": 26.432
+    },
+    {
+     "id": "w86",
+     "text": "times",
+     "start": 26.464,
+     "end": 26.752
+    },
+    {
+     "id": "w87",
+     "text": "the",
+     "start": 26.784,
+     "end": 26.88
+    },
+    {
+     "id": "w88",
+     "text": "burner",
+     "start": 26.92,
+     "end": 27.14
+    },
+    {
+     "id": "w89",
+     "text": "under",
+     "start": 27.17,
+     "end": 27.376
+    },
+    {
+     "id": "w90",
+     "text": "a",
+     "start": 27.392,
+     "end": 27.408
+    },
+    {
+     "id": "w91",
+     "text": "typical",
+     "start": 27.424,
+     "end": 27.76
+    },
+    {
+     "id": "w92",
+     "text": "tank.",
+     "start": 27.82,
+     "end": 28.4
+    },
+    {
+     "id": "w93",
+     "text": "Right",
+     "start": 28.48,
+     "end": 28.736
+    },
+    {
+     "id": "w94",
+     "text": "above",
+     "start": 28.752,
+     "end": 28.928
+    },
+    {
+     "id": "w95",
+     "text": "the",
+     "start": 28.976,
+     "end": 29.12
+    },
+    {
+     "id": "w96",
+     "text": "flames,",
+     "start": 29.16,
+     "end": 29.46
+    },
+    {
+     "id": "w97",
+     "text": "the",
+     "start": 29.56,
+     "end": 29.8
+    },
+    {
+     "id": "w98",
+     "text": "water",
+     "start": 29.84,
+     "end": 30.112
+    },
+    {
+     "id": "w99",
+     "text": "snakes",
+     "start": 30.144,
+     "end": 30.4
+    },
+    {
+     "id": "w100",
+     "text": "through",
+     "start": 30.44,
+     "end": 30.674
+    },
+    {
+     "id": "w101",
+     "text": "a",
+     "start": 30.686,
+     "end": 30.697
+    },
+    {
+     "id": "w102",
+     "text": "copper",
+     "start": 30.709,
+     "end": 31.024
+    },
+    {
+     "id": "w103",
+     "text": "coil",
+     "start": 31.088,
+     "end": 31.44
+    },
+    {
+     "id": "w104",
+     "text": "called",
+     "start": 31.48,
+     "end": 31.733
+    },
+    {
+     "id": "w105",
+     "text": "the",
+     "start": 31.76,
+     "end": 31.84
+    },
+    {
+     "id": "w106",
+     "text": "heat",
+     "start": 31.92,
+     "end": 32.08
+    },
+    {
+     "id": "w107",
+     "text": "exchanger.",
+     "start": 32.1,
+     "end": 32.766
+    },
+    {
+     "id": "w108",
+     "text": "A",
+     "start": 32.857,
+     "end": 32.949
+    },
+    {
+     "id": "w109",
+     "text": "few",
+     "start": 33.04,
+     "end": 33.16
+    },
+    {
+     "id": "w110",
+     "text": "seconds",
+     "start": 33.2,
+     "end": 33.463
+    },
+    {
+     "id": "w111",
+     "text": "later,",
+     "start": 33.497,
+     "end": 33.872
+    },
+    {
+     "id": "w112",
+     "text": "it",
+     "start": 33.968,
+     "end": 34.16
+    },
+    {
+     "id": "w113",
+     "text": "comes",
+     "start": 34.187,
+     "end": 34.352
+    },
+    {
+     "id": "w114",
+     "text": "out",
+     "start": 34.384,
+     "end": 34.48
+    },
+    {
+     "id": "w115",
+     "text": "hot.",
+     "start": 34.56,
+     "end": 35.04
+    },
+    {
+     "id": "w116",
+     "text": "An",
+     "start": 35.147,
+     "end": 35.36
+    },
+    {
+     "id": "w117",
+     "text": "outlet",
+     "start": 35.413,
+     "end": 35.653
+    },
+    {
+     "id": "w118",
+     "text": "sensor",
+     "start": 35.68,
+     "end": 36.107
+    },
+    {
+     "id": "w119",
+     "text": "reads",
+     "start": 36.14,
+     "end": 36.384
+    },
+    {
+     "id": "w120",
+     "text": "the",
+     "start": 36.408,
+     "end": 36.48
+    },
+    {
+     "id": "w121",
+     "text": "temperature,",
+     "start": 36.52,
+     "end": 36.989
+    },
+    {
+     "id": "w122",
+     "text": "and",
+     "start": 37.033,
+     "end": 37.16
+    },
+    {
+     "id": "w123",
+     "text": "the",
+     "start": 37.2,
+     "end": 37.28
+    },
+    {
+     "id": "w124",
+     "text": "board",
+     "start": 37.36,
+     "end": 37.584
+    },
+    {
+     "id": "w125",
+     "text": "turns",
+     "start": 37.608,
+     "end": 37.8
+    },
+    {
+     "id": "w126",
+     "text": "the",
+     "start": 37.84,
+     "end": 37.96
+    },
+    {
+     "id": "w127",
+     "text": "flame",
+     "start": 38,
+     "end": 38.2
+    },
+    {
+     "id": "w128",
+     "text": "up",
+     "start": 38.24,
+     "end": 38.347
+    },
+    {
+     "id": "w129",
+     "text": "or",
+     "start": 38.4,
+     "end": 38.6
+    },
+    {
+     "id": "w130",
+     "text": "down",
+     "start": 38.72,
+     "end": 39.04
+    },
+    {
+     "id": "w131",
+     "text": "to",
+     "start": 39.08,
+     "end": 39.16
+    },
+    {
+     "id": "w132",
+     "text": "match.",
+     "start": 39.2,
+     "end": 39.616
+    },
+    {
+     "id": "w133",
+     "text": "Close",
+     "start": 39.744,
+     "end": 40.112
+    },
+    {
+     "id": "w134",
+     "text": "the",
+     "start": 40.144,
+     "end": 40.24
+    },
+    {
+     "id": "w135",
+     "text": "tap,",
+     "start": 40.32,
+     "end": 40.64
+    },
+    {
+     "id": "w136",
+     "text": "and",
+     "start": 40.72,
+     "end": 40.907
+    },
+    {
+     "id": "w137",
+     "text": "the",
+     "start": 40.933,
+     "end": 40.96
+    },
+    {
+     "id": "w138",
+     "text": "flame",
+     "start": 41,
+     "end": 41.16
+    },
+    {
+     "id": "w139",
+     "text": "goes",
+     "start": 41.2,
+     "end": 41.36
+    },
+    {
+     "id": "w140",
+     "text": "out.",
+     "start": 41.4,
+     "end": 41.6
+    },
+    {
+     "id": "w141",
+     "text": "No",
+     "start": 41.76,
+     "end": 42.08
+    },
+    {
+     "id": "w142",
+     "text": "tank",
+     "start": 42.12,
+     "end": 42.56
+    },
+    {
+     "id": "w143",
+     "text": "losing",
+     "start": 42.6,
+     "end": 42.933
+    },
+    {
+     "id": "w144",
+     "text": "heat",
+     "start": 42.96,
+     "end": 43.2
+    },
+    {
+     "id": "w145",
+     "text": "all",
+     "start": 43.24,
+     "end": 43.36
+    },
+    {
+     "id": "w146",
+     "text": "day.",
+     "start": 43.44,
+     "end": 44
+    },
+    {
+     "id": "w147",
+     "text": "So",
+     "start": 44.107,
+     "end": 44.32
+    },
+    {
+     "id": "w148",
+     "text": "what",
+     "start": 44.4,
+     "end": 44.96
+    },
+    {
+     "id": "w149",
+     "text": "kills",
+     "start": 44.98,
+     "end": 45.168
+    },
+    {
+     "id": "w150",
+     "text": "it?",
+     "start": 45.216,
+     "end": 45.36
+    },
+    {
+     "id": "w151",
+     "text": "Hard",
+     "start": 45.44,
+     "end": 46
+    },
+    {
+     "id": "w152",
+     "text": "water.",
+     "start": 46.06,
+     "end": 46.544
+    },
+    {
+     "id": "w153",
+     "text": "It",
+     "start": 46.656,
+     "end": 46.88
+    },
+    {
+     "id": "w154",
+     "text": "carries",
+     "start": 46.92,
+     "end": 47.28
+    },
+    {
+     "id": "w155",
+     "text": "dissolved",
+     "start": 47.32,
+     "end": 47.728
+    },
+    {
+     "id": "w156",
+     "text": "calcium,",
+     "start": 47.776,
+     "end": 48.24
+    },
+    {
+     "id": "w157",
+     "text": "and",
+     "start": 48.347,
+     "end": 48.6
+    },
+    {
+     "id": "w158",
+     "text": "when",
+     "start": 48.64,
+     "end": 48.76
+    },
+    {
+     "id": "w159",
+     "text": "it",
+     "start": 48.77,
+     "end": 48.79
+    },
+    {
+     "id": "w160",
+     "text": "gets",
+     "start": 48.8,
+     "end": 49
+    },
+    {
+     "id": "w161",
+     "text": "hot,",
+     "start": 49.03,
+     "end": 49.2
+    },
+    {
+     "id": "w162",
+     "text": "some",
+     "start": 49.36,
+     "end": 49.76
+    },
+    {
+     "id": "w163",
+     "text": "comes",
+     "start": 49.8,
+     "end": 50.032
+    },
+    {
+     "id": "w164",
+     "text": "out",
+     "start": 50.064,
+     "end": 50.16
+    },
+    {
+     "id": "w165",
+     "text": "as",
+     "start": 50.24,
+     "end": 50.347
+    },
+    {
+     "id": "w166",
+     "text": "rock-hard",
+     "start": 50.4,
+     "end": 51.024
+    },
+    {
+     "id": "w167",
+     "text": "scale.",
+     "start": 51.088,
+     "end": 51.648
+    },
+    {
+     "id": "w168",
+     "text": "It",
+     "start": 51.792,
+     "end": 52.08
+    },
+    {
+     "id": "w169",
+     "text": "builds",
+     "start": 52.133,
+     "end": 52.408
+    },
+    {
+     "id": "w170",
+     "text": "up",
+     "start": 52.432,
+     "end": 52.48
+    },
+    {
+     "id": "w171",
+     "text": "right",
+     "start": 52.52,
+     "end": 52.912
+    },
+    {
+     "id": "w172",
+     "text": "where",
+     "start": 52.944,
+     "end": 53.088
+    },
+    {
+     "id": "w173",
+     "text": "it's",
+     "start": 53.096,
+     "end": 53.2
+    },
+    {
+     "id": "w174",
+     "text": "hottest,",
+     "start": 53.24,
+     "end": 53.6
+    },
+    {
+     "id": "w175",
+     "text": "inside",
+     "start": 53.707,
+     "end": 54.133
+    },
+    {
+     "id": "w176",
+     "text": "those",
+     "start": 54.2,
+     "end": 54.592
+    },
+    {
+     "id": "w177",
+     "text": "thin",
+     "start": 54.624,
+     "end": 54.8
+    },
+    {
+     "id": "w178",
+     "text": "copper",
+     "start": 54.86,
+     "end": 55.184
+    },
+    {
+     "id": "w179",
+     "text": "tubes.",
+     "start": 55.248,
+     "end": 55.68
+    },
+    {
+     "id": "w180",
+     "text": "Layer",
+     "start": 55.84,
+     "end": 56.304
+    },
+    {
+     "id": "w181",
+     "text": "by",
+     "start": 56.304,
+     "end": 56.304
+    },
+    {
+     "id": "w182",
+     "text": "layer,",
+     "start": 56.304,
+     "end": 56.64
+    },
+    {
+     "id": "w183",
+     "text": "the",
+     "start": 56.68,
+     "end": 56.864
+    },
+    {
+     "id": "w184",
+     "text": "passages",
+     "start": 56.928,
+     "end": 57.28
+    },
+    {
+     "id": "w185",
+     "text": "narrow.",
+     "start": 57.36,
+     "end": 57.92
+    },
+    {
+     "id": "w186",
+     "text": "Less",
+     "start": 58,
+     "end": 58.448
+    },
+    {
+     "id": "w187",
+     "text": "heat",
+     "start": 58.56,
+     "end": 58.72
+    },
+    {
+     "id": "w188",
+     "text": "gets",
+     "start": 58.76,
+     "end": 58.96
+    },
+    {
+     "id": "w189",
+     "text": "through,",
+     "start": 59,
+     "end": 59.429
+    },
+    {
+     "id": "w190",
+     "text": "the",
+     "start": 59.497,
+     "end": 59.703
+    },
+    {
+     "id": "w191",
+     "text": "coil",
+     "start": 59.771,
+     "end": 59.902
+    },
+    {
+     "id": "w192",
+     "text": "runs",
+     "start": 59.911,
+     "end": 60.12
+    },
+    {
+     "id": "w193",
+     "text": "hotter,",
+     "start": 60.18,
+     "end": 60.64
+    },
+    {
+     "id": "w194",
+     "text": "and",
+     "start": 60.667,
+     "end": 60.827
+    },
+    {
+     "id": "w195",
+     "text": "the",
+     "start": 60.933,
+     "end": 61.12
+    },
+    {
+     "id": "w196",
+     "text": "unit",
+     "start": 61.147,
+     "end": 61.307
+    },
+    {
+     "id": "w197",
+     "text": "can",
+     "start": 61.333,
+     "end": 61.48
+    },
+    {
+     "id": "w198",
+     "text": "overheat",
+     "start": 61.52,
+     "end": 61.98
+    },
+    {
+     "id": "w199",
+     "text": "and",
+     "start": 62.04,
+     "end": 62.24
+    },
+    {
+     "id": "w200",
+     "text": "shut",
+     "start": 62.32,
+     "end": 62.587
+    },
+    {
+     "id": "w201",
+     "text": "down.",
+     "start": 62.613,
+     "end": 62.88
+    },
+    {
+     "id": "w202",
+     "text": "The",
+     "start": 62.96,
+     "end": 63.5
+    },
+    {
+     "id": "w203",
+     "text": "fix:",
+     "start": 63.59,
+     "end": 63.804
+    },
+    {
+     "id": "w204",
+     "text": "once",
+     "start": 63.822,
+     "end": 64.44
+    },
+    {
+     "id": "w205",
+     "text": "a",
+     "start": 64.56,
+     "end": 64.6
+    },
+    {
+     "id": "w206",
+     "text": "year,",
+     "start": 64.64,
+     "end": 64.88
+    },
+    {
+     "id": "w207",
+     "text": "pump",
+     "start": 64.96,
+     "end": 65.31
+    },
+    {
+     "id": "w208",
+     "text": "vinegar",
+     "start": 65.36,
+     "end": 65.68
+    },
+    {
+     "id": "w209",
+     "text": "or",
+     "start": 65.72,
+     "end": 65.8
+    },
+    {
+     "id": "w210",
+     "text": "descaler",
+     "start": 65.84,
+     "end": 66.4
+    },
+    {
+     "id": "w211",
+     "text": "through",
+     "start": 66.48,
+     "end": 66.96
+    },
+    {
+     "id": "w212",
+     "text": "the",
+     "start": 66.971,
+     "end": 67.006
+    },
+    {
+     "id": "w213",
+     "text": "coil",
+     "start": 67.017,
+     "end": 67.147
+    },
+    {
+     "id": "w214",
+     "text": "for",
+     "start": 67.173,
+     "end": 67.4
+    },
+    {
+     "id": "w215",
+     "text": "about",
+     "start": 67.44,
+     "end": 67.587
+    },
+    {
+     "id": "w216",
+     "text": "an",
+     "start": 67.6,
+     "end": 67.728
+    },
+    {
+     "id": "w217",
+     "text": "hour,",
+     "start": 67.776,
+     "end": 68.04
+    },
+    {
+     "id": "w218",
+     "text": "using",
+     "start": 68.08,
+     "end": 68.56
+    },
+    {
+     "id": "w219",
+     "text": "the",
+     "start": 68.6,
+     "end": 68.704
+    },
+    {
+     "id": "w220",
+     "text": "service",
+     "start": 68.736,
+     "end": 69.28
+    },
+    {
+     "id": "w221",
+     "text": "valves",
+     "start": 69.36,
+     "end": 69.52
+    },
+    {
+     "id": "w222",
+     "text": "underneath.",
+     "start": 69.6,
+     "end": 70.427
+    },
+    {
+     "id": "w223",
+     "text": "In",
+     "start": 70.453,
+     "end": 70.48
+    },
+    {
+     "id": "w224",
+     "text": "hard-water",
+     "start": 70.56,
+     "end": 70.96
+    },
+    {
+     "id": "w225",
+     "text": "homes,",
+     "start": 71.04,
+     "end": 71.6
+    },
+    {
+     "id": "w226",
+     "text": "maybe",
+     "start": 71.68,
+     "end": 71.76
+    },
+    {
+     "id": "w227",
+     "text": "twice",
+     "start": 71.84,
+     "end": 72
+    },
+    {
+     "id": "w228",
+     "text": "a",
+     "start": 72.08,
+     "end": 72.16
+    },
+    {
+     "id": "w229",
+     "text": "year.",
+     "start": 72.44,
+     "end": 72.76
+    },
+    {
+     "id": "w230",
+     "text": "Follow",
+     "start": 72.8,
+     "end": 73.04
+    },
+    {
+     "id": "w231",
+     "text": "for",
+     "start": 73.12,
+     "end": 73.28
+    },
+    {
+     "id": "w232",
+     "text": "more",
+     "start": 73.4,
+     "end": 73.52
+    },
+    {
+     "id": "w233",
+     "text": "hidden",
+     "start": 73.64,
+     "end": 73.76
+    },
+    {
+     "id": "w234",
+     "text": "parts",
+     "start": 73.88,
+     "end": 74
+    },
+    {
+     "id": "w235",
+     "text": "of",
+     "start": 74.04,
+     "end": 74.08
+    },
+    {
+     "id": "w236",
+     "text": "your",
+     "start": 74.16,
+     "end": 74.24
+    },
+    {
+     "id": "w237",
+     "text": "home.",
+     "start": 74.36,
+     "end": 74.72
+    }
+   ]
+  }
+ ]
+}
