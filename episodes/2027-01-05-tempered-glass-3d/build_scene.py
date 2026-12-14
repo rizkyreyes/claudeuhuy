@@ -610,7 +610,7 @@ print("[fx] fluid not used: no liquid in this story (shower water would only hid
 # ---------- export cues (hero_from_scene.py stops here) ----------
 # ================= export =================
 AP = {"r_door": (76, -1, 150), "r_hinge": (-36, -3, 160), "r_chip": (76.8, -1, 101), "r_edge": (76, -1, 60),
-      "t_skin": (TX + 120, -41, 30), "t_core": (TX - 120, -41, 0), "t_scratch": (TX + 60, -41, 30), "n_nis": (NX + 30, -62, 30), "n_core": (NX - 150, -61, 0)}
+      "t_skin": (TX + 60, -41, 28), "t_core": (TX - 60, -41, 0), "t_scratch": (TX + 60, -41, 30), "n_nis": (NX + 30, -62, 30), "n_core": (NX - 150, -61, 0)}
 anchors = {k: [] for k in AP}
 for fr in range(1, FRAMES + 1):
     scene.frame_set(fr)
