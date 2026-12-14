@@ -15,9 +15,9 @@ Rizky pastes the bio and pins by hand. The morning run refreshes the pin list ea
   3D cutaway animations of how things really work and how they're built: bridges, tunnels, elevators, locks, fridges and more. A new CUTAWAY episode every day.
   ```
 
-## Pin these (refreshed 30 Nov 2026, views from Buffer, posts since 5 Oct)
+## Pin these (refreshed 14 Dec 2026, views from Buffer; TikTok + YouTube checked for posts since 28 Nov, Instagram not in Buffer any more so unchanged)
 | Platform | Pin 1 | Pin 2 | Pin 3 |
 |---|---|---|---|
-| TikTok | Septic tank (67.6k) | Door lock / keys (21.1k) | P-trap under the sink (9.3k) |
+| TikTok | Shower drain trap (107k) | Septic tank (67.6k) | Radon pipe (39.6k) |
 | Instagram | Roman aqueduct (2.2k) | Septic tank (2.2k) | Rice cooker cup (2.1k) |
 | YouTube (Shorts can't be pinned; put them in a "CUTAWAY" playlist, top of the channel page) | Bridge pillars (6.3k) | Airport runway layers (5.0k) | Roman aqueduct (3.8k) |
