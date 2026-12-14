@@ -1854,3 +1854,11 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - fx: hdri interior, glare, particles (igniter sparks), rigid (10 scale flakes, baked), scatter (floor grit), Cycles. Mantaflow not used (explained in build log). Extensions not installed in the cloud (only warnings). Shake only 0-1.3 s on the real-world hook.
 - timeline.js: all C./EV. names exist; 0 labels skipped, 0 text layers outside the safe box; 49 captions dropped as title duplicates. ambientcg.com blocked -> scale crust uses Poly Haven rough_plaster_03.
 - Laptop: render.sh final, assemble, Flow covers A/B/C (A suggested), check titles fit 2 lines in the filmstrip.
+
+## 2026-12-14 (cloud prep, same run) frost-heave-footing-3d (3d-109, Tue 5 Jan AM)
+- Research: Nexlev youtube_search (shorts US) + watch REF SngzEybgWFo (423K, talking-head tip; demand proof only); vidIQ keyword research "frost line" (< 750/mo) + 2 title scores (91/83). Facts via search-result text (NRC CBD 26, Wikipedia/Taber, IRC R403.1.4, MN Rules 1303.1600); see sources.txt.
+- VO: one take, 229 words, 1,268 characters, 76.48 s -> whisper retime (new helper pipeline3d/bin/retime-whisper.py) -> 25 pauses capped -> 72.86 s (originals *.orig). No second take. ElevenLabs left after: ~5,560 characters.
+- Blender CPU stills fixed after looking: footings hidden inside the soil block (cut plane moved to y = 0, structure in front by 0.6 cm), coplanar faces rendered black, soil had no hole for the footing (upper soil split around it so the thaw gap + clods read), flat beige soil (Poly Haven brown_mud_02), frost slab too opaque, G framing too tight, water table glowing.
+- fx: hdri forest + sun, glare, particles (snow), rigid (9 clods, baked), scatter (snow lumps), Cycles; Mantaflow not used (explained). Camera shake extension missing in the cloud (laptop adds it, 0-2 s, hook only).
+- timeline.js: all C./EV. names exist; 0 labels skipped after moving 2 anchors on screen; 0 text outside the safe box.
+- Laptop: render.sh final, assemble, Flow covers A/B/C (A suggested).
