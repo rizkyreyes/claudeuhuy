@@ -140,7 +140,7 @@ sound("treefall", EV.tree_fall, 0.6); sound("swell", C.swells3, 0.4); sound("cre
 sound("slide", C.barrier - 0.1, 0.45);
 [0, 0.6, 1.1, 1.7].forEach(d => sound("drip", C.evenly + 0.2 + d, 0.3));
 // B1 hook (claim on frame 0)
-show(text("CRACKS YOUR\nHOUSE", 540, H, 980, 300, 132, WHITE), 0.0, C.without - 0.1, "slam", "impact");
+show(text("CRACKS YOUR\nHOUSE", 540, H, 980, 300, 104, WHITE), 0.0, C.without - 0.1, "slam", "impact");
 show(text("WITHOUT\nTOUCHING IT", 540, H, 980, 300, 120, RED), C.without - 0.05, C.it2 - 0.1, "pop", "deny");
 tracked("ROOTS", "roots", 0.5, C.ever - 0.1, -110, 160, GOLD, "tick");
 tracked("NOT TOUCHING", "gap", C.ever, C.it2 - 0.1, 110, 160, CYAN, "tick");
@@ -175,7 +175,7 @@ show(text("TEARS\nTHE WALL", 540, H, 980, 300, 140, RED), C.tears - 0.05, C.crac
 show(text("AROUND DOORS\n+ WINDOWS", 540, H, 980, 300, 108, WHITE), C.around - 0.05, C.often - 0.1, "pop", "pop");
 show(text("DIAGONAL", 540, TOP_Y, 980, 220, 132, GOLD), C.diagonal - 0.05, C.and6 - 0.1, "slam", null);
 show(text("WIDER AT\nTHE TOP", 540, H, 980, 300, 124, GOLD), C.wider - 0.05, C.in2 - 0.1, "pop", "ping");
-show(text("FOLLOWS THE\nMORTAR", 540, H, 980, 300, 120, GOLD), C.follow - 0.05, C.when - 0.1, "pop", null);
+show(text("FOLLOWS THE\nMORTAR", 540, H, 980, 300, 100, GOLD), C.follow - 0.05, C.when - 0.1, "pop", null);
 tracked("CRACK", "crack", C.cracks + 0.1, C.wider - 0.1, 110, -150, RED, "tick");
 tracked("MORTAR", "mortar", C.mortar - 0.1, C.when - 0.1, -110, -140, WHITE, "tick");
 // B9 the seasons
@@ -184,7 +184,7 @@ show(text("CLAY SWELLS", 540, TOP_Y, 980, 220, 124, CYAN), C.the13 - 0.05, C.and
 show(text("THE CRACK\nCAN CLOSE", 540, H, 980, 300, 116, CYAN), C.and7 - 0.05, C.until - 0.1, "pop", null);
 show(text("UNTIL NEXT\nSUMMER", 540, H, 980, 300, 120, GOLD), C.until - 0.05, C.roots4 - 0.1, "slam", "deny");
 // B10 roots and footings
-show(text("RARELY THROUGH A\nSOUND FOOTING", 540, H, 980, 300, 92, RED), C.rarely - 0.1, C.they3 - 0.1, "pop", "deny");
+show(text("RARELY THROUGH A\nSOUND FOOTING", 540, H, 980, 300, 78, RED), C.rarely - 0.1, C.they3 - 0.1, "pop", "deny");
 show(text("THEY GROW\nALONG IT", 540, H, 980, 300, 120, GOLD), C.they3 - 0.05, C.the15 - 0.1, "pop", "ping");
 tracked("FOOTING", "footing_r", C.roots4 + 0.2, C.the15 - 0.1, 110, -160, WHITE, null);
 tracked("ROOT", "root_r", C.grow, C.the15 - 0.1, 110, 150, GOLD, null);
