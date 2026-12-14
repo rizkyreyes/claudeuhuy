@@ -1,0 +1,29 @@
+# tankless-water-heater-3d (3d-108): claim -> source (checked 14 Dec 2026, cloud; WebFetch was blocked for energy.gov / navieninc.com / noritz.com in this session, so claims were checked via search-result text of these pages)
+
+Tankless (demand-type) heaters heat water only as it is needed; no stored tank, so no standby heat loss ("No tank losing heat all day")
+  -> https://www.energy.gov/energysaver/tankless-or-demand-type-water-heaters  (US DOE Energy Saver)
+  -> https://www.energystar.gov/products/whole_home_tankless_gas_water_heaters/how-it-works
+Start sequence: cold water passes a flow sensor; once a minimum flow is reached the control board starts the fan (purge/draft), the igniter sparks, the gas valve opens, a flame sensor confirms; burner heats the heat exchanger the water passes through; shuts down when flow stops, fan runs on to clear exhaust
+  -> https://www.rheem.com/water-heating/articles/the-inner-workings-of-a-tankless-creating-continuous-hot-water/  (Rheem; flow sensor activates ~0.4 gpm)
+  -> https://www.finehomebuilding.com/project-guides/plumbing/tankless-water-heater  (standby below ~0.5 gpm)
+  -> https://basc.pnnl.gov/resource-guides/gas-fired-tankless-water-heaters  (PNNL Building America: burner, fan, heat exchanger)
+  NOTE: the exact minimum flow varies by model (0.4-0.6 gpm in sources) -> script says only "once enough is moving", no number.
+Outlet temperature sensor + modulating burner (flame up/down to hold the set temperature)
+  -> Rheem article above; https://www.achrnews.com/articles/165754-how-tankless-water-heaters-work
+Burner input "up to 200,000 BTU an hour"; "several times the burner under a typical tank"
+  -> https://www.greenbuildingadvisor.com/article/storage-vs-tankless-water-heaters  (typical tank burners 30,000-50,000 Btu/h; tankless 120,000-200,000 Btu/h)
+  -> https://pmmag.com/articles/101732-tank-vs-tankless-water-heating-whats-the-right-choice  (~40,000 vs up to ~200,000 Btu/h)
+  NOTE: "five times" dropped (true only for 40k vs 200k); "several times" covers 2.4x-6.7x.
+Copper coil heat exchanger above the flames (finned copper tube); condensing models add a second exchanger (not mentioned in the VO)
+  -> PNNL guide above; Rheem article above
+Hard water: dissolved calcium; heating makes calcium carbonate come out as scale (less soluble hot / CO2 driven off)
+  -> https://www.sciencelearn.org.nz/resources/carbonate-chemistry ; https://uh.edu/~jbutler/kunming/carbonates.html
+Scale builds inside the heat exchanger, reduces heat transfer / efficiency, exchanger works harder and can overheat; units throw codes / shut down
+  -> https://pmmag.com/articles/102492-preventing-scale-damage-in-tankless-water-heaters
+  -> https://noritz.com/understanding-scale-deposits-in-your-tankless-water-heater  (Noritz: scale detection from loss of heat transfer)
+  -> REF Short cLkj4agvhAQ (1M views): "Tankless water heaters and hard water don't mix", scale blocking the hot outlet (format/proof only)
+Fix: descale at least once a year, more often with hard water: circulate vinegar or descaling solution ~45 min (Navien) / ~1 hour (Noritz) through the isolation (service) valves, then flush with fresh water
+  -> https://www.navieninc.com/blog/notice/how-to-descale-tankless-water-heaters
+  -> https://noritz.com/post/how-to-descale-a-noritz-tankless-water-heater
+  -> https://finehomebuilding.com/2018/11/20/tankless-water-heater-maintenance  ("every 6 months" in very hard water appears in several guides -> VO says "maybe twice a year")
+Dropped: efficiency % (energy.gov pages disagree: 24-34 % vs 8-14 %), warranty claims (manufacturer-specific, unverified), electric tankless specifics.
