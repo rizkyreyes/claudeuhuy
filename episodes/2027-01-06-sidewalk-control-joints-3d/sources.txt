@@ -1,0 +1,22 @@
+# sidewalk-control-joints-3d (3d-113): claim -> source (checked 14 Dec 2026, cloud; via search-result text, WebFetch blocked for cement.org / concretenetwork.com)
+
+Concrete changes volume (shrinks) as it dries and hardens; restrained shrinkage builds tensile stress until the slab cracks at a weak point; cracking can't be fully prevented, so joints decide where
+  -> Portland Cement Association / The Cement Association, "Contraction/Control Joints" https://www.cement.org/learn/concrete-technology/concrete-construction/contraction-control-joints-in-concrete-flatwork
+  -> BRANZ "Concrete slabs and control joints" https://www.branz.co.nz/design-build/articles/concrete-slabs-and-control-joints-2
+"Mixed with more water than it really needs" / extra water dries out -> shrinks: water not chemically bound in hydration (evaporable water) is a principal source of drying shrinkage
+  -> STRUCTURE magazine "From Experience" https://structuremag.org/wp-content/uploads/2014/09/D-From-Experience-final1.pdf
+The ground holds it back (restraint: subgrade friction) -> pulled apart from the inside (tension)
+  -> PCA page above ("if that movement is restrained ... tensile stress"); STRUCTURE above ("When shrinkage movements are restrained, then concrete will crack")
+"Only about a tenth as strong when you stretch it": tensile strength 8-12 % of compressive strength
+  -> PCA (cited in search text, cement.org)
+Random cracks: uncontrolled cracks wander / zigzag across the slab (trip hazard + water entry = consequence, general)
+  -> PCA page above; JLC "Joints in concrete slabs" https://www.jlconline.com/how-to/foundations/joints-in-concrete-slabs_o
+Grooves cut about a quarter of the slab thickness (ACI 332-20 allows 1/5 for tooled/early-entry; conventional saw cut 1/4) -> weakened plane; the crack forms below the finished surface at the bottom of the joint
+  -> PCA page above; ACI webinar https://concrete.org/portals/0/files/pdf/webinars/ws_F19_Hult.pdf ; Newfoundland & Labrador MI Standard Drawing 04110 Concrete Joint Notes https://www.gov.nl.ca/ti/files/MI-Standard-Drawings-04110-Concrete-Joint-Notes-2023-April.pdf
+Spacing: joint spacing in feet about 2-3 x slab thickness in inches -> 4-in slab: about 8-12 ft ("roughly")
+  -> KB Engineering / For Construction Pros https://www.forconstructionpros.com/concrete/slabs-and-flatwork/article/20999043/kb-engineering-llc-concrete-contraction-joints-essential-design-rules ; theconstructor.org https://theconstructor.org/concrete/control-joints-cut-concrete/28814/ (sources vary; also 24-30 x thickness = 8-10 ft for 4 in, consistent)
+Panels close to square, length:width max 1.5:1; long narrow panels most at risk of cracking
+  -> PCA page above; STRUCTURE / For Construction Pros "Controlling Cracks in Slabs with Unusual Panel Geometries" https://www.forconstructionpros.com/concrete/article/11264268/control-concrete-slab-cracks-expert-panel-geometry-tips
+Timing: saw cut within hours (one standard: within 6-18 h); cracks that form before sawing make the sawed joint ineffective
+  -> Newfoundland MI 04110 above; PCA page above ("any cracks that occur before the concrete is sawed will render the sawed joint ineffective")
+Dropped: thermal expansion/contraction claims, exact shrinkage per foot (no clean source found).
