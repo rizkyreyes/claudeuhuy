@@ -1323,6 +1323,7 @@ if "--no-rigid-bake" in ARGS: print("[fx] bake_rigid deferred")
 else: fx.bake_rigid(max(1, F(T_LEAF) - 6), min(FRAMES, F(cue("ground2") + 0.2)))
 print("[fx] fluid not used: water stays inside a 4 in pipe and a small emitter (beads + the filling segments read better than a liquid sim); spray = particles")
 
+# ---------- export cues (hero_from_scene.py stops here) ----------
 # ================= export =================
 AP = {"gutter": (-74, -2, 300), "downspout": (XD - 4, -2, 70), "downspout_hi": (XD - 4, -2, 215), "wall": (XW0 + 12, -2, -120), "foundation": (12, -2, -190),
       "crack": (XW1 + 2, -2, -186), "basement": (250, -2, -180), "soil": (-70, -2, -90), "splash": (-36, -3, 4),
