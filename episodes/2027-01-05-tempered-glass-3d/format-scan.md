@@ -1,0 +1,7 @@
+# Format scan: tempered-glass-3d (3d-111), Nexlev + vidIQ (14 Dec 2026, cloud)
+
+**Demand (Nexlev youtube_search, shorts, US, by views):** "Glass Shower Door Shatters During Installation || ViralHog" 2.6M (fJroc750X40), "Why Tempered Glass Instantly Explodes" 719K (UtSAieNaCos), "Glass Shower Door Shatters, while my sister took a shower" 178K, "This glass can randomly explode…" 34K, "This Shower Door Exploded On Its Own" 22K, "Why Does Tempered Glass Break So Easily?" 21K; ~15 "Why shower doors explode by themselves" explainers at 0.7-7.7K (talking heads / stock, no 3D of the stress inside).
+**REF (pattern, from titles + the run outliers; no extra watch spent):** the 2.6M/178K hits are real "it just exploded" moments = the stake; the 719K explainer leads with the explosion then the why. We open on our own Blender shatter (no footage reused).
+**Run outliers (state/outliers-2026-12-14-run.md):** transparent cutaway + "what's really happening inside" breaks out; stake-first first frame.
+**Applied element:** shatter in the first 2 s (the viral moment), claim hook "already fighting itself" + open loop ("the one spot you should check on yours"), then the make-it process (heat -> air quench) as an edge-on 3D section with compression/tension arrows nobody else shows, the let-go, the two triggers (NiS speck, edge chip) and the loop closes on edges + hinges. 75.5 s VO (> 60 s rule).
+**vidIQ:** keyword research skipped for this episode (budget: 2 title scores used instead).

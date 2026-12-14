@@ -1,0 +1,18 @@
+# tempered-glass-3d (3d-111): claim -> source (checked 14 Dec 2026, cloud; via search-result text, WebFetch blocked for most hosts)
+
+Shower doors use tempered (safety) glass; made by heating near the softening point (~620-700 C) then quenching with air jets; surface cools/sets first, the interior cools later and pulls the surface into compression, the middle stays in tension
+  -> https://www.bdcnetwork.com/home/article/55147820/12-facts-about-heat-treated-glass-why-stronger-isnt-always-better
+  -> US patents on glass tempering/quench (e.g. US 4285716, US 6881485 via image-ppubs.uspto.gov) for furnace temperatures and stress profile
+"About four times stronger than regular glass"
+  -> ASTM C1048 ("fully tempered glass approximately four times as strong as annealed glass of the same thickness"; surface compression >= 10,000 psi), https://cdn.standards.iteh.ai/samples/33245/c8d2f86d59214c989c522fb30bb89576/ASTM-C1048-04.pdf
+Surface compression keeps small surface flaws from opening; if a flaw reaches the tension core the stored energy releases and the whole pane breaks at once into small, relatively blunt pieces (not long sharp shards)
+  -> NREL report https://nrel.gov/docs/fy25osti/91695.pdf (highly branched cracks, small pieces); bdcnetwork above
+Nickel sulfide inclusions: tiny particles from manufacturing that can expand over time (phase change) and break tempered glass with no load, even years later; critical ones ~55 micrometres and up in the middle of the glass ("smaller than a grain of sand")
+  -> https://en.wikipedia.org/wiki/Nickel_sulfide_inclusion ; Pilkington technical bulletin ATS-165 https://www.pilkington.com/-/media/pilkington/site-content/usa/window-manufacturers/technical-bulletins/ats165spontaneousbreakage20130114.pdf ; Springer Glass Struct. Eng. 10.1007/s40940-018-0083-8
+Heat-soak testing at the factory weeds out most NiS-prone panes (breakage "under control" in facades; not 100 %)
+  -> Springer paper above; EN 14179-1 heat-soak standard (cited there)
+Edge damage: chips from bumps or improper installation / glass pressing on hinges or frame can make tempered shower doors break later; check edges and hinge alignment; a pro should handle a chipped panel
+  -> https://www.homeserve.com/blog/home-improvement/exploding-shower-doors ; https://wlos.com/news/offbeat/reasons-behind-why-shower-glass-doors-explode-and-how-to-stop-it-11-17-2017 ; https://www.housedigest.com/2100479/exploding-glass-shower-door-what-to-know
+  NOTE: sources disagree on how often NiS vs edge damage is the cause -> VO says "Sometimes ... Other times", no ranking, no ER-visit numbers (figures differ: 500/yr vs 2,000 in 5 yr).
+Dropped: ER-visit counts, "cubes", exact furnace temperature, thermal-stress claims.
+Visual note: the glass section and the NiS speck are enormously magnified and not to scale.

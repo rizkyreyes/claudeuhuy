@@ -1862,3 +1862,11 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - fx: hdri forest + sun, glare, particles (snow), rigid (9 clods, baked), scatter (snow lumps), Cycles; Mantaflow not used (explained). Camera shake extension missing in the cloud (laptop adds it, 0-2 s, hook only).
 - timeline.js: all C./EV. names exist; 0 labels skipped after moving 2 anchors on screen; 0 text outside the safe box.
 - Laptop: render.sh final, assemble, Flow covers A/B/C (A suggested).
+
+## 2026-12-14 (cloud prep, same run) tempered-glass-3d (3d-111, Tue 5 Jan PM)
+- Research: Nexlev youtube_search (shorts US: 2.6M / 719K / 178K demand); vidIQ 2 title scores (92/89); no keyword research (budget). Facts via search-result text (ASTM C1048, Pilkington, NREL, Springer, Wikipedia NiS, consumer sources for edge damage); sources disagree on NiS-vs-edge share -> no ranking in the VO.
+- VO: one take, 242 words, 1,343 characters, 81.52 s -> whisper retime -> 24 pauses capped (0.20/0.30 s) -> 75.50 s. No second take.
+- Blender CPU stills fixed after looking: floor texture read as hay (now tile), the let-go force field threw pieces out of frame (replaced by a small outward kinematic kick), crack web partial (scaled about the world origin), NiS set dark + covered by the oven plane (emission up, oven glow moved behind).
+- fx: hdri interior, glare, particles (glass dust), rigid (360 door pieces + 160 slab pieces, one bake ~2 min CPU), Cycles. Scatter NOT used (clean shower, nothing to scatter), Mantaflow not used (no liquid). Shake skipped in the cloud (laptop: 1.6-2.6 s shatter + 64.3 s bump, both real-world shots).
+- timeline.js: all C./EV. names exist; 0 labels skipped after moving 2 anchors; 0 text outside the safe box.
+- Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested).
