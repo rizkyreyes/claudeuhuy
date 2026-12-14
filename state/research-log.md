@@ -386,3 +386,9 @@
 - vidIQ (1,088 credits at start, ~1,043 after): `vidiq_outliers` Shorts this month "how it works 3d animation home systems" + `vidiq_instagram_tiktok_outlier_search` (3D home-system cutaways, US) -> state/outliers-2026-12-14-run.md; `vidiq_keyword_research` "tankless water heater" (64K/mo, US 43K) and "frost line" (< 750/mo); `vidiq_score_title` x6 (tankless 92/92, frost 91/83, glass 92/89); `vidiq_get_images` REF thumbnails (free).
 - Nexlev: `youtube_search` shorts US by views for tankless (REF cLkj4agvhAQ 1.0M), frost heave (SngzEybgWFo 423K), shower door / tempered glass (fJroc750X40 2.6M, UtSAieNaCos 719K); `watch_youtube_video_and_ask` on cLkj4agvhAQ and SngzEybgWFo.
 - WebFetch blocked for energy.gov, navieninc.com, noritz.com, ambientcg.com (session network policy): facts checked from WebSearch result text; ambientCG textures swapped for Poly Haven.
+
+## 2026-12-14 (cloud prep run, 18:48 UTC trigger) sidewalk-control-joints-3d
+- Reused run outliers state/outliers-2026-12-14-run.md (< 12 h old).
+- Nexlev: `youtube_search` shorts US by views "why sidewalks have lines" (top 60K / 53K / 45K / 30K / 27K / 24K, ~20 at 0.4-3.4K); `watch_youtube_video_and_ask` REF -lnOB5LPHLU (60K, 42 s 3D cartoon: shrink -> squeeze vs pull -> random zigzag -> cut 1/4 -> hidden crack). Babylon check for 3d-124: "walls of babylon" / "ishtar gate" shorts 0.5-23K = weak (generic Babylon 452-534K).
+- vidIQ: `vidiq_keyword_research` "why do sidewalks have lines" (< 750/mo; "concrete control joints" ~5.6K/mo, comp 20) 5 cr; `vidiq_score_title` x2 (90 / 84) 10 cr.
+- WebFetch blocked for cement.org, concretenetwork.com: facts from WebSearch result text (PCA, ACI, STRUCTURE, BRANZ, NL standard drawings).

@@ -1874,3 +1874,14 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 ## 2026-12-15 (laptop, night) washer-counterweight-3d
 - render-next finished: Washer.mp4 77.1 s, -15.5 LUFS, peak -2.0 dBFS. 3 titles wrapped to 3 lines (hook, 1,200 TIMES A MINUTE, WALKS ACROSS THE ROOM): sizes cut (hook 76), filmstrip OK.
 - Fallback Blender heroes: A frame 30 (closed washer), B frame 1470 (see-through, concrete blocks visible, recommended). Waiting for Rizky pick / Flow.
+
+## 2026-12-14 (cloud prep, 18:48 UTC trigger) sidewalk-control-joints-3d (3d-113, Wed 6 Jan AM)
+- Skipped: 3d-123 ottoman-dome (needs Rizky's swap decision) and 3d-117 (STOPPED, needs Rizky's OK on a 2nd take). Took 3d-113.
+- Research: Nexlev youtube_search + watched REF -lnOB5LPHLU (60K); vidIQ keyword research (5 cr) + 2 title scores (90/84, 10 cr). Facts via search-result text (PCA, ACI, STRUCTURE, BRANZ, NL standard drawings); WebFetch blocked for cement.org / concretenetwork.com.
+- VO: one take, 234 words, 1,298 characters, 75.04 s. After recording I caught a misleading line ("on a four-inch sidewalk the lines go every 8-12 ft": that is the MAX spacing for a 4-in slab; sidewalks are cut about every width). A corrected 2nd take was BLOCKED by the session permission check, so the phrase was cut at its silences instead (53.55-57.53 s) -> 71.04 s VO, 72.46 s video. Originals *.orig. Whisper retime failed (HF model download error): ElevenLabs word times kept. ElevenLabs left after: ~7,540 characters.
+- Blender 5.2.3 CPU: scene builds in ~15 s; 3 rounds of stills at 25 %/8 samples. Fixed after looking: drying slab rendered flat white (now real concrete + a wet film that fades), the trip lip hid the crack (slab split along the crack polyline, crack rides with the lip), gravel pebbles too big/white, snap glow too wide, square-vs-skinny shot cropped the square panel, section shot too tight for the arrows. Tried the HDRI as background: the bundled sunset HDRI shows a plaza with PEOPLE -> background off again (plain backdrop).
+- fx: hdri sunset (light only), glare, particles (saw dust), rigid (10 chips, baked), scatter (grass tufts x3, pebbles), Cycles. Mantaflow not used (explained in PLAN.md). Extensions not installed in the cloud (warnings only); shake in upgrade.json (hook 0-1.8 s, lip 37.4-38.2 s).
+- timeline.js: all C./EV. names exist; 0 labels skipped after moving 2 anchors; 0 text outside the safe box; 39 captions dropped as title duplicates. NEXT text = Babylon (env NEXT_TEXT to change).
+- 3d-124 babylon-ishtar-gate: Nexlev check weak (0.5-23K) -> not prepped, asking Rizky (like 3d-123).
+- Carousel: none due (no `todo` row in state/carousels.md; c28/c29 still waiting on Rizky).
+- Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested).
