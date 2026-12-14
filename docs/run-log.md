@@ -1889,3 +1889,13 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 ## 2026-12-15 (laptop) retaining-wall-3d
 - render-next finished: Retaining.mp4 75.4 s, -15.7 LUFS, peak -1.6 dBFS; filmstrip OK first pass.
 - Fallback Blender heroes: A frame 30 (water pressure arrows + cracked wall), B frame 1640 (block wall + gravel + drain pipe). Waiting for Rizky pick / Flow.
+
+## 2026-12-14 (cloud prep, 21:48 UTC trigger) roman-concrete-3d (3d-125, unscheduled)
+- Skipped: 3d-123 ottoman-dome + 3d-124 babylon-ishtar-gate (weak demand, waiting on Rizky), 3d-117 (STOPPED, needs Rizky). Took 3d-125 (partial folder from 7 Dec: script, sources, format scan, VO).
+- Research: Nexlev youtube_search PASS (740K / 483K / 63K Shorts); vidIQ keyword "roman concrete" ~198K/mo (5 cr) + 2 title scores 87/83 (10 cr) + REF thumbnails (free). ~1,008 vidIQ credits left.
+- VO: the 7 Dec take (74.95 s) had the old question CTA. Not re-recorded: 2 short lines generated separately (~125 characters) and spliced at silences (open-loop promise after sentence 2; follow line replaces the question), loudness-matched, pauses capped 0.26 s -> 75.96 s. Originals *.orig. Whisper retime failed again (HF model download hangs): ElevenLabs word times kept. ElevenLabs left: ~7,420 characters.
+- Blender 5.2.3 CPU: builds in ~20 s; 4 rounds of stills at 25 %/8 samples. Fixed after looking: rock_wall_08 read as a brick wall (now Poly Haven rough_concrete + tuff/lime-clast objects; modern wall concrete_wall_008), sea invisible (volume absorption + underwater tint plate), two sea boxes overlapping -> black (modern seawall set moved to x = -6000), dark backdrop showing at the harbor frame edge (removed, sky card widened), volcano glowing orange all over (crater only), calcite crystals dark (emission, larger, more), steam invisible (fx preset in metres in a cm scene: size/velocity rescaled, emitter visible), hot-mix + lab + underwater framing, old cracks lingering, coincident cover pieces rendering black.
+- fx: hdri sunrise (light only) + emission sky card (no people), glare, particles (steam), rigid (8 spalls, baked), scatter (seabed rocks), Cycles; Mantaflow not used (explained in PLAN.md). Extensions missing in the cloud (warnings only); shake in upgrade.json (harbor reveal, crumble, split).
+- timeline.js: all C./EV./anchor names exist; 0 labels skipped; 0 text outside the safe box; 47 captions dropped as title duplicates. No NEXT tease until the slot is known (NEXT_TEXT env).
+- Carousel: none due (no `todo` row in state/carousels.md; c28/c29 still waiting on Rizky).
+- Laptop: render.sh final (rigid bake first), assemble with NEXT_TEXT once slotted, Flow covers A/B/C (A suggested). Rizky: pick the slot (swap for Babylon or Ottoman?).
