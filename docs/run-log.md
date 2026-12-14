@@ -1840,3 +1840,7 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Monday pin refresh: TikTok = shower drain trap 107k, septic 67.6k, radon pipe 39.6k; YouTube/IG unchanged.
 - Carousels c28/c29 still `ready` with past slots: waiting on Rizky. Cloud prep not triggered (paused since 7 Dec). Comments step skipped (vidIQ paused).
 - render-next.sh started for the next prepped episode (tree-roots-foundation-3d).
+
+## 2026-12-14 (laptop, evening) tree-roots-foundation-3d
+- render-next finished: Tree.mp4 75.0 s, -15.7 LUFS, peak -1.8 dBFS. 3 titles wrapped to 3 lines (CRACKS YOUR HOUSE, FOLLOWS THE MORTAR, RARELY THROUGH A SOUND FOOTING): sizes cut, re-assembled, filmstrip OK.
+- Covers: fal/Nano Banana still out; Blender fallback heroes via hero_from_scene.py (marker added): A frame 30 (tree + roots + cracked house), B frame 1835 (soil swell, no tree). Waiting for Rizky pick / Flow.

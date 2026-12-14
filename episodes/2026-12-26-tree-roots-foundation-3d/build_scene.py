@@ -1458,6 +1458,7 @@ if "--no-rigid-bake" in ARGS: print("[fx] bake_rigid deferred")
 else: fx.bake_rigid(max(1, F(T_CLOD) - 6), min(FRAMES, F(T_CRK + 2.2)))
 print("[fx] fluid not used: no free water on screen (water moves inside the clay: beads + the moisture shader); rain = particles")
 
+# ---------- export cues (hero_from_scene.py stops here) ----------
 # ================= export =================
 AP = {"roots": (-300, -4, -46), "rootsmain": (-170, -4, -60), "footing": (90, -14, -75), "footing_l": (60, -14, -75), "clay": (-160, -2, -170),
       "gap": (-30, -8, -70), "crack": (330, -2, 245), "crack_low": (300, -2, 50), "mortar": (300, -2, 262), "window": (440, -4, 150),
