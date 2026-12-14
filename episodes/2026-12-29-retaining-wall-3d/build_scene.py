@@ -1140,6 +1140,7 @@ if "--no-rigid-bake" in ARGS: print("[fx] bake_rigid deferred")
 else: fx.bake_rigid(max(1, F(T_TIPS) - 6), min(FRAMES, F(cue("water4"))))
 print("[fx] fluid not used: water in the wall moves through soil and gravel (porous flow); wet-front shader, pocket ghost and beads show it; outlet + weep spills = particles")
 
+# ---------- export cues (hero_from_scene.py stops here) ----------
 # ================= export =================
 AP = {"wall": (12, -2, -90), "soil": (-95, -2, -55), "gravel": (-36, -2, -60), "pipe": (XC + 4, -2, ZPC + 2), "sock": (XC - 4, -2, ZPC + RP + 1),
       "blocks": (row_x(3) - 6, -2, ZB0 + RH * 3.5), "outlet": (1080, -4, lower_z(1080) + 8), "pad": (15, -2, (ZPAD0 + ZB0) / 2),

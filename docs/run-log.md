@@ -1885,3 +1885,7 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - 3d-124 babylon-ishtar-gate: Nexlev check weak (0.5-23K) -> not prepped, asking Rizky (like 3d-123).
 - Carousel: none due (no `todo` row in state/carousels.md; c28/c29 still waiting on Rizky).
 - Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested).
+
+## 2026-12-15 (laptop) retaining-wall-3d
+- render-next finished: Retaining.mp4 75.4 s, -15.7 LUFS, peak -1.6 dBFS; filmstrip OK first pass.
+- Fallback Blender heroes: A frame 30 (water pressure arrows + cracked wall), B frame 1640 (block wall + gravel + drain pipe). Waiting for Rizky pick / Flow.
