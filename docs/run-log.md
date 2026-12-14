@@ -1908,3 +1908,11 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - fx: hdri forest (light only) + sky card, glare, particles (dust in the air handler), rigid (6 drywall bits, baked), scatter (lawn tufts), Cycles; Mantaflow not used (explained in PLAN.md). Shake in upgrade.json (hook, ceiling failure).
 - timeline.js: all C./EV. names exist; 1 label removed (off screen); 0 text outside the safe box. NEXT = "YOUR WINDOW'S HIDDEN DRAIN".
 - Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested); set NEXT_TEXT on 3d-92 surge-protector to tease this one.
+
+## 2026-12-14 (cloud prep, same run) window-weep-holes-3d (3d-129, Fri 8 Jan PM)
+- Research: Nexlev youtube_search (21M / 7.3M / 350K Shorts; explainers <= 23K) + transcript of REF HppF4NLodkg; vidIQ 2 title scores 92/92 (10 cr). Facts via search-result text (PNNL BASC, Milgard weep-system PDFs, Bob Vila, HomeServe, Hunker, patents).
+- VO: one take, 241 words, 1,244 characters, 73.60 s, no edit.
+- Blender CPU stills (4 rounds) fixed: clog debris hidden under the weatherstrip/sash (moved to the open inner track + top-down shot), sash made x-ray, interior wall too dark (key x3), mold spots invisible (lighter, bigger).
+- fx: hdri forest (light only) + sky card, glare, particles (rain, rescaled to cm), scatter (lawn tufts), Cycles. Rigid + Mantaflow not used (explained in PLAN.md). Shake in upgrade.json (hook).
+- timeline.js: all C./EV. names exist; 1 label removed (OLD PAINT off screen); 0 text outside the safe box. NEXT = "THE HEATER IN YOUR FREEZER".
+- Laptop: render.sh final, assemble, Flow covers A/B/C (A suggested).
