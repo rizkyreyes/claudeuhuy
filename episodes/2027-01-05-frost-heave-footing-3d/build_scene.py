@@ -635,7 +635,7 @@ print("[fx] fluid not used: water moving through soil pores reads as beads; a Ma
 
 # ---------- export cues (hero_from_scene.py stops here) ----------
 # ================= export =================
-AP = {"s_footing": (-145, -1, -36), "s_lens": (60, -1, ZB + 14), "s_frost": (180, -1, -30), "s_water": (-30, -2.5, -80), "s_post": (152, -1, 40),
+AP = {"s_footing": (-145, -1, -36), "s_lens": (60, -1, ZB + 14), "s_frost": (-10, -1, -22), "s_water": (-30, -2.5, -80), "s_post": (152, -1, 40),
       "s_crack": (-101, -1, 20), "s_dirt": (-140, -1, -44), "g_silt": (GX - 75, -41, -40), "g_gravel": (GX + 75, -12, -40),
       "d_line": (DX + 150, -2, -152), "d_footing": (DX + 40, -1, -175)}
 anchors = {k: [] for k in AP}
