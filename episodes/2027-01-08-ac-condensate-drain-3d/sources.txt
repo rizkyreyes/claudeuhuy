@@ -1,0 +1,20 @@
+ac-condensate-drain-3d — sources (checked 14 Dec 2026, cloud; facts from web-search result text, WebFetch not used; disputed items dropped)
+
+The AC's indoor (evaporator) coil is colder than the air's dew point: water vapor in the warm, humid air condenses on it (the AC dehumidifies as it cools)
+  -> ACCA "The Ultimate Guide to HVAC Condensate" https://hvac-blog.acca.org/the-ultimate-guide-to-hvac-condensate/ ; HomeServe "What's a Condensate Drain Line" https://www.homeserve.com/blog/home-improvement/condensate-drain-line
+"Several gallons of water a day" from a central AC in humid weather
+  -> EPA WaterSense at Work (3-10 gallons per day per 1,000 sq ft of air-conditioned space) https://19january2017snapshot.epa.gov/www3/watersense/commercial/docs/watersense_at_work/files/assets/basic-html/page266.html ; Waypoint Inspection (5-20 gal/day) https://waypointinspection.com/blog/hvac/how-much-water-drain-from-air-conditioner/ ; Hunker https://www.hunker.com/12575176/how-much-water-should-drain-from-a-central-air-conditioner/
+Water drips into a drain pan under the coil and leaves through a condensate drain line (usually PVC), often outside near the unit
+  -> Carrier "How to Clean AC Drain Line" https://www.carrier.com/residential/en/us/products/air-conditioners/air-conditioner-maintenance/how-to-clean-ac-drain-line/ ; AHS https://www.ahs.com/home-matters/repair-maintenance/how-to-clean-your-air-conditioner-condensate-drain-line/
+The trap (U-bend) holds a water seal so the air handler's fan can't pull air in through the drain (which would stop drainage), and keeps odors/insects out
+  -> EngineerFix "What a Trap in the Condensate Line Prevents" https://engineerfix.com/what-a-trap-in-the-condensate-line-prevents/ ; Contractor mag "Feeling trapped over a missing condensate trap" https://www.contractormag.com/yates/feeling-trapped-over-missing-condensate-trap
+Mold/algae grow in the damp pan and line; with dust that gets past the filter it forms sludge that clogs the line; water backs up and the pan overflows
+  -> HomeServe https://www.homeserve.com/blog/how-to/how-to-clean-an-ac-drain-line ; Angi https://www.angi.com/articles/how-to-clean-ac-drain-line.htm ; Today's Homeowner https://todayshomeowner.com/hvac/guides/ac-drain-line-clogged/
+Units where overflow would cause damage (e.g. attics) need a backup: an auxiliary pan with its own drain, a secondary drain line, and/or a water-level (float) switch that shuts the unit off; the backup drain must discharge "to a conspicuous point of disposal to alert occupants" of a primary stoppage
+  -> IRC M1411.3.1 as adopted in Washington WAC 51-52-0307 https://lawfilesext.leg.wa.gov/Law/WACArchive/2024/htm/WAC%20%2051%20-%2052%20%20CHAPTER/WAC%20%2051%20-%2052%20-0307.htm ; ICC 2018 IPC/IRC commentary https://www.iccsafe.org/wp-content/uploads/2018_ipc_ess_p145.pdf ; CT DAS Advisory 25-01 https://portal.ct.gov/das/knowledge-base/articles/osbi/advisories/advisory-25-01
+A common conspicuous spot is above a window, so a drip there means the main drain is blocked
+  -> InspectAPedia "Condensate Drains" https://inspectapedia.com/aircond/Condensate_Drains.php ; HVAC contractor Shorts (Nexlev: "A pipe dripping over a window means the AC drain is clogged", "Water dripping from a pipe outside your house? It's your AC's emergency drain")
+Homeowner fix: about 1/4 cup of distilled white vinegar into the drain-line cleanout, wait ~30 min, flush with water; wet/dry vac if it stays clogged; or call a pro
+  -> Carrier above; Angi above
+
+DROPPED: float switch mandatory in IRC 2021/2024 (secondary source only, conflicts with CT/WA text: script says "often a float switch"); exact 5-20 gal figure (sources vary: script says "several gallons"); bleach (vinegar is the gentler, manufacturer-cited option).
