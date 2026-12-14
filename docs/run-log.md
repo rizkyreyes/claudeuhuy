@@ -1916,3 +1916,7 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - fx: hdri forest (light only) + sky card, glare, particles (rain, rescaled to cm), scatter (lawn tufts), Cycles. Rigid + Mantaflow not used (explained in PLAN.md). Shake in upgrade.json (hook).
 - timeline.js: all C./EV. names exist; 1 label removed (OLD PAINT off screen); 0 text outside the safe box. NEXT = "THE HEATER IN YOUR FREEZER".
 - Laptop: render.sh final, assemble, Flow covers A/B/C (A suggested).
+
+## 2026-12-15 (laptop) tamper-resistant-outlet-3d
+- render-next finished: Tamper.mp4 76.6 s, -15.8 LUFS, peak -2.1 dBFS (limited from -0.3); filmstrip OK first pass.
+- Fallback Blender heroes (marker added): A frame 845 (plug opens shutter), B frame 1050 (paperclip blocked). Neither shows the whole outlet face; Flow cover preferred. Waiting for Rizky.

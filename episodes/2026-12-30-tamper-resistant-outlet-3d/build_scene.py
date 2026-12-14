@@ -1053,6 +1053,7 @@ linearize_all()
 # ================= simulations =================
 fx.bake_rigid(max(1, F(T_CAPPOP) - 10), min(FRAMES, F(T_CAPREL + 3.0)))
 
+# ---------- export cues (hero_from_scene.py stops here) ----------
 # ================= export cues, events and projected anchors =================
 def gw_shut(x, z): return lambda t: Gw(x + slide(t), 0.2, z)
 AP = {"plugR": (0.0, -2.5, HLZ - 0.9), "shutterR": (0.9, -0.3, HUZ + 0.7), "hairpin": (0.635, -3.0, HUZ + 0.25), "hotcontact": (0.8, -0.15, HUZ + 0.6),
