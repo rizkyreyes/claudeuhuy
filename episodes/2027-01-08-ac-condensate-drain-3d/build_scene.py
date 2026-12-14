@@ -346,7 +346,7 @@ c = cue
 # =====================================================================================================
 M_SIDING = pbr("weathered_plank_siding", 1.2, 0.35, "Siding", bright=1.1)
 M_FOUND = pbr("concrete_floor_worn_001", 1.5, 0.4, "Foundation", bright=1.4)
-M_GRASS = pbr("leafy_grass", 1.0, 0.2, "Grass")
+M_GRASS = pbr("leafy_grass", 1.0, 0.1, "Grass", bright=1.8)
 M_PLY = pbr("plywood", 1.5, 0.3, "Plywood")
 M_DRYWALL = pbr("painted_plaster_wall", 1.0, 0.15, "Drywall", bright=1.1)
 M_FRAME = pbr("fine_grained_wood", 1.5, 0.3, "Framing", bright=1.2)
@@ -367,7 +367,7 @@ M_HUMID, _ = emat("HumidAir", CYAN, 3.0)
 M_POOL, B_POOL = mat("PanWater", (0.3, 0.6, 0.9), 0.05, emit_rgb=BLUE); B_POOL.inputs["Emission Strength"].default_value = 0.8
 B_POOL.inputs["Transmission Weight"].default_value = 0.6
 M_STAIN, _ = mat("Stain", (0.32, 0.24, 0.13), 0.8)
-M_SLIME, B_SLIME = mat("Algae", (0.18, 0.45, 0.08), 0.5, emit_rgb=GREEN); B_SLIME.inputs["Emission Strength"].default_value = 0.4
+M_SLIME, B_SLIME = mat("Algae", (0.12, 0.38, 0.05), 0.5, emit_rgb=GREEN); B_SLIME.inputs["Emission Strength"].default_value = 1.2
 M_DUSTSPECK, _ = mat("DustSpeck", (0.35, 0.33, 0.3), 0.9)
 M_VINEGAR, _ = emat("Vinegar", (1.0, 0.92, 0.55), 2.5)
 M_TUBE, B_TUBE = glass("ClearPVC", tint=(0.95, 0.97, 1.0), rough=0.08, ior=1.45)
@@ -396,7 +396,7 @@ def arc(cx, cz, R, a0, a1, n=10, y=0.0):
 # =====================================================================================================
 # (E) house exterior at x = 0: wall face at y = 60
 # =====================================================================================================
-box("EGround", -700, 700, -500, 400, -12, 0, M_GRASS)
+EGROUND = box("EGround", -700, 700, -500, 400, -12, 0, M_GRASS)
 box("EMulch", -520, 520, 0, 60, 0, 2.5, M_MULCH)
 box("EFoundation", -520, 520, 60, 85, 0, 62, M_FOUND, bevel=0.5)
 box("EWall", -520, 520, 60, 85, 62, 335, M_SIDING)
@@ -412,6 +412,7 @@ P_STUB = [(200, 64, 72), (200, 44, 72), (200, 41, 70), (200, 40, 66), (200, 40, 
 pipe("EStub", P_STUB, 1.7, M_PVC)
 drips("EStubDrip", (200, 40, 48), (200, 40, 2), [(0.0, c("your2") - 0.1), (c("then2") - 0.1, c("but") - 0.1)], n=4, speed=300.0)
 ring_burst("EStubSplash", (200, 40, 3), [0.6, 1.5, 2.4, 3.3, 4.2, c("drips2"), c("drips2") + 0.9], R0=1, R1=10, dur=0.5, m_=M_RING, axis="Z")
+WET = cyl("EWetPatch", 14, 0.4, (200, 38, 2.7), mat("WetMulch", (0.05, 0.03, 0.02), 0.15)[0], seg=32); WET.scale = (1.3, 0.8, 1)
 P_BACKUP = [(0, 64, 304), (0, 54, 304), (0, 51, 302), (0, 50, 298), (0, 50, 292)]
 pipe("EBackupStub", P_BACKUP, 1.7, M_PVC2)
 drips("EBackupDrip", (0, 50, 290), (0, 50, 137), [(c("drip2") - 0.2, c("a11") - 0.1)], n=4, speed=320.0)
@@ -423,8 +424,7 @@ box("ECondenser", 290, 380, -40, 50, 2, 84, M_UNIT, bevel=1.5)
 cyl("ECondenserGrille", 38, 1.0, (335, 5, 84.5), M_GRILLE, seg=40)
 pipe("ELineSet", [(300, 50, 40), (300, 64, 40), (300, 64, 120)], 1.2, M_COPPER)
 TUFT = cone_at("TuftProto", (0, 0, 0), (0, 0, 1), 0.4, 6.0, M_GRASSB, seg=5)
-EGRASSTOP = box("EGrassTop", -700, 700, -500, 0, -0.5, 0, M_GRASS)
-fx.scatter(EGRASSTOP, TUFT, density=0.02, scale_min=0.6, scale_max=1.6, seed=3)
+fx.scatter(EGROUND, TUFT, density=0.008, scale_min=0.6, scale_max=1.4, seed=3)
 SKY = box("ESky", -4000, 4000, 2500, 2510, -500, 3500, mat("SkyTmp", (0, 0, 0), 1.0)[0])
 try:
     sm = bpy.data.materials.new("Sky"); sm.use_nodes = True; nt = sm.node_tree; N = nt.nodes; N.clear(); L = nt.links
@@ -552,10 +552,10 @@ SUCK = harrow("TSuck", (TX - 100, -2, 76), (0, 0, 1), 34, 1.6, M_REDA); windows(
 bake_loc(SUCK, lambda t: Vector((TX - 100, -2, 76)) + Vector((0, 0, 4 * math.sin(10 * t))))
 ring_burst("TSealRing", (TX - 100, -9, 70), [c("cant"), c("suck") + 0.2], R0=3, R1=30, dur=0.55, m_=M_REDRING)
 ALGAE = []
-for k in range(16):
-    p = path_pt([Vector(q) for q in UW[1:] + [(TX - 40, 0, 72), (TX + 120, 0, 70)]], k / 15)
-    o = sphere(f"TAlgae{k}", rnd.uniform(2.0, 3.6), M_SLIME, (p.x, p.y + rnd.uniform(-2, 2), p.z - 3.0), sub=2); o.scale = (1.3, 1, 0.8)
-    grow_shrink(o, c("algae") - 0.2 + 0.12 * k, c("vinegar") + 0.3); ALGAE.append(o)
+for k in range(24):
+    p = path_pt([Vector(q) for q in UW[1:] + [(TX - 40, 0, 72), (TX + 120, 0, 70)]], k / 23)
+    o = sphere(f"TAlgae{k}", rnd.uniform(3.2, 5.0), M_SLIME, (p.x, p.y + rnd.uniform(-2, 2), p.z - 2.0), sub=2); o.scale = (1.3, 1, 0.9)
+    grow_shrink(o, c("algae") - 0.2 + 0.08 * k, c("vinegar") + 0.3); ALGAE.append(o)
 for k in range(30):
     p = path_pt([Vector(q) for q in UW[1:] + [(TX + 100, 0, 70)]], rnd.random())
     o = sphere(f"TDust{k}", rnd.uniform(0.5, 1.0), M_DUSTSPECK, (p.x + rnd.uniform(-3, 3), rnd.uniform(-3, 3), p.z + rnd.uniform(-3, 2)), sub=1)
@@ -608,14 +608,14 @@ tc_ = cam.constraints.new("TRACK_TO"); tc_.target = TGT; tc_.track_axis = "TRACK
 cam_d.clip_start = 0.5; cam_d.clip_end = 80000
 W_CTA = c("follow") - 0.3
 SHOTS = [
-    (0.0, (110, -280, 90), (200, 40, 40), 32),                                             # hook: the dripping white pipe
-    (c("breathe"), (170, -150, 60), (200, 40, 42), 40),
+    (0.0, (150, -150, 75), (200, 40, 45), 34),                                             # hook: the dripping white pipe
+    (c("breathe"), (185, -85, 55), (200, 40, 42), 40),
     (c("your2") - 0.1, (AX - 330, -470, 160), (AX + 20, 0, 100), 26, "cut"),               # the attic unit wrings water out
     (c("keep") - 0.1, (-90, -330, 260), (0, 50, 270), 32, "cut"),                           # open loop: the pipe over the window
     (c("inside") - 0.1, (AX - 60, -230, 140), (AX, 0, 120), 34, "cut"),                     # coil below the dew point
     (c("humid") - 0.1, (AX - 30, -150, 128), (AX - 10, -30, 122), 42),
     (c("like") - 0.1, (SX - 14, -55, 12), (SX, 0, 6), 50, "cut"),                           # sweating soda can
-    (c("on2") - 0.1, (SX + 30, -150, 40), (SX + 45, 0, 14), 36, "cut"),                     # gallons
+    (c("on2") - 0.1, (SX + 50, -170, 40), (SX + 50, 0, 14), 34, "cut"),                     # gallons
     (c("it4") - 0.1, (AX - 30, -170, 100), (AX, 0, 88), 38, "cut"),                         # into the pan
     (c("then") - 0.1, (AX + 40, -190, 95), (AX + 80, 0, 75), 34),
     (c("near") - 0.1, (TX - 60, -330, 90), (TX - 40, 0, 60), 32, "cut"),                    # the trap macro
@@ -624,11 +624,11 @@ SHOTS = [
     (c("but") - 0.1, (TX - 40, -300, 70), (TX - 40, 0, 45), 34, "cut"),                     # algae + dust clog
     (c("clogs") - 0.2, (TX - 90, -260, 80), (TX - 80, 0, 60), 36),
     (c("water6") - 0.1, (AX - 120, -300, 120), (AX + 10, 0, 80), 30, "cut"),                # pan backs up and overflows
-    (c("it6") - 0.2, (AX - 140, -330, -170), (AX + 30, -44, -20), 28, "cut"),               # below: stain + drips through the ceiling
-    (c("so2") - 0.1, (AX - 260, -380, 140), (AX + 10, 0, 50), 28, "cut"),                   # the backup system
+    (c("it6") - 0.2, (AX - 70, -170, -210), (AX + 30, -44, -2), 24, "cut"),               # below: stain + drips through the ceiling
+    (c("so2") - 0.1, (AX - 240, -420, 100), (AX + 30, 0, 32), 28, "cut"),                   # the backup system
     (c("float") - 0.1, (AX + 20, -200, 55), (AX + 59, -55, 26), 36),
-    (c("heres") - 0.1, (-70, -300, 240), (0, 50, 250), 32, "cut"),                          # the warning drip over the window
-    (c("if") - 0.1, (-40, -230, 220), (0, 50, 230), 36),
+    (c("heres") - 0.1, (-120, -420, 230), (0, 50, 235), 30, "cut"),                          # the warning drip over the window
+    (c("if") - 0.1, (-70, -340, 215), (0, 50, 225), 32),
     (c("a11") - 0.1, (TX - 150, -300, 110), (TX - 70, 0, 70), 32, "cut"),                   # vinegar clears it
     (W_CTA, (-320, -650, 210), (40, 60, 170), 26, "cut"),                                   # CTA: the house wall
     (DUR, (-480, -900, 260), (40, 60, 170), 24),
@@ -697,7 +697,7 @@ print("[fx] fluid not used: the condensate is drops, a thin pan layer and a trap
 # ================= export =================
 AP = {"e_stub": (200, 40, 50), "e_backup": (0, 50, 296), "e_window": (90, 58, 240), "e_unit": (335, -40, 84),
       "a_unit": (AX + 52, -40, 150), "a_coil": (AX - 30, -37, 130), "a_drops": (AX + 22, -37, 110), "a_pan": (AX + 40, -38, 88), "a_trap": (AX + 87, -2, 52),
-      "a_stain": (AX + 30, -44, -3), "a_aux": (AX - 60, -62, 20), "a_sec": (AX + 150, -50, 18), "a_float": (AX + 64, -58, 30),
+      "a_stain": (AX + 30, -44, -3), "a_aux": (AX - 40, -62, 22), "a_sec": (AX + 120, -50, 19), "a_float": (AX + 64, -58, 30),
       "t_seal": (TX - 100, -8, 60), "t_algae": (TX - 75, -8, 6), "t_cleanout": (TX - 100, -8, 113),
       "s_can": (SX + 3.4, -1, 10), "s_jug": (SX + 70, -8, 26)}
 anchors = {k: [] for k in AP}

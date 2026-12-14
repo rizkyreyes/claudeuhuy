@@ -1899,3 +1899,12 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - timeline.js: all C./EV./anchor names exist; 0 labels skipped; 0 text outside the safe box; 47 captions dropped as title duplicates. No NEXT tease until the slot is known (NEXT_TEXT env).
 - Carousel: none due (no `todo` row in state/carousels.md; c28/c29 still waiting on Rizky).
 - Laptop: render.sh final (rigid bake first), assemble with NEXT_TEXT once slotted, Flow covers A/B/C (A suggested). Rizky: pick the slot (swap for Babylon or Ottoman?).
+
+## 2026-12-14 (cloud prep, same run) ac-condensate-drain-3d (3d-128, Fri 8 Jan AM)
+- New 13-topic batch researched first (queue had no `todo` rows left): Nexlev demand checks, docs/topic-bank-3d.md; castle-walls moved from hold into Tue 12 Jan PM.
+- Research: Nexlev youtube_search (11M / 8M clog clips; explainers 0.5-11K); vidIQ keyword "ac drain line" < 750/mo (5 cr), 2 title scores 92/83 (10 cr). Facts via search-result text (IRC M1411.3.1 as adopted by WA/CT, EPA WaterSense, Carrier, ACCA, AHS, Angi); float-switch "mandatory" claim dropped (conflicting sources).
+- VO: one take, 245 words, 1,275 characters, 76.80 s -> 16 pauses capped 0.28 s -> 74.78 s. ElevenLabs API reports ~7,530 characters left after it.
+- Blender CPU stills (3 rounds) fixed: hook pipe too small (camera in), lawn black (coincident grass box removed), algae too faint, under-ceiling + window + backup framing.
+- fx: hdri forest (light only) + sky card, glare, particles (dust in the air handler), rigid (6 drywall bits, baked), scatter (lawn tufts), Cycles; Mantaflow not used (explained in PLAN.md). Shake in upgrade.json (hook, ceiling failure).
+- timeline.js: all C./EV. names exist; 1 label removed (off screen); 0 text outside the safe box. NEXT = "YOUR WINDOW'S HIDDEN DRAIN".
+- Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested); set NEXT_TEXT on 3d-92 surge-protector to tease this one.
