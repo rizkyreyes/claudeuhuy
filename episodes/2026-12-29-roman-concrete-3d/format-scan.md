@@ -16,3 +16,9 @@ Coverage: most Shorts are AI stills, stock footage or a host talking; none shows
 
 **Applied:** (1) REF's "the white lumps are the secret" reveal (our words), as a macro cutaway into the concrete. (2) REF's structure: claim -> the white lumps -> hot mixing -> crack runs into a lump -> water dissolves it -> crystals seal it -> lab proof with the control that never healed. (3) "Ours vs Roman" contrast from the title pattern (NJsqdXa7y04, REF): rebar rusts and splits modern concrete, the 3D what-if beat. Hook claim-first ("Roman concrete heals its own cracks."), stake in sentence 2 (ours can crumble within decades), length > 60 s, ending = spoken question + "Tell me in the comments." (playbook 19-20 Nov).
 Cover from REF pattern: a Roman harbor wall in the sea with a cutaway showing glowing white lime lumps + a sealed crack, title "ROMAN / CONCRETE".
+
+## Update 14 Dec 2026 (cloud prep, 21:48 UTC run)
+- Nexlev youtube_search (shorts, US, by views) "why roman concrete lasts": 740K (mZ6eb6Deh8M), 483K (REF 0MD367oN764), 63K, 46K; ~20 more at 0.1-1.5K. Demand confirmed (Babylon/Ottoman alternatives were 0.5-23K).
+- vidIQ keyword_research "roman concrete": ~198K searches/month, US ~74K, +35 %, daily searches +403 % on 13 Dec (spiking). "self healing concrete" ~24K.
+- REF thumbnail (vidIQ get_images, free): 0MD367oN764 = 3D cut-open concrete slab against a blue sky, white calcite crystals filling a vertical crack, ONE label "CALCITE" with a leader line, caption bottom. 740K mZ6eb6Deh8M = talking head over a microscope image of a core with labelled "Relict lime clasts" (not our format; shows the clasts are the hook).
+- Format element applied: the REF's crack-heals-with-crystals visual, moved to the HOOK (crystals seal a glowing crack in the first 2.5 s) and repeated as the payoff macro with a "CALCITE CRYSTALS" tracked label; plus the 10 Dec open loop ("the one thing modern concrete hides inside" -> steel bars at 60 s).

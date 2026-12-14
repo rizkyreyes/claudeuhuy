@@ -392,3 +392,9 @@
 - Nexlev: `youtube_search` shorts US by views "why sidewalks have lines" (top 60K / 53K / 45K / 30K / 27K / 24K, ~20 at 0.4-3.4K); `watch_youtube_video_and_ask` REF -lnOB5LPHLU (60K, 42 s 3D cartoon: shrink -> squeeze vs pull -> random zigzag -> cut 1/4 -> hidden crack). Babylon check for 3d-124: "walls of babylon" / "ishtar gate" shorts 0.5-23K = weak (generic Babylon 452-534K).
 - vidIQ: `vidiq_keyword_research` "why do sidewalks have lines" (< 750/mo; "concrete control joints" ~5.6K/mo, comp 20) 5 cr; `vidiq_score_title` x2 (90 / 84) 10 cr.
 - WebFetch blocked for cement.org, concretenetwork.com: facts from WebSearch result text (PCA, ACI, STRUCTURE, BRANZ, NL standard drawings).
+
+## 2026-12-14 (cloud prep run, 21:48 UTC trigger) roman-concrete-3d (3d-125)
+- Skipped: 3d-123 ottoman-dome + 3d-124 babylon-ishtar-gate (weak Nexlev demand, waiting on Rizky's swap), 3d-117 (STOPPED, needs Rizky). Took 3d-125 (unscheduled, partial folder + VO from 7 Dec).
+- Nexlev `youtube_search` shorts US by views "why roman concrete lasts": mZ6eb6Deh8M 740K, REF 0MD367oN764 483K, yrq5kxcz1go 63K, NJsqdXa7y04 46K; ~20 more at 0.1-1.5K. PASS (vs Babylon 0.5-23K, Ottoman <= 18K).
+- vidIQ (1,023 credits at start): `vidiq_get_images` REF + 740K thumbnails (free); `vidiq_keyword_research` "roman concrete" (~198K/mo, US ~74K, +35 %, spiking 13 Dec) 5 cr; `vidiq_score_title` x2 ("Roman Concrete Heals Itself" 87, "Why Roman Concrete Still Stands" 83) 10 cr. Run outliers reused from state/outliers-2026-12-14-run.md (< 12 h).
+- Poly Haven fetched in the cloud: rough_concrete, concrete_wall_008, concrete_wall_004, concrete_floor_worn_001 (+ episode list). rock_wall_08 rejected (reads as a stone-brick wall).
