@@ -145,7 +145,7 @@ sound("squeal", EV.loose, 0.4); sound("crack", EV.crack - 0.1, 0.6); sound("rubb
 sound("whoosh", EV.drop - 0.1, 0.3); sound("thud", EV.impact, 0.7); sound("puff", EV.impact + 0.02, 0.4);
 sound("pop", EV.plastic, 0.45); sound("fill", EV.fill[0] - 0.1, 0.4); sound("drip", EV.fill[1] + 0.2, 0.3);
 // B1 hook (claim on frame 0)
-show(text("THERE'S CONCRETE\nIN YOUR WASHER", 540, H, 980, 300, 100, WHITE), 0.0, C.and - 0.1, "slam", "impact");
+show(text("THERE'S CONCRETE\nIN YOUR WASHER", 540, H, 980, 300, 76, WHITE), 0.0, C.and - 0.1, "slam", "impact");
 tracked("CONCRETE", "r_top", C.block + 0.35, C.without - 0.15, 110, -150, GOLD, "tick");
 show(text("ON PURPOSE", 540, TOP_Y, 980, 220, 136, GOLD), C.its - 0.05, C.without - 0.1, "slam", "impact");
 show(text("WITHOUT IT…", 540, TOP_Y, 980, 220, 128, RED), C.without - 0.05, C.shake - 0.1, "pop", "deny");
@@ -163,14 +163,14 @@ show(text("IT FLOATS", 540, TOP_Y, 980, 220, 136, WHITE), C.so - 0.05, C.now - 0
 show(text("WET TOWELS", 540, TOP_Y, 980, 220, 128, WHITE), C.wet - 0.05, C.they - 0.1, "pop", null);
 show(text("NEVER EVEN", 540, TOP_Y, 980, 220, 136, RED), C.they - 0.05, C.one - 0.1, "pop", null);
 show(text("ONE HEAVY\nLUMP", 540, H, 980, 300, 140, RED), C.one - 0.05, C.up - 0.1, "slam", "impact");
-counter(0, 1200, C.twelve, C.and3 - 0.1, n => n === 1200 ? "1,200\nTIMES A MINUTE" : `${n}`, 540, H, 980, 300, 118, WHITE, 2, 100);
+counter(0, 1200, C.twelve, C.and3 - 0.1, n => n === 1200 ? "1,200\nTIMES A MINUTE" : `${n}`, 540, H, 980, 300, 96, WHITE, 2, 100);
 small("UP TO, ON MANY FRONT LOADERS", C.times, C.and3 - 0.1, WHITE);
 show(text("YANKS THE TUB\nSIDEWAYS", 540, H, 980, 300, 112, CYAN), C.yanks - 0.05, C.a3 - 0.1, "slam", "whoosh");
 tracked("LUMP", "r_lump", C.every, C.a3 - 0.15, 110, 150, RED, "tick");
 // B4 a light tub
 show(text("A LIGHT TUB", 540, TOP_Y, 980, 220, 128, WHITE), C.a3 - 0.05, C.slam - 0.1, "pop", null);
 show(text("SLAMS THE\nCABINET", 540, H, 980, 300, 136, RED), C.slam - 0.05, C.and4 - 0.1, "slam", null);
-show(text("WALKS ACROSS\nTHE ROOM", 540, H, 980, 300, 124, RED), C.and4 - 0.05, C.so2 - 0.1, "pop", null);
+show(text("WALKS ACROSS\nTHE ROOM", 540, H, 980, 300, 100, RED), C.and4 - 0.05, C.so2 - 0.1, "pop", null);
 // B5 the fix: concrete bolted to the tub
 show(text("BOLT CONCRETE\nTO THE TUB", 540, H, 980, 300, 112, GOLD), C.bolt - 0.05, C.often - 0.1, "slam", null);
 tracked("TOP BLOCK", "r_top", C.straight + 0.2, C.same - 0.15, 110, -150, GOLD, "tick");

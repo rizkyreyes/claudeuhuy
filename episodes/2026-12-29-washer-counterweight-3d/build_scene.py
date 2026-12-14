@@ -863,6 +863,7 @@ else: fx.bake_rigid(max(1, F(T_DROP) - 3), min(FRAMES, F(c("that2")) + 2))
 if FLUID_BAKE: fx.bake_fluid(FL_DOM)
 else: print("[fx] bake_fluid deferred to the laptop (--bake-fluid): water filling the hollow plastic block ~70-72 s; cloud stills use the animated water box")
 
+# ---------- export cues (hero_from_scene.py stops here) ----------
 # ================= export =================
 def wp(o, off=(0, 0, 0)): return lambda t: o.matrix_world @ Vector(off)
 AP = {"r_drum": wp(WR["tub"], (0, -20, 12)), "r_tub": wp(WR["tub"], (-TR, -4, 6)), "r_springL": wp(WR["springs"][0], (0, 6, 0)), "r_damperL": wp(WR["dampers"][0][0], (0, 6, 0)),

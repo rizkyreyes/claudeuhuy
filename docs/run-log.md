@@ -1870,3 +1870,7 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - fx: hdri interior, glare, particles (glass dust), rigid (360 door pieces + 160 slab pieces, one bake ~2 min CPU), Cycles. Scatter NOT used (clean shower, nothing to scatter), Mantaflow not used (no liquid). Shake skipped in the cloud (laptop: 1.6-2.6 s shatter + 64.3 s bump, both real-world shots).
 - timeline.js: all C./EV. names exist; 0 labels skipped after moving 2 anchors; 0 text outside the safe box.
 - Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested).
+
+## 2026-12-15 (laptop, night) washer-counterweight-3d
+- render-next finished: Washer.mp4 77.1 s, -15.5 LUFS, peak -2.0 dBFS. 3 titles wrapped to 3 lines (hook, 1,200 TIMES A MINUTE, WALKS ACROSS THE ROOM): sizes cut (hook 76), filmstrip OK.
+- Fallback Blender heroes: A frame 30 (closed washer), B frame 1470 (see-through, concrete blocks visible, recommended). Waiting for Rizky pick / Flow.
