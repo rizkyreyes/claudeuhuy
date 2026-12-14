@@ -140,7 +140,7 @@ for (const t of EV.cap_open) sound("cappop", t, 0.55);
 for (const t of EV.cap_shut) sound("capshut", t, 0.6);
 sound("leaves", EV.leaves_drop + 0.25, 0.45);
 // B1 hook (claim on frame 0)
-show(text("HUNDREDS OF\nGALLONS", 540, H, 980, 300, 124, WHITE), 0.0, C.against - 0.1, "slam", "impact");
+show(text("HUNDREDS OF\nGALLONS", 540, H, 980, 300, 100, WHITE), 0.0, C.against - 0.1, "slam", "impact");
 show(text("AGAINST YOUR\nBASEMENT WALL", 540, H, 980, 300, 100, RED), C.against - 0.05, C.thats - 0.1, "pop", "deny");
 tracked("DOWNSPOUT", "downspout", 0.4, C.thats - 0.1, 110, -170, GOLD, "tick");
 // B2 the answer
@@ -194,7 +194,7 @@ tracked("CAP", "cap", C.cap, C.when2 - 0.1, 110, -170, GOLD, "tick");
 // B11 it rains
 show(text("IT FILLS\nTHE PIPE", 540, H, 980, 300, 120, CYAN), C.fills - 0.05, C.pushes2 - 0.1, "pop", "whoosh");
 show(text("THE CAP\nPOPS UP", 540, H, 980, 300, 124, GOLD), C.pushes2 - 0.05, C.spreading - 0.1, "slam", null);
-show(text("SPREADS OVER\nTHE YARD", 540, H, 980, 300, 108, CYAN), C.spreading - 0.05, C.when3 - 0.1, "pop", "ping");
+show(text("SPREADS OVER\nTHE YARD", 540, H, 980, 300, 94, CYAN), C.spreading - 0.05, C.when3 - 0.1, "pop", "ping");
 // B12 flow stops
 show(text("FLOW STOPS", 540, TOP_Y, 980, 220, 124, WHITE), C.flow - 0.05, C.drops - 0.1, "pop", null);
 show(text("CAP DROPS SHUT", 540, TOP_Y, 980, 220, 112, GOLD), C.drops - 0.05, C.so3 - 0.1, "slam", null);
