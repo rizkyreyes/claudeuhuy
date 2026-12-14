@@ -381,3 +381,8 @@
 - youtube_search shorts US views "water heater emergency drinking water": rB63EuPR5sM 270K, HkGAYCgodF8 89K (REF), ckaaPk7IMjc 12K, 68UYsDYILNo 4.2K.
 - "how a water heater works inside": ppNPRbNysg4 2.6M, Hczgu5JTbvY 1.7M, hI5UfAoUwBc 1.5M (Hindi), SlJWnoGNLLc 211K, XplAicutJJM 232K (3D).
 - transcript HkGAYCgodF8. Web: FEMA (node + f&web.pdf), CDC, ready.gov, energy.gov, Rheem/Lennox sizes, FEMA-derived county guides (Morgan Hill, Clatsop, Henry County).
+
+## 2026-12-14 (cloud prep run, 15:36-16:30 UTC)
+- vidIQ (1,088 credits at start, ~1,043 after): `vidiq_outliers` Shorts this month "how it works 3d animation home systems" + `vidiq_instagram_tiktok_outlier_search` (3D home-system cutaways, US) -> state/outliers-2026-12-14-run.md; `vidiq_keyword_research` "tankless water heater" (64K/mo, US 43K) and "frost line" (< 750/mo); `vidiq_score_title` x6 (tankless 92/92, frost 91/83, glass 92/89); `vidiq_get_images` REF thumbnails (free).
+- Nexlev: `youtube_search` shorts US by views for tankless (REF cLkj4agvhAQ 1.0M), frost heave (SngzEybgWFo 423K), shower door / tempered glass (fJroc750X40 2.6M, UtSAieNaCos 719K); `watch_youtube_video_and_ask` on cLkj4agvhAQ and SngzEybgWFo.
+- WebFetch blocked for energy.gov, navieninc.com, noritz.com, ambientcg.com (session network policy): facts checked from WebSearch result text; ambientCG textures swapped for Poly Haven.
