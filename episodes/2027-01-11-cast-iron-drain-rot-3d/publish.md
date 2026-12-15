@@ -37,4 +37,4 @@ Add to the "How It's Built" playlist.
 | TikTok (Buffer) | Mon 11 Jan, 9:00 AM | Mon 11 Jan, 21:00 |
 | YouTube Shorts (Buffer) | Mon 11 Jan, 12:00 PM | Tue 12 Jan, 00:00 |
 | Instagram Reels (manual, fb-page-push sends the file 1 h before) | Mon 11 Jan, 9:00 AM | Mon 11 Jan, 21:00 |
-6-hour rule vs the PM knob-and-tube posts (TikTok 6 PM, IG 12 PM, YT 8 PM): TikTok 9 h, YouTube 8 h; Instagram 3 h -> move the PM Instagram to 7 PM (fb-page-push PM default) = 10 h.
+6-hour rule vs the PM knob-and-tube posts (TikTok 6 PM, YT 8 PM, Instagram manual 7 PM per the 24 Nov rule): TikTok 9 h, YouTube 8 h, Instagram 10 h — OK.

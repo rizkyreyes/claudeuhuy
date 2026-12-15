@@ -418,3 +418,8 @@
 - Nexlev youtube_search shorts US "water pressure regulator how it works": adjust how-tos 496K / 396K / 310K, explainer 181K, industrial cutaway 142K, home cutaways 1.4-60K.
 - vidIQ: run outliers reused (state/outliers-2026-12-15-run.md); keyword + 1 title-score call below.
 - WebSearch: Emerson/Fisher regulator principles, SupplyHouse, Watts, Angi, Moen, Kirkland WA, Rainbow MWD (CPC 80 psi), Cave Creek AZ, Inspect&Test.
+
+## 2026-12-15 (cloud prep, 06:48 UTC trigger) cast-iron-drain-rot-3d (3d-134)
+- Nexlev youtube_search shorts US "cast iron pipe channel rot" (by views): Drano/cast iron 113K, removal demo 80K, "not always bad" 41K, "This Is Channel Rot From Carbonation!" 29K, camera clip 13K; transcripts r4rvGYISbCg (acidic waste, bottom "completely missing") + RQx5Wa10nWo.
+- vidIQ (913 credits at start): keyword research "cast iron pipe" (<750/mo; "cast iron" 585K) 5 cr; 2 title scores 84/84 (10 cr). Run outliers reused (state/outliers-2026-12-15-run.md).
+- WebSearch: InspectAndTest, InspectApedia, Roto-Rooter, engineerfix, HomeServe, foundation/slab-leak pages, NAP CIPP spot repair, PHCP liner caveats. WebFetch blocked for inspectandtest.net.
