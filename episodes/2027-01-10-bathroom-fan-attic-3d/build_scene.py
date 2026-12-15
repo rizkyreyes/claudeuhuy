@@ -670,7 +670,7 @@ SHOTS = [
     (c("the6") - 0.1, (90, -520, 70), (90, 60, 90), 30, "cut"),                         # building code
     (c("attic2"), (90, -470, 70), (90, 60, 90), 30),
     (c("but") - 0.1, (125, -300, 75), (120, FY_, 30), 32, "cut"),                        # duct ends on the insulation
-    (c("or2") - 0.1, (190, -330, 110), (150, FY_, 120), 30, "cut"),                      # loose duct + roofer's nail
+    (c("or2") - 0.1, (190, -330, 95), (150, FY_, 88), 30, "cut"),                      # loose duct + roofer's nail
     (c("on3") - 0.1, (90, -560, 60), (90, 60, 70), 30, "cut"),                          # winter night: section with snow
     (c("the10") - 0.1, (110, -90, 40), (190, 20, 145), 24, "cut"),                      # air hits the cold deck -> water -> frost
     (c("every2") - 0.1, (130, -60, 55), (200, 30, 150), 24),
@@ -749,8 +749,8 @@ else: fx.bake_rigid(max(1, F(c("nail")) - 3), min(FRAMES, F(c("dark")) + 2))
 # ---------- export cues (hero_from_scene.py stops here) ----------
 # ================= export =================
 AP = {"x_fan": (FX_, FY_ - 15, 10), "x_wheel": (FX_, FY_ - 8, 8), "x_grille": (FX_ + 12, FY_ - 18, -3), "x_box": (FX_ - 16, FY_ - 15, 16),
-      "x_duct": (106, FY_, 37), "x_cap": (CX_ - 6, FY_ - 15, CZ + 17), "x_flap": (CX_ + 14, FY_ - 12, CZ + 6), "x_ins": (230, Y0 + 2, 26),
-      "x_ductend": (150, FY_, 34), "x_deck": (230, Y0 + 2, zt(230) + 0.8), "x_rafter": (260, Y0 + 2, zt(260) - 9), "x_frost": (200, 40, zt(200) - 2),
+      "x_duct": (106, FY_, 37), "x_cap": (CX_ - 6, FY_ - 15, CZ + 17), "x_flap": (CX_ + 14, FY_ - 12, CZ + 6), "x_ins": (175, FY_ + 10, 28),
+      "x_ductend": (150, FY_, 34), "x_deck": (200, 20, zt(200) - 1), "x_rafter": (260, Y0 + 2, zt(260) - 9), "x_frost": (200, 40, zt(200) - 2),
       "x_mold": (215, 70, zt(215) - 1), "x_mirror": (150, 197, -100), "x_shower": (-140, 150, -90), "x_loose": (CX_ + 6, FY_, 133),
       "x_nail": (CX_ + 4, FY_ - 4, 30), "x_insduct": (100, FY_, 44), "x_roof_ext": (CX_, FY_, CZ + 14), "x_house": (0, Y0, 40)}
 anchors = {k: [] for k in AP}
