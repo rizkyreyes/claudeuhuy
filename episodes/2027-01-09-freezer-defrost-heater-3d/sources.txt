@@ -1,0 +1,26 @@
+freezer-defrost-heater-3d — sources (checked 15 Dec 2026, cloud; facts from web-search result text, several hosts blocked for direct fetch; disputed items dropped)
+
+Frost-free freezers have a defrost heater attached to/under the evaporator coil, behind the freezer's back panel; it melts the frost off the coil
+  -> Wikipedia "Auto-defrost" https://en.wikipedia.org/wiki/Auto-defrost ; GE Appliances "Refrigerator - Automatic Defrost System" https://products.geappliances.com/appliance/gea-support-search-content?contentId=16679 ; iFixit "Freezer Ice Building Up" https://www.ifixit.com/Troubleshooting/Refrigerator/Freezer+Ice+Building+Up/505021
+Frost forms on the evaporator coil as refrigerant absorbs heat; warm, moist air from door openings feeds it
+  -> LG UK help library https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20154712700865/ ; Sears Home Services "How Do Frost-Free Freezers Work?" https://www.searshomeservices.com/blog/how-do-frost-free-freezers-work
+Frost/ice blocks airflow through the coil and the coil can't absorb heat through the ice
+  -> Sears Home Services above; Wikipedia "Auto-defrost"
+Cycle starts every 8 to 15 hours depending on the model, lasts about 25 minutes (up to 45)
+  -> GE Appliances "Automatic Defrost System" above
+During defrost the compressor, condenser fan and evaporator fan are off
+  -> GE Appliances above; GE ETS22 service manual "Defrost system" https://www.manualslib.com/manual/1016121/Ge-Ets22.html?page=25
+Sizzling/popping during defrost = water dripping onto the heater and vaporizing (normal)
+  -> LG help library above; Whirlpool "Sizzling or Hissing Noise" https://producthelp.whirlpool.com/Refrigeration/Freezers/Upright_Freezer/Noise/Sizzling_or_Hissing_Noise_-_Convertible_Chest_Freezer ; GE normal sounds https://products.geappliances.com/appliance/gea-support-search-content?contentId=17799
+A sensor/thermostat on the evaporator ends the heater once the coil is warm (e.g. about 45 F, i.e. above freezing); a separate thermostat protects against overheating
+  -> GE/Amana service manuals https://www.manualslib.com/manual/1276577/Ge-Zis360nr.html?page=21
+Meltwater -> trough under the coil -> drain tube -> drain pan under the fridge near the compressor; condenser heat/airflow evaporates it, nothing to empty
+  -> GE Appliances above; Whirlpool 1997 service manual "Defrost System" https://manualslib.com/manual/1203663/Whirlpool-1997-F.html?page=12 ; GE "Types of Defrost Systems" https://products.geappliances.com/appliance/gea-support-search-content?contentId=19471
+Adaptive defrost: electronic control decides when to defrost from door-open time and compressor run time
+  -> GE ZIS360NR / PSC21 manuals https://www.manualslib.com/manual/1051873/Ge-Psc21mgm.html?page=11
+If the heater fails the frost stays and the evaporator eventually becomes ice; sign = frost on the freezer back panel and a warm fridge section (cold air blocked)
+  -> iFixit "Freezer Ice Building Up" above; Sears PartsDirect "Frost buildup in freezer" https://www.searspartsdirect.com/diy/symptom/refrigerator-repair/1234589/frost-buildup-in-freezer/href
+Clogged drain -> water overflows and freezes on the freezer floor
+  -> GE "Bottom Freezer Refrigerator - Clogged Drain Tube, Ice on Freezer Floor" https://products.geappliances.com/appliance/gea-support-search-content?contentId=19365 ; AppliancePartsPros https://www.appliancepartspros.com/repair-help/refrigerator-repair-help/refrigerator-defrost-drain-clogged.html
+
+DROPPED: exact 45 F cut-off (one model only, said "above freezing" instead); "6-8 hours" interval (sources say 8-15 / 10-20, used GE's 8-15); heater types (glass tube / calrod: no source).
