@@ -1947,3 +1947,4 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - fx: hdri sunset (light only) + sky card, glare, particles (rock dust x2), rigid (16 chunks + ram, baked), scatter (pines), Cycles. Mantaflow not used (PLAN.md). Shake in upgrade.json (dark tunnel, breakthrough, walk-in).
 - timeline.js: all C./EV./anchor names exist; CITY label removed (anchor off screen; the city ring + title carry it); 0 text outside the safe box; 36 captions dropped as title duplicates. NEXT = "WHERE YOUR BATHROOM FAN BLOWS".
 - Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested).
+- Run end (15 Dec ~03:00 UTC): 2 episodes prepped (freezer-defrost-heater, eupalinos-tunnel). Stopped before 3d-132 to keep quality (this session's context is nearly full); the next 3-hourly trigger takes 3d-132 bathroom-fan-attic-3d. ElevenLabs ~4,700 characters left = about 3 more takes before the 2,000 floor.
