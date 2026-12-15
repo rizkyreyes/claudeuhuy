@@ -1982,3 +1982,4 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - timeline.js: all C./EV./anchor names exist; 0 labels skipped (SEWER CAMERA starts on "down"); 0 text outside the safe box; 43 captions dropped as title duplicates. NEXT = "WHY OLD WIRES SIT ON KNOBS".
 - Carousel: none due (no todo row in state/carousels.md; c28/c29 still waiting on Rizky).
 - Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested).
+- Run end (15 Dec ~07:20 UTC): 1 episode prepped (cast-iron-drain-rot). Stopped before 3d-135 knob-and-tube-3d to keep quality (this session's context is getting full); the next 3-hourly trigger takes it. ElevenLabs ~6,550 characters left (resets 21 Dec). vidIQ ~898 credits. Carousel: none due.
