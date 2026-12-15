@@ -1983,3 +1983,16 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Carousel: none due (no todo row in state/carousels.md; c28/c29 still waiting on Rizky).
 - Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested).
 - Run end (15 Dec ~07:20 UTC): 1 episode prepped (cast-iron-drain-rot). Stopped before 3d-135 knob-and-tube-3d to keep quality (this session's context is getting full); the next 3-hourly trigger takes it. ElevenLabs ~6,550 characters left (resets 21 Dec). vidIQ ~898 credits. Carousel: none due.
+
+## 2026-12-15 (cloud prep, 09:48 UTC trigger) knob-and-tube-3d (3d-135, Mon 11 Jan PM)
+- Local main was again a stale shallow clone (looked diverged 50/50); deepened the fetch, it was only behind, fast-forwarded. Nothing lost.
+- Skipped 3d-123 / 3d-124 (waiting on Rizky's swap) and 3d-117 (STOPPED, needs Rizky). Took 3d-135.
+- Research: Nexlev youtube_search (removal 229K, attic 104K, "Tinder Box" 30K, "still live" 25K; all phone footage); vidIQ keyword "knob and tube wiring" (~16.4K/mo, 5 cr) + 2 title scores 92/83 (10 cr); run outliers reused. Facts from search-result text (nachi.org + wikipedia.org blocked for WebFetch). Dropped: exact years, wire spacing in inches, soldered splices, overloads, ampacity.
+- Ending: open loop "the one job you should never do in a house like this" -> "So that one job? Blowing insulation over it." + spoken "Follow for more hidden parts of your home."; question in the captions.
+- VO: one take, 242 words, 1,294 characters, 78.88 s -> whisper retime (242/242) -> 28 pauses capped (0.20/0.28 s) -> 72.72 s VO, ~73.9 s video. ElevenLabs left: ~6,410 characters (resets 21 Dec).
+- Blender 5.2.3 CPU (scene + timeline built by a helper agent): 3 rounds of stills. Fixed: wires too pale/glowing everywhere, attic too dark, smoke like bubbles, insulation like flat plaster, hose not visible in the pour shot (camera was outside the roof), hook/house/hatch/knob framing, tester pen closer.
+- Open for the laptop: the flame on the knob (beat 9) reads as glowing cones; bare-copper patch subtle; wires only short dashes in the house wides; insulation cut face flat; walk-up into the attic is only ~1 s ("each" comes at 17.3 s).
+- fx: hdri interior (light only), glare, particles (embers, smoke, splice sparks, insulation pour), rigid (12 cloth flakes, baked), scatter (insulation tufts, dust), Cycles. Mantaflow not used (no liquid). Extensions blocked in the cloud (extensions.blender.org 403, warnings only); shake in upgrade.json (16.46-17.1 s).
+- timeline.js: all C./EV./anchor names exist; 0 labels skipped; 0 text outside the safe box; 47 captions dropped as title duplicates. NEXT = "WHERE YOUR SINK'S LITTLE HOLE GOES".
+- Carousel: none due (no todo row in state/carousels.md; c28/c29 still waiting on Rizky).
+- Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested).
