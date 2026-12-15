@@ -413,3 +413,8 @@
 - vidIQ (953 credits at start): outliers YT Shorts + IG/TikTok (10 cr, state/outliers-2026-12-15-run.md), keyword_research "bathroom fan vent" US (<750/mo; "replace bathroom exhaust fan" 9.1K/mo) (5 cr), score_title x2: "Where Does Your Bathroom Fan Go?" 92, "Is Your Bathroom Fan Venting Into the Attic?" 85 (10 cr).
 - Nexlev youtube_search shorts US "bathroom exhaust fan vent attic": 874K / 686K / 654K how-to + options, 137K attic mold, 41K / 28K "venting in attic"; mechanism explainer only 327 views. get_video_transcript AITFbdfv3T0: not available.
 - WebSearch: IRC M1501.1 / R303.3, EnergyVanguard, GBA, JLC, FHB, Star Tribune, Inspectapedia. WebFetch basc.pnnl.gov blocked (network policy).
+
+## 2026-12-15 (cloud prep, same run) pressure-reducing-valve-3d (3d-133)
+- Nexlev youtube_search shorts US "water pressure regulator how it works": adjust how-tos 496K / 396K / 310K, explainer 181K, industrial cutaway 142K, home cutaways 1.4-60K.
+- vidIQ: run outliers reused (state/outliers-2026-12-15-run.md); keyword + 1 title-score call below.
+- WebSearch: Emerson/Fisher regulator principles, SupplyHouse, Watts, Angi, Moen, Kirkland WA, Rainbow MWD (CPC 80 psi), Cave Creek AZ, Inspect&Test.

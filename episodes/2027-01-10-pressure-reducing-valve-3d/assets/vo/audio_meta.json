@@ -1,0 +1,1475 @@
+{
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "modelId": "eleven_v4_turbo",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "There's a valve on your water line whose only job is to fight the city. Without it, street pressure can wear out your water heater, faucets, and washer hoses years early. Keep watching for a simple test with one cheap gauge. City water is pushed hard enough to reach the highest homes on the line. Live low, and you get way more than your pipes need. Plumbing codes in many places call for this valve when it's above eighty psi. It's that bell-shaped thing where the main comes into your house. Inside, a big spring pushes down on a rubber diaphragm, and that holds a little valve open. Water squeezes through the gap. But the water in your pipes pushes back up on the diaphragm. Turn off a faucet, that pressure climbs, the diaphragm lifts, and the gap shrinks until it's almost closed. Open a tap, the pressure drops, the spring wins, and the gap opens again. It's a tug of war between your pipes and a spring. That screw on top squeezes the spring, and that sets your pressure. But these valves wear out. The rubber parts get tired, and city pressure starts sneaking through. Banging pipes and jumpy pressure are common signs. So here's that simple test. Screw a pressure gauge onto an outside faucet, with nothing running. If it reads over eighty, your valve may be set too high or wearing out. Follow for more hidden parts of your home.",
+   "wav": "vo.wav",
+   "duration": 72.32,
+   "speechStart": 0.12,
+   "speechEnd": 72.04,
+   "words": [
+    {
+     "id": "w0",
+     "text": "There's",
+     "start": 0.12,
+     "end": 0.38
+    },
+    {
+     "id": "w1",
+     "text": "a",
+     "start": 0.38,
+     "end": 0.52
+    },
+    {
+     "id": "w2",
+     "text": "valve",
+     "start": 0.52,
+     "end": 0.74
+    },
+    {
+     "id": "w3",
+     "text": "on",
+     "start": 0.74,
+     "end": 0.94
+    },
+    {
+     "id": "w4",
+     "text": "your",
+     "start": 0.94,
+     "end": 1.08
+    },
+    {
+     "id": "w5",
+     "text": "water",
+     "start": 1.08,
+     "end": 1.36
+    },
+    {
+     "id": "w6",
+     "text": "line",
+     "start": 1.36,
+     "end": 1.66
+    },
+    {
+     "id": "w7",
+     "text": "whose",
+     "start": 1.66,
+     "end": 1.88
+    },
+    {
+     "id": "w8",
+     "text": "only",
+     "start": 1.88,
+     "end": 2.32
+    },
+    {
+     "id": "w9",
+     "text": "job",
+     "start": 2.32,
+     "end": 2.68
+    },
+    {
+     "id": "w10",
+     "text": "is",
+     "start": 2.68,
+     "end": 2.92
+    },
+    {
+     "id": "w11",
+     "text": "to",
+     "start": 2.92,
+     "end": 3.08
+    },
+    {
+     "id": "w12",
+     "text": "fight",
+     "start": 3.08,
+     "end": 3.34
+    },
+    {
+     "id": "w13",
+     "text": "the",
+     "start": 3.34,
+     "end": 3.56
+    },
+    {
+     "id": "w14",
+     "text": "city.",
+     "start": 3.56,
+     "end": 3.82
+    },
+    {
+     "id": "w15",
+     "text": "Without",
+     "start": 4.1,
+     "end": 4.32
+    },
+    {
+     "id": "w16",
+     "text": "it,",
+     "start": 4.32,
+     "end": 4.58
+    },
+    {
+     "id": "w17",
+     "text": "street",
+     "start": 4.78,
+     "end": 4.98
+    },
+    {
+     "id": "w18",
+     "text": "pressure",
+     "start": 4.98,
+     "end": 5.28
+    },
+    {
+     "id": "w19",
+     "text": "can",
+     "start": 5.28,
+     "end": 5.5
+    },
+    {
+     "id": "w20",
+     "text": "wear",
+     "start": 5.5,
+     "end": 5.72
+    },
+    {
+     "id": "w21",
+     "text": "out",
+     "start": 5.72,
+     "end": 5.88
+    },
+    {
+     "id": "w22",
+     "text": "your",
+     "start": 5.88,
+     "end": 6.0
+    },
+    {
+     "id": "w23",
+     "text": "water",
+     "start": 6.0,
+     "end": 6.28
+    },
+    {
+     "id": "w24",
+     "text": "heater,",
+     "start": 6.28,
+     "end": 6.6
+    },
+    {
+     "id": "w25",
+     "text": "faucets,",
+     "start": 6.8,
+     "end": 7.1
+    },
+    {
+     "id": "w26",
+     "text": "and",
+     "start": 7.3,
+     "end": 7.4
+    },
+    {
+     "id": "w27",
+     "text": "washer",
+     "start": 7.4,
+     "end": 7.78
+    },
+    {
+     "id": "w28",
+     "text": "hoses",
+     "start": 7.78,
+     "end": 8.08
+    },
+    {
+     "id": "w29",
+     "text": "years",
+     "start": 8.08,
+     "end": 8.56
+    },
+    {
+     "id": "w30",
+     "text": "early.",
+     "start": 8.56,
+     "end": 9.0
+    },
+    {
+     "id": "w31",
+     "text": "Keep",
+     "start": 9.28,
+     "end": 9.44
+    },
+    {
+     "id": "w32",
+     "text": "watching",
+     "start": 9.44,
+     "end": 9.74
+    },
+    {
+     "id": "w33",
+     "text": "for",
+     "start": 9.74,
+     "end": 9.98
+    },
+    {
+     "id": "w34",
+     "text": "a",
+     "start": 9.98,
+     "end": 10.14
+    },
+    {
+     "id": "w35",
+     "text": "simple",
+     "start": 10.14,
+     "end": 10.36
+    },
+    {
+     "id": "w36",
+     "text": "test",
+     "start": 10.36,
+     "end": 10.72
+    },
+    {
+     "id": "w37",
+     "text": "with",
+     "start": 10.72,
+     "end": 10.96
+    },
+    {
+     "id": "w38",
+     "text": "one",
+     "start": 10.96,
+     "end": 11.3
+    },
+    {
+     "id": "w39",
+     "text": "cheap",
+     "start": 11.3,
+     "end": 11.56
+    },
+    {
+     "id": "w40",
+     "text": "gauge.",
+     "start": 11.56,
+     "end": 11.94
+    },
+    {
+     "id": "w41",
+     "text": "City",
+     "start": 12.22,
+     "end": 12.34
+    },
+    {
+     "id": "w42",
+     "text": "water",
+     "start": 12.34,
+     "end": 12.62
+    },
+    {
+     "id": "w43",
+     "text": "is",
+     "start": 12.62,
+     "end": 12.86
+    },
+    {
+     "id": "w44",
+     "text": "pushed",
+     "start": 12.86,
+     "end": 13.1
+    },
+    {
+     "id": "w45",
+     "text": "hard",
+     "start": 13.1,
+     "end": 13.44
+    },
+    {
+     "id": "w46",
+     "text": "enough",
+     "start": 13.44,
+     "end": 13.7
+    },
+    {
+     "id": "w47",
+     "text": "to",
+     "start": 13.7,
+     "end": 13.88
+    },
+    {
+     "id": "w48",
+     "text": "reach",
+     "start": 13.88,
+     "end": 14.02
+    },
+    {
+     "id": "w49",
+     "text": "the",
+     "start": 14.02,
+     "end": 14.28
+    },
+    {
+     "id": "w50",
+     "text": "highest",
+     "start": 14.28,
+     "end": 14.62
+    },
+    {
+     "id": "w51",
+     "text": "homes",
+     "start": 14.62,
+     "end": 14.92
+    },
+    {
+     "id": "w52",
+     "text": "on",
+     "start": 14.92,
+     "end": 15.12
+    },
+    {
+     "id": "w53",
+     "text": "the",
+     "start": 15.12,
+     "end": 15.24
+    },
+    {
+     "id": "w54",
+     "text": "line.",
+     "start": 15.24,
+     "end": 15.52
+    },
+    {
+     "id": "w55",
+     "text": "Live",
+     "start": 15.8,
+     "end": 16.06
+    },
+    {
+     "id": "w56",
+     "text": "low,",
+     "start": 16.06,
+     "end": 16.38
+    },
+    {
+     "id": "w57",
+     "text": "and",
+     "start": 16.58,
+     "end": 16.72
+    },
+    {
+     "id": "w58",
+     "text": "you",
+     "start": 16.72,
+     "end": 16.8
+    },
+    {
+     "id": "w59",
+     "text": "get",
+     "start": 16.8,
+     "end": 16.98
+    },
+    {
+     "id": "w60",
+     "text": "way",
+     "start": 16.98,
+     "end": 17.3
+    },
+    {
+     "id": "w61",
+     "text": "more",
+     "start": 17.3,
+     "end": 17.58
+    },
+    {
+     "id": "w62",
+     "text": "than",
+     "start": 17.58,
+     "end": 17.76
+    },
+    {
+     "id": "w63",
+     "text": "your",
+     "start": 17.76,
+     "end": 17.9
+    },
+    {
+     "id": "w64",
+     "text": "pipes",
+     "start": 17.9,
+     "end": 18.1
+    },
+    {
+     "id": "w65",
+     "text": "need.",
+     "start": 18.1,
+     "end": 18.46
+    },
+    {
+     "id": "w66",
+     "text": "Plumbing",
+     "start": 18.74,
+     "end": 18.92
+    },
+    {
+     "id": "w67",
+     "text": "codes",
+     "start": 18.92,
+     "end": 19.2
+    },
+    {
+     "id": "w68",
+     "text": "in",
+     "start": 19.2,
+     "end": 19.38
+    },
+    {
+     "id": "w69",
+     "text": "many",
+     "start": 19.38,
+     "end": 19.62
+    },
+    {
+     "id": "w70",
+     "text": "places",
+     "start": 19.62,
+     "end": 20.0
+    },
+    {
+     "id": "w71",
+     "text": "call",
+     "start": 20.0,
+     "end": 20.36
+    },
+    {
+     "id": "w72",
+     "text": "for",
+     "start": 20.36,
+     "end": 20.58
+    },
+    {
+     "id": "w73",
+     "text": "this",
+     "start": 20.58,
+     "end": 20.74
+    },
+    {
+     "id": "w74",
+     "text": "valve",
+     "start": 20.74,
+     "end": 21.0
+    },
+    {
+     "id": "w75",
+     "text": "when",
+     "start": 21.0,
+     "end": 21.18
+    },
+    {
+     "id": "w76",
+     "text": "it's",
+     "start": 21.18,
+     "end": 21.34
+    },
+    {
+     "id": "w77",
+     "text": "above",
+     "start": 21.34,
+     "end": 21.56
+    },
+    {
+     "id": "w78",
+     "text": "eighty",
+     "start": 21.76,
+     "end": 21.91
+    },
+    {
+     "id": "w79",
+     "text": "psi.",
+     "start": 22.11,
+     "end": 22.26
+    },
+    {
+     "id": "w80",
+     "text": "It's",
+     "start": 22.54,
+     "end": 22.8
+    },
+    {
+     "id": "w81",
+     "text": "that",
+     "start": 22.8,
+     "end": 22.98
+    },
+    {
+     "id": "w82",
+     "text": "bell-shaped",
+     "start": 23.09,
+     "end": 23.24
+    },
+    {
+     "id": "w83",
+     "text": "thing",
+     "start": 23.42,
+     "end": 23.72
+    },
+    {
+     "id": "w84",
+     "text": "where",
+     "start": 23.72,
+     "end": 23.9
+    },
+    {
+     "id": "w85",
+     "text": "the",
+     "start": 23.9,
+     "end": 24.02
+    },
+    {
+     "id": "w86",
+     "text": "main",
+     "start": 24.02,
+     "end": 24.2
+    },
+    {
+     "id": "w87",
+     "text": "comes",
+     "start": 24.2,
+     "end": 24.44
+    },
+    {
+     "id": "w88",
+     "text": "into",
+     "start": 24.44,
+     "end": 24.64
+    },
+    {
+     "id": "w89",
+     "text": "your",
+     "start": 24.64,
+     "end": 24.8
+    },
+    {
+     "id": "w90",
+     "text": "house.",
+     "start": 24.8,
+     "end": 25.1
+    },
+    {
+     "id": "w91",
+     "text": "Inside,",
+     "start": 25.38,
+     "end": 25.86
+    },
+    {
+     "id": "w92",
+     "text": "a",
+     "start": 26.06,
+     "end": 26.2
+    },
+    {
+     "id": "w93",
+     "text": "big",
+     "start": 26.2,
+     "end": 26.44
+    },
+    {
+     "id": "w94",
+     "text": "spring",
+     "start": 26.44,
+     "end": 26.84
+    },
+    {
+     "id": "w95",
+     "text": "pushes",
+     "start": 26.84,
+     "end": 27.28
+    },
+    {
+     "id": "w96",
+     "text": "down",
+     "start": 27.28,
+     "end": 27.6
+    },
+    {
+     "id": "w97",
+     "text": "on",
+     "start": 27.6,
+     "end": 27.78
+    },
+    {
+     "id": "w98",
+     "text": "a",
+     "start": 27.78,
+     "end": 27.92
+    },
+    {
+     "id": "w99",
+     "text": "rubber",
+     "start": 27.92,
+     "end": 28.14
+    },
+    {
+     "id": "w100",
+     "text": "diaphragm,",
+     "start": 28.14,
+     "end": 28.84
+    },
+    {
+     "id": "w101",
+     "text": "and",
+     "start": 28.94,
+     "end": 29.16
+    },
+    {
+     "id": "w102",
+     "text": "that",
+     "start": 29.16,
+     "end": 29.46
+    },
+    {
+     "id": "w103",
+     "text": "holds",
+     "start": 29.46,
+     "end": 29.72
+    },
+    {
+     "id": "w104",
+     "text": "a",
+     "start": 29.72,
+     "end": 29.88
+    },
+    {
+     "id": "w105",
+     "text": "little",
+     "start": 29.88,
+     "end": 30.06
+    },
+    {
+     "id": "w106",
+     "text": "valve",
+     "start": 30.06,
+     "end": 30.38
+    },
+    {
+     "id": "w107",
+     "text": "open.",
+     "start": 30.38,
+     "end": 30.72
+    },
+    {
+     "id": "w108",
+     "text": "Water",
+     "start": 31.0,
+     "end": 31.14
+    },
+    {
+     "id": "w109",
+     "text": "squeezes",
+     "start": 31.14,
+     "end": 31.78
+    },
+    {
+     "id": "w110",
+     "text": "through",
+     "start": 31.78,
+     "end": 32.0
+    },
+    {
+     "id": "w111",
+     "text": "the",
+     "start": 32.0,
+     "end": 32.16
+    },
+    {
+     "id": "w112",
+     "text": "gap.",
+     "start": 32.16,
+     "end": 32.4
+    },
+    {
+     "id": "w113",
+     "text": "But",
+     "start": 32.68,
+     "end": 32.88
+    },
+    {
+     "id": "w114",
+     "text": "the",
+     "start": 32.88,
+     "end": 33.02
+    },
+    {
+     "id": "w115",
+     "text": "water",
+     "start": 33.02,
+     "end": 33.24
+    },
+    {
+     "id": "w116",
+     "text": "in",
+     "start": 33.24,
+     "end": 33.42
+    },
+    {
+     "id": "w117",
+     "text": "your",
+     "start": 33.42,
+     "end": 33.54
+    },
+    {
+     "id": "w118",
+     "text": "pipes",
+     "start": 33.54,
+     "end": 33.86
+    },
+    {
+     "id": "w119",
+     "text": "pushes",
+     "start": 33.86,
+     "end": 34.28
+    },
+    {
+     "id": "w120",
+     "text": "back",
+     "start": 34.28,
+     "end": 34.68
+    },
+    {
+     "id": "w121",
+     "text": "up",
+     "start": 34.68,
+     "end": 35.0
+    },
+    {
+     "id": "w122",
+     "text": "on",
+     "start": 35.0,
+     "end": 35.16
+    },
+    {
+     "id": "w123",
+     "text": "the",
+     "start": 35.16,
+     "end": 35.28
+    },
+    {
+     "id": "w124",
+     "text": "diaphragm.",
+     "start": 35.28,
+     "end": 35.94
+    },
+    {
+     "id": "w125",
+     "text": "Turn",
+     "start": 36.22,
+     "end": 36.44
+    },
+    {
+     "id": "w126",
+     "text": "off",
+     "start": 36.44,
+     "end": 36.6
+    },
+    {
+     "id": "w127",
+     "text": "a",
+     "start": 36.6,
+     "end": 36.76
+    },
+    {
+     "id": "w128",
+     "text": "faucet,",
+     "start": 36.76,
+     "end": 37.18
+    },
+    {
+     "id": "w129",
+     "text": "that",
+     "start": 37.38,
+     "end": 37.56
+    },
+    {
+     "id": "w130",
+     "text": "pressure",
+     "start": 37.56,
+     "end": 37.86
+    },
+    {
+     "id": "w131",
+     "text": "climbs,",
+     "start": 37.86,
+     "end": 38.32
+    },
+    {
+     "id": "w132",
+     "text": "the",
+     "start": 38.52,
+     "end": 38.72
+    },
+    {
+     "id": "w133",
+     "text": "diaphragm",
+     "start": 38.72,
+     "end": 39.24
+    },
+    {
+     "id": "w134",
+     "text": "lifts,",
+     "start": 39.24,
+     "end": 39.52
+    },
+    {
+     "id": "w135",
+     "text": "and",
+     "start": 39.72,
+     "end": 39.94
+    },
+    {
+     "id": "w136",
+     "text": "the",
+     "start": 39.94,
+     "end": 40.06
+    },
+    {
+     "id": "w137",
+     "text": "gap",
+     "start": 40.06,
+     "end": 40.24
+    },
+    {
+     "id": "w138",
+     "text": "shrinks",
+     "start": 40.24,
+     "end": 40.74
+    },
+    {
+     "id": "w139",
+     "text": "until",
+     "start": 40.74,
+     "end": 41.06
+    },
+    {
+     "id": "w140",
+     "text": "it's",
+     "start": 41.06,
+     "end": 41.26
+    },
+    {
+     "id": "w141",
+     "text": "almost",
+     "start": 41.26,
+     "end": 41.68
+    },
+    {
+     "id": "w142",
+     "text": "closed.",
+     "start": 41.68,
+     "end": 42.18
+    },
+    {
+     "id": "w143",
+     "text": "Open",
+     "start": 42.46,
+     "end": 42.7
+    },
+    {
+     "id": "w144",
+     "text": "a",
+     "start": 42.7,
+     "end": 42.84
+    },
+    {
+     "id": "w145",
+     "text": "tap,",
+     "start": 42.84,
+     "end": 43.06
+    },
+    {
+     "id": "w146",
+     "text": "the",
+     "start": 43.26,
+     "end": 43.44
+    },
+    {
+     "id": "w147",
+     "text": "pressure",
+     "start": 43.44,
+     "end": 43.68
+    },
+    {
+     "id": "w148",
+     "text": "drops,",
+     "start": 43.68,
+     "end": 44.06
+    },
+    {
+     "id": "w149",
+     "text": "the",
+     "start": 44.26,
+     "end": 44.4
+    },
+    {
+     "id": "w150",
+     "text": "spring",
+     "start": 44.4,
+     "end": 44.72
+    },
+    {
+     "id": "w151",
+     "text": "wins,",
+     "start": 44.72,
+     "end": 45.0
+    },
+    {
+     "id": "w152",
+     "text": "and",
+     "start": 45.14,
+     "end": 45.36
+    },
+    {
+     "id": "w153",
+     "text": "the",
+     "start": 45.36,
+     "end": 45.48
+    },
+    {
+     "id": "w154",
+     "text": "gap",
+     "start": 45.48,
+     "end": 45.7
+    },
+    {
+     "id": "w155",
+     "text": "opens",
+     "start": 45.7,
+     "end": 46.1
+    },
+    {
+     "id": "w156",
+     "text": "again.",
+     "start": 46.1,
+     "end": 46.4
+    },
+    {
+     "id": "w157",
+     "text": "It's",
+     "start": 46.68,
+     "end": 46.88
+    },
+    {
+     "id": "w158",
+     "text": "a",
+     "start": 46.88,
+     "end": 47.04
+    },
+    {
+     "id": "w159",
+     "text": "tug",
+     "start": 47.04,
+     "end": 47.16
+    },
+    {
+     "id": "w160",
+     "text": "of",
+     "start": 47.16,
+     "end": 47.32
+    },
+    {
+     "id": "w161",
+     "text": "war",
+     "start": 47.32,
+     "end": 47.6
+    },
+    {
+     "id": "w162",
+     "text": "between",
+     "start": 47.6,
+     "end": 47.9
+    },
+    {
+     "id": "w163",
+     "text": "your",
+     "start": 47.9,
+     "end": 48.08
+    },
+    {
+     "id": "w164",
+     "text": "pipes",
+     "start": 48.08,
+     "end": 48.36
+    },
+    {
+     "id": "w165",
+     "text": "and",
+     "start": 48.36,
+     "end": 48.68
+    },
+    {
+     "id": "w166",
+     "text": "a",
+     "start": 48.68,
+     "end": 48.8
+    },
+    {
+     "id": "w167",
+     "text": "spring.",
+     "start": 48.8,
+     "end": 49.14
+    },
+    {
+     "id": "w168",
+     "text": "That",
+     "start": 49.42,
+     "end": 49.68
+    },
+    {
+     "id": "w169",
+     "text": "screw",
+     "start": 49.68,
+     "end": 50.0
+    },
+    {
+     "id": "w170",
+     "text": "on",
+     "start": 50.0,
+     "end": 50.2
+    },
+    {
+     "id": "w171",
+     "text": "top",
+     "start": 50.2,
+     "end": 50.44
+    },
+    {
+     "id": "w172",
+     "text": "squeezes",
+     "start": 50.44,
+     "end": 51.02
+    },
+    {
+     "id": "w173",
+     "text": "the",
+     "start": 51.02,
+     "end": 51.18
+    },
+    {
+     "id": "w174",
+     "text": "spring,",
+     "start": 51.18,
+     "end": 51.48
+    },
+    {
+     "id": "w175",
+     "text": "and",
+     "start": 51.48,
+     "end": 51.76
+    },
+    {
+     "id": "w176",
+     "text": "that",
+     "start": 51.76,
+     "end": 52.04
+    },
+    {
+     "id": "w177",
+     "text": "sets",
+     "start": 52.04,
+     "end": 52.3
+    },
+    {
+     "id": "w178",
+     "text": "your",
+     "start": 52.3,
+     "end": 52.46
+    },
+    {
+     "id": "w179",
+     "text": "pressure.",
+     "start": 52.46,
+     "end": 52.78
+    },
+    {
+     "id": "w180",
+     "text": "But",
+     "start": 53.06,
+     "end": 53.16
+    },
+    {
+     "id": "w181",
+     "text": "these",
+     "start": 53.16,
+     "end": 53.38
+    },
+    {
+     "id": "w182",
+     "text": "valves",
+     "start": 53.38,
+     "end": 53.72
+    },
+    {
+     "id": "w183",
+     "text": "wear",
+     "start": 53.72,
+     "end": 54.02
+    },
+    {
+     "id": "w184",
+     "text": "out.",
+     "start": 54.02,
+     "end": 54.34
+    },
+    {
+     "id": "w185",
+     "text": "The",
+     "start": 54.62,
+     "end": 54.74
+    },
+    {
+     "id": "w186",
+     "text": "rubber",
+     "start": 54.74,
+     "end": 54.92
+    },
+    {
+     "id": "w187",
+     "text": "parts",
+     "start": 54.92,
+     "end": 55.26
+    },
+    {
+     "id": "w188",
+     "text": "get",
+     "start": 55.26,
+     "end": 55.44
+    },
+    {
+     "id": "w189",
+     "text": "tired,",
+     "start": 55.44,
+     "end": 55.88
+    },
+    {
+     "id": "w190",
+     "text": "and",
+     "start": 56.06,
+     "end": 56.16
+    },
+    {
+     "id": "w191",
+     "text": "city",
+     "start": 56.16,
+     "end": 56.38
+    },
+    {
+     "id": "w192",
+     "text": "pressure",
+     "start": 56.38,
+     "end": 56.7
+    },
+    {
+     "id": "w193",
+     "text": "starts",
+     "start": 56.7,
+     "end": 57.04
+    },
+    {
+     "id": "w194",
+     "text": "sneaking",
+     "start": 57.04,
+     "end": 57.4
+    },
+    {
+     "id": "w195",
+     "text": "through.",
+     "start": 57.4,
+     "end": 57.88
+    },
+    {
+     "id": "w196",
+     "text": "Banging",
+     "start": 58.16,
+     "end": 58.38
+    },
+    {
+     "id": "w197",
+     "text": "pipes",
+     "start": 58.38,
+     "end": 58.72
+    },
+    {
+     "id": "w198",
+     "text": "and",
+     "start": 58.72,
+     "end": 59.02
+    },
+    {
+     "id": "w199",
+     "text": "jumpy",
+     "start": 59.02,
+     "end": 59.4
+    },
+    {
+     "id": "w200",
+     "text": "pressure",
+     "start": 59.4,
+     "end": 59.7
+    },
+    {
+     "id": "w201",
+     "text": "are",
+     "start": 59.7,
+     "end": 59.92
+    },
+    {
+     "id": "w202",
+     "text": "common",
+     "start": 59.92,
+     "end": 60.18
+    },
+    {
+     "id": "w203",
+     "text": "signs.",
+     "start": 60.18,
+     "end": 60.62
+    },
+    {
+     "id": "w204",
+     "text": "So",
+     "start": 60.9,
+     "end": 61.1
+    },
+    {
+     "id": "w205",
+     "text": "here's",
+     "start": 61.1,
+     "end": 61.54
+    },
+    {
+     "id": "w206",
+     "text": "that",
+     "start": 61.54,
+     "end": 61.68
+    },
+    {
+     "id": "w207",
+     "text": "simple",
+     "start": 61.68,
+     "end": 61.96
+    },
+    {
+     "id": "w208",
+     "text": "test.",
+     "start": 61.96,
+     "end": 62.3
+    },
+    {
+     "id": "w209",
+     "text": "Screw",
+     "start": 62.58,
+     "end": 62.7
+    },
+    {
+     "id": "w210",
+     "text": "a",
+     "start": 62.7,
+     "end": 62.84
+    },
+    {
+     "id": "w211",
+     "text": "pressure",
+     "start": 62.84,
+     "end": 63.1
+    },
+    {
+     "id": "w212",
+     "text": "gauge",
+     "start": 63.1,
+     "end": 63.42
+    },
+    {
+     "id": "w213",
+     "text": "onto",
+     "start": 63.42,
+     "end": 63.68
+    },
+    {
+     "id": "w214",
+     "text": "an",
+     "start": 63.68,
+     "end": 63.9
+    },
+    {
+     "id": "w215",
+     "text": "outside",
+     "start": 63.9,
+     "end": 64.3
+    },
+    {
+     "id": "w216",
+     "text": "faucet,",
+     "start": 64.3,
+     "end": 64.8
+    },
+    {
+     "id": "w217",
+     "text": "with",
+     "start": 64.8,
+     "end": 65.04
+    },
+    {
+     "id": "w218",
+     "text": "nothing",
+     "start": 65.04,
+     "end": 65.46
+    },
+    {
+     "id": "w219",
+     "text": "running.",
+     "start": 65.46,
+     "end": 65.8
+    },
+    {
+     "id": "w220",
+     "text": "If",
+     "start": 66.08,
+     "end": 66.26
+    },
+    {
+     "id": "w221",
+     "text": "it",
+     "start": 66.26,
+     "end": 66.36
+    },
+    {
+     "id": "w222",
+     "text": "reads",
+     "start": 66.36,
+     "end": 66.6
+    },
+    {
+     "id": "w223",
+     "text": "over",
+     "start": 66.6,
+     "end": 66.9
+    },
+    {
+     "id": "w224",
+     "text": "eighty,",
+     "start": 67.07,
+     "end": 67.22
+    },
+    {
+     "id": "w225",
+     "text": "your",
+     "start": 67.42,
+     "end": 67.6
+    },
+    {
+     "id": "w226",
+     "text": "valve",
+     "start": 67.6,
+     "end": 67.9
+    },
+    {
+     "id": "w227",
+     "text": "may",
+     "start": 67.9,
+     "end": 68.08
+    },
+    {
+     "id": "w228",
+     "text": "be",
+     "start": 68.08,
+     "end": 68.26
+    },
+    {
+     "id": "w229",
+     "text": "set",
+     "start": 68.26,
+     "end": 68.44
+    },
+    {
+     "id": "w230",
+     "text": "too",
+     "start": 68.44,
+     "end": 68.68
+    },
+    {
+     "id": "w231",
+     "text": "high",
+     "start": 68.68,
+     "end": 69.06
+    },
+    {
+     "id": "w232",
+     "text": "or",
+     "start": 69.06,
+     "end": 69.36
+    },
+    {
+     "id": "w233",
+     "text": "wearing",
+     "start": 69.36,
+     "end": 69.68
+    },
+    {
+     "id": "w234",
+     "text": "out.",
+     "start": 69.68,
+     "end": 70.02
+    },
+    {
+     "id": "w235",
+     "text": "Follow",
+     "start": 70.3,
+     "end": 70.56
+    },
+    {
+     "id": "w236",
+     "text": "for",
+     "start": 70.56,
+     "end": 70.8
+    },
+    {
+     "id": "w237",
+     "text": "more",
+     "start": 70.8,
+     "end": 71.04
+    },
+    {
+     "id": "w238",
+     "text": "hidden",
+     "start": 71.04,
+     "end": 71.24
+    },
+    {
+     "id": "w239",
+     "text": "parts",
+     "start": 71.24,
+     "end": 71.52
+    },
+    {
+     "id": "w240",
+     "text": "of",
+     "start": 71.52,
+     "end": 71.7
+    },
+    {
+     "id": "w241",
+     "text": "your",
+     "start": 71.7,
+     "end": 71.8
+    },
+    {
+     "id": "w242",
+     "text": "home.",
+     "start": 71.8,
+     "end": 72.04
+    }
+   ],
+   "retimed": "whisper small.en +0.12 s (11labs raw in vo.words.11labs.json)"
+  }
+ ]
+}
