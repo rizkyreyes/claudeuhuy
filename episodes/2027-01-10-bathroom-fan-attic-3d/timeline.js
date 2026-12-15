@@ -140,7 +140,7 @@ show(text("THE 10-SECOND\nCHECK", 540, H, 980, 300, 120, GOLD), C.stick - 0.05, 
 // how it should work
 small("ABOVE THE CEILING", C.above - 0.05, C.fan2 - 0.05);
 tracked("FAN", "x_fan", C.fan2 - 0.05, C.a3 - 0.15, 110, 170, CYAN, "tick");
-tracked("METAL BOX", "x_box", C.box - 0.1, C.a3 - 0.15, -110, -170, WHITE, "tick");
+tracked("METAL BOX", "x_box", C.sits - 0.1, C.a3 - 0.15, -110, -170, WHITE, "tick");
 tracked("BLOWER WHEEL", "x_wheel", C.wheel - 0.05, C.the4 - 0.15, 110, 170, CYAN, "tick");
 show(text("WET AIR OFF\nYOUR MIRROR", 540, H, 980, 300, 112, CYAN), C.wet - 0.1, C.that2 - 0.1, "pop", "whoosh");
 tracked("DUCT", "x_duct", C.that2, C.with - 0.35, 110, -170, GOLD, "tick");
