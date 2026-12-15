@@ -1927,3 +1927,14 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Two render-loop.sh processes (PIDs 1914 and 23395) were both rendering attic-ventilation-3d final; left running, flagged to Rizky.
 - Carousels c28/c29 are still `ready`, but their slots (7 and 9 Dec) are past, so they were not scheduled; asked Rizky.
 - vidIQ paused, so no comment pass. Not Monday, so no pin refresh. Next-script trigger skipped: there are prepped episodes through 8 Jan and the cloud prep runs every 3 h.
+
+## 2026-12-15 (cloud prep, 00:48 UTC trigger) freezer-defrost-heater-3d (3d-130, Sat 9 Jan AM)
+- Skipped: 3d-123 ottoman-dome + 3d-124 babylon-ishtar-gate (waiting on Rizky's swap), 3d-117 (STOPPED, needs Rizky). Local main was a shallow clone that looked diverged; deepened the fetch and fast-forwarded, nothing lost.
+- Research: Nexlev youtube_search (434K / 292K / 254K repair + timer clips; explainers <= 13K) + transcript 09ShrRNlJwY; vidIQ keyword (5 cr) + 2 title scores 92/92 (10 cr). Facts from search-result text (GE Appliances defrost pages + service manuals, LG, Whirlpool, iFixit, Sears PartsDirect); "6-8 h" and the exact 45 F cut-off dropped (said 8-15 h per GE and "above freezing").
+- VO: one take, 247 words, 1,303 characters, 76.96 s -> adaptive-defrost sentence cut at a clean silence (60.36-65.50 s), 1 pause capped -> 71.70 s VO, 73.08 s video. ElevenLabs left ~5,950 characters.
+- Blender 5.2.3 CPU: 4 rounds of stills. Fixed: left-hand cabinets blocking every camera (removed), back panel x-ray too opaque (alpha 0.06), frost film hiding the coil (film transparent, crystals only), tall food boxes hiding the coil, yellow foam on the inside liners (white liner), sensor hidden inside the fins (moved in front), drain tube buried in the back-wall foam (foam opened at the tube), pan + drain + back-wall shots reframed, crystals too big (smaller, denser), ice block too pink.
+- Open for the laptop: frost crystals still a bit chunky at 25 %; heater glow in the hook is small through the x-ray side (fine at full res?); machine-compartment shot is functional, not pretty.
+- fx: hdri interior (light only), glare, particles (steam at the sizzle + pan wisps, rescaled to cm), rigid (8 frost chunks into the trough, baked), scatter (frost crystals on coil + back wall), Cycles. Mantaflow not used (explained in PLAN.md). Cloud extensions missing (warnings only); shake in upgrade.json (hook, door).
+- timeline.js: all C./EV./anchor names exist; 0 labels skipped; 0 text outside the safe box; 47 captions dropped as title duplicates. NEXT = "A TUNNEL DUG FROM BOTH ENDS".
+- Carousel: none due (no `todo` row in state/carousels.md; c28/c29 still waiting on Rizky).
+- Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested).
