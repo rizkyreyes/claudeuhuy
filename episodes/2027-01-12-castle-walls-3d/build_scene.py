@@ -378,7 +378,7 @@ T_DITCH = c("ditch"); T_ROLL0 = B10 + 0.15; T_STOP = c("towers2") + 0.2
 T_DIG = B11 + 0.12
 T_TUN0 = B12 + 0.25; T_TUN1 = c("tower") + 0.1                  # tunnel advances to the corner ("tower" = "great tower")
 T_PROP0 = c("propped"); T_PROP1 = c("timber") + 0.25; T_PACK = c("packed2"); T_FAT = c("fat2"); T_FIRE = c("fire")
-T_BURN = c("burned"); T_CAVE = c("caved"); T_REL = c("caved") + 0.15; T_FELL = c("fell")
+T_BURN = c("burned"); T_CAVE = c("caved"); T_REL = c("caved") + 0.08; T_FELL = c("fell")
 T_ROUND = c("round"); T_NOCORNER = c("no"); T_NOBLIND = c("no2")
 T_REBUILT = c("rebuilt"); T_STILL = c("still2")
 print("T", dict(crackH=T_CRACK_H, relH=T_REL_H, drop=T_DROP, cave=T_CAVE, rebuilt=T_REBUILT))
@@ -447,10 +447,10 @@ def soil_section_mat(name, z0):
     mrng = N.new("ShaderNodeMapRange"); mrng.inputs["From Min"].default_value = -14.0; mrng.inputs["From Max"].default_value = 0.5
     nt.links.new(a2.outputs[0], mrng.inputs["Value"]); nt.links.new(mrng.outputs["Result"], cr.inputs["Fac"])
     lk = b.inputs["Base Color"].links
-    mx = N.new("ShaderNodeMix"); mx.data_type = "RGBA"; mx.blend_type = "MULTIPLY"; mx.inputs["Factor"].default_value = 1.0
+    mx = N.new("ShaderNodeMix"); mx.data_type = "RGBA"; mx.blend_type = "OVERLAY"; mx.inputs["Factor"].default_value = 0.85
     if lk: nt.links.new(lk[0].from_socket, mx.inputs["A"])
     nt.links.new(cr.outputs["Color"], mx.inputs["B"])
-    br = N.new("ShaderNodeHueSaturation"); br.inputs["Value"].default_value = 1.35; br.inputs["Saturation"].default_value = 0.75; nt.links.new(mx.outputs["Result"], br.inputs["Color"])
+    br = N.new("ShaderNodeHueSaturation"); br.inputs["Value"].default_value = 1.15; br.inputs["Saturation"].default_value = 0.85; nt.links.new(mx.outputs["Result"], br.inputs["Color"])
     nt.links.new(br.outputs["Color"], b.inputs["Base Color"])
     return m_
 M_SECA = soil_section_mat("SoilSectionA", 0.0)
@@ -681,7 +681,7 @@ windows(ROOF_H, SEC9)
 # glowing rims under the holes (gold on "holes", red on "murder")
 HOLE_RIMS = []
 _hb = bmesh.new()
-for hy in HOLES_Y: add_cyl(_hb, 0.38, 0.04, (0, hy, PH - 0.03), seg=24)
+for hy in HOLES_Y: add_cyl(_hb, 0.5, 0.05, (0, hy, PH - 0.03), seg=24); add_cyl(_hb, 0.37, 1.2, (-0.02, hy, PH + 0.6), seg=24)
 HOLE_RIM = mesh_obj("HoleRims", _hb, M_HOLEGLOW); no_shadow(HOLE_RIM)
 # chamber contents (rock pile + cauldron), seen in the section
 for k in range(9):
@@ -930,7 +930,7 @@ def corner_whole(tag, O, m_=M_KEEP, turret=True):
     for v in bm.verts: v.co += O
     o = mesh_obj(f"Corner{tag}", bm, m_); bevel_mod(o, 0.05); return o
 LEAN_AX = Vector((1, 1, 0)).normalized()
-def make_chunks(tag, O, t_rel, lean_deg=2.2, lean_d=0.35):
+def make_chunks(tag, O, t_rel, lean_deg=2.2, lean_d=0.35, spread=0.035):
     """rigid chunks of the SE corner; kinematic (held) until t_rel, with an accelerating outward lean in the last lean_d seconds"""
     out = []
     piv = O + Vector((KW + TT, -KW - TT, 0.0))           # outer toe of the SE turret: every other point rises, nothing digs into the ground
@@ -942,10 +942,19 @@ def make_chunks(tag, O, t_rel, lean_deg=2.2, lean_d=0.35):
         f0, f1 = F(t_rel - lean_d), F(t_rel)
         key(o, "location", 1, rest, "LINEAR"); key(o, "rotation_euler", 1, (0, 0, 0), "LINEAR")
         key(o, "location", f0, rest, "LINEAR"); key(o, "rotation_euler", f0, (0, 0, 0), "LINEAR")
+        rj = random.Random(k * 31 + len(tag))
+        hz = cz / TTH                                                           # 0 at the foot, 1 at the top
+        # break-up: a horizontal expansion about the corner's vertical axis (distances only grow, so blocks never overlap)
+        # plus a tiny spin about z; the solver turns this last-frames motion into each block's own velocity
+        rel = Vector((cx - 8.0, cy + 8.0, 0.0))
+        jit = rel * (spread * (0.4 + 0.6 * hz))
+        jr = Vector((0, 0, rj.uniform(-1, 1) * math.radians(1.2)))
         for fr in range(f0 + 1, f1 + 2):
             p = clamp01((fr - f0) / max(1, f1 - f0)); ang = math.radians(lean_deg) * p * p
             R = Matrix.Rotation(ang, 3, LEAN_AX)
-            key(o, "location", fr, piv + R @ (rest - piv), "LINEAR"); key(o, "rotation_euler", fr, R.to_euler(), "LINEAR")
+            q = clamp01((fr - (f1 - 5)) / 5.0) ** 2                            # last 5 frames: each block starts to break loose its own way
+            Rj = Euler(tuple(jr * q)).to_matrix()
+            key(o, "location", fr, piv + R @ (rest + jit * q - piv), "LINEAR"); key(o, "rotation_euler", fr, (R @ Rj).to_euler(), "LINEAR")
         out.append(o)
     return out
 
@@ -995,7 +1004,7 @@ grow_curve(CRACK2, T_CRACK_H + 0.06, 0.3); windows(CRACK2, [(T_CRACK_H + 0.04, T
 # =====================================================================================================
 KEEP_B = keep_static("B", SB)
 CORNER_B = corner_whole("B", SB)
-CHUNKS_B = make_chunks("B", SB, T_REL, lean_deg=3.0, lean_d=0.4)
+CHUNKS_B = make_chunks("B", SB, T_REL, lean_deg=4.0, lean_d=0.4)
 windows(CORNER_B, [(0, T_REL)])
 for o_ in CHUNKS_B: windows_r(o_, [(T_REL, T_REBUILT - 0.05)])
 YS = -13.0                                     # section plane
@@ -1167,9 +1176,6 @@ DIGE = emitter("DigDebris", tuple(SB + Vector((46, -11.0, TZ0 + 1.2))), 0.2, 2.6
 bake_loc(DIGE, lambda t: tuple(SB + Vector((dig_x(t) - 0.1, -11.0, TZ0 + 1.2))))
 tune(fx.particles(DIGE, "mud", F(T_TUN0), F(T_TUN1), count=260), size=0.09, vel=1.6, grav=1.0, life=30, rnd=0.6, inst=SOIL_DOT, srand=0.6)
 DIGE.show_instancer_for_render = False
-E_SOIL = emitter("SoilDropDust", (28.0, -56.0, 0.8), 30.0, 38.0)
-tune(fx.particles(E_SOIL, "dust", F(T_DROPD), F(T_DROPD + 0.6), count=60), size=1.6, vel=0.6, grav=0.15, life=60, rnd=1.0, brown=0.5, inst=DUST_DOT, srand=0.7, drag=0.3)
-E_SOIL.show_instancer_for_render = False
 # point lights for the fires (orange flicker) and the murder-hole glow
 def plight(name, loc, rgb, radius=0.5):
     d_ = bpy.data.lights.new(name, "POINT"); d_.color = rgb; d_.shadow_soft_size = radius
@@ -1191,7 +1197,7 @@ bake_scalar(PL_LAMP, "energy", [600.0 if B12 <= t < T_CAVE else 0.0 for t in TS]
 # =====================================================================================================
 PASSIVE = GH + [PIT_H, PIT_H_WALLS] + _pw + [KEEP_H, KEEP_B] + SEC_B + [CAVE, TFLOOR]
 for o_ in CHUNKS_H + CHUNKS_B + PASSIVE: o_.hide_viewport = False; o_.hide_set(False)
-fx.rigid(CHUNKS_H + CHUNKS_B, passive=PASSIVE, mass=40.0, friction=0.7, bounce=0.05)
+fx.rigid(CHUNKS_H + CHUNKS_B, passive=PASSIVE, mass=40.0, friction=0.5, bounce=0.08)
 for o_ in CHUNKS_H + CHUNKS_B:
     if o_.rigid_body:
         o_.rigid_body.collision_shape = "BOX"; o_.rigid_body.use_margin = True; o_.rigid_body.collision_margin = 0.01
@@ -1272,8 +1278,8 @@ area("StudioKey", SC + Vector((-25, -30, 30)), 18, 2.2e4, (1.0, 0.95, 0.88), SC 
 area("StudioRim", SC + Vector((20, 35, 25)), 14, 1.6e4, (0.75, 0.85, 1.0), SC + Vector((0, 0, 8)))
 area("StudioTop", SC + Vector((0, -5, 45)), 25, 1.2e4, (1.0, 1.0, 1.0), SC)
 # section fill lights (so the cut faces are not black at dusk)
-_, FILL_B = area("SectionFillB", SB + Vector((18, -45, 6)), 30, 0.0, (1.0, 0.85, 0.7), SB + Vector((14, -13, -3)))
-bake_scalar(FILL_B, "energy", [2.6e4 if (B12 <= t < B15) else 0.0 for t in TS])
+_, FILL_B = area("SectionFillB", SB + Vector((16, -30, -1.0)), 24, 0.0, (1.0, 0.85, 0.7), SB + Vector((16, -13, -3.5)))
+bake_scalar(FILL_B, "energy", [1.3e4 if (B12 <= t < B15) else 0.0 for t in TS])
 _, FILL_G = area("GateSectionFill", (14, -36, 9), 8, 0.0, (1.0, 0.92, 0.82), (0, -31, 4))
 bake_scalar(FILL_G, "energy", [5.0e3 if (B9 <= t < B10) else 0.0 for t in TS])
 _, FILL_H = area("HookFill", SH + Vector((40, -30, 10)), 20, 0.0, (1.0, 0.7, 0.5), SH + Vector((10, -10, 12)))
@@ -1305,18 +1311,18 @@ SHOTS = [
     (B5 - 0.02, (-55, -14, 6.0), (-31.5, 0, 5.5), 30),
     (B5, (-35.5, -15.5, 8.5), (-30.2, 0, 4.4), 28, "cut"),                             # the wall splits: section (skins + rubble core)
     (B6 - 0.02, (-34.0, -13.0, 7.5), (-30.0, 0, 4.4), 30),
-    (B6, (11.5, -20.5, 16.5), (18.5, -31.5, 11.2), 30, "cut"),                         # up on the wall-walk: merlons + crenels, arrows out
-    (B7 - 0.02, (13.0, -21.5, 15.5), (19.0, -32.0, 11.0), 32),
+    (B6, (10.0, -25.5, 15.0), (20.0, -33.0, 10.8), 24, "cut"),                         # up on the wall-walk: merlons + crenels, arrows out
+    (B7 - 0.02, (11.0, -25.8, 14.6), (20.5, -33.0, 10.8), 25),
     (B7, (37, -24, 92), (32, 0, 0), 36, "cut"),                                        # top-down on the east wall + towers
     (B8 - 0.02, (37, -22, 86), (32, 0, 0), 36),
     (B8, (4.0, -66, 3.0), (0.0, -36, 6.0), 26, "cut"),                                 # front of the gatehouse: portcullis drops
     (B9 - 0.02, (3.0, -60, 2.8), (0.0, -36, 5.4), 26),
-    (B9, (15.5, -33.0, 5.0), (0.0, -31.0, 5.2), 20, "cut"),                            # gate passage section: murder holes
-    (B10 - 0.02, (14.5, -32.0, 4.8), (0.0, -31.0, 5.0), 21),
+    (B9, (12.5, -33.5, 4.0), (0.0, -30.5, 4.6), 22, "cut"),                            # gate passage section: murder holes
+    (B10 - 0.02, (11.8, -32.8, 3.9), (0.0, -30.5, 4.5), 23),
     (B10, (-32, -92, 9.0), (-3, -52, 1.5), 26, "cut"),                                 # wide low over the moat: ram + siege tower stop
     (B11 - 0.02, (-29, -88, 8.5), (-3, -52, 1.8), 27),
-    (B11, (42, -70, 3.0), (12, -47, -4.0), 24, "cut"),                                 # the ground drops away: soil section under the moat
-    (B12 - 0.02, (40, -67, 2.5), (12, -46, -4.5), 25),
+    (B11, (46, -76, 7.0), (12, -46, -4.0), 24, "cut"),                                 # the ground drops away: soil section under the moat
+    (B12 - 0.02, (44, -73, 6.0), (12, -46, -4.5), 25),
     (B12, Bb(42, -36, -3.0), Bb(18, -12, 1.5), 22, "cut"),                             # Set B: great tower + mine tunnel advancing
     (B13 - 0.02, Bb(38, -34, -3.5), Bb(16, -12, 1.0), 23),
     (B13, Bb(13, -27, -2.6), Bb(10, -11, -3.7), 24, "cut"),                            # props + fat + fire in the chamber
@@ -1412,8 +1418,8 @@ else:
 # ---------- export cues (hero_from_scene.py stops here) ----------
 # ================= export =================
 AP = {"x_rubble": (-30.0, -0.05, 3.6), "x_mortar": (-29.55, -0.05, 7.4), "x_skin": (-31.15, -0.05, 1.6), "x_walk": (17.0, -29.4, WH + 0.05),
-      "x_groove": (-2.05, GROOVE_Y, 3.4), "x_rocks": (0, HOLES_Y[0], 1.0), "x_water": (0, HOLES_Y[1], 2.6), "x_sand": (0, HOLES_Y[2], 4.2),
-      "x_holes": (0, HOLES_Y[1], PH), "x_tunnel": Bb(30, YS, (TZ0 + TZ1) / 2), "x_props": Bb(16, YS, TZ1 - 0.6), "x_fat": Bb(7, YS, TZ0 + 0.4),
+      "x_groove": (-2.05, GROOVE_Y, 3.4), "x_rocks": (0, HOLES_Y[0], 1.8), "x_water": (0, HOLES_Y[1], 2.6), "x_sand": (0, HOLES_Y[2], 4.2),
+      "x_holes": (0, HOLES_Y[1], PH), "x_tunnel": Bb(21, YS, (TZ0 + TZ1) / 2), "x_props": Bb(8.5, -11.6, TZ1 - 0.9), "x_fat": Bb(7, YS, TZ0 + 0.4),
       "x_corner": Bb(KW, -KW - TT, 18), "x_round": (30, 30, 8), "x_moat": (-20, -46, WL), "x_portcullis": (0, GROOVE_Y, 3.0)}
 def project(p, fr):
     """exact pinhole projection with the baked camera (sensor fit AUTO = 36 mm across the 1920 px height)"""
