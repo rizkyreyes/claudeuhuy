@@ -1,0 +1,14 @@
+{
+ "slug": "lead-service-line-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Millions of American homes still get their water through a lead pipe. And the only thing keeping that lead out of your glass is a thin crust inside the pipe. Stick around for a quick test you can do with just a key. Here's the path. Under the street runs the water main. A pipe branches off, passes a shutoff valve near the curb, and runs under your yard into the house. That's your service line. For decades, many cities made it out of lead. In 1986, Congress banned new lead pipes, but the old ones were never dug up. So why isn't everyone poisoned? Most water companies add a chemical, often orthophosphate, that helps build a protective scale on the inside wall. The lead stays behind that layer. But change the water's chemistry, and that crust can break down. In 2014, Flint, Michigan switched to river water without corrosion control, and lead leached out of its pipes. And that line is often split in two. The utility owns the part up to your property line. You own the rest, so fixing only half can leave lead under your lawn. So, that quick test? Find where the pipe comes into your house, near the meter or the shutoff valve. Scratch it gently with a key. Shiny silver, and a magnet won't stick? That could be lead. Then call your water utility. Follow for more hidden parts of your home."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo",
+ "note": "take 1 (239 words, 1,300 chars, 77.52 s); 24 pauses capped 0.20/0.28 s (silencedetect) -> 72.82 s; ElevenLabs word times shifted (whisper retime skipped, HF download hangs); no 2nd take. Original: assets/vo/*.orig"
+}

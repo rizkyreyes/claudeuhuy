@@ -1,0 +1,30 @@
+# lead-service-line-3d — sources (checked 15 Dec 2026, cloud run). epa.gov, wikipedia.org do not resolve in the cloud sandbox:
+# facts taken from search-result text of these pages. Dropped where sources disagree: the national count (EPA said ~9.2 million
+# lead service lines, then ~4 million in Nov 2025; NRDC disputes it) -> script says only "millions"; CDC "no safe level" wording
+# (not confirmed here); the reason lead was chosen (soft/bendable, unconfirmed).
+
+Millions of US homes are served by lead service lines (EPA estimates 9.2 M earlier, 4 M in its Nov 2025 update; 24 M lines of unknown material)
+  -> https://www.epa.gov/system/files/documents/2025-11/fact-sheet-2025-7th-dwinsa-update.pdf
+  -> https://www.nrdc.org/media/epa-now-says-there-arent-9-million-lead-pipes-there-are-4-million-be-skeptical
+  -> https://www.cbsnews.com/news/epa-more-than-9-million-lead-pipes-drinking-water-us
+Service line = pipe from the water main to the building; utility usually owns main -> property line, homeowner the rest; partial
+replacement leaves lead and can raise lead levels for a time
+  -> https://www.nrdc.org/bio/erik-d-olson/lead-tap-short-history-failure-fix-one-americas-worst-water-contamination-crises
+  -> https://www.epa.gov/ground-water-and-drinking-water/lead-service-lines
+1986 Safe Drinking Water Act amendments: no pipe, solder or flux that is not "lead free" (effective 19 Jun 1986); existing lead pipes not removed
+  -> https://www.law.cornell.edu/uscode/text/42/300g-6
+  -> https://deq.nd.gov/publications/mf/HistoryOfLeadRegulationInDrinkingWaterSupplies.pdf
+Corrosion control: utilities add orthophosphate (most common approach), shown to reduce lead; lead-orthophosphate solids found in pipe scales
+("helps build a protective scale" — mechanism partly debated, so the script says "helps")
+  -> https://pmc.ncbi.nlm.nih.gov/articles/PMC7424405
+  -> https://pmc.ncbi.nlm.nih.gov/articles/PMC7739375
+Flint: April 2014 switched from Detroit (Lake Huron) water to the Flint River without corrosion control; lead leached from the pipes
+  -> https://npr.org/2024/04/26/1198909905/flint-water-lead-poisoning-anniversary-chicago
+  -> https://www.pbs.org/newshour/science/study-confirms-lead-got-flints-water
+  -> https://pmc.ncbi.nlm.nih.gov/articles/PMC5353852
+Test: where the line enters the home (basement/crawl space, before the shutoff valve / near the meter); scratch with a key or coin:
+shiny silver = lead (or galvanized), copper = orange; a magnet does not stick to lead (it does to galvanized steel); confirm with the utility
+  -> https://www.epa.gov/node/275240
+  -> https://water.phila.gov/service-line/check
+  -> https://raleighnc.gov/water-and-sewer/services/how-identify-lead-or-copper-pipes
+  -> https://www.nyc.gov/assets/dep/downloads/pdf/about/water-and-sewer-forms/help-identify-your-service-line-today.pdf

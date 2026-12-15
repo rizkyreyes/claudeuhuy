@@ -439,3 +439,8 @@
 - Nexlev faceless_outliers_videos (semantic, shorts): 7ZMu9EHSan0 1.49M (65x, REF), rY5c9H4hARc 9.45M (236x), l0mTXtWX3-I "NEVER Build A Square Tower" 1.85M (10x), trebuchets 2.09M (161x). Nexlev check PASS.
 - Nexlev get_video_transcript: 7ZMu9EHSan0, l0mTXtWX3-I (structure only). vidIQ get_images (3 covers, 0 cr).
 - vidIQ keyword "how castles were built" ~29K/mo (comp 44), "how medieval castles were built" ~17.6K/mo (5 cr); score_title "Why Castle Towers Are Round" 87, "How Castles Stopped an Army" 82 (10 cr). Run outliers reused (state/outliers-2026-12-15-run.md).
+
+## 2026-12-15 (cloud, ~14:00 UTC) lead-service-line-3d (3d-137)
+- Nexlev youtube_search (shorts, US, views) "lead pipe water service line how to tell": Co5J8oIeqQw 284K, lGoiG7FUIYM 29K, tT1UNQOI7b8 23K, BZ3HbN0KAA0 363K (locating lines), rest 0.04-7.7K; all phone footage, no 3D path section.
+- vidIQ keyword "lead service line" <750/mo, comp 21 (5 cr); score_title "Is Your Water Pipe Lead?" 92, "The Lead Pipe Under Your Yard" 83 (10 cr). Run outliers reused.
+- Facts: EPA count changed (9.2 M -> 4 M, Nov 2025) -> script says "millions"; epa.gov blocked for WebFetch, search-result text only.
