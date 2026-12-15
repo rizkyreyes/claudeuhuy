@@ -1938,3 +1938,12 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - timeline.js: all C./EV./anchor names exist; 0 labels skipped; 0 text outside the safe box; 47 captions dropped as title duplicates. NEXT = "A TUNNEL DUG FROM BOTH ENDS".
 - Carousel: none due (no `todo` row in state/carousels.md; c28/c29 still waiting on Rizky).
 - Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested).
+
+## 2026-12-15 (cloud prep, same run) eupalinos-tunnel-3d (3d-131, Sat 9 Jan PM)
+- Research: Nexlev youtube_search (41K / 7K / 6K Shorts); vidIQ keyword (~13.8K/mo) + 2 title scores 84/84 (15 cr). Facts from search-result text (Wikipedia, ASCE, Hydria Project, Structurae, Caltech E&S, Amusing Planet, Greek Reporter, UNESCO). Disputed: trench depth (8.5 / 9 m / 30 ft -> "almost thirty feet"), meeting error (vertical figures disagree -> only "less than three feet" sideways, Hydria 0.7 m), the turn's reason ("may have been a safety move").
+- VO: one take, 231 words, 1,248 characters, 75.36 s, no edit. ElevenLabs left ~4,700 characters.
+- Blender CPU stills (4 rounds) fixed: bundled sunset HDRI showed buildings + figures in the background (now light only + emission sky card), mountain too flat/small in 9:16 (taller, section camera lower with the layered rock filling the bottom), sea z-fighting the section face (sea moved behind, front sea only in aerials), square terrain edges in aerials (island falloff, bigger terrain), trench invisible (solid mesh, deeper, darker blue), breakthrough wall never fell (animated kinematic ram pushes it), far lantern hidden.
+- Open for the laptop: the section rock still renders pale (strata colour ramp seems not to darken; check the Mix node wiring in CutRock); trees read as blobs in the close plan zoom; tunnel lines are thin in the widest frames.
+- fx: hdri sunset (light only) + sky card, glare, particles (rock dust x2), rigid (16 chunks + ram, baked), scatter (pines), Cycles. Mantaflow not used (PLAN.md). Shake in upgrade.json (dark tunnel, breakthrough, walk-in).
+- timeline.js: all C./EV./anchor names exist; CITY label removed (anchor off screen; the city ring + title carry it); 0 text outside the safe box; 36 captions dropped as title duplicates. NEXT = "WHERE YOUR BATHROOM FAN BLOWS".
+- Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested).

@@ -404,3 +404,7 @@
 - Nexlev `youtube_search` shorts US by views "freezer defrost heater how it works": 02GsSF6YmCU 434K (heater test), 09ShrRNlJwY 292K (defrost timer explainer, transcript pulled), k3Q3YWRtn8U 254K, HliGza5Y_zM 119K; explainers 0.3-13K (9GDsYdWoYGA 3D 9.2K).
 - vidIQ (983 credits at start): `vidiq_keyword_research` "freezer defrost heater" US (<750/mo, comp 22; related "refrigerator repair" ~21K/mo) 5 cr; `vidiq_score_title` x2 ("Why Your Freezer Has a Heater" 92, "How a Freezer Defrost Heater Works" 92) 10 cr. Run outliers reused from state/outliers-2026-12-14-run.md (< 12 h). ~968 credits left.
 - Web facts: search-result text only (rtings, wikipedia, geappliances hosts blocked for direct fetch in this session).
+
+## 2026-12-15 (cloud prep, same run) eupalinos-tunnel-3d (3d-131)
+- Nexlev `youtube_search` shorts US by views "tunnel dug from both ends Eupalinos Samos": DE8nMkm5x5w 41K, u-MgWzijk98 7.0K, yAYoiGAaEaI 6.1K, xI2mU-CazJw 4.3K, MsBAJvMFTtI 4.1K; the rest 0.02-2.6K.
+- vidIQ: `vidiq_keyword_research` "tunnel of eupalinos" (~13.8K/mo, comp 22; "eupalinos tunnel" ~11.8K +99 %, "ancient engineering" ~779K) 5 cr; `vidiq_score_title` x2 ("They Dug a Tunnel From Both Ends" 84, "How the Greeks Tunneled Through a Mountain" 84) 10 cr. ~953 credits left.
