@@ -1,0 +1,28 @@
+# PLAN: sink-overflow-3d (3d-136, Tue 12 Jan AM), "That little hole near the top of your sink is a second drain, hidden inside the sink."
+VO take 1 79.68 s (247 words, 1,301 characters, eleven_v4_turbo / Liam); whisper retime (247/247 matched); 30 pauses capped (0.20 / 0.28 s) -> 73.60 s VO, video ~74.8 s.
+Ending = open loop + spoken FOLLOW (Rizky 10 Dec format): promise "Keep watching for the one thing it can't save you from." closed by "So what can't it save you from? A faucet left on full blast..."
+Set A (0-32 s, 51.8-73.6 s): bathroom vanity, white porcelain undermount-style oval basin with front overflow hole, chrome faucet + pop-up stopper; the basin is cut in half (front-to-back section) so the hollow overflow channel inside the porcelain wall shows, running from the hole down to the drain body; the chrome drain body has a slot (overflow port) below the stopper seal, tailpiece -> P-trap -> wall. X-ray mode = porcelain semi-transparent with the channel outlined cyan.
+Set B (32.3-51.3 s): bathtub in a half-cut bathroom floor: tub wall with round overflow plate under the faucet, overflow pipe behind the tub wall down to a tee, tub drain shoe, trap; floor joists + ceiling of the room below (drywall) for the stain.
+Water: animated water planes/meshes (rising level, a ribbon pouring into the hole, a stream down the channel); Mantaflow optional for ONE ≤4 s shot (the spill into the hole, res ≤ 96) only if it builds cleanly, else animated meshes.
+
+| # | t (s) | cue word | job | hero (3D) | type on screen | SFX |
+|---|---|---|---|---|---|---|
+| 1 | 0.0-5.0 | that | HOOK: claim | push-in on the little hole at the top of the sink, porcelain fades to x-ray on "second", channel glows cyan down to the drain | "A SECOND DRAIN", label OVERFLOW HOLE | impact, water drip |
+| 2 | 5.0-8.4 | and | stake | CUT inside the channel: green-black gunk lining it, green smell wisps drift out of the hole | "IT CAN MAKE IT SMELL" | squelch, deny |
+| 3 | 8.4-11.4 | keep | open loop | CUT wide: faucet on full, water pouring, ring around the hole, then cut to black-ish on "from" | "THE ONE THING IT CAN'T SAVE YOU FROM" | impact |
+| 4 | 11.4-15.6 | behind | the channel | CUT section through the basin: the hollow channel inside the porcelain wall lights up from the hole downward | "A HIDDEN CHANNEL", label CHANNEL | whoosh |
+| 5 | 15.6-21.6 | at | meets the drain | CUT macro on the drain body: channel meets the slotted drain body BELOW the stopper; stopper closes on "shut" (click), the slot stays open (cyan ring) on "open" | label STOPPER, "BELOW THE STOPPER", "ALWAYS OPEN" | click, ping |
+| 6 | 21.6-26.6 | leave | overflow in action | CUT medium: tap running, water level rises, reaches the hole, pours into it and down the channel (not over the edge) | "NOT OVER THE EDGE" | water fill, pour |
+| 7 | 26.6-32.0 | second | air job | stopper opens, water drains; cyan air arrows enter through the hole and down the channel, water swirls out faster | "SECOND JOB: AIR", "DRAINS FASTER" | air whoosh, gurgle |
+| 8 | 32.0-35.4 | your | the tub twin | CUT Set B wide: bathtub, round overflow plate glows gold | "YOUR TUB HAS ONE TOO", label OVERFLOW PLATE | pop |
+| 9 | 35.4-40.4 | a | tub path | CUT behind the tub wall: overflow pipe carries water down to the tee, joins the tub drain, then the trap | labels OVERFLOW PIPE, TRAP, "JOINS BEFORE THE TRAP" | pour, tick |
+| 10 | 40.4-46.6 | if | gasket fails | CUT macro: rubber gasket behind the plate cracks (red), water seeps out into the wall cavity, runs down a joist; cut below: brown stain spreads on the ceiling | "GASKET FAILS", "CEILING STAIN" | drip, deny thud |
+| 11 | 46.6-51.6 | but | baths vs shower | split: left a bath filled to the overflow (drips into the wall), right a shower with only a thin layer in the tub (dry wall) | "ONLY AFTER BATHS", "NEVER SHOWERS" | splash, ping |
+| 12 | 51.6-61.5 | now | gunk | CUT back to Set A macro inside the channel: dark, damp; soap scum (white), toothpaste (cyan-white) and mold (green-black) build up along the channel (scatter grows); smell wisps out the hole | "DARK AND DAMP", "SOAP", "TOOTHPASTE", "MOLD", "IT STARTS TO SMELL" | squelch, drip, sniff-like whoosh |
+| 13 | 61.5-65.5 | so | payoff 1: full blast | CUT wide: faucet on full blast, water rises past the hole while the hole swallows only a thin ribbon, water reaches the rim | "FULL BLAST" (red) | water roar, deny |
+| 14 | 65.5-67.6 | the | only buys time | a timer ring around the hole drains; water spills over the rim (short) | "ONLY BUYS YOU TIME" | tick, splash |
+| 15 | 67.6-71.5 | and | payoff 2: clog | CUT section: clog (hair/gunk plug) in the trap, overflow water goes down the same pipe and backs up too | "SAME PIPE", "CLOGGED DRAIN" | deny thud |
+| 16 | 71.5-74.8 | follow | CTA | pull-out wide over the half-cut vanity, channel glowing cyan, calm | "FOLLOW" + "MORE HIDDEN PARTS OF YOUR HOME"; "NEXT: HOW CASTLES STOPPED AN ARMY" last 2 s; fade | ping |
+
+Gates: hook moves in frame 1 (push-in); no counters (no numbers spoken); no dead air > 1.2 s (cuts every 2-5 s). No people anywhere.
+Blender power-ups: hdri interior (light only), glare (cyan channel, gold plate), particles (spray at the faucet / splash at the spill, mold spores), rigid body (gasket fragments + a few drops? -> gasket fragments baked), Geometry Nodes scatter (soap/toothpaste/mold build-up in the channel), Mantaflow optional for the 4 s spill into the hole (beat 6), else animated meshes, Cycles. Shake (upgrade.json): beat 13-14 short burst (water spilling over the rim, influence 0.5, ~1 s) only; never on the x-ray/section shots.
