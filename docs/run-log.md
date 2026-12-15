@@ -2032,3 +2032,17 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Slots: Wed PM Instagram slot (12 PM) is only 3 h after the AM 9 AM post: move the PM IG upload to 7 PM.
 - Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested) for castle-walls + lead-service-line.
 - Run end (15 Dec ~15:00 UTC): 2 episodes prepped (castle-walls, lead-service-line). Stopped before 3d-138 truss-uplift-3d to keep quality (this session's context is getting full); the next 3-hourly trigger takes it. vidIQ ~25 credits used this run. Carousel: none due.
+
+## 2026-12-15 (cloud prep, ~15:50-17:00 UTC) truss-uplift-3d (3d-138, Wed 13 Jan PM)
+- Start: local main was stale (origin force-updated, shallow clone); reset to origin/main 767757f, nothing local lost. Skipped 3d-123 Ottoman + 3d-124 Babylon (waiting on Rizky's swap) and 3d-117 (STOPPED, needs Rizky). Took 3d-138.
+- Research: new run outliers (state/outliers-2026-12-15b-run.md, 10 cr); Nexlev youtube_search x2 + faceless_outliers; REF 60c5KkWGugg (Dream Nest, 87K, 3D render) watched with Nexlev + thumbnail via vidIQ get_images; vidIQ keyword "truss uplift" <750/mo (5 cr) + 2 title scores 84/81 (10 cr). vidIQ 838 -> ~813. Facts from search-result text (buildingscience.com, protradecraft.com do not resolve). Dropped: "1-2 inch" lift (forum), "most new houses use trusses".
+- Ending: open loop "filling that crack never works, and here's why" -> caulk can't stretch half an inch + let the ceiling float (16 in screw-free band, slotted clip) + spoken "Follow for more hidden parts of your home."; question in the captions.
+- VO: one take, 245 words, 1,349 characters, 79.28 s -> 32 pauses capped (0.13/0.22 s, silencedetect -36 dB) -> 75.90 s VO, ~77.2 s video. ElevenLabs word times shifted by the cuts (no whisper retime). ElevenLabs API now shows 965 / 41,246 characters used (counter reset; resets again ~14 Jan).
+- Blender 5.2.3 CPU (scene + timeline by a helper agent): 7 rounds (~75 stills). Fixed: insulation fluff through the ceiling, bend not reading in the wide (more exaggeration + dark gap + unbent outline), washed-out orange/cyan, corner macro too far, caulk gun end-on, tiny x-ray screws, damp specks spawning above the roof.
+- Open for the laptop: check the beat-2 tear and beat-12 x-ray at 50-100 %; falling chips land out of frame; furniture/pines simple; check the filmstrip for caption gaps (43 captions dropped as title duplicates); hook shake 2.3-2.9 s has a title on screen (beat-16 shake removed) -> drop it if the title jitters. ~4-9 s/frame GPU.
+- fx: hdri (snowy_field winter + day sky summer), glare, particles (snow, heat, damp specks, dust), rigid (24 drywall chips, baked), scatter (insulation fluff, snow clumps, pines), Cycles. No Mantaflow. ambientCG 403 + extensions blocked in the cloud.
+- timeline.js: all 33 cues / 29 events / 6 anchors exist; 6 labels, 0 skipped; 0 text outside the safe box. NEXT = "WHY YOUR HOUSE POPS AT NIGHT" (3d-139).
+- Slots: Wed PM IG moves 12 PM -> 7 PM (AM IG is 9 AM).
+- Carousel: none due (no todo row in state/carousels.md; c28/c29 still waiting on Rizky).
+- Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested "CEILING / CRACK").
+- Run end (~17:00 UTC): 1 episode prepped (truss-uplift). Stopped before 3d-139 house-creaks-night-3d to keep quality (this session's context is getting full); the next 3-hourly trigger takes it.
