@@ -1969,3 +1969,4 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - fx: hdri interior (light only), glare, particles (faucet spray), rigid (pipe strap, baked), scatter (floor grit), Cycles. Mantaflow not used (PLAN.md). Shake in upgrade.json (banging shot + yard).
 - timeline.js: all C./EV./anchor names exist; 0 labels skipped; 0 text outside the safe box; 53 captions dropped as title duplicates. NEXT = "WHY OLD DRAIN PIPES ROT".
 - Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested).
+- Run end (15 Dec ~04:55 UTC): 2 episodes prepped (bathroom-fan-attic, pressure-reducing-valve). Stopped before 3d-134 to keep quality (this session's context is getting full); the next 3-hourly trigger takes 3d-134 cast-iron-drain-rot-3d. ElevenLabs API reports ~6,690 characters left (resets 21 Dec) = about 4 more takes before the 2,000 floor. vidIQ ~918 credits left. Carousel: none due.
