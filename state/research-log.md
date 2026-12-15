@@ -428,3 +428,8 @@
 - Nexlev youtube_search shorts US "knob and tube wiring" (by views): removal 229K, attic walk 104K, "at its best" 35K, "Tinder Box" 30K, "still live" 25K, romex mix/code 23K; all phone footage, no 3D mechanism.
 - vidIQ: keyword research "knob and tube wiring" US (~16.4K/mo, comp 31, -31 %) 5 cr; 2 title scores 92 / 83 (10 cr). Run outliers reused (state/outliers-2026-12-15-run.md).
 - WebSearch: InterNACHI (via search text; nachi.org + wikipedia.org blocked for WebFetch), EC&M (NEC 394.12), InspectApedia/Dini history, Angi, Star Tribune, Farmers, Square One, MNCEE, Daily Herald, MyChoice, ABC7.
+
+## 2026-12-15 (cloud prep, same run) sink-overflow-3d (3d-136)
+- Nexlev youtube_search shorts US "sink overflow hole where does it go": cleaning 222K, basin demo 80K, drain body with/without overflow 26K, smelly overflow 20K, explainers 1-7K.
+- vidIQ: keyword research "sink overflow hole" US (<750/mo all variants, comp 12) 5 cr; 2 title scores 89 / 83 (10 cr). Run outliers reused.
+- WebSearch: Merry Maids, Bob Vila, House Digest, Yahoo/Better Homes, Angi, Signature Hardware, Homenish, InspectAndTest, engineerfix, dgfloors, jaspector.
