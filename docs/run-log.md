@@ -1920,3 +1920,10 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 ## 2026-12-15 (laptop) tamper-resistant-outlet-3d
 - render-next finished: Tamper.mp4 76.6 s, -15.8 LUFS, peak -2.1 dBFS (limited from -0.3); filmstrip OK first pass.
 - Fallback Blender heroes (marker added): A frame 845 (plug opens shutter), B frame 1050 (paperclip blocked). Neither shows the whole outlet face; Flow cover preferred. Waiting for Rizky.
+
+## 2026-12-15 (laptop, morning task)
+- No RunPod pods. Buffer is full through Thu 31 Dec PM (100 scheduled posts); only gap is Wed 30 Dec AM (downspout-drain).
+- Rendered, waiting for a cover pick (Blender heroes A/B only, no Flow cover yet): downspout-drain, tree-roots-foundation, washer-counterweight, retaining-wall, tamper-resistant-outlet.
+- Two render-loop.sh processes (PIDs 1914 and 23395) were both rendering attic-ventilation-3d final; left running, flagged to Rizky.
+- Carousels c28/c29 are still `ready`, but their slots (7 and 9 Dec) are past, so they were not scheduled; asked Rizky.
+- vidIQ paused, so no comment pass. Not Monday, so no pin refresh. Next-script trigger skipped: there are prepped episodes through 8 Jan and the cloud prep runs every 3 h.
