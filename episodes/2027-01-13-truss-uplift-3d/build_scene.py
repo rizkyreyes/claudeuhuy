@@ -1297,7 +1297,7 @@ def hero_pt(x, z, rule):
     return lambda t: (x, 0.0, z + rule(x) * u_A(t) + (drop_z(t, T_LAND[-1]) if B5 <= t < B6 else 0.0))
 AP_ = {"x_truss": hero_pt(-HW / 2, ZCT(HW / 2), RT), "x_inside": lambda t: (-0.057, 0.0, 1.55), "x_bottom": hero_pt(-1.5, ZCB, RB),
        "x_topchord": hero_pt(-HW * 0.55, ZCT(HW * 0.55), RT), "x_bearing": lambda t: (-HW + 0.1, 0.0, ZT),
-       "x_screws": lambda t: Bb(-0.35, 0.019, ZC + 0.012 + G * g_B(t)), "x_clip": lambda t: Bb(0.0, -0.002, ZT - 0.035),
+       "x_screws": lambda t: Bb(-0.35, 0.629, ZC + 0.012 + G * g_B(t)), "x_clip": lambda t: Bb(0.0, -0.002, ZT - 0.035),
        "x_band": lambda t: Bb(-0.26, 0.5, ZC), "x_tape": lambda t: Bb(XC, 0.9, ZC - 0.02)}
 def project(p, fr):
     """exact pinhole projection with the baked camera (sensor fit AUTO = 36 mm across the 1920 px height)"""
