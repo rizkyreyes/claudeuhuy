@@ -444,3 +444,10 @@
 - Nexlev youtube_search (shorts, US, views) "lead pipe water service line how to tell": Co5J8oIeqQw 284K, lGoiG7FUIYM 29K, tT1UNQOI7b8 23K, BZ3HbN0KAA0 363K (locating lines), rest 0.04-7.7K; all phone footage, no 3D path section.
 - vidIQ keyword "lead service line" <750/mo, comp 21 (5 cr); score_title "Is Your Water Pipe Lead?" 92, "The Lead Pipe Under Your Yard" 83 (10 cr). Run outliers reused.
 - Facts: EPA count changed (9.2 M -> 4 M, Nov 2025) -> script says "millions"; epa.gov blocked for WebFetch, search-result text only.
+
+## 2026-12-15 (cloud, ~16:00 UTC) truss-uplift-3d (3d-138)
+- Run outliers (new run, 10 cr): state/outliers-2026-12-15b-run.md (vidIQ outliers + IG/TikTok outlier search; Nexlev faceless_outliers).
+- Nexlev youtube_search x2 (shorts US by views): REF 60c5KkWGugg Dream Nest 87K (3D render, cause -> tear close-up -> floating clips), ProTradeCraft et8wuhWosgk 24K, crown-molding ed6_eimVCSg 5.0K, Trim-Tex 4.7K; nothing shows the chord mechanism in 3D.
+- Nexlev watch_youtube_video_and_ask on the REF; vidIQ get_images (REF + crown-molding cover, 0 cr).
+- vidIQ keyword "truss uplift" <750/mo, comp 41 (5 cr); score_title "Why Ceilings Crack Every Winter" 84, "Your Roof Is Lifting Your Ceiling" 81 (10 cr). vidIQ balance 838 -> ~813.
+- Facts: buildingscience.com / protradecraft.com do not resolve (WebFetch); search-result text of JLC, BSC, Fine Homebuilding, inspectapedia used. Dropped the "1-2 inch" forum figure; screw band "about sixteen inches" (JLC; BSC says 18).
