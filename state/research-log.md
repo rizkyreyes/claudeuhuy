@@ -423,3 +423,8 @@
 - Nexlev youtube_search shorts US "cast iron pipe channel rot" (by views): Drano/cast iron 113K, removal demo 80K, "not always bad" 41K, "This Is Channel Rot From Carbonation!" 29K, camera clip 13K; transcripts r4rvGYISbCg (acidic waste, bottom "completely missing") + RQx5Wa10nWo.
 - vidIQ (913 credits at start): keyword research "cast iron pipe" (<750/mo; "cast iron" 585K) 5 cr; 2 title scores 84/84 (10 cr). Run outliers reused (state/outliers-2026-12-15-run.md).
 - WebSearch: InspectAndTest, InspectApedia, Roto-Rooter, engineerfix, HomeServe, foundation/slab-leak pages, NAP CIPP spot repair, PHCP liner caveats. WebFetch blocked for inspectandtest.net.
+
+## 2026-12-15 (cloud prep, 09:48 UTC trigger) knob-and-tube-3d (3d-135)
+- Nexlev youtube_search shorts US "knob and tube wiring" (by views): removal 229K, attic walk 104K, "at its best" 35K, "Tinder Box" 30K, "still live" 25K, romex mix/code 23K; all phone footage, no 3D mechanism.
+- vidIQ: keyword research "knob and tube wiring" US (~16.4K/mo, comp 31, -31 %) 5 cr; 2 title scores 92 / 83 (10 cr). Run outliers reused (state/outliers-2026-12-15-run.md).
+- WebSearch: InterNACHI (via search text; nachi.org + wikipedia.org blocked for WebFetch), EC&M (NEC 394.12), InspectApedia/Dini history, Angi, Star Tribune, Farmers, Square One, MNCEE, Daily Herald, MyChoice, ABC7.
