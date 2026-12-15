@@ -953,61 +953,107 @@ CRUST = half_shell("MacroCrust", RC0, RL0 - 0.002, ZL0, ZL1, M_CRUST, nphi=72, n
 CRUST.parent = GROW; CRUST.matrix_parent_inverse = Matrix.Identity(4)
 CRUST_W = half_shell("MacroCrustWhole", RC0, RL0 - 0.002, ZL0, ZL1, M_CRUST, nphi=72, nz=54, origin=(0, 0, 0))
 CRUST_W.parent = GROW; CRUST_W.matrix_parent_inverse = Matrix.Identity(4)
-# flakes: the patch split into tiles with jittered edges; static copies grow with the crust, rigid copies take over once it is grown
-def flake_cells():
-    cells = []; nph, nzc = 4, 6
-    php = [PATCH[0] + (PATCH[1] - PATCH[0]) * i / nph for i in range(nph + 1)]
-    zp = [PATCH[2] + (PATCH[3] - PATCH[2]) * j / nzc for j in range(nzc + 1)]
-    for i in range(nph):
-        for j in range(nzc):
-            g = 0.012
-            a0 = php[i] + (g if i else 0.004); a1 = php[i + 1] - (g if i < nph - 1 else 0.004)
-            b0 = zp[j] + (0.012 if j else 0.004); b1 = zp[j + 1] - (0.012 if j < nzc - 1 else 0.004)
-            cells.append((a0, a1, b0, b1))
-    return cells
-def flake(name, a0, a1, b0, b1, origin, jitter=0.04):
-    bm = bmesh.new(); O = Vector(origin); n = 4
-    jit = lambda s: 1.0 + jitter * MN.noise(Vector((s * 3.1, 0.7, 2.2)))
-    def P(r, ph, z): return bm.verts.new((O.x + r * math.cos(ph), O.y + r * math.sin(ph), O.z + z))
-    I = [[P(RC0 * jit(a0 + i + j), a0 + (a1 - a0) * i / n, b0 + (b1 - b0) * j / n) for j in range(n + 1)] for i in range(n + 1)]
-    Ov = [[P(RL0 - 0.004, a0 + (a1 - a0) * i / n, b0 + (b1 - b0) * j / n) for j in range(n + 1)] for i in range(n + 1)]
+# flakes: the patch is split into irregular Voronoi shards (random seeds, varied size and thickness). Shards touching the patch border
+# stay on the wall (so the hole left behind is ragged, not a rectangle); the inner shards are rigid and fall, staggered, slowed like in water.
+RS = random.Random(1371)
+U0, U1 = PATCH[0] * 0.95, PATCH[1] * 0.95                      # work in (arc length at r 0.95, z) so distances are metric
+V0, V1 = PATCH[2], PATCH[3]
+SEEDS = []
+while len(SEEDS) < 34:
+    p_ = (RS.uniform(U0, U1), RS.uniform(V0, V1))
+    if all((p_[0] - q[0]) ** 2 + (p_[1] - q[1]) ** 2 > (0.07 + 0.05 * RS.random()) ** 2 for q in SEEDS): SEEDS.append(p_)
+def clip(poly, a, b):
+    """keep the side of the bisector of seeds a, b that is nearer a"""
+    mx, my = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2; nx, ny = b[0] - a[0], b[1] - a[1]
+    f = lambda p: (p[0] - mx) * nx + (p[1] - my) * ny
+    out = []
+    for i in range(len(poly)):
+        P, Q = poly[i], poly[(i + 1) % len(poly)]; fp, fq = f(P), f(Q)
+        if fp <= 0: out.append(P)
+        if fp * fq < 0:
+            t = fp / (fp - fq); out.append((P[0] + t * (Q[0] - P[0]), P[1] + t * (Q[1] - P[1])))
+    return out
+CELLS = []
+for i, a_ in enumerate(SEEDS):
+    poly = [(U0, V0), (U1, V0), (U1, V1), (U0, V1)]
+    for j, b_ in enumerate(SEEDS):
+        if i != j and poly: poly = clip(poly, a_, b_)
+    if len(poly) >= 3:
+        rim = any(abs(p[0] - U0) < 1e-6 or abs(p[0] - U1) < 1e-6 or abs(p[1] - V0) < 1e-6 or abs(p[1] - V1) < 1e-6 for p in poly)
+        CELLS.append((poly, rim))
+def shard(name, poly, origin, gap=0.007, rim=False):
+    """curved shard: inner face (crust surface, thickness varies) + outer face on the lead + side walls; fan from the centre"""
+    cx = sum(p[0] for p in poly) / len(poly); cy = sum(p[1] for p in poly) / len(poly)
+    pts = []
+    for p in poly:                                              # pull in toward the centre (the crack gap) + jitter
+        d = math.hypot(p[0] - cx, p[1] - cy) or 1.0
+        border = min(abs(p[0] - U0), abs(p[0] - U1), abs(p[1] - V0), abs(p[1] - V1)) < 1e-6
+        k = 1.0 if (rim and border) else max(0.0, (d - gap - RS.uniform(0, 0.004)) / d)       # rim shards stay flush with the crust
+        pts.append((cx + (p[0] - cx) * k, cy + (p[1] - cy) * k))
+    rin = RC0 if rim else RC0 - RS.uniform(-0.012, 0.022)         # thickness varies shard to shard (rim flush with the crust)
+    bm = bmesh.new(); O = Vector(origin)
+    def P(r, u, z): ph = u / 0.95; return bm.verts.new((O.x + r * math.cos(ph), O.y + r * math.sin(ph), O.z + z))
+    I = [P(rin + (0.0 if rim else RS.uniform(-0.006, 0.006)), u, z) for u, z in pts]; Ov = [P(RL0 - 0.004, u, z) for u, z in pts]
+    ci, co = P(rin - 0.006, cx, cy), P(RL0 - 0.004, cx, cy); n = len(pts)
     for i in range(n):
-        for j in range(n):
-            bm.faces.new([I[i][j], I[i][j + 1], I[i + 1][j + 1], I[i + 1][j]]); bm.faces.new([Ov[i][j], Ov[i + 1][j], Ov[i + 1][j + 1], Ov[i][j + 1]])
-    for i in (0, n):
-        for j in range(n): bm.faces.new([I[i][j], Ov[i][j], Ov[i][j + 1], I[i][j + 1]])
-    for j in (0, n):
-        for i in range(n): bm.faces.new([I[i][j], I[i + 1][j], Ov[i + 1][j], Ov[i][j]])
+        j = (i + 1) % n
+        bm.faces.new([ci, I[i], I[j]]); bm.faces.new([co, Ov[j], Ov[i]]); bm.faces.new([I[i], Ov[i], Ov[j], I[j]])
     bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
     o = mesh_obj(name, bm, M_CRUST)
-    for p_ in o.data.polygons: p_.use_smooth = True
-    return o
+    return o, (cx, cy)
 T_SWAPF = T_CRACK - 0.03
 windows(CRUST_W, [(0, T_SWAPF)]); windows(CRUST, [(T_SWAPF, DUR)])
-FLAKES_S, FLAKES = [], []
-for k, (a0, a1, b0, b1) in enumerate(flake_cells()):
-    pass
-    # rigid copy: origin at its own centre (so the convex hull / rotation are local)
-    pc = (a0 + a1) / 2; zc = (b0 + b1) / 2; ctr = Vector(Bb(0.95 * math.cos(pc), 0.95 * math.sin(pc), zc))
-    r_ = flake(f"Flake{k}", a0, a1, b0, b1, tuple(Vector(SB) - ctr)); r_.location = ctr
-    inward = Vector((-math.cos(pc), -math.sin(pc), 0))
-    bake_loc(r_, lambda t, c0=ctr, d=inward, k=k: tuple(c0 + d * (0.03 * ease((t - T_BREAK - 0.012 * k) / 0.2)) + Vector((0, 0, -0.01 * ease((t - T_BREAK) / 0.2)))))
-    windows_r(r_, [(T_SWAPF, B14)]); FLAKES.append(r_)
+CRACK0 = ((U0 + U1) / 2 + 0.12, V0 + 0.72 * (V1 - V0))          # where the crack starts
+T_CR0, T_CR1 = T_CRACK, T_REL - 0.05                             # the crack network spreads over this window
+FLAKES_S, FLAKES, FLAKE_REL = [], [], []
+dmax = max(math.hypot(sum(p[0] for p in c) / len(c) - CRACK0[0], sum(p[1] for p in c) / len(c) - CRACK0[1]) for c, _ in CELLS)
+for k, (poly, rim) in enumerate(CELLS):
+    if rim:
+        o_, _ = shard(f"FlakeRim{k}", poly, (0, 0, 0), rim=True); windows(o_, [(T_SWAPF, DUR)]); o_.location = tuple(SB); FLAKES_S.append(o_); continue
+    cx = sum(p[0] for p in poly) / len(poly); cy = sum(p[1] for p in poly) / len(poly); ph = cx / 0.95
+    ctr = Vector(Bb(0.95 * math.cos(ph), 0.95 * math.sin(ph), cy))
+    r_, _ = shard(f"Flake{k}", poly, tuple(Vector(SB) - ctr)); r_.location = ctr
+    inward = Vector((-math.cos(ph), -math.sin(ph), 0))
+    dist = math.hypot(cx - CRACK0[0], cy - CRACK0[1]) / dmax
+    t_rel = T_REL + 0.85 * dist + RS.uniform(0, 0.15)            # shards near the crack origin go first
+    tilt = (RS.uniform(-0.12, 0.12), RS.uniform(-0.12, 0.12), RS.uniform(-0.15, 0.15))
+    bake_loc(r_, lambda t, c0=ctr, d=inward, tr=t_rel: tuple(c0 + d * (0.035 * ease((t - tr + 0.35) / 0.3)) + Vector((0, 0, -0.012 * ease((t - tr + 0.35) / 0.3)))))
+    bake_rot(r_, lambda t, tl=tilt, tr=t_rel: tuple(v * ease((t - tr + 0.35) / 0.3) for v in tl))
+    windows_r(r_, [(T_SWAPF, B14)]); FLAKES.append(r_); FLAKE_REL.append(t_rel)
+print("[build] crust shards", len(FLAKES), "falling,", len(FLAKES_S), "rim")
 ecol_keys(B_CRUST, [(0, CYAN), (T_CRACK - 0.05, CYAN), (T_CRACK + 0.05, RED)])
-ramp_keys(B_CRUST.inputs["Emission Strength"], [(T_CRACK + 0.02, 0.0), (T_CRACK + 0.12, 0.3), (T_REL + 0.3, 0.06), (B14, 0.05)])
-# crack lines (red, between the tiles) flash on "crust", then the flakes go
-_cl = bmesh.new()
-for a in [PATCH[0] + (PATCH[1] - PATCH[0]) * i / 4 for i in range(1, 4)]:
-    for j in range(12):
-        z0 = PATCH[2] + (PATCH[3] - PATCH[2]) * j / 12; z1 = z0 + (PATCH[3] - PATCH[2]) / 12
-        add_seg(_cl, Bb(0.893 * math.cos(a), 0.893 * math.sin(a), z0), Bb(0.893 * math.cos(a + 0.01 * (-1) ** j), 0.893 * math.sin(a + 0.01 * (-1) ** j), z1), 0.006, seg=5)
-for z_ in [PATCH[2] + (PATCH[3] - PATCH[2]) * j / 6 for j in range(1, 6)]:
-    for i in range(10):
-        a0 = PATCH[0] + (PATCH[1] - PATCH[0]) * i / 10; a1 = a0 + (PATCH[1] - PATCH[0]) / 10
-        add_seg(_cl, Bb(0.893 * math.cos(a0), 0.893 * math.sin(a0), z_), Bb(0.893 * math.cos(a1), 0.893 * math.sin(a1), z_ + 0.008 * (-1) ** i), 0.006, seg=5)
+ramp_keys(B_CRUST.inputs["Emission Strength"], [(T_CRACK + 0.02, 0.0), (T_CRACK + 0.12, 0.15), (T_REL + 0.3, 0.04), (B14, 0.03)])
+# crack network: jagged red lines along the shard edges, spreading out from CRACK0 (bands of splines grow one after another)
 M_CRACK, B_CRACKL = emat("CrackRed", RED, 0.0)
-ramp_keys(B_CRACKL.inputs["Emission Strength"], [(0, 0.0), (T_CRACK - 0.03, 0.0), (T_CRACK + 0.1, 12.0), (T_REL, 8.0)])
-CRACKS = mesh_obj("CrackLines", _cl, M_CRACK); no_shadow(CRACKS); windows(CRACKS, [(T_CRACK - 0.05, T_REL + 0.1)])
+ramp_keys(B_CRACKL.inputs["Emission Strength"], [(0, 0.0), (T_CRACK - 0.03, 0.0), (T_CRACK + 0.1, 7.0), (T_REL + 0.6, 5.0), (T_REL + 1.6, 1.5)])
+_seen, _bands = set(), [[] for _ in range(6)]
+for poly, rim in CELLS:
+    for i in range(len(poly)):
+        P, Q = poly[i], poly[(i + 1) % len(poly)]
+        key_ = tuple(sorted([(round(P[0], 3), round(P[1], 3)), (round(Q[0], 3), round(Q[1], 3))]))
+        if key_ in _seen: continue
+        _seen.add(key_)
+        on_border = (abs(P[0] - Q[0]) < 1e-6 and abs(P[0] - U0) < 1e-6 or abs(P[0] - U1) < 1e-6) or (abs(P[1] - Q[1]) < 1e-6 and (abs(P[1] - V0) < 1e-6 or abs(P[1] - V1) < 1e-6))
+        if on_border: continue
+        if math.hypot(P[0] - CRACK0[0], P[1] - CRACK0[1]) > math.hypot(Q[0] - CRACK0[0], Q[1] - CRACK0[1]): P, Q = Q, P     # grow away from the origin
+        L_ = math.hypot(Q[0] - P[0], Q[1] - P[1]); nx, ny = -(Q[1] - P[1]) / max(L_, 1e-6), (Q[0] - P[0]) / max(L_, 1e-6)
+        pts = []
+        for s_ in range(6):
+            f_ = s_ / 5; j_ = 0.0 if s_ in (0, 5) else RS.uniform(-0.012, 0.012)
+            u, z = P[0] + f_ * (Q[0] - P[0]) + nx * j_, P[1] + f_ * (Q[1] - P[1]) + ny * j_
+            pts.append(Bb(0.893 * math.cos(u / 0.95), 0.893 * math.sin(u / 0.95), z))
+        dm = math.hypot((P[0] + Q[0]) / 2 - CRACK0[0], (P[1] + Q[1]) / 2 - CRACK0[1]) / dmax
+        _bands[min(5, int(dm * 6))].append(pts)
+CRACKS = []
+for bi, band in enumerate(_bands):
+    if not band: continue
+    cu = bpy.data.curves.new(f"Cracks{bi}", "CURVE"); cu.dimensions = "3D"; cu.bevel_depth = 0.0045; cu.bevel_resolution = 1
+    for pts in band:
+        sp = cu.splines.new("POLY"); sp.points.add(len(pts) - 1)
+        for p_, q in zip(sp.points, pts): p_.co = (*q, 1)
+    o = bpy.data.objects.new(f"Cracks{bi}", cu); CL.objects.link(o); cu.materials.append(M_CRACK); no_shadow(o)
+    t0_ = T_CR0 + (T_CR1 - T_CR0) * bi / 6
+    grow_curve(o, t0_, (T_CR1 - T_CR0) / 6 + 0.05); windows(o, [(t0_ - 0.02, B14)]); CRACKS.append(o)
 # lead specks: dark dots at the lead surface, behind the crust (some on the cut strips)
 SPECK = sphere("SpeckSrc", 0.03, None, (0, 0, -20000), sub=2, lump=0.3, seed=3)
 M_SPECK, B_SPECK = mat("LeadSpeck", (0.05, 0.05, 0.055), 0.6, metallic=0.4, emit_rgb=RED)
@@ -1089,7 +1135,7 @@ fx.rigid([MAG], passive=[], mass=0.05, friction=0.5, bounce=0.25)
 for o_ in FLAKES:
     if o_.rigid_body:
         o_.rigid_body.use_margin = True; o_.rigid_body.collision_margin = 0.003
-        o_.rigid_body.linear_damping = 0.75; o_.rigid_body.angular_damping = 0.5
+        o_.rigid_body.linear_damping = 0.999; o_.rigid_body.angular_damping = 0.7      # sink slowly, as in water (~1.3 m/s)
 if MAG.rigid_body:
     MAG.rigid_body.collision_shape = "CONVEX_HULL"; MAG.rigid_body.use_margin = True; MAG.rigid_body.collision_margin = 0.0008
 for o_ in PASSIVE:
@@ -1099,7 +1145,7 @@ def hold_until(o, t_):
     if not o.rigid_body: return
     o.rigid_body.kinematic = True; o.keyframe_insert("rigid_body.kinematic", frame=1); o.keyframe_insert("rigid_body.kinematic", frame=F(t_))
     o.rigid_body.kinematic = False; o.keyframe_insert("rigid_body.kinematic", frame=F(t_) + 1)
-for o_ in FLAKES: hold_until(o_, T_REL)
+for o_, tr_ in zip(FLAKES, FLAKE_REL): hold_until(o_, tr_)
 hold_until(MAG, T_MREL)
 windows_r(MAG, [(T_MAGIN, B19)])
 try:

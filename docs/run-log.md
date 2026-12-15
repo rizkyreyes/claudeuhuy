@@ -2020,3 +2020,15 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - timeline.js: all C./EV./anchor names exist; 11 labels, 0 skipped; 0 text outside the safe box; 38 captions dropped as title duplicates. NEXT = "IS YOUR WATER PIPE LEAD?" (3d-137).
 - Carousel: none due (no todo row in state/carousels.md; c28/c29 still waiting on Rizky).
 - Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested).
+
+## 2026-12-15 (cloud prep, same run) lead-service-line-3d (3d-137, Wed 13 Jan AM)
+- Research: Nexlev youtube_search (284K replacement, 29K basement lead line, all phone footage; no 3D street-to-meter section); vidIQ keyword "lead service line" <750/mo (5 cr) + 2 title scores 92/83 (10 cr); run outliers reused. Facts from search-result text (epa.gov blocked for WebFetch). Dropped: the national count (EPA 9.2 M -> 4 M in Nov 2025, disputed) -> "millions"; CDC wording; why lead was used.
+- Ending: open loop "a quick test you can do with just a key" -> scratch + magnet test + "call your water utility" + spoken "Follow for more hidden parts of your home."; question in the captions.
+- VO: one take, 239 words, 1,300 characters, 77.52 s -> 24 pauses capped (0.20/0.28 s, silencedetect) -> 72.82 s VO, ~74.2 s video. ElevenLabs word times shifted (whisper retime hangs). ElevenLabs used this run: 2,650 characters (plan shows 41,246).
+- Blender 5.2.3 CPU (scene + timeline by a helper agent): 8 rounds of stills. Fixed: lead rendering black (tread-plate texture), washed-out pipe macro, blown-out kitchen hook, water main only a dot, unreadable key/magnet, copper reading white, a cue bug (beat 15 "you" = second "you"), crust break looking like a tile grid (now Voronoi shards + spreading crack).
+- Open for the laptop: crust shards / magnet may clip the elbow; 5-6 cm pipes thin in the wide shots; ~40 % soil in wide shots; dusk sky flat (sets read as day); the water main reads as a pale cylinder. ~4-10 s/frame on GPU.
+- fx: 3 HDRIs, glare, particles (flow, orthophosphate, red specks, dig dust, scratch sparks), rigid (crust shards + magnet, baked), scatter (tufts, pebbles, trees, crust deposits), Cycles. No Mantaflow. Extensions blocked in the cloud; shake in upgrade.json (56.4-57.2 s).
+- timeline.js: all C./EV./B()/anchor names exist; 8 labels, 0 skipped; 0 text outside the safe box; 50 captions dropped as title duplicates. NEXT = "THE CRACK THAT COMES EVERY WINTER" (3d-138).
+- Slots: Wed PM Instagram slot (12 PM) is only 3 h after the AM 9 AM post: move the PM IG upload to 7 PM.
+- Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested) for castle-walls + lead-service-line.
+- Run end (15 Dec ~15:00 UTC): 2 episodes prepped (castle-walls, lead-service-line). Stopped before 3d-138 truss-uplift-3d to keep quality (this session's context is getting full); the next 3-hourly trigger takes it. vidIQ ~25 credits used this run. Carousel: none due.

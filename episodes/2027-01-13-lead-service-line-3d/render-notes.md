@@ -14,7 +14,7 @@
     - Lead specks in the lead surface and on the cut edges.
     - Flow and orthophosphate particles.
     - On "chemistry" the water clouds warm.
-    - On "crust" red cracks appear. On "down" 24 rigid flakes come off and red specks escape (patch emitter), then on "2014" the whole wall leaches.
+    - On "crust" a jagged red crack network spreads out from one point (Voronoi shard edges, 6 bands growing in turn). From "down" 15 irregular shards come off in turn, from the crack origin outward (released over about 1 s, each with a slight tilt). The 19 border shards stay, so the hole left behind is ragged. Red specks escape (patch emitter), then on "2014" the whole wall leaches.
   - **C** (0, 0, -3000): a basement corner under a kitchen.
     - The hook starts on a glass of water on the counter, and the floor and cabinets go x-ray on the way down to the lead pipe, which lights red on "lead".
     - The lead pipe comes through the block wall (wiped joint), then the gate valve, elbow, brass meter and house copper.
@@ -37,7 +37,7 @@
   - dig dust at the street, curb and corp stop (beat 15);
   - dirt when the copper line is laid (1986);
   - silver sparks on the scratch.
-- **rigid + bake**: 24 crust flakes (convex hull, damped like they are in water) released on "down" from kinematic, with a small inward nudge first. The magnet is kinematic on its float/touch/slide path and released on "stick". It falls onto the slab and bounces (passive slab plus an invisible segment-mesh collider for the pipe). Both are in one baked cache (frames 1283-2092, about 7 s). The cache lives in the .blend/memory, and no cache dir is written.
+- **rigid + bake**: 15 irregular crust shards (34 random Voronoi cells, varied size and thickness, convex hull). Linear damping is 0.999, so they sink at about 1.3 m/s like in water and stay in frame about 2 s. Each is released from kinematic, staggered by distance from the crack origin, after a small inward pop and tilt. The magnet is kinematic on its float/touch/slide path and released on "stick". It falls onto the slab and bounces (passive slab plus an invisible segment-mesh collider for the pipe). Both are in one baked cache (frames 1283-2092, about 7 s). The cache lives in the .blend/memory, and no cache dir is written.
 - **scatter** (Geometry Nodes):
   - grass tufts on the lawns;
   - pebbles in the soil cut face;
@@ -71,18 +71,19 @@
 ## Check stills (cloud CPU, Cycles 25 %, 8 samples; checks/ keeps the final 8)
 - **Final 8:**
   - 1: hook frame 1, the glass on the counter
-  - 230: crust preview with the cyan deposits
   - 425: the main side-on, glowing, with arrows
   - 640: the whole line gold, 3/4 view
-  - 1300: flakes coming off, red specks
+  - 1270: the crack network spreading
+  - 1300: irregular shards tilting off, red specks
   - 1720: the utility half in copper, red lead house half, gold property line
   - 1950: key scratch with the silver streak
   - 2030: the magnet on the pipe
-- **Rounds:** 7 rounds plus the final one (about 90 stills, every one looked at). There were also two isolation experiments for the washed-out macro and a 60 % crop for the copper colour.
+- **Rounds:** 7 rounds plus the final one, plus a coordinator fix round for the beat-12 crust break (3 renders) (about 90 stills, every one looked at). There were also two isolation experiments for the washed-out macro and a 60 % crop for the copper colour.
 - **Fixed after looking:**
   - Lead rendered black (dark tread-plate texture + high metallic): switched to metal_plate_02, lighter grade, metallic 0.45.
   - The macro was white and washed out: crust emission and translucency removed, and the always-on water shell removed (it tinted everything blue). The water body now appears only when the chemistry changes. Lights were cut 3x and the crust is now ochre.
   - A waffle grid and a seam line around the flake patch: two crust shells now swap at the crack, and the patch is aligned to the shell grid.
+  - Coordinator fix: the beat-12 break looked like a chocolate-bar tile grid. It now uses Voronoi shards, a jagged spreading crack and a slow staggered fall. Rim shards sit flush, so no rectangular outline remains.
   - The kitchen hook was blown out: ceiling added, the window light cut from 220 W to 9 W, the interior HDRI set to 0.1 in the hook, and the camera starts closer to the glass and pushes in for 1 s before dropping.
   - The key looked like a dark outline (mirror brass in a dark room): rougher saturated brass, a real torus bow, bigger and centred on beat 3, and turned side-on to the camera on beat 17.
   - The magnet read as a blob end-on: bigger, and it now touches the pipe's right side so its U faces the camera.
@@ -103,8 +104,8 @@
 ## Still weak (laptop: check at 50-100 % before the full render)
 1. **Macro look (Set B)**: the crust reads as ochre plaster with white-cyan dots. There is no water surface until "chemistry".
    - Check that beat 2 "thin crust glows cyan" reads at 100 %. If not, raise the deposit emission (B_DEPO, 0.6-1.6).
-   - The flake tiles are a regular 4x6 grid, so they could look too tidy when they crack.
-2. **Rigid flakes** fall straight down the vertical bore quite fast (damping 0.75) and leave frame in about 1 s. Check 42.9-44 s. If too fast, raise linear damping.
+   - Before the crack, the shard gaps show as faint dark hairlines (about 42.0-42.3 s).
+2. **Rigid shards** sink at about 1.3 m/s (damping 0.999), are released over about 1 s, and cross the beat-13 cut at 43.4 s. Check 42.9-45 s. Shards can pass through the static rim shards (not colliders).
 3. **Magnet fall** (67.7-68.3 s): it lands near the pipe elbow and may clip the elbow (the collider is the segment mesh). Check frames 2030-2060.
 4. **Key scratch**: the key tip follows the streak, but the key never visibly "presses". The scratch is a white emissive strip, which might look like a light, not metal, at 100 %. If so, lower B_SILVER emission (1.6).
 5. **Thin lines in wide shots**: the 5 cm line and 6 cm copper are 2-4 px at full res in beats 6, 14, 15, 19 and 20. Copper vs lead colour was only verified on a 60 % crop.
