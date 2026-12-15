@@ -1,0 +1,1469 @@
+{
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "modelId": "eleven_v4_turbo",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Some old houses still run on wires held up by little porcelain knobs. And if they get buried, they can start a fire inside your walls. Keep watching for the one job you should never do in a house like this. This is knob and tube wiring, from homes built about a century ago. Look up in the attic. Each wire runs on its own. The hot wire on one row of knobs, the neutral wire on another, spaced apart. Porcelain knobs nailed to the wood hold the wires up, off it. Through a beam, the wire rides in a porcelain tube, so it never touches wood. Porcelain doesn't burn, and it can last almost forever. And the wires hang in open air on purpose. Current warms them, and the air carries the heat away. The problem is everything else. The cloth coating gets brittle with age and flakes off, leaving bare copper. There's no ground wire at all, so a fault has no safe path. And over the years, people tap new wires in, not always the right way. So that one job? Blowing insulation over it. Insulation traps the heat. The wire runs hotter and hotter, right against dry wood. That's why the electrical code says knob and tube can't be buried in insulation, and many insulation crews want an electrician to check it first. Some insurers won't even cover the house. Follow for more hidden parts of your home.",
+   "wav": "vo.wav",
+   "duration": 72.72,
+   "speechStart": 0.12,
+   "speechEnd": 72.58,
+   "words": [
+    {
+     "id": "w0",
+     "text": "Some",
+     "start": 0.12,
+     "end": 0.38
+    },
+    {
+     "id": "w1",
+     "text": "old",
+     "start": 0.38,
+     "end": 0.64
+    },
+    {
+     "id": "w2",
+     "text": "houses",
+     "start": 0.64,
+     "end": 1.04
+    },
+    {
+     "id": "w3",
+     "text": "still",
+     "start": 1.04,
+     "end": 1.46
+    },
+    {
+     "id": "w4",
+     "text": "run",
+     "start": 1.46,
+     "end": 1.7
+    },
+    {
+     "id": "w5",
+     "text": "on",
+     "start": 1.7,
+     "end": 1.92
+    },
+    {
+     "id": "w6",
+     "text": "wires",
+     "start": 1.92,
+     "end": 2.34
+    },
+    {
+     "id": "w7",
+     "text": "held",
+     "start": 2.34,
+     "end": 2.62
+    },
+    {
+     "id": "w8",
+     "text": "up",
+     "start": 2.62,
+     "end": 2.82
+    },
+    {
+     "id": "w9",
+     "text": "by",
+     "start": 2.82,
+     "end": 3.02
+    },
+    {
+     "id": "w10",
+     "text": "little",
+     "start": 3.02,
+     "end": 3.32
+    },
+    {
+     "id": "w11",
+     "text": "porcelain",
+     "start": 3.32,
+     "end": 3.86
+    },
+    {
+     "id": "w12",
+     "text": "knobs.",
+     "start": 3.86,
+     "end": 4.38
+    },
+    {
+     "id": "w13",
+     "text": "And",
+     "start": 4.58,
+     "end": 4.9
+    },
+    {
+     "id": "w14",
+     "text": "if",
+     "start": 4.9,
+     "end": 5.0
+    },
+    {
+     "id": "w15",
+     "text": "they",
+     "start": 5.0,
+     "end": 5.12
+    },
+    {
+     "id": "w16",
+     "text": "get",
+     "start": 5.12,
+     "end": 5.26
+    },
+    {
+     "id": "w17",
+     "text": "buried,",
+     "start": 5.26,
+     "end": 5.6
+    },
+    {
+     "id": "w18",
+     "text": "they",
+     "start": 5.8,
+     "end": 5.92
+    },
+    {
+     "id": "w19",
+     "text": "can",
+     "start": 5.92,
+     "end": 6.04
+    },
+    {
+     "id": "w20",
+     "text": "start",
+     "start": 6.04,
+     "end": 6.26
+    },
+    {
+     "id": "w21",
+     "text": "a",
+     "start": 6.26,
+     "end": 6.44
+    },
+    {
+     "id": "w22",
+     "text": "fire",
+     "start": 6.44,
+     "end": 6.74
+    },
+    {
+     "id": "w23",
+     "text": "inside",
+     "start": 6.74,
+     "end": 7.2
+    },
+    {
+     "id": "w24",
+     "text": "your",
+     "start": 7.2,
+     "end": 7.42
+    },
+    {
+     "id": "w25",
+     "text": "walls.",
+     "start": 7.42,
+     "end": 7.8
+    },
+    {
+     "id": "w26",
+     "text": "Keep",
+     "start": 8.08,
+     "end": 8.22
+    },
+    {
+     "id": "w27",
+     "text": "watching",
+     "start": 8.22,
+     "end": 8.5
+    },
+    {
+     "id": "w28",
+     "text": "for",
+     "start": 8.5,
+     "end": 8.74
+    },
+    {
+     "id": "w29",
+     "text": "the",
+     "start": 8.74,
+     "end": 8.86
+    },
+    {
+     "id": "w30",
+     "text": "one",
+     "start": 8.86,
+     "end": 9.18
+    },
+    {
+     "id": "w31",
+     "text": "job",
+     "start": 9.18,
+     "end": 9.48
+    },
+    {
+     "id": "w32",
+     "text": "you",
+     "start": 9.48,
+     "end": 9.72
+    },
+    {
+     "id": "w33",
+     "text": "should",
+     "start": 9.72,
+     "end": 9.92
+    },
+    {
+     "id": "w34",
+     "text": "never",
+     "start": 9.92,
+     "end": 10.34
+    },
+    {
+     "id": "w35",
+     "text": "do",
+     "start": 10.34,
+     "end": 10.68
+    },
+    {
+     "id": "w36",
+     "text": "in",
+     "start": 10.68,
+     "end": 10.86
+    },
+    {
+     "id": "w37",
+     "text": "a",
+     "start": 10.86,
+     "end": 10.96
+    },
+    {
+     "id": "w38",
+     "text": "house",
+     "start": 10.96,
+     "end": 11.1
+    },
+    {
+     "id": "w39",
+     "text": "like",
+     "start": 11.1,
+     "end": 11.34
+    },
+    {
+     "id": "w40",
+     "text": "this.",
+     "start": 11.34,
+     "end": 11.66
+    },
+    {
+     "id": "w41",
+     "text": "This",
+     "start": 11.94,
+     "end": 12.18
+    },
+    {
+     "id": "w42",
+     "text": "is",
+     "start": 12.18,
+     "end": 12.48
+    },
+    {
+     "id": "w43",
+     "text": "knob",
+     "start": 12.48,
+     "end": 12.84
+    },
+    {
+     "id": "w44",
+     "text": "and",
+     "start": 12.84,
+     "end": 13.02
+    },
+    {
+     "id": "w45",
+     "text": "tube",
+     "start": 13.02,
+     "end": 13.28
+    },
+    {
+     "id": "w46",
+     "text": "wiring,",
+     "start": 13.28,
+     "end": 13.7
+    },
+    {
+     "id": "w47",
+     "text": "from",
+     "start": 13.9,
+     "end": 14.12
+    },
+    {
+     "id": "w48",
+     "text": "homes",
+     "start": 14.12,
+     "end": 14.38
+    },
+    {
+     "id": "w49",
+     "text": "built",
+     "start": 14.38,
+     "end": 14.6
+    },
+    {
+     "id": "w50",
+     "text": "about",
+     "start": 14.6,
+     "end": 14.84
+    },
+    {
+     "id": "w51",
+     "text": "a",
+     "start": 14.84,
+     "end": 15.0
+    },
+    {
+     "id": "w52",
+     "text": "century",
+     "start": 15.0,
+     "end": 15.26
+    },
+    {
+     "id": "w53",
+     "text": "ago.",
+     "start": 15.26,
+     "end": 15.68
+    },
+    {
+     "id": "w54",
+     "text": "Look",
+     "start": 15.96,
+     "end": 16.1
+    },
+    {
+     "id": "w55",
+     "text": "up",
+     "start": 16.1,
+     "end": 16.22
+    },
+    {
+     "id": "w56",
+     "text": "in",
+     "start": 16.22,
+     "end": 16.34
+    },
+    {
+     "id": "w57",
+     "text": "the",
+     "start": 16.34,
+     "end": 16.46
+    },
+    {
+     "id": "w58",
+     "text": "attic.",
+     "start": 16.46,
+     "end": 16.72
+    },
+    {
+     "id": "w59",
+     "text": "Each",
+     "start": 17.0,
+     "end": 17.16
+    },
+    {
+     "id": "w60",
+     "text": "wire",
+     "start": 17.16,
+     "end": 17.54
+    },
+    {
+     "id": "w61",
+     "text": "runs",
+     "start": 17.54,
+     "end": 17.84
+    },
+    {
+     "id": "w62",
+     "text": "on",
+     "start": 17.84,
+     "end": 18.04
+    },
+    {
+     "id": "w63",
+     "text": "its",
+     "start": 18.04,
+     "end": 18.18
+    },
+    {
+     "id": "w64",
+     "text": "own.",
+     "start": 18.18,
+     "end": 18.52
+    },
+    {
+     "id": "w65",
+     "text": "The",
+     "start": 18.8,
+     "end": 18.9
+    },
+    {
+     "id": "w66",
+     "text": "hot",
+     "start": 18.9,
+     "end": 19.12
+    },
+    {
+     "id": "w67",
+     "text": "wire",
+     "start": 19.12,
+     "end": 19.44
+    },
+    {
+     "id": "w68",
+     "text": "on",
+     "start": 19.44,
+     "end": 19.62
+    },
+    {
+     "id": "w69",
+     "text": "one",
+     "start": 19.62,
+     "end": 19.88
+    },
+    {
+     "id": "w70",
+     "text": "row",
+     "start": 19.88,
+     "end": 20.06
+    },
+    {
+     "id": "w71",
+     "text": "of",
+     "start": 20.06,
+     "end": 20.2
+    },
+    {
+     "id": "w72",
+     "text": "knobs,",
+     "start": 20.2,
+     "end": 20.52
+    },
+    {
+     "id": "w73",
+     "text": "the",
+     "start": 20.72,
+     "end": 20.82
+    },
+    {
+     "id": "w74",
+     "text": "neutral",
+     "start": 20.82,
+     "end": 21.08
+    },
+    {
+     "id": "w75",
+     "text": "wire",
+     "start": 21.08,
+     "end": 21.42
+    },
+    {
+     "id": "w76",
+     "text": "on",
+     "start": 21.42,
+     "end": 21.6
+    },
+    {
+     "id": "w77",
+     "text": "another,",
+     "start": 21.6,
+     "end": 21.96
+    },
+    {
+     "id": "w78",
+     "text": "spaced",
+     "start": 22.16,
+     "end": 22.38
+    },
+    {
+     "id": "w79",
+     "text": "apart.",
+     "start": 22.38,
+     "end": 22.78
+    },
+    {
+     "id": "w80",
+     "text": "Porcelain",
+     "start": 23.06,
+     "end": 23.4
+    },
+    {
+     "id": "w81",
+     "text": "knobs",
+     "start": 23.4,
+     "end": 23.76
+    },
+    {
+     "id": "w82",
+     "text": "nailed",
+     "start": 23.76,
+     "end": 24.08
+    },
+    {
+     "id": "w83",
+     "text": "to",
+     "start": 24.08,
+     "end": 24.32
+    },
+    {
+     "id": "w84",
+     "text": "the",
+     "start": 24.32,
+     "end": 24.44
+    },
+    {
+     "id": "w85",
+     "text": "wood",
+     "start": 24.44,
+     "end": 24.74
+    },
+    {
+     "id": "w86",
+     "text": "hold",
+     "start": 24.74,
+     "end": 25.0
+    },
+    {
+     "id": "w87",
+     "text": "the",
+     "start": 25.0,
+     "end": 25.26
+    },
+    {
+     "id": "w88",
+     "text": "wires",
+     "start": 25.26,
+     "end": 25.48
+    },
+    {
+     "id": "w89",
+     "text": "up,",
+     "start": 25.48,
+     "end": 25.76
+    },
+    {
+     "id": "w90",
+     "text": "off",
+     "start": 25.96,
+     "end": 26.18
+    },
+    {
+     "id": "w91",
+     "text": "it.",
+     "start": 26.18,
+     "end": 26.46
+    },
+    {
+     "id": "w92",
+     "text": "Through",
+     "start": 26.74,
+     "end": 26.98
+    },
+    {
+     "id": "w93",
+     "text": "a",
+     "start": 26.98,
+     "end": 27.16
+    },
+    {
+     "id": "w94",
+     "text": "beam,",
+     "start": 27.16,
+     "end": 27.4
+    },
+    {
+     "id": "w95",
+     "text": "the",
+     "start": 27.6,
+     "end": 27.7
+    },
+    {
+     "id": "w96",
+     "text": "wire",
+     "start": 27.7,
+     "end": 27.96
+    },
+    {
+     "id": "w97",
+     "text": "rides",
+     "start": 27.96,
+     "end": 28.28
+    },
+    {
+     "id": "w98",
+     "text": "in",
+     "start": 28.28,
+     "end": 28.44
+    },
+    {
+     "id": "w99",
+     "text": "a",
+     "start": 28.44,
+     "end": 28.66
+    },
+    {
+     "id": "w100",
+     "text": "porcelain",
+     "start": 28.66,
+     "end": 29.06
+    },
+    {
+     "id": "w101",
+     "text": "tube,",
+     "start": 29.06,
+     "end": 29.42
+    },
+    {
+     "id": "w102",
+     "text": "so",
+     "start": 29.42,
+     "end": 29.8
+    },
+    {
+     "id": "w103",
+     "text": "it",
+     "start": 29.8,
+     "end": 29.92
+    },
+    {
+     "id": "w104",
+     "text": "never",
+     "start": 29.92,
+     "end": 30.26
+    },
+    {
+     "id": "w105",
+     "text": "touches",
+     "start": 30.26,
+     "end": 30.6
+    },
+    {
+     "id": "w106",
+     "text": "wood.",
+     "start": 30.6,
+     "end": 30.94
+    },
+    {
+     "id": "w107",
+     "text": "Porcelain",
+     "start": 31.22,
+     "end": 31.48
+    },
+    {
+     "id": "w108",
+     "text": "doesn't",
+     "start": 31.48,
+     "end": 31.8
+    },
+    {
+     "id": "w109",
+     "text": "burn,",
+     "start": 31.8,
+     "end": 32.04
+    },
+    {
+     "id": "w110",
+     "text": "and",
+     "start": 32.24,
+     "end": 32.46
+    },
+    {
+     "id": "w111",
+     "text": "it",
+     "start": 32.46,
+     "end": 32.58
+    },
+    {
+     "id": "w112",
+     "text": "can",
+     "start": 32.58,
+     "end": 32.68
+    },
+    {
+     "id": "w113",
+     "text": "last",
+     "start": 32.68,
+     "end": 32.92
+    },
+    {
+     "id": "w114",
+     "text": "almost",
+     "start": 32.92,
+     "end": 33.34
+    },
+    {
+     "id": "w115",
+     "text": "forever.",
+     "start": 33.34,
+     "end": 33.76
+    },
+    {
+     "id": "w116",
+     "text": "And",
+     "start": 34.04,
+     "end": 34.14
+    },
+    {
+     "id": "w117",
+     "text": "the",
+     "start": 34.14,
+     "end": 34.26
+    },
+    {
+     "id": "w118",
+     "text": "wires",
+     "start": 34.26,
+     "end": 34.54
+    },
+    {
+     "id": "w119",
+     "text": "hang",
+     "start": 34.54,
+     "end": 34.82
+    },
+    {
+     "id": "w120",
+     "text": "in",
+     "start": 34.82,
+     "end": 35.0
+    },
+    {
+     "id": "w121",
+     "text": "open",
+     "start": 35.0,
+     "end": 35.26
+    },
+    {
+     "id": "w122",
+     "text": "air",
+     "start": 35.26,
+     "end": 35.54
+    },
+    {
+     "id": "w123",
+     "text": "on",
+     "start": 35.54,
+     "end": 35.78
+    },
+    {
+     "id": "w124",
+     "text": "purpose.",
+     "start": 35.78,
+     "end": 36.24
+    },
+    {
+     "id": "w125",
+     "text": "Current",
+     "start": 36.52,
+     "end": 36.52
+    },
+    {
+     "id": "w126",
+     "text": "warms",
+     "start": 36.52,
+     "end": 36.96
+    },
+    {
+     "id": "w127",
+     "text": "them,",
+     "start": 36.96,
+     "end": 37.16
+    },
+    {
+     "id": "w128",
+     "text": "and",
+     "start": 37.3,
+     "end": 37.42
+    },
+    {
+     "id": "w129",
+     "text": "the",
+     "start": 37.42,
+     "end": 37.5
+    },
+    {
+     "id": "w130",
+     "text": "air",
+     "start": 37.5,
+     "end": 37.74
+    },
+    {
+     "id": "w131",
+     "text": "carries",
+     "start": 37.74,
+     "end": 38.1
+    },
+    {
+     "id": "w132",
+     "text": "the",
+     "start": 38.1,
+     "end": 38.26
+    },
+    {
+     "id": "w133",
+     "text": "heat",
+     "start": 38.26,
+     "end": 38.42
+    },
+    {
+     "id": "w134",
+     "text": "away.",
+     "start": 38.42,
+     "end": 38.72
+    },
+    {
+     "id": "w135",
+     "text": "The",
+     "start": 39.0,
+     "end": 39.16
+    },
+    {
+     "id": "w136",
+     "text": "problem",
+     "start": 39.16,
+     "end": 39.6
+    },
+    {
+     "id": "w137",
+     "text": "is",
+     "start": 39.6,
+     "end": 39.98
+    },
+    {
+     "id": "w138",
+     "text": "everything",
+     "start": 39.98,
+     "end": 40.42
+    },
+    {
+     "id": "w139",
+     "text": "else.",
+     "start": 40.42,
+     "end": 40.9
+    },
+    {
+     "id": "w140",
+     "text": "The",
+     "start": 41.18,
+     "end": 41.36
+    },
+    {
+     "id": "w141",
+     "text": "cloth",
+     "start": 41.36,
+     "end": 41.62
+    },
+    {
+     "id": "w142",
+     "text": "coating",
+     "start": 41.62,
+     "end": 41.98
+    },
+    {
+     "id": "w143",
+     "text": "gets",
+     "start": 41.98,
+     "end": 42.2
+    },
+    {
+     "id": "w144",
+     "text": "brittle",
+     "start": 42.2,
+     "end": 42.58
+    },
+    {
+     "id": "w145",
+     "text": "with",
+     "start": 42.58,
+     "end": 42.84
+    },
+    {
+     "id": "w146",
+     "text": "age",
+     "start": 42.84,
+     "end": 43.06
+    },
+    {
+     "id": "w147",
+     "text": "and",
+     "start": 43.06,
+     "end": 43.32
+    },
+    {
+     "id": "w148",
+     "text": "flakes",
+     "start": 43.32,
+     "end": 43.56
+    },
+    {
+     "id": "w149",
+     "text": "off,",
+     "start": 43.56,
+     "end": 43.94
+    },
+    {
+     "id": "w150",
+     "text": "leaving",
+     "start": 44.14,
+     "end": 44.34
+    },
+    {
+     "id": "w151",
+     "text": "bare",
+     "start": 44.34,
+     "end": 44.68
+    },
+    {
+     "id": "w152",
+     "text": "copper.",
+     "start": 44.68,
+     "end": 45.06
+    },
+    {
+     "id": "w153",
+     "text": "There's",
+     "start": 45.34,
+     "end": 45.58
+    },
+    {
+     "id": "w154",
+     "text": "no",
+     "start": 45.58,
+     "end": 45.74
+    },
+    {
+     "id": "w155",
+     "text": "ground",
+     "start": 45.74,
+     "end": 46.02
+    },
+    {
+     "id": "w156",
+     "text": "wire",
+     "start": 46.02,
+     "end": 46.3
+    },
+    {
+     "id": "w157",
+     "text": "at",
+     "start": 46.3,
+     "end": 46.46
+    },
+    {
+     "id": "w158",
+     "text": "all,",
+     "start": 46.46,
+     "end": 46.74
+    },
+    {
+     "id": "w159",
+     "text": "so",
+     "start": 46.82,
+     "end": 46.98
+    },
+    {
+     "id": "w160",
+     "text": "a",
+     "start": 46.98,
+     "end": 47.14
+    },
+    {
+     "id": "w161",
+     "text": "fault",
+     "start": 47.14,
+     "end": 47.4
+    },
+    {
+     "id": "w162",
+     "text": "has",
+     "start": 47.4,
+     "end": 47.64
+    },
+    {
+     "id": "w163",
+     "text": "no",
+     "start": 47.64,
+     "end": 47.96
+    },
+    {
+     "id": "w164",
+     "text": "safe",
+     "start": 47.96,
+     "end": 48.26
+    },
+    {
+     "id": "w165",
+     "text": "path.",
+     "start": 48.26,
+     "end": 48.64
+    },
+    {
+     "id": "w166",
+     "text": "And",
+     "start": 48.92,
+     "end": 49.2
+    },
+    {
+     "id": "w167",
+     "text": "over",
+     "start": 49.2,
+     "end": 49.44
+    },
+    {
+     "id": "w168",
+     "text": "the",
+     "start": 49.44,
+     "end": 49.6
+    },
+    {
+     "id": "w169",
+     "text": "years,",
+     "start": 49.6,
+     "end": 49.9
+    },
+    {
+     "id": "w170",
+     "text": "people",
+     "start": 49.9,
+     "end": 50.26
+    },
+    {
+     "id": "w171",
+     "text": "tap",
+     "start": 50.26,
+     "end": 50.62
+    },
+    {
+     "id": "w172",
+     "text": "new",
+     "start": 50.62,
+     "end": 50.94
+    },
+    {
+     "id": "w173",
+     "text": "wires",
+     "start": 50.94,
+     "end": 51.26
+    },
+    {
+     "id": "w174",
+     "text": "in,",
+     "start": 51.26,
+     "end": 51.62
+    },
+    {
+     "id": "w175",
+     "text": "not",
+     "start": 51.82,
+     "end": 52.08
+    },
+    {
+     "id": "w176",
+     "text": "always",
+     "start": 52.08,
+     "end": 52.48
+    },
+    {
+     "id": "w177",
+     "text": "the",
+     "start": 52.48,
+     "end": 52.68
+    },
+    {
+     "id": "w178",
+     "text": "right",
+     "start": 52.68,
+     "end": 52.86
+    },
+    {
+     "id": "w179",
+     "text": "way.",
+     "start": 52.86,
+     "end": 53.18
+    },
+    {
+     "id": "w180",
+     "text": "So",
+     "start": 53.46,
+     "end": 53.72
+    },
+    {
+     "id": "w181",
+     "text": "that",
+     "start": 53.72,
+     "end": 54.0
+    },
+    {
+     "id": "w182",
+     "text": "one",
+     "start": 54.0,
+     "end": 54.28
+    },
+    {
+     "id": "w183",
+     "text": "job?",
+     "start": 54.28,
+     "end": 54.56
+    },
+    {
+     "id": "w184",
+     "text": "Blowing",
+     "start": 54.84,
+     "end": 55.18
+    },
+    {
+     "id": "w185",
+     "text": "insulation",
+     "start": 55.18,
+     "end": 55.52
+    },
+    {
+     "id": "w186",
+     "text": "over",
+     "start": 55.52,
+     "end": 56.14
+    },
+    {
+     "id": "w187",
+     "text": "it.",
+     "start": 56.14,
+     "end": 56.4
+    },
+    {
+     "id": "w188",
+     "text": "Insulation",
+     "start": 56.68,
+     "end": 57.08
+    },
+    {
+     "id": "w189",
+     "text": "traps",
+     "start": 57.08,
+     "end": 57.56
+    },
+    {
+     "id": "w190",
+     "text": "the",
+     "start": 57.56,
+     "end": 57.82
+    },
+    {
+     "id": "w191",
+     "text": "heat.",
+     "start": 57.82,
+     "end": 58.06
+    },
+    {
+     "id": "w192",
+     "text": "The",
+     "start": 58.34,
+     "end": 58.42
+    },
+    {
+     "id": "w193",
+     "text": "wire",
+     "start": 58.42,
+     "end": 58.68
+    },
+    {
+     "id": "w194",
+     "text": "runs",
+     "start": 58.68,
+     "end": 58.94
+    },
+    {
+     "id": "w195",
+     "text": "hotter",
+     "start": 58.94,
+     "end": 59.28
+    },
+    {
+     "id": "w196",
+     "text": "and",
+     "start": 59.28,
+     "end": 59.56
+    },
+    {
+     "id": "w197",
+     "text": "hotter,",
+     "start": 59.56,
+     "end": 59.92
+    },
+    {
+     "id": "w198",
+     "text": "right",
+     "start": 60.1,
+     "end": 60.32
+    },
+    {
+     "id": "w199",
+     "text": "against",
+     "start": 60.32,
+     "end": 60.58
+    },
+    {
+     "id": "w200",
+     "text": "dry",
+     "start": 60.58,
+     "end": 60.98
+    },
+    {
+     "id": "w201",
+     "text": "wood.",
+     "start": 60.98,
+     "end": 61.32
+    },
+    {
+     "id": "w202",
+     "text": "That's",
+     "start": 61.6,
+     "end": 61.86
+    },
+    {
+     "id": "w203",
+     "text": "why",
+     "start": 61.86,
+     "end": 62.0
+    },
+    {
+     "id": "w204",
+     "text": "the",
+     "start": 62.0,
+     "end": 62.12
+    },
+    {
+     "id": "w205",
+     "text": "electrical",
+     "start": 62.12,
+     "end": 62.44
+    },
+    {
+     "id": "w206",
+     "text": "code",
+     "start": 62.44,
+     "end": 62.84
+    },
+    {
+     "id": "w207",
+     "text": "says",
+     "start": 62.84,
+     "end": 63.08
+    },
+    {
+     "id": "w208",
+     "text": "knob",
+     "start": 63.08,
+     "end": 63.38
+    },
+    {
+     "id": "w209",
+     "text": "and",
+     "start": 63.38,
+     "end": 63.56
+    },
+    {
+     "id": "w210",
+     "text": "tube",
+     "start": 63.56,
+     "end": 63.8
+    },
+    {
+     "id": "w211",
+     "text": "can't",
+     "start": 63.8,
+     "end": 64.28
+    },
+    {
+     "id": "w212",
+     "text": "be",
+     "start": 64.28,
+     "end": 64.4
+    },
+    {
+     "id": "w213",
+     "text": "buried",
+     "start": 64.4,
+     "end": 64.66
+    },
+    {
+     "id": "w214",
+     "text": "in",
+     "start": 64.66,
+     "end": 64.84
+    },
+    {
+     "id": "w215",
+     "text": "insulation,",
+     "start": 64.84,
+     "end": 65.26
+    },
+    {
+     "id": "w216",
+     "text": "and",
+     "start": 65.46,
+     "end": 65.72
+    },
+    {
+     "id": "w217",
+     "text": "many",
+     "start": 65.72,
+     "end": 65.96
+    },
+    {
+     "id": "w218",
+     "text": "insulation",
+     "start": 65.96,
+     "end": 66.44
+    },
+    {
+     "id": "w219",
+     "text": "crews",
+     "start": 66.44,
+     "end": 66.76
+    },
+    {
+     "id": "w220",
+     "text": "want",
+     "start": 66.76,
+     "end": 67.06
+    },
+    {
+     "id": "w221",
+     "text": "an",
+     "start": 67.06,
+     "end": 67.18
+    },
+    {
+     "id": "w222",
+     "text": "electrician",
+     "start": 67.18,
+     "end": 67.74
+    },
+    {
+     "id": "w223",
+     "text": "to",
+     "start": 67.74,
+     "end": 67.86
+    },
+    {
+     "id": "w224",
+     "text": "check",
+     "start": 67.86,
+     "end": 68.06
+    },
+    {
+     "id": "w225",
+     "text": "it",
+     "start": 68.06,
+     "end": 68.22
+    },
+    {
+     "id": "w226",
+     "text": "first.",
+     "start": 68.22,
+     "end": 68.54
+    },
+    {
+     "id": "w227",
+     "text": "Some",
+     "start": 68.82,
+     "end": 68.96
+    },
+    {
+     "id": "w228",
+     "text": "insurers",
+     "start": 68.96,
+     "end": 69.3
+    },
+    {
+     "id": "w229",
+     "text": "won't",
+     "start": 69.3,
+     "end": 69.6
+    },
+    {
+     "id": "w230",
+     "text": "even",
+     "start": 69.6,
+     "end": 69.78
+    },
+    {
+     "id": "w231",
+     "text": "cover",
+     "start": 69.78,
+     "end": 70.02
+    },
+    {
+     "id": "w232",
+     "text": "the",
+     "start": 70.02,
+     "end": 70.18
+    },
+    {
+     "id": "w233",
+     "text": "house.",
+     "start": 70.18,
+     "end": 70.5
+    },
+    {
+     "id": "w234",
+     "text": "Follow",
+     "start": 70.78,
+     "end": 71.04
+    },
+    {
+     "id": "w235",
+     "text": "for",
+     "start": 71.04,
+     "end": 71.28
+    },
+    {
+     "id": "w236",
+     "text": "more",
+     "start": 71.28,
+     "end": 71.5
+    },
+    {
+     "id": "w237",
+     "text": "hidden",
+     "start": 71.5,
+     "end": 71.74
+    },
+    {
+     "id": "w238",
+     "text": "parts",
+     "start": 71.74,
+     "end": 72.06
+    },
+    {
+     "id": "w239",
+     "text": "of",
+     "start": 72.06,
+     "end": 72.22
+    },
+    {
+     "id": "w240",
+     "text": "your",
+     "start": 72.22,
+     "end": 72.34
+    },
+    {
+     "id": "w241",
+     "text": "home.",
+     "start": 72.34,
+     "end": 72.58
+    }
+   ],
+   "retimed": "whisper small.en +0.12 s (11labs raw in vo.words.11labs.json)"
+  }
+ ]
+}
