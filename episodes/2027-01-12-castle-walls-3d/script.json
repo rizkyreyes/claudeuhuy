@@ -1,0 +1,14 @@
+{
+ "slug": "castle-walls-3d",
+ "mode": "explainer",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "In 1215, an English king brought down a corner of a stone castle using the fat of forty pigs. Castles were built to stop whole armies, and every part answers one attack. Keep watching for the shape that beat the pigs. The wall looks like solid cut stone, but inside it's mostly rubble packed in lime mortar between two stone skins, in places over ten feet thick. On top, archers shoot through the gaps in stone teeth, the battlements. Towers stick out from the wall, so archers can shoot along its face, and nobody can hide at the bottom. A heavy grid of wood and iron, the portcullis, drops down grooves in the stone. Behind it, holes in the ceiling let defenders drop rocks, scalding water, or hot sand. Murder holes. A wide ditch, often filled with water, keeps rams and siege towers off the wall. But attackers could still dig. At Rochester Castle, King John's miners tunneled under a corner of the great tower, propped it up with timber, packed it with pig fat, and set it on fire. The props burned, the tunnel caved in, and the corner fell. So what shape beat the pigs? A round one. A round tower has no corner to dig out, and no blind spot at its base. At Rochester, that fallen corner was rebuilt round, and it still stands. Follow for more of how the old world was built."
+  }
+ ],
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "language": "en",
+ "modelId": "eleven_v4_turbo",
+ "note": "take 1 (250 words, 1,350 chars, 82.88 s); sentence 'The gate is the weak spot, so it gets its own fortress.' cut at silences + pauses capped 0.20/0.28 s (silencedetect) -> 75.49 s, 238 words; whisper retime failed (HF download hangs), ElevenLabs word times shifted; no 2nd take. Original: assets/vo/*.orig"
+}

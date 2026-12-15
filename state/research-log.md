@@ -433,3 +433,9 @@
 - Nexlev youtube_search shorts US "sink overflow hole where does it go": cleaning 222K, basin demo 80K, drain body with/without overflow 26K, smelly overflow 20K, explainers 1-7K.
 - vidIQ: keyword research "sink overflow hole" US (<750/mo all variants, comp 12) 5 cr; 2 title scores 89 / 83 (10 cr). Run outliers reused.
 - WebSearch: Merry Maids, Bob Vila, House Digest, Yahoo/Better Homes, Angi, Signature Hardware, Homenish, InspectAndTest, engineerfix, dgfloors, jaspector.
+
+## 2026-12-15 (cloud, ~13:00 UTC) castle-walls-3d (3d-127)
+- Nexlev youtube_search (shorts, US, views) "how medieval castles were built to stop an army": 7ZMu9EHSan0 1.4M, 3VY_2g-cHs8 54K, Mg1PCgDZfEk 34K, rest 0.04-5.6K.
+- Nexlev faceless_outliers_videos (semantic, shorts): 7ZMu9EHSan0 1.49M (65x, REF), rY5c9H4hARc 9.45M (236x), l0mTXtWX3-I "NEVER Build A Square Tower" 1.85M (10x), trebuchets 2.09M (161x). Nexlev check PASS.
+- Nexlev get_video_transcript: 7ZMu9EHSan0, l0mTXtWX3-I (structure only). vidIQ get_images (3 covers, 0 cr).
+- vidIQ keyword "how castles were built" ~29K/mo (comp 44), "how medieval castles were built" ~17.6K/mo (5 cr); score_title "Why Castle Towers Are Round" 87, "How Castles Stopped an Army" 82 (10 cr). Run outliers reused (state/outliers-2026-12-15-run.md).
