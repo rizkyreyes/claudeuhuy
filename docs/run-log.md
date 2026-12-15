@@ -1960,3 +1960,12 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - timeline.js: all C./EV./anchor names exist; 0 labels skipped; 0 text outside the safe box; 65 captions dropped as title duplicates. NEXT = "WHY YOUR HOUSE LOWERS THE WATER PRESSURE".
 - Carousel: none due (no todo row in state/carousels.md; c28/c29 still waiting on Rizky).
 - Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested).
+
+## 2026-12-15 (cloud prep, same run) pressure-reducing-valve-3d (3d-133, Sun 10 Jan PM)
+- Research: Nexlev youtube_search (adjust how-tos 496K / 396K / 310K; cutaways 1.4-142K); vidIQ keyword "water pressure regulator" (5 cr) + 2 title scores 87/85 (10 cr); run outliers reused. Facts from search-result text (Emerson/Fisher force balance, SupplyHouse, Watts, Rainbow MWD / CPC 80 psi, Kirkland WA, Cave Creek AZ, Angi, Moen, Inspect&Test). Lifespan dropped (5 vs 10 years disagree); IPC section number not confirmed, so "plumbing codes in many places".
+- VO: one take, 243 words, 1,341 characters, 80.0 s -> whisper retime -> 33 pauses capped -> 72.32 s VO, 73.34 s video. ElevenLabs left: ~6688 characters.
+- Blender CPU: 4 rounds of stills. Fixed: hill set had no ground (void below) and a thin ramp (wide slope + back ground, camera lower), the hill grass slab cut through the basement at valve height (limited to the hill), hook too wide (closer push-in), the full-round diaphragm stuck out of the half-cut bell (now a half disc).
+- Open for the laptop: hill houses are small/plain boxes; the faucet stream is thin at 25 %; check the strap drop after the bake.
+- fx: hdri interior (light only), glare, particles (faucet spray), rigid (pipe strap, baked), scatter (floor grit), Cycles. Mantaflow not used (PLAN.md). Shake in upgrade.json (banging shot + yard).
+- timeline.js: all C./EV./anchor names exist; 0 labels skipped; 0 text outside the safe box; 53 captions dropped as title duplicates. NEXT = "WHY OLD DRAIN PIPES ROT".
+- Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested).
