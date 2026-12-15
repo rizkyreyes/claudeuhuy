@@ -1,0 +1,1486 @@
+{
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "modelId": "eleven_v4_turbo",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Every winter, the roof on some houses lifts the ceiling right off the walls. That crack where your ceiling meets the wall? It's often not your house sinking. It's the roof. Stick around: filling that crack never works, and here's why. Lots of houses have a roof built from trusses: wooden triangles that rest on the outside walls. The inside walls just stand underneath, holding nothing up. Now look at the bottom board. It's buried in attic insulation, right above your heated rooms, so in winter it stays warm and dries out. Dry wood shrinks. The top boards sit in the cold, damp attic air and soak up moisture. Wet wood swells. Long top, short bottom: the triangle changes shape, and the bottom board bows up. Sometimes more than half an inch. Your ceiling drywall is screwed to that board. The ceiling rises, the wall stays put. That's the crack. In summer, the wood evens out, the truss settles back, and the crack closes. Scary, but usually not structural. So why does filling it never work? Caulk and tape can't stretch half an inch, so next winter it tears open again. The fix is to let the ceiling float. Builders leave out the ceiling screws for about sixteen inches next to the wall, so the drywall can bend. And the wall is tied to the truss with a slotted clip that lets it slide up and down. Follow for more hidden parts of your home.",
+   "wav": "vo.wav",
+   "duration": 79.28,
+   "speechStart": 0,
+   "speechEnd": 79.36,
+   "words": [
+    {
+     "id": "w0",
+     "text": "Every",
+     "start": 0,
+     "end": 0.32
+    },
+    {
+     "id": "w1",
+     "text": "winter,",
+     "start": 0.4,
+     "end": 0.88
+    },
+    {
+     "id": "w2",
+     "text": "the",
+     "start": 0.92,
+     "end": 0.96
+    },
+    {
+     "id": "w3",
+     "text": "roof",
+     "start": 1.04,
+     "end": 1.28
+    },
+    {
+     "id": "w4",
+     "text": "on",
+     "start": 1.36,
+     "end": 1.44
+    },
+    {
+     "id": "w5",
+     "text": "some",
+     "start": 1.52,
+     "end": 1.68
+    },
+    {
+     "id": "w6",
+     "text": "houses",
+     "start": 1.76,
+     "end": 2.16
+    },
+    {
+     "id": "w7",
+     "text": "lifts",
+     "start": 2.24,
+     "end": 2.507
+    },
+    {
+     "id": "w8",
+     "text": "the",
+     "start": 2.533,
+     "end": 2.56
+    },
+    {
+     "id": "w9",
+     "text": "ceiling",
+     "start": 2.72,
+     "end": 3.12
+    },
+    {
+     "id": "w10",
+     "text": "right",
+     "start": 3.28,
+     "end": 3.44
+    },
+    {
+     "id": "w11",
+     "text": "off",
+     "start": 3.52,
+     "end": 3.6
+    },
+    {
+     "id": "w12",
+     "text": "the",
+     "start": 3.68,
+     "end": 3.72
+    },
+    {
+     "id": "w13",
+     "text": "walls.",
+     "start": 3.76,
+     "end": 4.36
+    },
+    {
+     "id": "w14",
+     "text": "That",
+     "start": 4.56,
+     "end": 4.72
+    },
+    {
+     "id": "w15",
+     "text": "crack",
+     "start": 4.8,
+     "end": 5.04
+    },
+    {
+     "id": "w16",
+     "text": "where",
+     "start": 5.12,
+     "end": 5.2
+    },
+    {
+     "id": "w17",
+     "text": "your",
+     "start": 5.28,
+     "end": 5.36
+    },
+    {
+     "id": "w18",
+     "text": "ceiling",
+     "start": 5.4,
+     "end": 5.6
+    },
+    {
+     "id": "w19",
+     "text": "meets",
+     "start": 5.68,
+     "end": 5.84
+    },
+    {
+     "id": "w20",
+     "text": "the",
+     "start": 5.92,
+     "end": 5.96
+    },
+    {
+     "id": "w21",
+     "text": "wall?",
+     "start": 6,
+     "end": 6.32
+    },
+    {
+     "id": "w22",
+     "text": "It's",
+     "start": 6.56,
+     "end": 6.72
+    },
+    {
+     "id": "w23",
+     "text": "often",
+     "start": 6.88,
+     "end": 7.04
+    },
+    {
+     "id": "w24",
+     "text": "not",
+     "start": 7.12,
+     "end": 7.28
+    },
+    {
+     "id": "w25",
+     "text": "your",
+     "start": 7.36,
+     "end": 7.44
+    },
+    {
+     "id": "w26",
+     "text": "house",
+     "start": 7.52,
+     "end": 7.76
+    },
+    {
+     "id": "w27",
+     "text": "sinking.",
+     "start": 7.8,
+     "end": 8.4
+    },
+    {
+     "id": "w28",
+     "text": "It's",
+     "start": 8.56,
+     "end": 8.72
+    },
+    {
+     "id": "w29",
+     "text": "the",
+     "start": 8.76,
+     "end": 8.8
+    },
+    {
+     "id": "w30",
+     "text": "roof.",
+     "start": 8.88,
+     "end": 9.28
+    },
+    {
+     "id": "w31",
+     "text": "Stick",
+     "start": 9.6,
+     "end": 9.76
+    },
+    {
+     "id": "w32",
+     "text": "around:",
+     "start": 9.84,
+     "end": 10.48
+    },
+    {
+     "id": "w33",
+     "text": "filling",
+     "start": 10.56,
+     "end": 10.8
+    },
+    {
+     "id": "w34",
+     "text": "that",
+     "start": 10.88,
+     "end": 10.96
+    },
+    {
+     "id": "w35",
+     "text": "crack",
+     "start": 11.04,
+     "end": 11.36
+    },
+    {
+     "id": "w36",
+     "text": "never",
+     "start": 11.6,
+     "end": 11.84
+    },
+    {
+     "id": "w37",
+     "text": "works,",
+     "start": 11.92,
+     "end": 12.48
+    },
+    {
+     "id": "w38",
+     "text": "and",
+     "start": 12.52,
+     "end": 12.56
+    },
+    {
+     "id": "w39",
+     "text": "here's",
+     "start": 12.64,
+     "end": 12.8
+    },
+    {
+     "id": "w40",
+     "text": "why.",
+     "start": 12.88,
+     "end": 13.36
+    },
+    {
+     "id": "w41",
+     "text": "Lots",
+     "start": 13.6,
+     "end": 13.84
+    },
+    {
+     "id": "w42",
+     "text": "of",
+     "start": 13.88,
+     "end": 13.92
+    },
+    {
+     "id": "w43",
+     "text": "houses",
+     "start": 14,
+     "end": 14.32
+    },
+    {
+     "id": "w44",
+     "text": "have",
+     "start": 14.4,
+     "end": 14.48
+    },
+    {
+     "id": "w45",
+     "text": "a",
+     "start": 14.52,
+     "end": 14.56
+    },
+    {
+     "id": "w46",
+     "text": "roof",
+     "start": 14.64,
+     "end": 14.88
+    },
+    {
+     "id": "w47",
+     "text": "built",
+     "start": 14.96,
+     "end": 15.04
+    },
+    {
+     "id": "w48",
+     "text": "from",
+     "start": 15.12,
+     "end": 15.28
+    },
+    {
+     "id": "w49",
+     "text": "trusses:",
+     "start": 15.36,
+     "end": 16.16
+    },
+    {
+     "id": "w50",
+     "text": "wooden",
+     "start": 16.24,
+     "end": 16.4
+    },
+    {
+     "id": "w51",
+     "text": "triangles",
+     "start": 16.48,
+     "end": 17.04
+    },
+    {
+     "id": "w52",
+     "text": "that",
+     "start": 17.12,
+     "end": 17.2
+    },
+    {
+     "id": "w53",
+     "text": "rest",
+     "start": 17.28,
+     "end": 17.44
+    },
+    {
+     "id": "w54",
+     "text": "on",
+     "start": 17.52,
+     "end": 17.6
+    },
+    {
+     "id": "w55",
+     "text": "the",
+     "start": 17.64,
+     "end": 17.68
+    },
+    {
+     "id": "w56",
+     "text": "outside",
+     "start": 17.76,
+     "end": 18.08
+    },
+    {
+     "id": "w57",
+     "text": "walls.",
+     "start": 18.16,
+     "end": 18.72
+    },
+    {
+     "id": "w58",
+     "text": "The",
+     "start": 18.88,
+     "end": 18.96
+    },
+    {
+     "id": "w59",
+     "text": "inside",
+     "start": 19.04,
+     "end": 19.44
+    },
+    {
+     "id": "w60",
+     "text": "walls",
+     "start": 19.52,
+     "end": 19.76
+    },
+    {
+     "id": "w61",
+     "text": "just",
+     "start": 19.84,
+     "end": 20
+    },
+    {
+     "id": "w62",
+     "text": "stand",
+     "start": 20.16,
+     "end": 20.32
+    },
+    {
+     "id": "w63",
+     "text": "underneath,",
+     "start": 20.44,
+     "end": 20.96
+    },
+    {
+     "id": "w64",
+     "text": "holding",
+     "start": 21.12,
+     "end": 21.28
+    },
+    {
+     "id": "w65",
+     "text": "nothing",
+     "start": 21.36,
+     "end": 21.6
+    },
+    {
+     "id": "w66",
+     "text": "up.",
+     "start": 21.68,
+     "end": 21.92
+    },
+    {
+     "id": "w67",
+     "text": "Now",
+     "start": 22.24,
+     "end": 22.4
+    },
+    {
+     "id": "w68",
+     "text": "look",
+     "start": 22.44,
+     "end": 22.48
+    },
+    {
+     "id": "w69",
+     "text": "at",
+     "start": 22.56,
+     "end": 22.6
+    },
+    {
+     "id": "w70",
+     "text": "the",
+     "start": 22.64,
+     "end": 22.72
+    },
+    {
+     "id": "w71",
+     "text": "bottom",
+     "start": 22.8,
+     "end": 23.04
+    },
+    {
+     "id": "w72",
+     "text": "board.",
+     "start": 23.12,
+     "end": 23.6
+    },
+    {
+     "id": "w73",
+     "text": "It's",
+     "start": 23.76,
+     "end": 24
+    },
+    {
+     "id": "w74",
+     "text": "buried",
+     "start": 24.12,
+     "end": 24.32
+    },
+    {
+     "id": "w75",
+     "text": "in",
+     "start": 24.4,
+     "end": 24.56
+    },
+    {
+     "id": "w76",
+     "text": "attic",
+     "start": 24.64,
+     "end": 24.8
+    },
+    {
+     "id": "w77",
+     "text": "insulation,",
+     "start": 24.88,
+     "end": 25.6
+    },
+    {
+     "id": "w78",
+     "text": "right",
+     "start": 25.68,
+     "end": 25.76
+    },
+    {
+     "id": "w79",
+     "text": "above",
+     "start": 25.88,
+     "end": 26
+    },
+    {
+     "id": "w80",
+     "text": "your",
+     "start": 26.08,
+     "end": 26.16
+    },
+    {
+     "id": "w81",
+     "text": "heated",
+     "start": 26.2,
+     "end": 26.4
+    },
+    {
+     "id": "w82",
+     "text": "rooms,",
+     "start": 26.48,
+     "end": 27.04
+    },
+    {
+     "id": "w83",
+     "text": "so",
+     "start": 27.16,
+     "end": 27.28
+    },
+    {
+     "id": "w84",
+     "text": "in",
+     "start": 27.36,
+     "end": 27.44
+    },
+    {
+     "id": "w85",
+     "text": "winter",
+     "start": 27.52,
+     "end": 27.84
+    },
+    {
+     "id": "w86",
+     "text": "it",
+     "start": 27.92,
+     "end": 28
+    },
+    {
+     "id": "w87",
+     "text": "stays",
+     "start": 28.08,
+     "end": 28.32
+    },
+    {
+     "id": "w88",
+     "text": "warm",
+     "start": 28.4,
+     "end": 28.72
+    },
+    {
+     "id": "w89",
+     "text": "and",
+     "start": 28.8,
+     "end": 28.88
+    },
+    {
+     "id": "w90",
+     "text": "dries",
+     "start": 28.96,
+     "end": 29.28
+    },
+    {
+     "id": "w91",
+     "text": "out.",
+     "start": 29.4,
+     "end": 29.6
+    },
+    {
+     "id": "w92",
+     "text": "Dry",
+     "start": 29.92,
+     "end": 30.24
+    },
+    {
+     "id": "w93",
+     "text": "wood",
+     "start": 30.32,
+     "end": 30.56
+    },
+    {
+     "id": "w94",
+     "text": "shrinks.",
+     "start": 30.8,
+     "end": 31.44
+    },
+    {
+     "id": "w95",
+     "text": "The",
+     "start": 31.6,
+     "end": 31.76
+    },
+    {
+     "id": "w96",
+     "text": "top",
+     "start": 31.88,
+     "end": 32
+    },
+    {
+     "id": "w97",
+     "text": "boards",
+     "start": 32.08,
+     "end": 32.4
+    },
+    {
+     "id": "w98",
+     "text": "sit",
+     "start": 32.48,
+     "end": 32.56
+    },
+    {
+     "id": "w99",
+     "text": "in",
+     "start": 32.6,
+     "end": 32.64
+    },
+    {
+     "id": "w100",
+     "text": "the",
+     "start": 32.72,
+     "end": 32.8
+    },
+    {
+     "id": "w101",
+     "text": "cold,",
+     "start": 32.88,
+     "end": 33.36
+    },
+    {
+     "id": "w102",
+     "text": "damp",
+     "start": 33.44,
+     "end": 33.6
+    },
+    {
+     "id": "w103",
+     "text": "attic",
+     "start": 33.68,
+     "end": 34
+    },
+    {
+     "id": "w104",
+     "text": "air",
+     "start": 34.08,
+     "end": 34.24
+    },
+    {
+     "id": "w105",
+     "text": "and",
+     "start": 34.32,
+     "end": 34.4
+    },
+    {
+     "id": "w106",
+     "text": "soak",
+     "start": 34.56,
+     "end": 34.72
+    },
+    {
+     "id": "w107",
+     "text": "up",
+     "start": 34.8,
+     "end": 34.88
+    },
+    {
+     "id": "w108",
+     "text": "moisture.",
+     "start": 34.96,
+     "end": 35.44
+    },
+    {
+     "id": "w109",
+     "text": "Wet",
+     "start": 35.76,
+     "end": 36
+    },
+    {
+     "id": "w110",
+     "text": "wood",
+     "start": 36.08,
+     "end": 36.32
+    },
+    {
+     "id": "w111",
+     "text": "swells.",
+     "start": 36.56,
+     "end": 37.32
+    },
+    {
+     "id": "w112",
+     "text": "Long",
+     "start": 37.52,
+     "end": 37.76
+    },
+    {
+     "id": "w113",
+     "text": "top,",
+     "start": 37.84,
+     "end": 38.32
+    },
+    {
+     "id": "w114",
+     "text": "short",
+     "start": 38.44,
+     "end": 38.56
+    },
+    {
+     "id": "w115",
+     "text": "bottom:",
+     "start": 38.64,
+     "end": 39.2
+    },
+    {
+     "id": "w116",
+     "text": "the",
+     "start": 39.28,
+     "end": 39.36
+    },
+    {
+     "id": "w117",
+     "text": "triangle",
+     "start": 39.6,
+     "end": 39.84
+    },
+    {
+     "id": "w118",
+     "text": "changes",
+     "start": 40,
+     "end": 40.4
+    },
+    {
+     "id": "w119",
+     "text": "shape,",
+     "start": 40.56,
+     "end": 40.8
+    },
+    {
+     "id": "w120",
+     "text": "and",
+     "start": 40.88,
+     "end": 40.92
+    },
+    {
+     "id": "w121",
+     "text": "the",
+     "start": 40.96,
+     "end": 41.04
+    },
+    {
+     "id": "w122",
+     "text": "bottom",
+     "start": 41.12,
+     "end": 41.36
+    },
+    {
+     "id": "w123",
+     "text": "board",
+     "start": 41.44,
+     "end": 41.68
+    },
+    {
+     "id": "w124",
+     "text": "bows",
+     "start": 41.84,
+     "end": 42.08
+    },
+    {
+     "id": "w125",
+     "text": "up.",
+     "start": 42.16,
+     "end": 42.56
+    },
+    {
+     "id": "w126",
+     "text": "Sometimes",
+     "start": 42.72,
+     "end": 43.12
+    },
+    {
+     "id": "w127",
+     "text": "more",
+     "start": 43.2,
+     "end": 43.28
+    },
+    {
+     "id": "w128",
+     "text": "than",
+     "start": 43.36,
+     "end": 43.44
+    },
+    {
+     "id": "w129",
+     "text": "half",
+     "start": 43.52,
+     "end": 43.68
+    },
+    {
+     "id": "w130",
+     "text": "an",
+     "start": 43.76,
+     "end": 43.84
+    },
+    {
+     "id": "w131",
+     "text": "inch.",
+     "start": 44,
+     "end": 44.36
+    },
+    {
+     "id": "w132",
+     "text": "Your",
+     "start": 44.56,
+     "end": 44.72
+    },
+    {
+     "id": "w133",
+     "text": "ceiling",
+     "start": 44.8,
+     "end": 45.04
+    },
+    {
+     "id": "w134",
+     "text": "drywall",
+     "start": 45.12,
+     "end": 45.6
+    },
+    {
+     "id": "w135",
+     "text": "is",
+     "start": 45.68,
+     "end": 45.76
+    },
+    {
+     "id": "w136",
+     "text": "screwed",
+     "start": 45.84,
+     "end": 46.24
+    },
+    {
+     "id": "w137",
+     "text": "to",
+     "start": 46.28,
+     "end": 46.32
+    },
+    {
+     "id": "w138",
+     "text": "that",
+     "start": 46.4,
+     "end": 46.56
+    },
+    {
+     "id": "w139",
+     "text": "board.",
+     "start": 46.72,
+     "end": 47.2
+    },
+    {
+     "id": "w140",
+     "text": "The",
+     "start": 47.24,
+     "end": 47.28
+    },
+    {
+     "id": "w141",
+     "text": "ceiling",
+     "start": 47.36,
+     "end": 47.6
+    },
+    {
+     "id": "w142",
+     "text": "rises,",
+     "start": 47.68,
+     "end": 48.32
+    },
+    {
+     "id": "w143",
+     "text": "the",
+     "start": 48.36,
+     "end": 48.4
+    },
+    {
+     "id": "w144",
+     "text": "wall",
+     "start": 48.48,
+     "end": 48.64
+    },
+    {
+     "id": "w145",
+     "text": "stays",
+     "start": 48.72,
+     "end": 48.96
+    },
+    {
+     "id": "w146",
+     "text": "put.",
+     "start": 49.04,
+     "end": 49.6
+    },
+    {
+     "id": "w147",
+     "text": "That's",
+     "start": 49.68,
+     "end": 50
+    },
+    {
+     "id": "w148",
+     "text": "the",
+     "start": 50.04,
+     "end": 50.08
+    },
+    {
+     "id": "w149",
+     "text": "crack.",
+     "start": 50.16,
+     "end": 50.88
+    },
+    {
+     "id": "w150",
+     "text": "In",
+     "start": 50.96,
+     "end": 51.04
+    },
+    {
+     "id": "w151",
+     "text": "summer,",
+     "start": 51.12,
+     "end": 51.52
+    },
+    {
+     "id": "w152",
+     "text": "the",
+     "start": 51.6,
+     "end": 51.68
+    },
+    {
+     "id": "w153",
+     "text": "wood",
+     "start": 51.8,
+     "end": 51.92
+    },
+    {
+     "id": "w154",
+     "text": "evens",
+     "start": 52,
+     "end": 52.32
+    },
+    {
+     "id": "w155",
+     "text": "out,",
+     "start": 52.4,
+     "end": 52.68
+    },
+    {
+     "id": "w156",
+     "text": "the",
+     "start": 52.72,
+     "end": 52.8
+    },
+    {
+     "id": "w157",
+     "text": "truss",
+     "start": 52.88,
+     "end": 53.12
+    },
+    {
+     "id": "w158",
+     "text": "settles",
+     "start": 53.2,
+     "end": 53.44
+    },
+    {
+     "id": "w159",
+     "text": "back,",
+     "start": 53.52,
+     "end": 53.84
+    },
+    {
+     "id": "w160",
+     "text": "and",
+     "start": 53.88,
+     "end": 53.92
+    },
+    {
+     "id": "w161",
+     "text": "the",
+     "start": 53.96,
+     "end": 54
+    },
+    {
+     "id": "w162",
+     "text": "crack",
+     "start": 54.08,
+     "end": 54.32
+    },
+    {
+     "id": "w163",
+     "text": "closes.",
+     "start": 54.36,
+     "end": 55.12
+    },
+    {
+     "id": "w164",
+     "text": "Scary,",
+     "start": 55.2,
+     "end": 55.84
+    },
+    {
+     "id": "w165",
+     "text": "but",
+     "start": 56,
+     "end": 56.16
+    },
+    {
+     "id": "w166",
+     "text": "usually",
+     "start": 56.24,
+     "end": 56.56
+    },
+    {
+     "id": "w167",
+     "text": "not",
+     "start": 56.64,
+     "end": 56.8
+    },
+    {
+     "id": "w168",
+     "text": "structural.",
+     "start": 57.04,
+     "end": 57.76
+    },
+    {
+     "id": "w169",
+     "text": "So",
+     "start": 57.88,
+     "end": 58
+    },
+    {
+     "id": "w170",
+     "text": "why",
+     "start": 58.08,
+     "end": 58.16
+    },
+    {
+     "id": "w171",
+     "text": "does",
+     "start": 58.24,
+     "end": 58.4
+    },
+    {
+     "id": "w172",
+     "text": "filling",
+     "start": 58.48,
+     "end": 58.72
+    },
+    {
+     "id": "w173",
+     "text": "it",
+     "start": 58.8,
+     "end": 58.96
+    },
+    {
+     "id": "w174",
+     "text": "never",
+     "start": 59.04,
+     "end": 59.28
+    },
+    {
+     "id": "w175",
+     "text": "work?",
+     "start": 59.36,
+     "end": 60
+    },
+    {
+     "id": "w176",
+     "text": "Caulk",
+     "start": 60.04,
+     "end": 60.32
+    },
+    {
+     "id": "w177",
+     "text": "and",
+     "start": 60.4,
+     "end": 60.48
+    },
+    {
+     "id": "w178",
+     "text": "tape",
+     "start": 60.64,
+     "end": 60.8
+    },
+    {
+     "id": "w179",
+     "text": "can't",
+     "start": 60.88,
+     "end": 61.2
+    },
+    {
+     "id": "w180",
+     "text": "stretch",
+     "start": 61.36,
+     "end": 61.52
+    },
+    {
+     "id": "w181",
+     "text": "half",
+     "start": 61.64,
+     "end": 61.76
+    },
+    {
+     "id": "w182",
+     "text": "an",
+     "start": 61.8,
+     "end": 61.84
+    },
+    {
+     "id": "w183",
+     "text": "inch,",
+     "start": 61.92,
+     "end": 62.32
+    },
+    {
+     "id": "w184",
+     "text": "so",
+     "start": 62.48,
+     "end": 62.64
+    },
+    {
+     "id": "w185",
+     "text": "next",
+     "start": 62.72,
+     "end": 62.88
+    },
+    {
+     "id": "w186",
+     "text": "winter",
+     "start": 62.96,
+     "end": 63.28
+    },
+    {
+     "id": "w187",
+     "text": "it",
+     "start": 63.36,
+     "end": 63.44
+    },
+    {
+     "id": "w188",
+     "text": "tears",
+     "start": 63.52,
+     "end": 63.76
+    },
+    {
+     "id": "w189",
+     "text": "open",
+     "start": 63.84,
+     "end": 64
+    },
+    {
+     "id": "w190",
+     "text": "again.",
+     "start": 64.08,
+     "end": 64.72
+    },
+    {
+     "id": "w191",
+     "text": "The",
+     "start": 64.8,
+     "end": 64.88
+    },
+    {
+     "id": "w192",
+     "text": "fix",
+     "start": 64.96,
+     "end": 65.28
+    },
+    {
+     "id": "w193",
+     "text": "is",
+     "start": 65.36,
+     "end": 65.44
+    },
+    {
+     "id": "w194",
+     "text": "to",
+     "start": 65.52,
+     "end": 65.6
+    },
+    {
+     "id": "w195",
+     "text": "let",
+     "start": 65.68,
+     "end": 65.84
+    },
+    {
+     "id": "w196",
+     "text": "the",
+     "start": 65.92,
+     "end": 66
+    },
+    {
+     "id": "w197",
+     "text": "ceiling",
+     "start": 66.04,
+     "end": 66.48
+    },
+    {
+     "id": "w198",
+     "text": "float.",
+     "start": 66.56,
+     "end": 67.2
+    },
+    {
+     "id": "w199",
+     "text": "Builders",
+     "start": 67.28,
+     "end": 67.68
+    },
+    {
+     "id": "w200",
+     "text": "leave",
+     "start": 67.76,
+     "end": 67.92
+    },
+    {
+     "id": "w201",
+     "text": "out",
+     "start": 68,
+     "end": 68.08
+    },
+    {
+     "id": "w202",
+     "text": "the",
+     "start": 68.12,
+     "end": 68.16
+    },
+    {
+     "id": "w203",
+     "text": "ceiling",
+     "start": 68.24,
+     "end": 68.48
+    },
+    {
+     "id": "w204",
+     "text": "screws",
+     "start": 68.56,
+     "end": 68.88
+    },
+    {
+     "id": "w205",
+     "text": "for",
+     "start": 68.92,
+     "end": 68.96
+    },
+    {
+     "id": "w206",
+     "text": "about",
+     "start": 69.04,
+     "end": 69.36
+    },
+    {
+     "id": "w207",
+     "text": "sixteen",
+     "start": 69.48,
+     "end": 69.76
+    },
+    {
+     "id": "w208",
+     "text": "inches",
+     "start": 69.84,
+     "end": 70.16
+    },
+    {
+     "id": "w209",
+     "text": "next",
+     "start": 70.24,
+     "end": 70.4
+    },
+    {
+     "id": "w210",
+     "text": "to",
+     "start": 70.44,
+     "end": 70.48
+    },
+    {
+     "id": "w211",
+     "text": "the",
+     "start": 70.56,
+     "end": 70.64
+    },
+    {
+     "id": "w212",
+     "text": "wall,",
+     "start": 70.76,
+     "end": 71.04
+    },
+    {
+     "id": "w213",
+     "text": "so",
+     "start": 71.08,
+     "end": 71.12
+    },
+    {
+     "id": "w214",
+     "text": "the",
+     "start": 71.2,
+     "end": 71.24
+    },
+    {
+     "id": "w215",
+     "text": "drywall",
+     "start": 71.28,
+     "end": 71.76
+    },
+    {
+     "id": "w216",
+     "text": "can",
+     "start": 71.84,
+     "end": 72
+    },
+    {
+     "id": "w217",
+     "text": "bend.",
+     "start": 72.04,
+     "end": 72.64
+    },
+    {
+     "id": "w218",
+     "text": "And",
+     "start": 72.68,
+     "end": 72.72
+    },
+    {
+     "id": "w219",
+     "text": "the",
+     "start": 72.8,
+     "end": 72.88
+    },
+    {
+     "id": "w220",
+     "text": "wall",
+     "start": 72.96,
+     "end": 73.2
+    },
+    {
+     "id": "w221",
+     "text": "is",
+     "start": 73.28,
+     "end": 73.44
+    },
+    {
+     "id": "w222",
+     "text": "tied",
+     "start": 73.48,
+     "end": 73.68
+    },
+    {
+     "id": "w223",
+     "text": "to",
+     "start": 73.76,
+     "end": 73.8
+    },
+    {
+     "id": "w224",
+     "text": "the",
+     "start": 73.84,
+     "end": 73.92
+    },
+    {
+     "id": "w225",
+     "text": "truss",
+     "start": 74,
+     "end": 74.24
+    },
+    {
+     "id": "w226",
+     "text": "with",
+     "start": 74.32,
+     "end": 74.4
+    },
+    {
+     "id": "w227",
+     "text": "a",
+     "start": 74.48,
+     "end": 74.56
+    },
+    {
+     "id": "w228",
+     "text": "slotted",
+     "start": 74.64,
+     "end": 74.96
+    },
+    {
+     "id": "w229",
+     "text": "clip",
+     "start": 75.04,
+     "end": 75.36
+    },
+    {
+     "id": "w230",
+     "text": "that",
+     "start": 75.44,
+     "end": 75.52
+    },
+    {
+     "id": "w231",
+     "text": "lets",
+     "start": 75.6,
+     "end": 75.68
+    },
+    {
+     "id": "w232",
+     "text": "it",
+     "start": 75.8,
+     "end": 75.92
+    },
+    {
+     "id": "w233",
+     "text": "slide",
+     "start": 76.12,
+     "end": 76.32
+    },
+    {
+     "id": "w234",
+     "text": "up",
+     "start": 76.4,
+     "end": 76.48
+    },
+    {
+     "id": "w235",
+     "text": "and",
+     "start": 76.56,
+     "end": 76.64
+    },
+    {
+     "id": "w236",
+     "text": "down.",
+     "start": 76.8,
+     "end": 77.36
+    },
+    {
+     "id": "w237",
+     "text": "Follow",
+     "start": 77.52,
+     "end": 77.68
+    },
+    {
+     "id": "w238",
+     "text": "for",
+     "start": 77.76,
+     "end": 77.92
+    },
+    {
+     "id": "w239",
+     "text": "more",
+     "start": 78,
+     "end": 78.08
+    },
+    {
+     "id": "w240",
+     "text": "hidden",
+     "start": 78.16,
+     "end": 78.4
+    },
+    {
+     "id": "w241",
+     "text": "parts",
+     "start": 78.52,
+     "end": 78.64
+    },
+    {
+     "id": "w242",
+     "text": "of",
+     "start": 78.68,
+     "end": 78.72
+    },
+    {
+     "id": "w243",
+     "text": "your",
+     "start": 78.8,
+     "end": 78.88
+    },
+    {
+     "id": "w244",
+     "text": "home.",
+     "start": 79,
+     "end": 79.36
+    }
+   ]
+  }
+ ]
+}
