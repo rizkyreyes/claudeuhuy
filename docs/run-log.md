@@ -2046,3 +2046,9 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Carousel: none due (no todo row in state/carousels.md; c28/c29 still waiting on Rizky).
 - Laptop: render.sh final (rigid bake first), assemble, Flow covers A/B/C (A suggested "CEILING / CRACK").
 - Run end (~17:00 UTC): 1 episode prepped (truss-uplift). Stopped before 3d-139 house-creaks-night-3d to keep quality (this session's context is getting full); the next 3-hourly trigger takes it.
+
+## 2026-12-16 (laptop, morning task, ran 20:19 WIB)
+- No RunPod pods. Buffer still full through Thu 31 Dec PM; only gap is still Wed 30 Dec AM (downspout-drain: rendered, no cover yet).
+- render-loop is rendering 2027-01-06-sidewalk-control-joints-3d (1,829 frames so far). 4 render-loop.sh + 2 render-next.sh bash processes alive (1 Blender); render-loop.log shows fork retry errors. Left running, flagged to Rizky.
+- Rendered, waiting for a cover pick: downspout-drain, tree-roots-foundation, washer-counterweight, retaining-wall, attic-ventilation, tamper-resistant-outlet, tankless-water-heater, frost-heave-footing, tempered-glass.
+- No new scheduling (no free slot except 30 Dec AM, which needs a cover). Carousels c28/c29 still `ready` with past slots: waiting on Rizky. vidIQ paused: no comment pass. Not Monday. Next-script trigger skipped (prepped through 13 Jan, cloud prep paused for render catch-up).
