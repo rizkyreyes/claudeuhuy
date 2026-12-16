@@ -144,3 +144,9 @@ One 8-12 min 16:9 video every 2 weeks, stitched from winning Shorts topics of on
 - **A.N.T. Landscape** (outdoor ground, yards, roads, dams, septic, soil layers): `bpy.ops.mesh.landscape_add(...)` for natural terrain instead of a flat plane; add `fx.pbr` soil/grass.
 - **Bagapie** (life around the subject): `bpy.ops.bagapie.ivy` on old walls/fences, `bagapie.wallbrick` for brick walls, plus its scatter for rocks/grass. Keep it light so the hero object stays the focus.
 - Cloud install line becomes: `-e boltfactory -e extra_mesh_objects -e sun_position -e camera_shakify -e archimesh -e antlandscape -e Bagapie` (one `extension install` call per id). Any missing extension only warns; guard calls with `if "<id>" in fx.extensions()`.
+
+## YouTube + Instagram short cut (Rizky, 16 Dec 2026)
+Facebook and TikTok keep the full 70-76 s video. YouTube and Instagram get a 35-50 s cut of the same episode (their feeds reward % watched; our 75 s videos stall at 1-1.5K on YouTube).
+- Every prepped episode gets `short.json` = `{"keep":[sentence numbers]}`. List the numbers with `python pipeline3d/bin/short-sentences.py episodes/<ep>`.
+- Keep: the claim hook, the open-loop promise, the core mechanism, the payoff of the promise, the spoken follow. Drop asides, second examples, history detail. 35-50 s total, and each kept sentence must still make sense after the one before it.
+- `render-loop.sh` runs `pipeline3d/bin/short-cut.sh <ep>` after each render -> `<Name>-short.mp4`. Schedule that file to YouTube and Instagram, the full `<Name>.mp4` to Facebook and TikTok.

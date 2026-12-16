@@ -15,7 +15,8 @@ while :; do
   OUT=$(bash pipeline3d/bin/render-next.sh 2>&1 | tee >(cat >&2) | tail -1)   # not tee /dev/stderr: on Windows it reopens the log at offset 0 and overwrites it
   case "$OUT" in
     RENDERED*) fails=0; EP=$(basename "${OUT#RENDERED }"); log "done $EP"
-      [ -f episodes/$EP/previews/covers.png ] || bash ../remotion/cover.sh "$EP" >/dev/null 2>&1 && log "covers $EP" ;;
+      [ -f episodes/$EP/previews/covers.png ] || bash ../remotion/cover.sh "$EP" >/dev/null 2>&1 && log "covers $EP"
+      [ -f episodes/$EP/short.json ] && bash pipeline3d/bin/short-cut.sh "$EP" >/dev/null 2>&1 && log "short $EP" ;;   # YT + IG cut (16 Dec)
     *) fails=$((fails+1)); log "fail ($fails): $OUT"
       [ $fails -ge 3 ] && { log "3 fails, waiting 30 min"; sleep 1800; fails=0; } ;;
   esac
