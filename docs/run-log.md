@@ -2052,3 +2052,12 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - render-loop is rendering 2027-01-06-sidewalk-control-joints-3d (1,829 frames so far). 4 render-loop.sh + 2 render-next.sh bash processes alive (1 Blender); render-loop.log shows fork retry errors. Left running, flagged to Rizky.
 - Rendered, waiting for a cover pick: downspout-drain, tree-roots-foundation, washer-counterweight, retaining-wall, attic-ventilation, tamper-resistant-outlet, tankless-water-heater, frost-heave-footing, tempered-glass.
 - No new scheduling (no free slot except 30 Dec AM, which needs a cover). Carousels c28/c29 still `ready` with past slots: waiting on Rizky. vidIQ paused: no comment pass. Not Monday. Next-script trigger skipped (prepped through 13 Jan, cloud prep paused for render catch-up).
+
+## 2026-12-19 (laptop, morning task, ran 18:06 WIB)
+- No RunPod pods.
+- No render was running (laptop had been off). Restarted render-loop.sh: it resumes 2027-01-10-bathroom-fan-attic-3d from frame 1256 of 2227 (~1 h left), then assembles it and renders the rest in queue order (pressure-reducing-valve, cast-iron-drain-rot, knob-and-tube, sink-overflow, castle-walls, lead-service-line, truss-uplift, roman-concrete).
+- Rendered since 16 Dec: window-weep-holes, freezer-defrost-heater, eupalinos-tunnel (no covers yet).
+- Buffer was empty (the 10 kept on 16 Dec all went out by 18 Dec). Refilled 10 from tesseract/buffer-backup-16dec.json: double-pane-window FB/TT/YT (Sat 19 Dec), roman-sewer TT + FB, expansion-tank FB/TT/YT (Sun 20 Dec), power-into-house TT + FB.
+- Buffer allows only 1 YouTube post per ET day: roman-sewer and power-into-house YT were refused/skipped (this is also why 3 older YT posts sit in error: dishwasher, ice-maker, roman-roads).
+- Missed while Buffer was empty: gfci-outlet and plumbing-vent (18 Dec). Not re-added; waiting on Rizky.
+- Carousels c28/c29 still `ready` with past slots (7 and 9 Dec): left for Rizky. vidIQ paused: no comment pass. Not Monday. Next-script trigger skipped (cloud prep paused for render catch-up).
