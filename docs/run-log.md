@@ -2061,3 +2061,11 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Buffer allows only 1 YouTube post per ET day: roman-sewer and power-into-house YT were refused/skipped (this is also why 3 older YT posts sit in error: dishwasher, ice-maker, roman-roads).
 - Missed while Buffer was empty: gfci-outlet and plumbing-vent (18 Dec). Not re-added; waiting on Rizky.
 - Carousels c28/c29 still `ready` with past slots (7 and 9 Dec): left for Rizky. vidIQ paused: no comment pass. Not Monday. Next-script trigger skipped (cloud prep paused for render catch-up).
+
+## 2026-12-20 (laptop, morning task, ran 07:10 WIB)
+- No RunPod pods.
+- render-loop finished overnight: bathroom-fan-attic, pressure-reducing-valve, cast-iron-drain-rot, knob-and-tube, sink-overflow, castle-walls, lead-service-line, truss-uplift (full + short cut each; loudness -16.0 to -15.5 LUFS, peak -1.3 to -2.0 dBFS). Queue rows set to `rendered`. Now rendering roman-concrete (last prepped one; ~770 frames done at 07:11).
+- render-loop.log stopped logging after 20:31 (cast-iron) although the loop kept going; rows were not marked by the loop.
+- No covers yet for these 8 (Flow covers need Rizky; he picks A/B/C).
+- Buffer had 8 scheduled; refilled 2 from the 16 Dec backup: led-bulb TikTok 6b271d82cdca2b4c2a4a730c (21 Dec 23:00Z) + FB reel 6b271d84425e7504c46c387c (22 Dec 00:00Z). Buffer now 10/10.
+- Carousels c28/c29 still `ready` with past slots: waiting on Rizky. vidIQ paused: no comment pass. Not Monday. Next-script trigger skipped (cloud prep paused).
