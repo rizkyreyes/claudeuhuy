@@ -2069,3 +2069,11 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - No covers yet for these 8 (Flow covers need Rizky; he picks A/B/C).
 - Buffer had 8 scheduled; refilled 2 from the 16 Dec backup: led-bulb TikTok 6b271d82cdca2b4c2a4a730c (21 Dec 23:00Z) + FB reel 6b271d84425e7504c46c387c (22 Dec 00:00Z). Buffer now 10/10.
 - Carousels c28/c29 still `ready` with past slots: waiting on Rizky. vidIQ paused: no comment pass. Not Monday. Next-script trigger skipped (cloud prep paused).
+
+## 2026-12-29 (laptop, morning task, ran 21:09 WIB, 14 h late: laptop was off)
+- No RunPod pods.
+- Nothing to render: all 32 rows still marked `prepped` in the queue already have render.mp4, a final MP4 and an upload file with a chosen cover in media/ (render-loop finished 20 Dec). Their queue status column is stale (says prepped).
+- Buffer was EMPTY since 22 Dec (nothing went out 23-28 Dec; only an electric-kettle video Rizky posted natively on 27 Dec).
+- Refilled 10 from tesseract/buffer-backup-16dec.json, oldest unaired first: water-meter-leak (TT+FB Tue 29 Dec PM), persian-qanat (TT+FB Wed 30 AM), french-drain (TT+FB Wed 30 PM), gas-meter-regulator (TT+FB Thu 31 AM), gas-stove-igniter (TT+FB Thu 31 PM).
+- NEW BLOCKER: Buffer refused YouTube: "Automatic publishing to YouTube is not available on the Free plan right now". YT posts for water-meter-leak and persian-qanat not created. Needs Rizky: upgrade, Notify-Me mode, or upload YT by hand.
+- Carousels c28/c29 still `ready` with past slots (7 and 9 Dec, seasonal): left for Rizky. vidIQ paused: no comment pass. Not Monday. Next-script trigger skipped (cloud prep paused; 27+ rendered videos still waiting to air).
