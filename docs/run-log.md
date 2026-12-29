@@ -2086,3 +2086,4 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - door-lock-strike-plate-3d (3d-141): topic picked, script, voice, scene, titles, sound and publish pack ready; low-res pass of the whole video checked; final render waits for the GPU.
 - house-creaks-night-3d finished 05:54: 2,107 frames, every cut on the expected frame, no flicker; full video + 48 s short cut in media/. door-lock-strike-plate-3d final render started right after.
 - load-bearing-wall-3d (3d-142): topic picked, script, voice, scene, titles, sound and publish pack ready; low-res pass of the whole video checked; final render waits for the door lock render.
+- garage-door-roof-3d (3d-143): topic picked, script, voice, scene, titles, sound and publish pack ready; low-res pass of the whole video and every title checked over it; final render waits for the load-bearing wall render.

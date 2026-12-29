@@ -465,3 +465,8 @@
 - Removal footage 190K to 3.9M; explainers of what happens 1K to 13K; no cutaway found that shows the floor above sinking.
 - Rejected: deck ledger collapse (415K once, others under 55K), sump pump (mostly under 32K, crowded), house anchor bolts (under 40K).
 - Facts: Bob Vila, This Old House, Home Depot, JLC, Fine Homebuilding, Redfin (see sources.txt). "About half the floor" is our own derivation.
+
+## 2026-12-30 (laptop, Nexlev only) garage-door-roof-3d (3d-143)
+- House against storm: 719K to 885K ("Which House Survives the Hurricane?" is 8x its channel average); garage door and strap explainers 15K to 23K, none shows door first, roof second.
+- Rejected: water heater relief valve, garbage disposal, dryer lint fire, propane tank, empty pool, closet safe room (crowded or low views).
+- Facts: see episodes/2027-01-16-garage-door-roof-3d/sources.txt. The "6 in 10 / 1 in 10" numbers are from FLASH and are credited on screen.
