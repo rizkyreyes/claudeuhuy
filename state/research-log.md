@@ -460,3 +460,8 @@
 - Lock cutaways 1.1M to 64M; strike plate fixes 88K to 305K; nobody joins both in one 3D video. "How a key works" clones alone: under 3K.
 - Rejected: fireplace smoke shelf (4.1M, overlaps inside-your-chimney-3d), trash chute (2.8M once, others under 100K, not a house), open fireplace makes the house colder (192K, dozens of clones), hose backflow, ground rod.
 - Facts: police pages of St. Petersburg FL, Kansas City MO, Lincoln CA (search text). The "three kicks" test from Grapevine TX is an anecdote and is not in the script.
+
+## 2026-12-30 (laptop, Nexlev only) load-bearing-wall-3d (3d-142)
+- Removal footage 190K to 3.9M; explainers of what happens 1K to 13K; no cutaway found that shows the floor above sinking.
+- Rejected: deck ledger collapse (415K once, others under 55K), sump pump (mostly under 32K, crowded), house anchor bolts (under 40K).
+- Facts: Bob Vila, This Old House, Home Depot, JLC, Fine Homebuilding, Redfin (see sources.txt). "About half the floor" is our own derivation.
