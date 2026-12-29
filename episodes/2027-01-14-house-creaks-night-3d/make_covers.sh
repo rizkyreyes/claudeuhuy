@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Cover prompts for house-creaks-night-3d. Heroes are made in Google Flow (Nano Banana 3, 9:16) from PA/PB/PC. Prints the prompts: bash make_covers.sh [A B C]
+N="No text, no letters, no numbers, no labels, no logos, no brand names, no people, no faces, no hands, no animals. Keep the top third of the image dark, calm and empty."
+PA="Photoreal premium CGI of a two-story American house at night cut cleanly in half like a dollhouse, wooden roof frame, bedroom, living room and basement visible, warm lamps glowing inside, one nail in the roof frame flashing bright gold with thin circular shock rings around it, deep blue night, the whole house fully visible in the lower two thirds. Vertical 9:16 composition. $N"
+PB="Photoreal premium CGI of a two-story house cut in half to show the wooden frame inside, the left half glowing hot orange as if swollen by the sun, the right half icy blue and frosted as if shrinking in the cold, a jagged glowing gold line where the two halves meet, near-black background, the whole house fully visible in the lower two thirds. Vertical 9:16 composition. $N"
+PC="Photoreal premium CGI of a quiet bedroom at night with moonlight on the floor and an empty made bed, the ceiling cut open above to reveal the wooden roof frame, one steel nail between two boards glowing bright gold with thin circular shock rings, deep blue shadows, the whole room and roof frame visible in the lower two thirds. Vertical 9:16 composition. $N"
+for X in ${@:-A B C}; do eval P=\$P$X; echo "== $X"; echo "$P"; done

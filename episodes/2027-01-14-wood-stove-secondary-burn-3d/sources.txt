@@ -1,0 +1,12 @@
+wood-stove-secondary-burn-3d: claim -> source (checked 30 Dec 2026)
+- Smoke holds gases that can still burn; certified stoves burn more of them inside the stove -> EPA FAQ https://www.epa.gov/burnwise/frequent-questions-about-wood-burning-appliances
+- Secondary air must meet the gases while they are hot enough, typically well above 1,100 F -> EPA AP-42 background, sec. 1.10 https://www.epa.gov/sites/default/files/2020-09/documents/background_document-_ap-42_section_1.10-_residential_wood_stoves.pdf
+- Secondary air is preheated and let in at the top of the firebox through small holes; geometry, baffle, refractory lining and insulation keep it hot -> EPA-600/R-98-174a https://www.epa.gov/sites/default/files/2020-09/documents/residential_wood_combustion_technology_review.pdf ; https://www.epa.gov/sites/default/files/2013-09/documents/noncatalytic.pdf
+- "up to a third less wood" than an older, less efficient stove -> EPA FAQ (same page). Script and screen always say UP TO.
+- Less creosote build-up than older non-certified models -> EPA https://www.epa.gov/burnwise/energy-efficiency-and-your-wood-burning-appliance
+- Creosote: smoke vapours cool, condense in the chimney as a highly flammable tar-like deposit -> Univ. of Arizona Extension https://cales.arizona.edu/backyards/sites/cals.arizona.edu.backyards/files/b09fall_p14.pdf ; Univ. of Missouri https://extension.missouri.edu/publications/g1731
+- Heavy smoke = energy lost up the chimney -> Alaska DEC https://dec.alaska.gov/air/anpms/particulate-matter/wood-stove-info (search text)
+- Once the fire is going, smoke is almost invisible -> Gov. of British Columbia https://www2.gov.bc.ca/gov/content/environment/air-land-water/air/air-pollution/smoke-burning/wood-burning-appliances/burning-wood
+- Smoky fire: wet wood, too little air -> Univ. of Missouri g1731 ; EPA https://www.epa.gov/burnwise/best-wood-burning-practices
+- Firebrick lining reflects heat into the chamber; baffle makes the draft take a longer path -> US patents 4611572, 4232650 (search text)
+Scope: "many modern wood stoves" + "in an old stove" (non-catalytic secondary-burn stoves; catalytic ones work differently, old ones have no tubes). The smoke check is for a hot fire, not start-up.
