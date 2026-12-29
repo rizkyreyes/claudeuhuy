@@ -2077,3 +2077,9 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Refilled 10 from tesseract/buffer-backup-16dec.json, oldest unaired first: water-meter-leak (TT+FB Tue 29 Dec PM), persian-qanat (TT+FB Wed 30 AM), french-drain (TT+FB Wed 30 PM), gas-meter-regulator (TT+FB Thu 31 AM), gas-stove-igniter (TT+FB Thu 31 PM).
 - NEW BLOCKER: Buffer refused YouTube: "Automatic publishing to YouTube is not available on the Free plan right now". YT posts for water-meter-leak and persian-qanat not created. Needs Rizky: upgrade, Notify-Me mode, or upload YT by hand.
 - Carousels c28/c29 still `ready` with past slots (7 and 9 Dec, seasonal): left for Rizky. vidIQ paused: no comment pass. Not Monday. Next-script trigger skipped (cloud prep paused; 27+ rendered videos still waiting to air).
+
+## 2026-12-30 (laptop, night run for Rizky, 23:00-04:40 WIB)
+- wood-stove-secondary-burn-3d (3d-140) finished: 2,229 frames, 13 one-frame flashes at cuts re-rendered and swapped in, full scan clean (one jump per cut, wobble p95 0.18). -14.7 LUFS, peak -1.0 dBFS. media/ holds the full video (52 MB, capped at 5.4 Mbps because the master is 168 MB) and the 48 s short cut.
+- Lesson: frame of a cut = ceil(t*fps), not round, or props switch one frame before the camera. Fixed in both new build_scene.py files; check it when an old scene is reused.
+- house-creaks-night-3d (3d-139): prepped, final render started 04:24.
+- No covers yet for both (Rizky picks). Nothing posted.

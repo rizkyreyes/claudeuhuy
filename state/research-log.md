@@ -451,3 +451,7 @@
 - Nexlev watch_youtube_video_and_ask on the REF; vidIQ get_images (REF + crown-molding cover, 0 cr).
 - vidIQ keyword "truss uplift" <750/mo, comp 41 (5 cr); score_title "Why Ceilings Crack Every Winter" 84, "Your Roof Is Lifting Your Ceiling" 81 (10 cr). vidIQ balance 838 -> ~813.
 - Facts: buildingscience.com / protradecraft.com do not resolve (WebFetch); search-result text of JLC, BSC, Fine Homebuilding, inspectapedia used. Dropped the "1-2 inch" forum figure; screw band "about sixteen inches" (JLC; BSC says 18).
+
+## 2026-12-30 (laptop, Nexlev only, vidIQ paused) wood-stove-secondary-burn-3d (3d-140) + house-creaks-night-3d (3d-139)
+- Details in each episode's format-scan.md and sources.txt. REF wood stove: iXyugTiMT5E Peekr3D 1.7M; same channel 3YODYoW3Xs4 4.1M (straight chimney).
+- House pops at night: comparable videos 83K and 137K; no 3D version found that shows the cause of the sound.
