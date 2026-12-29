@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Cover prompts for door-lock-strike-plate-3d. Heroes are made in Google Flow (Nano Banana 3, 9:16) from PA/PB/PC. Prints the prompts: bash make_covers.sh [A B C]
+N="No text, no letters, no numbers, no labels, no logos, no brand names, no people, no faces, no hands, no animals. Keep the top third of the image dark, calm and empty."
+PA="Photoreal premium CGI of a teal front door standing slightly open in a dark hallway, its steel deadbolt still sticking out whole and shining, the wooden door frame next to it ripped open with bright raw splinters and a bent metal strike plate hanging by two short screws, cold blue light beaming through the gap, warm lamp glow inside, the whole door visible in the lower two thirds. Vertical 9:16 composition. $N"
+PB="Photoreal premium CGI of a door lock cylinder cut cleanly in half, five blue and copper pins under steel springs lined up on one thin glowing gold line, a silver key fully inserted, golden brass core, polished black surface with a soft reflection, deep blue background, the whole lock large in the lower two thirds. Vertical 9:16 composition. $N"
+PC="Photoreal premium CGI of two brass wood screws standing upright side by side on a polished black surface, one very short and one about four times longer glowing warm gold, a closed teal front door with a round deadbolt softly out of focus behind them, deep blue shadows, both screws and the door visible in the lower two thirds. Vertical 9:16 composition. $N"
+for X in ${@:-A B C}; do eval P=\$P$X; echo "== $X"; echo "$P"; done

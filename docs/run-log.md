@@ -2083,3 +2083,4 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - Lesson: frame of a cut = ceil(t*fps), not round, or props switch one frame before the camera. Fixed in both new build_scene.py files; check it when an old scene is reused.
 - house-creaks-night-3d (3d-139): prepped, final render started 04:24.
 - No covers yet for both (Rizky picks). Nothing posted.
+- door-lock-strike-plate-3d (3d-141): topic picked, script, voice, scene, titles, sound and publish pack ready; low-res pass of the whole video checked; final render waits for the GPU.

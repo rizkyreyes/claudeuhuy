@@ -455,3 +455,8 @@
 ## 2026-12-30 (laptop, Nexlev only, vidIQ paused) wood-stove-secondary-burn-3d (3d-140) + house-creaks-night-3d (3d-139)
 - Details in each episode's format-scan.md and sources.txt. REF wood stove: iXyugTiMT5E Peekr3D 1.7M; same channel 3YODYoW3Xs4 4.1M (straight chimney).
 - House pops at night: comparable videos 83K and 137K; no 3D version found that shows the cause of the sound.
+
+## 2026-12-30 (laptop, Nexlev only) door-lock-strike-plate-3d (3d-141)
+- Lock cutaways 1.1M to 64M; strike plate fixes 88K to 305K; nobody joins both in one 3D video. "How a key works" clones alone: under 3K.
+- Rejected: fireplace smoke shelf (4.1M, overlaps inside-your-chimney-3d), trash chute (2.8M once, others under 100K, not a house), open fireplace makes the house colder (192K, dozens of clones), hose backflow, ground rod.
+- Facts: police pages of St. Petersburg FL, Kansas City MO, Lincoln CA (search text). The "three kicks" test from Grapevine TX is an anecdote and is not in the script.
