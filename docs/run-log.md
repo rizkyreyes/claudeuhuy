@@ -2110,3 +2110,4 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - 31 Dec 2026 (laptop): striped-toothpaste-3d (3d-153) prepared from batch 1 script 6. Batch 1 is complete.
 - 31 Dec 2026 (laptop): batch 1 version 2: child cap, gas nozzle, parking pawl, drill clutch and striped toothpaste got new narration, new voice and new timing (docs/naskah/batch-1-v2.md). The fridge (3d-151) is skipped; its files are kept.
 - underwater-concrete-3d (3d-144) rendered and finished on the laptop; full and short in media/.
+- wildfire-attic-vent-3d (3d-145) rendered and finished on the laptop; full and short in media/.
