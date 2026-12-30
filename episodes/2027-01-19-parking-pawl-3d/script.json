@@ -4,11 +4,11 @@
  "scenes": [
   {
    "id": "vo",
-   "text": "You put the car in Park on a hill, let go of the brake, and it rolls just a little. Then something catches it. It's not your brakes. It's this. One small steel arm, holding back the entire car. Stay to the end, because the order you do this in matters more than you'd think. So how does a piece that small stop a car? Look inside the transmission. This notched gear is locked to the shaft that drives your wheels. Shift into Park, and the arm drops into a notch. It's called a parking pawl. Now the shaft can't turn. But on a hill, the whole weight of the car leans on that one arm. Ever yanked the shifter out of Park and heard a big clunk? That's it letting go under load. GM's manuals call it torque lock. So what's the right order? Foot on the brake. Parking brake on. Then shift into Park. Now the brakes hold the car, and the arm is just the backup. Let go of the pedal first, and the weight's already sitting on it. Which one do you do? Tell me, and tell me what to open up next."
+   "text": "If you park on a hill and just shift into Park, your whole car ends up hanging on one small steel arm. You can even feel it. Let go of the brake, it rolls a little, and then something catches it. There's an order that takes the weight off that arm. But it only makes sense once you see inside. So how does a piece that small stop a car? Look inside the transmission. This notched gear is locked to the shaft that drives your wheels. Shift into Park, and the arm drops into a notch. It's called a parking pawl. Now the shaft can't turn, so the car can't roll. But on a hill, the weight of the car leans on that one arm. Ever yanked the shifter out of Park and heard a big clunk? That's it letting go under load. GM's manuals call it torque lock. So what's the right order? Foot on the brake. Parking brake on. Then shift into Park. Now the brakes hold the car, and the arm is just the backup. Let go of the pedal first, and the weight's already sitting on it. Setting the parking brake after that is a little late. Which one do you do? Tell me, and tell me what to open up next."
   }
  ],
  "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
  "language": "en",
  "modelId": "eleven_v4_turbo",
- "gold": "Park rolls catches brakes arm end stop notched notch pawl turn hill clunk load torque order Foot Parking backup sitting"
+ "gold": "hill hanging arm feel rolls catches order stop notched notch pawl turn hill clunk load torque Foot Parking backup sitting late next"
 }

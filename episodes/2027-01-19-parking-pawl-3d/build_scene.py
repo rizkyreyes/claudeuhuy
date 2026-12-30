@@ -435,51 +435,52 @@ def windows(obj, wins):
     _windows(obj, [tuple(q) for q in M_])
 
 assert len(S_) == 24, len(S_)
-C2 = 1.95; XG, XB, XL = 200.0, 300.0, 400.0; TH = math.radians(9)
-T_ROLLS, T_CATCH, T_DROPS, T_CAR, T_YANK, T_CLUNK, T_SHIFT, T_BACKUP = K("rolls", 0), K("catches", 1), K("drops", 9), K("car", 12), K("yanked", 13), K("clunk", 13), K("shift", 19), K("backup", 20)
-C8 = S_[8] + 1.75; C9 = T_DROPS - .62; C12 = T_CAR + .75; C13 = T_CLUNK - .28; C19 = T_SHIFT + .52; C20 = S_[20] + 1.55
-CUTS_ = mkcuts([C2, S_[2], S_[3], S_[6], S_[7], C8, S_[9], C9, S_[11], S_[12], C12, S_[13], C13, S_[15], S_[16], S_[17], S_[18], S_[19], C19, S_[20], C20, S_[21], S_[22]])
-WA = [(0, C2), (S_[22], DUR)]; WGH = [(C2, S_[2]), (S_[6], S_[7]), (C8, S_[9]), (S_[11], C12), (S_[20], C20)]; WW = WA + WGH
-WG = [(S_[3], S_[6]), (S_[7], C8), (C9, S_[11]), (C12, S_[13]), (C13, S_[17]), (C19, S_[20]), (C20, S_[22])]; WB = [(S_[2], S_[3]), (S_[18], S_[19])]; WL = [(S_[9], C9), (S_[13], C13), (S_[17], S_[18]), (S_[19], C19)]
-MARKS = {"catch1": 1.12, "catch2": T_CATCH - .05, "drop": T_DROPS + .10, "clunk": T_CLUNK, "clunk2": S_[15] + .95, "drop2": C19 + .42, "sit": S_[21] + 1.3}
+C2 = 1.95; T1 = K("hanging", 0) - .08; T_LATE = K("brake", 21) + .12; XG, XB, XL = 200.0, 300.0, 400.0; TH = math.radians(9)
+T_ROLLS, T_CATCH, T_DROPS, T_CAR, T_YANK, T_CLUNK, T_SHIFT, T_BACKUP = K("rolls", 2), K("catches", 2), K("drops", 8), K("car", 11), K("yanked", 12), K("clunk", 12), K("shift", 18), K("backup", 19)
+C8 = S_[7] + 1.75; C9 = T_DROPS - .62; C12 = T_CAR + .75; C13 = T_CLUNK - .28; C19 = T_SHIFT + .52; C20 = S_[19] + 1.55
+CUTS_ = mkcuts([C2, T1, S_[1], S_[2], S_[3], S_[5], S_[6], C8, S_[8], C9, S_[10], S_[11], C12, S_[12], C13, S_[14], S_[15], S_[16], S_[17], S_[18], C19, S_[19], C20, S_[20], S_[21], S_[22]])
+WA = [(0, C2), (S_[22], DUR)]; WGH = [(C2, T1), (S_[1], S_[3]), (S_[5], S_[6]), (C8, S_[8]), (S_[10], C12), (S_[19], C20)]; WW = WA + WGH
+WG = [(T1, S_[1]), (S_[3], S_[5]), (S_[6], C8), (C9, S_[10]), (C12, S_[12]), (C13, S_[16]), (C19, S_[19]), (C20, S_[21])]; WB = [(S_[17], S_[18]), (S_[21], S_[22])]; WL = [(S_[8], C9), (S_[12], C13), (S_[16], S_[17]), (S_[18], C19)]
+MARKS = {"catch1": 1.12, "catch2": T_CATCH - .05, "drop": T_DROPS + .10, "clunk": T_CLUNK, "clunk2": S_[14] + .95, "drop2": C19 + .42, "sit": S_[20] + 1.3}
 def bounce(t, t0, a, f=6.0, d=5.0): return a * math.exp(-d * (t - t0)) * math.sin(2 * math.pi * f * (t - t0) / 1.6) if t >= t0 else 0.0
 def roll(t):
     """how far the car has rolled back (dm)"""
     if t < C2: return 1.35 * clamp01(t / MARKS["catch1"]) ** 1.6 + bounce(t, MARKS["catch1"], .16)
-    if t < S_[2]: return 1.9 * clamp01((t - T_ROLLS + .15) / (MARKS["catch2"] - T_ROLLS + .15)) ** 1.5 + bounce(t, MARKS["catch2"], .22)
+    if t < S_[2]: return .02 * math.sin(t * 9)
+    if t < S_[3]: return 1.9 * clamp01((t - T_ROLLS + .15) / (MARKS["catch2"] - T_ROLLS + .15)) ** 1.5 + bounce(t, MARKS["catch2"], .22)
     return 0.0
-drive = lambda t: 14.0 * (t - C8) if C8 <= t < S_[9] else 0.0          # car moving uphill
+drive = lambda t: 14.0 * (t - C8) if C8 <= t < S_[8] else 0.0          # car moving uphill
 wang = lambda t: (drive(t) - roll(t)) / 3.3; sang = lambda t: 3.2 * wang(t)
 P9 = math.radians(40)
 def gph(t):
     """turn of the notched gear, counter-clockwise; 0 = a notch right under the arm"""
-    if t < S_[6]: return .036 + .006 * math.sin(t * 47) * (.35 + .65 * seg_on(t, S_[5], S_[6], .3))
+    if t < S_[5]: return .036 + .006 * math.sin(t * 47) * (.35 + .65 * max(seg_on(t, T1, S_[1], .3), seg_on(t, S_[3], S_[5], .3)))
     if t < C8: return -2.4 * (C8 - t)
-    if t < S_[11]: t0 = MARKS["drop"]; return -1.15 * (t0 - t) if t < t0 else .036 + bounce(t, t0, .030, 7, 7)
-    if t < S_[13]: return .036 + .004 * math.sin(t * 53)
-    if t < S_[15]: t0 = MARKS["clunk"]; return .036 if t < t0 else .036 + .62 * (1 - math.exp(-9 * (t - t0))) + bounce(t, t0, .10, 5, 4)
-    if t < S_[16]: t0 = MARKS["clunk2"]; return .036 + (.62 * (1 - math.exp(-2.2 * (t - t0))) if t > t0 else .003 * math.sin(t * 60))
-    if t < S_[21]: return 0.0
-    return .036 * ease((t - S_[21] - .3) / .5) + .005 * math.sin(t * 51) * ease((t - MARKS["sit"]) / .2)
+    if t < S_[10]: t0 = MARKS["drop"]; return -1.15 * (t0 - t) if t < t0 else .036 + bounce(t, t0, .030, 7, 7)
+    if t < S_[12]: return .036 + .004 * math.sin(t * 53)
+    if t < S_[14]: t0 = MARKS["clunk"]; return .036 if t < t0 else .036 + .62 * (1 - math.exp(-9 * (t - t0))) + bounce(t, t0, .10, 5, 4)
+    if t < S_[15]: t0 = MARKS["clunk2"]; return .036 + (.62 * (1 - math.exp(-2.2 * (t - t0))) if t > t0 else .003 * math.sin(t * 60))
+    if t < S_[20]: return 0.0
+    return .036 * ease((t - S_[20] - .3) / .5) + .005 * math.sin(t * 51) * ease((t - MARKS["sit"]) / .2)
 def paw(t):
     """1 = arm down in the notch"""
-    if t < S_[6]: return 1.0
+    if t < S_[5]: return 1.0
     if t < C8: return 0.0
-    if t < S_[11]: t0 = MARKS["drop"]; return .16 * ease((t - C9) / .25) if t < t0 - .05 else .16 + .84 * ease((t - t0 + .05) / .07)
-    if t < S_[13]: return 1.0
-    if t < S_[15]: return 1 - ease((t - MARKS["clunk"]) / .06)
-    if t < S_[16]: return 1 - ease((t - MARKS["clunk2"] + .25) / .35)
+    if t < S_[10]: t0 = MARKS["drop"]; return .16 * ease((t - C9) / .25) if t < t0 - .05 else .16 + .84 * ease((t - t0 + .05) / .07)
+    if t < S_[12]: return 1.0
+    if t < S_[14]: return 1 - ease((t - MARKS["clunk"]) / .06)
+    if t < S_[15]: return 1 - ease((t - MARKS["clunk2"] + .25) / .35)
     if t < C20: return ease((t - MARKS["drop2"]) / .16)
     return 1.0
-load = lambda t: (ease((t - C12) / .9) if C12 <= t < S_[13] else (1 - ease((t - MARKS["clunk"]) / .1)) if C13 <= t < S_[15] else (1 - ease((t - MARKS["clunk2"]) / .2)) if S_[15] <= t < S_[16] else ease((t - S_[21] - .7) / .6) if S_[21] <= t < S_[22] else seg_on(t, S_[5], S_[6], .5) * .7 if t < S_[6] else 0.0)
+load = lambda t: (ease((t - C12) / .9) if C12 <= t < S_[12] else (1 - ease((t - MARKS["clunk"]) / .1)) if C13 <= t < S_[14] else (1 - ease((t - MARKS["clunk2"]) / .2)) if S_[14] <= t < S_[15] else ease((t - S_[20] - .7) / .6) if S_[20] <= t < S_[22] else max(seg_on(t, T1, S_[1], .5), seg_on(t, S_[3], S_[5], .5)) * .7 if t < S_[5] else 0.0)
 def shf(t):
     """shift lever: 0 drive, 1 park"""
-    if t < S_[13]: return ease((t - S_[9] - .12) / .38)
-    if t < S_[17]: return 1 - ease((t - T_YANK - .10) / .16)
+    if t < S_[12]: return ease((t - S_[8] - .12) / .38)
+    if t < S_[16]: return 1 - ease((t - T_YANK - .10) / .16)
     return ease((t - T_SHIFT - .08) / .32)
-ped = lambda t: ease((t - S_[17] - .18) / .40) if t < S_[18] else 1.0
-clp = lambda t: 0.0 if t < S_[3] else ease((t - S_[18] - .30) / .30)
-bon = lambda t: 1.0 if S_[20] <= t < C20 else 0.0
+ped = lambda t: ease((t - S_[16] - .18) / .40) if t < S_[17] else 1.0
+clp = lambda t: ease((t - T_LATE) / .30) if t >= S_[21] else ease((t - S_[17] - .30) / .30)
+bon = lambda t: 1.0 if S_[19] <= t < C20 else 0.0
 # ---------- materials ----------
 def oily(name, rgb, ro=.22, met=1.0):
     m_, b = mat(name, rgb, ro, met); g = G(m_.node_tree); tc = g.N.new("ShaderNodeTexCoord"); n = g.noise(tc.outputs["Object"], 1.4, 6.0, .65); g.L(g.add(g.mul(n, .42), ro - .16), b.inputs["Roughness"]); n2 = g.noise(tc.outputs["Object"], 9.0, 4.0); bp = g.N.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = .06; g.L(n2, bp.inputs["Height"]); g.L(bp.outputs[0], b.inputs["Normal"]); return m_
@@ -656,6 +657,25 @@ def sky(stops, strength=.9):
 def haze(name, dims, dens, wins, aniso=.35):
     if "--no-volume" in ARGS: return
     V_ = box(name, *dims, None); mv = bpy.data.materials.new(name); mv.use_nodes = True; mv.node_tree.nodes.clear(); g = G(mv.node_tree); vs_ = g.N.new("ShaderNodeVolumeScatter"); vs_.inputs["Density"].default_value = dens; vs_.inputs["Anisotropy"].default_value = aniso; o_ = g.N.new("ShaderNodeOutputMaterial"); g.L(vs_.outputs[0], o_.inputs["Volume"]); V_.data.materials.append(mv); V_.visible_shadow = False; windows(V_, wins)
+def mist(name, dims, dens, wins, vel=(0, 0, -.6), scale=.5, rgb=(.75, .88, 1.0), emis=.25, amount=None, edge=.25):
+    """drifting mist in a box: noise volume that moves with vel, fades towards the box faces, amount(t) scales it"""
+    if "--no-volume" in ARGS: return
+    V_ = box(name, *dims, None); mv = bpy.data.materials.new(name); mv.use_nodes = True; mv.node_tree.nodes.clear(); g = G(mv.node_tree); tc = g.N.new("ShaderNodeTexCoord"); x_ = g.N.new("ShaderNodeSeparateXYZ"); g.L(tc.outputs["Object"], x_.inputs[0]); X = [x_.outputs[i] for i in range(3)]
+    p = g.xyz(*[g.sub(X[i], g.val(lambda t, i=i: vel[i] * t)) for i in range(3)]); n_ = g.smooth(g.noise(p, scale, 4.0, .6), .46, .72); f = n_
+    for i in range(3): a, b = dims[2 * i], dims[2 * i + 1]; e = (b - a) * edge; f = g.mul(f, g.smooth(X[i], a, a + e), g.smooth(X[i], b - e, b, 1.0, 0.0))
+    f = g.mul(f, dens) if amount is None else g.mul(f, dens, g.val(amount)); vs_ = g.N.new("ShaderNodeVolumeScatter"); vs_.inputs["Color"].default_value = (*rgb, 1); vs_.inputs["Anisotropy"].default_value = .2; g.L(f, vs_.inputs["Density"]); em = g.N.new("ShaderNodeEmission"); em.inputs["Color"].default_value = (*rgb, 1); g.L(g.mul(f, emis), em.inputs["Strength"])
+    ad = g.N.new("ShaderNodeAddShader"); g.L(vs_.outputs[0], ad.inputs[0]); g.L(em.outputs[0], ad.inputs[1]); o_ = g.N.new("ShaderNodeOutputMaterial"); g.L(ad.outputs[0], o_.inputs["Volume"]); V_.data.materials.append(mv); V_.visible_shadow = False; windows(V_, wins); return V_
+def loftz(name, secs, m_, n=64, cut=None, ox=None):
+    """rounded-square body from sections (z, half x, half y, exponent); ox(z) shifts a section along x"""
+    bm = bmesh.new(); rows = []
+    for z, hx, hy, e in secs: rows.append([bm.verts.new(((ox(z) if ox else 0) + hx * math.copysign(abs(math.cos(a)) ** (2 / e), math.cos(a)), hy * math.copysign(abs(math.sin(a)) ** (2 / e), math.sin(a)), z)) for a in (2 * math.pi * k / n for k in range(n))])
+    for A, B in zip(rows[:-1], rows[1:]):
+        for k in range(n): bm.faces.new((A[k], A[(k + 1) % n], B[(k + 1) % n], B[k]))
+    bm.faces.new(rows[0][::-1]); bm.faces.new(rows[-1]); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); o = mesh_obj(name, bm, [m_] + ([cut] if cut else []))
+    for p in o.data.polygons: p.use_smooth = True
+    try: o.data.set_sharp_from_angle(angle=math.radians(40))
+    except Exception: pass
+    return o
 # =====================================================================================================
 # W: the car on a hill (everything hangs on E_H, tilted by TH; +x is uphill)
 # =====================================================================================================
@@ -683,7 +703,7 @@ def interp(keys, n):
         x = X[0] + (X[-1] - X[0]) * i / n; j = max(k for k in range(len(X) - 1) if X[k] <= x + 1e-6); u = clamp01((x - X[j]) / (X[j + 1] - X[j])); u = u * u * (3 - 2 * u) * .6 + u * .4; Q.append((x,) + tuple(lerp(a, b, u) for a, b in zip(keys[j][1:], keys[j + 1][1:])))
     return Q
 LOW = interp([(-23.6, 6.6, 4.4, 8.4), (-22.8, 8.0, 3.2, 9.7), (-19, 9.0, 2.7, 10.2), (-8, 9.3, 2.5, 9.9), (6, 9.3, 2.5, 9.6), (15, 9.1, 2.6, 9.0), (20.5, 8.5, 2.8, 8.0), (22.9, 7.6, 3.3, 6.9), (23.6, 6.4, 4.0, 6.1)], 60); CAB = interp([(-19.5, 6.9, 8.8, 9.9), (-15, 7.3, 8.8, 12.4), (-10.5, 7.5, 8.8, 14.0), (-4, 7.6, 8.8, 14.5), (1.5, 7.5, 8.8, 14.0), (6.5, 7.6, 8.8, 11.6), (10.5, 7.7, 8.8, 9.3)], 50); ROOF = interp([(-11.5, 6.4, 13.55, 14.02), (-8, 6.7, 13.9, 14.55), (-4, 6.8, 14.0, 14.72), (0, 6.7, 13.75, 14.42), (2.0, 6.3, 13.4, 13.98)], 24)
-WX_, WY_ = 13.6, 7.9; E_C = empty("Car rig"); adopt(E_H, E_C); bake_loc(E_C, lambda t: (-roll(t), 0, 0)); bake_rot(E_C, lambda t: (0, (bounce(t, MARKS["catch1"], .010, 4, 4) if t < C2 else bounce(t, MARKS["catch2"], .012, 4, 4) if t < S_[2] else 0), 0))
+WX_, WY_ = 13.6, 7.9; E_C = empty("Car rig"); adopt(E_H, E_C); bake_loc(E_C, lambda t: (-roll(t), 0, 0)); bake_rot(E_C, lambda t: (0, (bounce(t, MARKS["catch1"], .010, 4, 4) if t < C2 else bounce(t, MARKS["catch2"], .012, 4, 4) if S_[2] <= t < S_[3] else 0), 0))
 def body(tag, m1, m2, wins):
     o = loft("Body " + tag, LOW, m1); cs = [cyl("arch", 4.05, 5.2, (sx * WX_, sy * 8.2, 3.3), M_BLK, 64, None, "Y") for sx in (-1, 1) for sy in (-1, 1)]; carve(o, cs); smooth(o); o.data.set_sharp_from_angle(angle=math.radians(38)); L_ = [o, smooth_(loft("Cabin " + tag, CAB, m2, 5.0)), smooth_(loft("Roof " + tag, ROOF, m1, 5.0))]
     pass
@@ -700,7 +720,7 @@ RIM = lathe("Rim", [(2.18, -1.0), (2.18, 1.0), (2.05, 1.0), (1.95, .3), (1.95, -
 for k in range(10): add_seg(bm, (.45 * math.cos(k * math.pi / 5), .45 * math.sin(k * math.pi / 5), -.62), (2.0 * math.cos(k * math.pi / 5 + .05), 2.0 * math.sin(k * math.pi / 5 + .05), -.78), .17, 8)
 for k in range(5): add_cyl(bm, .085, .25, (.36 * math.cos(k * 1.2566), .36 * math.sin(k * 1.2566), -.92), 6)
 SPK = mesh_obj("Spokes", bm, M_ALU); bevel_mod(SPK, .03, 2); BDK = lathe("Disc", [(.5, -.12), (1.75, -.12), (1.75, .02), (.5, .02)], M_DISC, 64, True); [src(q) for q in (TYO, RIM, SPK, BDK)]
-glow_by(M_DISC, lambda t: .8 * bon(t) + clp(t) * .25 * (1 if S_[18] <= t < S_[19] else 0), (1.0, .35, .06), 1.2)
+glow_by(M_DISC, lambda t: .8 * bon(t) + clp(t) * .25 * (1 if S_[17] <= t < S_[18] else 0), (1.0, .35, .06), 1.2)
 for sx in (-1, 1):
     for sy in (-1, 1):
         E1 = empty("Wheel", (sx * WX_, sy * WY_, 3.3)); adopt(E_C, E1); E2 = empty("Wheel spin"); adopt(E1, E2); bake_rot(E2, lambda t, sy=sy: (-math.pi / 2 if sy < 0 else math.pi / 2, (wang(t)) , 0)); E2.rotation_mode = "XYZ"
@@ -718,9 +738,9 @@ for k in range(3): a = k * 2.0944; add_seg(bm, (.6, .42 * math.cos(a), .42 * mat
 o = mesh_obj("Drive shaft", bm, M_STL); bevel_mod(o, .05, 2); adopt(E_S, o); windows(o, WGH); o = sphere("Differential", 1.75, M_CAST, (-13.6, 0, 4.2), 3); o.scale = (1, .85, 1); dt(o)
 E_A = empty("Axle rig", (-13.6, 0, 3.3)); adopt(E_C, E_A); bake_rot(E_A, lambda t: (0, wang(t), 0)); o = cyl("Axle", .34, 14.4, (0, 0, 0), M_STL, 24, None, "Y"); adopt(E_A, o); windows(o, WGH); o = boxes("Axle flats", [(-.45, .45, y - .3, y + .3, -.12, .12) for y in (-5.6, -4.2, 4.2, 5.6)], M_STL); adopt(E_A, o); windows(o, WGH)
 # load arrow and beads: car weight to wheel, shaft, arm
-o = arrow("Weight arrow", 9.0, .75, M_GO, [(S_[12], C12)]); adopt(E_H, o); o.rotation_euler = (0, math.pi / 2, 0); bake_loc(o, lambda t: (-9 + 1.6 * math.sin(t * 5), 0, 18.6))
-LPA = bez([(-2, 0, 11), (-7, -3, 9.5), (-12, -6.0, 6), (-13.6, -6.2, 3.6), (-13.6, -2.5, 3.3), (-13.2, -.4, 4.4), (-9, 0, 5.0), (0, 0, 5.0), (3.2, 0, 6.0)], 80); LBD = src(sphere("Load bead src", 1.0, M_BEAD, sub=2)); o = pathflow("Load beads", LPA, 70, integ(lambda t: .42), LBD, .26, .25, None, [(S_[12], C12)]); adopt(E_C, o)
-o = pathflow("Drive beads", bez([(4, 0, 5.8), (0, 0, 5.8), (-8, 0, 5.8), (-13.0, 0, 5.4), (-13.6, 2.5, 4.2), (-13.6, 6.4, 4.2)], 60), 46, integ(lambda t: .55), src(sphere("Drive bead src", 1.0, M_CY, sub=2)), .15, .12, None, [(C8, S_[9])]); adopt(E_C, o)
+o = arrow("Weight arrow", 9.0, .75, M_GO, [(S_[11], C12)]); adopt(E_H, o); o.rotation_euler = (0, math.pi / 2, 0); bake_loc(o, lambda t: (-9 + 1.6 * math.sin(t * 5), 0, 18.6))
+LPA = bez([(-2, 0, 11), (-7, -3, 9.5), (-12, -6.0, 6), (-13.6, -6.2, 3.6), (-13.6, -2.5, 3.3), (-13.2, -.4, 4.4), (-9, 0, 5.0), (0, 0, 5.0), (3.2, 0, 6.0)], 80); LBD = src(sphere("Load bead src", 1.0, M_BEAD, sub=2)); o = pathflow("Load beads", LPA, 70, integ(lambda t: .42), LBD, .26, .25, None, [(S_[11], C12)]); adopt(E_C, o)
+o = pathflow("Drive beads", bez([(4, 0, 5.8), (0, 0, 5.8), (-8, 0, 5.8), (-13.0, 0, 5.4), (-13.6, 2.5, 4.2), (-13.6, 6.4, 4.2)], 60), 46, integ(lambda t: .55), src(sphere("Drive bead src", 1.0, M_CY, sub=2)), .15, .12, None, [(C8, S_[8])]); adopt(E_C, o)
 
 # =====================================================================================================
 # G: the parking gear and its arm (gear in the XZ plane, shaft along y, camera on the -y side)
@@ -748,17 +768,17 @@ o = lathe("Ring gear", [(9.0, 3.0), (10.2, 3.0), (10.2, 5.3), (9.0, 5.3)], M_DRK
 CSE = lathe("Case", [(12.6, -3.2), (14.0, -3.2), (14.0, -2.0), (13.5, -1.9), (13.5, 7.0), (4.0, 8.6), (4.0, 7.6), (12.6, 6.0)], M_CAST, 160, True); CSE.rotation_euler = (-math.pi / 2, 0, 0); CSE.location = gp_(0, 0, 0); windows(CSE, WG); BLT = src(cyl("Bolt src", .48, .55, (0, 0, 0), M_STL, 6, None, "Y"))
 part(instances("Case bolts", [gp_(13.3 * math.cos(a), -3.4, 13.3 * math.sin(a)) for a in (2 * math.pi * k / 20 + .1 for k in range(20))], BLT, [(0, k * .7, 0) for k in range(20)]), None, WG); o = lathe("Gasket", [(12.7, -3.32), (13.9, -3.32), (13.9, -3.2), (12.7, -3.2)], M_BRS, 128, True); o.rotation_euler = (-math.pi / 2, 0, 0); o.location = gp_(0, 0, 0); windows(o, WG)
 # the arm: pivot upper left, tooth over the top of the gear, spring lifts it, a roller cam pushes it down
-PVX, PVZ = -7.6, 7.45; E_W = empty("Arm rig", gp_(PVX, 0, PVZ)); bake_rot(E_W, lambda t: (0, -.21 * (1 - paw(t)) + bounce(t, MARKS["drop"], .03, 8, 9) * (1 if t < S_[11] else 0), 0))
+PVX, PVZ = -7.6, 7.45; E_W = empty("Arm rig", gp_(PVX, 0, PVZ)); bake_rot(E_W, lambda t: (0, -.21 * (1 - paw(t)) + bounce(t, MARKS["drop"], .03, 8, 9) * (1 if t < S_[10] else 0), 0))
 ARM = [(1.35 * math.cos(a), 1.35 * math.sin(a)) for a in (math.radians(q) for q in range(60, 301, 20))] + [(2.4, -.95), (5.4, -.80), (6.45, -.95), (6.95, -2.75), (7.15, -2.92), (8.05, -2.92), (8.25, -2.75), (8.75, -.95), (9.6, -.55), (10.6, .0), (10.7, .7), (9.9, 1.15), (7.6, 1.35), (4.4, 1.15), (2.2, 1.05)]
 AR = prism_xz("Parking arm", ARM, -1.05, 1.05, M_PAWL); carve(AR, [cyl("bore", .62, 4, (0, 0, 0), M_PAWL, 40, None, "Y")]); bevel_mod(AR, .13, 4); part(AR, E_W, WG); o = cyl("Arm pin", .60, 5.4, gp_(PVX, .6, PVZ), M_STL, 40, None, "Y"); windows(o, WG); o = cyl("Arm pin head", 1.0, .45, gp_(PVX, -1.45, PVZ), M_STL, 6, None, "Y"); bevel_mod(o, .06, 2); windows(o, WG)
-glow_by(M_PAWL, lambda t: seg_on(t, S_[3], S_[5], .3) * .45 + seg_on(t, S_[10], S_[11], .3) * .35 + .10, (1.0, .42, .06), 1.0)
-CAMX = lambda t: lerp(4.9, 2.55, paw(t) if C9 <= t else (1.0 if t < S_[6] else 0.0)); E_K = empty("Cam rig"); bake_loc(E_K, lambda t: gp_(CAMX(t), 0, 9.55)); q = [cyl("Cam roller", .82, 1.7, (0, 0, 0), M_BRS, 48, None, "Y"), cyl("Cam rod", .34, 9, (4.8, 0, .25), M_STL, 24, None, "X"), cyl("Cam cone", .62, 1.4, (1.1, 0, .25), M_STL, 32, .36, "X")]; [part(o, E_K, WG) for o in q]; o = curve_obj("Cam spring", [(1.9 + 3.0 * k / 160, .58 * math.cos(k * .36), .25 + .58 * math.sin(k * .36)) for k in range(161)], .08, M_BRS); part(o, E_K, WG)
+glow_by(M_PAWL, lambda t: (seg_on(t, T1, S_[1], .3) + seg_on(t, S_[3], S_[5], .3)) * .45 + seg_on(t, S_[9], S_[10], .3) * .35 + .10, (1.0, .42, .06), 1.0)
+CAMX = lambda t: lerp(4.9, 2.55, paw(t) if C9 <= t else (1.0 if t < S_[5] else 0.0)); E_K = empty("Cam rig"); bake_loc(E_K, lambda t: gp_(CAMX(t), 0, 9.55)); q = [cyl("Cam roller", .82, 1.7, (0, 0, 0), M_BRS, 48, None, "Y"), cyl("Cam rod", .34, 9, (4.8, 0, .25), M_STL, 24, None, "X"), cyl("Cam cone", .62, 1.4, (1.1, 0, .25), M_STL, 32, .36, "X")]; [part(o, E_K, WG) for o in q]; o = curve_obj("Cam spring", [(1.9 + 3.0 * k / 160, .58 * math.cos(k * .36), .25 + .58 * math.sin(k * .36)) for k in range(161)], .08, M_BRS); part(o, E_K, WG)
 # contact point heats up under load
-M_HEAT = emat("Contact", (1.0, .36, .05), 1.0)[0]; glow_by(M_HEAT, load, (1.0, .30, .035), 16.0); o = box("Contact line", -.09, .09, -1.50, 1.02, -.80, .60, M_HEAT, bevel=.04); o.location = gp_(.93, 0, 5.15); o.rotation_euler = (0, .28, 0); no_diffuse(o); windows(o, [(S_[5], S_[6]), (C12, S_[13]), (C13, S_[16]), (S_[21], S_[22])])
+M_HEAT = emat("Contact", (1.0, .36, .05), 1.0)[0]; glow_by(M_HEAT, load, (1.0, .30, .035), 16.0); o = box("Contact line", -.09, .09, -1.50, 1.02, -.80, .60, M_HEAT, bevel=.04); o.location = gp_(.93, 0, 5.15); o.rotation_euler = (0, .28, 0); no_diffuse(o); windows(o, [(T1, S_[1]), (S_[3], S_[5]), (C12, S_[12]), (C13, S_[15]), (S_[20], S_[21])])
 for t0, nn in ((MARKS["clunk"], 70), (MARKS["clunk2"], 46)): burst("Contact sparks", gp_(.9, -.6, 5.2), t0, nn, .055, 9.0, 12.0, .7, (.5, -.5, .8), src(sphere("Spark src", 1.0, M_BEAD, sub=1)), (.2, .4, .3))
 def tarc(name, r_, a0, a1, m_, wins, fn=None):
     e = arc_arrow(name, r_, 0, a0, a1, .13, m_, wins); e.rotation_euler = (math.pi / 2, 0, 0); e.location = gp_(0, -1.9, 0); return e
-tarc("Turn arrow", 6.9, math.radians(200), math.radians(262), M_CY, [(S_[8], C8)]); tarc("Load arrow", 6.9, math.radians(20), math.radians(66), M_GO, [(C12 + .3, S_[13]), (S_[21] + .5, S_[22])])
+tarc("Turn arrow", 6.9, math.radians(200), math.radians(262), M_CY, [(S_[7], C8)]); tarc("Load arrow", 6.9, math.radians(20), math.radians(66), M_GO, [(C12 + .3, S_[12]), (S_[20] + .5, S_[21])])
 o = box("Bench G", XG - 60, XG + 60, -40, 60, -8.5, -7.5, M_PUD); windows(o, WG); DRP = src(sphere("Oil src", 1.0, M_BEAD, sub=1))
 
 # =====================================================================================================
@@ -772,13 +792,13 @@ for s in (-1, 1):
     o = prism_xz("Pad", PADP, *(sorted((s * 1.12, s * 2.3))), M_PAD); bevel_mod(o, .12, 2); bake_loc(o, lambda t, s=s: (XB, s * PG(t), 0)); windows(o, WB); o = prism_xz("Pad plate", PADP, *(sorted((s * 2.32, s * 2.85))), M_STL); bevel_mod(o, .06, 2); bake_loc(o, lambda t, s=s: (XB, s * PG(t), 0)); windows(o, WB)
     o = cyl("Piston", 1.9, 2.2, (XB, s * 4.2, 10.4), M_STL, 48, None, "Y"); bake_loc(o, lambda t, s=s: (0, s * PG(t), 0)); windows(o, WB)
 CA = prism_xz("Caliper B", [(r_ * math.cos(a), r_ * math.sin(a)) for r_, A_ in ((16.4, range(56, 125, 4)), (7.8, range(124, 55, -4))) for a in (math.radians(q) for q in A_)], -6.4, 6.4, M_CALG); CA.location = (XB, 0, 0); bevel_mod(CA, .5, 4); idc = cyl("cut", 14.7, 6.6, (XB, 0, 0), M_CALG, 96, None, "Y"); carve(CA, [idc]); windows(CA, WB)
-for s in (-1, 1): o = arrow("Clamp arrow", 3.4, .45, M_GO, [(S_[18], S_[19])]); o.rotation_euler = (s * -math.pi / 2, 0, 0); bake_loc(o, lambda t, s=s: (XB + .2, s * (9.6 + 1.6 * PG(t)), 11.4))
+for s in (-1, 1): o = arrow("Clamp arrow", 3.4, .45, M_GO, WB); o.rotation_euler = (s * -math.pi / 2, 0, 0); bake_loc(o, lambda t, s=s: (XB + .2, s * (9.6 + 1.6 * PG(t)), 11.4))
 
 
 # =====================================================================================================
 # L: pedal, shift lever
 # =====================================================================================================
-WLS = [(S_[9], C9), (S_[13], C13), (S_[19], C19)]; WLP = [(S_[17], S_[18])]
+WLS = [(S_[8], C9), (S_[12], C13), (S_[18], C19)]; WLP = [(S_[16], S_[17])]
 E_T = empty("Shift rig", (XL, 0, 0)); bake_rot(E_T, lambda t: (0, lerp(.34, -.38, shf(t)), 0)); o = curve_obj("Shift rod", [(0, 0, -2), (0, 0, 13)], .55, M_ALU); part(o, E_T, WLS); o = lathe("Shift knob", [(0, 12.0), (1.2, 12.0), (1.6, 13.0), (2.3, 15.2), (2.5, 17.0), (2.2, 18.6), (1.3, 19.4), (0, 19.6)], M_LEA, 64); part(o, E_T, WLS); o = lathe("Knob ring", [(1.25, 11.6), (1.75, 11.7), (1.8, 12.4), (1.3, 12.5)], M_ALU, 64, True); part(o, E_T, WLS); o = box("Knob button", -2.75, -2.1, -.7, .7, 15.6, 17.4, M_ALU, bevel=.15); part(o, E_T, WLS)
 CON = box("Console", XL - 17, XL + 17, -8, 8, -8, 0, M_TRIM); bevel_mod(CON, 1.0, 5); carve(CON, [box("slot", XL - 6.2, XL + 5.8, -1.3, 1.3, -6, 2, M_BLK)]); smooth(CON); windows(CON, WLS); o = boxes("Slot rim", [(XL - 6.7, XL + 6.3, -1.75, -1.35, -.02, .22), (XL - 6.7, XL + 6.3, 1.35, 1.75, -.02, .22), (XL - 6.7, XL - 6.25, -1.75, 1.75, -.02, .22), (XL + 5.85, XL + 6.3, -1.75, 1.75, -.02, .22)], M_ALU, bevel=.08); windows(o, WLS); o = box("Boot", XL - 6.2, XL + 5.8, -1.3, 1.3, -1.6, -1.2, M_BLK); windows(o, WLS)
 for i, (ch, x) in enumerate((("P", -5.2), ("R", -1.8), ("N", 1.4), ("D", 4.6))):
@@ -821,27 +841,30 @@ cam_d.clip_start = 0.01; cam_d.clip_end = 400; cam_d.sensor_fit = "AUTO"; cam_d.
 W0, W1 = hp(-24.5, -25.5, 4.6), hp(-13.0, -7.0, 4.0)
 SHOTS = [
     (0.0, W0, W1, 40, "cut"), (C2 - .02, hp(-23.0, -24.0, 4.0), hp(-13.6, -7.0, 3.8), 40),
-    (C2, hp(-62, -40, 8.5), hp(-2.5, 0, 5.4), 50, "cut"), (S_[1], hp(-52, -38, 7.0), hp(-3.5, 0, 5.2), 50), (S_[2] - .02, hp(-40, -36, 8.0), hp(-3.0, 0, 5.2), 50),
-    (S_[2], (XB + 26, -42, 30), (XB, 0, 5.0), 50, "cut"), (S_[3] - .02, (XB + 20, -37, 30), (XB, 0, 6.5), 50),
-    (S_[3], (XG + 12, -40, 22), gp_(-1.5, 0, 3.4), 50, "cut"), (S_[4], (XG + 6, -27, 19), gp_(-2.0, 0, 5.2), 50), (S_[5], (XG - 4, -24, 18), gp_(-1.4, 0, 5.6), 50), (S_[5] + 1.9, (XG - 1, -17, 16.5), gp_(-.2, 0, 5.4), 50), (S_[6] - .02, (XG + 3, -58, 14), gp_(0, 0, .8), 50),
-    (S_[6], hp(-50, -78, 24), hp(-1, 0, 6.0), 50, "cut"), (S_[7] - .02, hp(-14, -46, 15), hp(1.5, 0, 5.6), 50),
-    (S_[7], (XG + 14, -56, 24), gp_(0, 0, .8), 50, "cut"), (C8 - .02, (XG - 8, -44, 16), gp_(-.5, 0, 1.4), 50),
-    (C8, hp(-58, -50, 15), hp(-6, 0, 5.0), 50, "cut"), (S_[9] - .02, hp(-46, -36, 10), hp(-9.5, 0, 4.4), 50),
-    (S_[9], (XL + 15, -42, 26), (XL - .5, 0, 7.0), 50, "cut"), (C9 - .02, (XL + 11, -38, 24), (XL - 1.0, 0, 7.0), 50),
-    (C9, (XG + 4, -30, 17), gp_(-1.2, 0, 5.2), 50, "cut"), (S_[10], (XG + 1, -24, 16.5), gp_(-1.2, 0, 5.6), 50), (S_[11] - .02, (XG - 3, -27, 17), gp_(-1.6, 0, 5.0), 50),
-    (S_[11], hp(-44, -40, 13), hp(-5, 0, 5.0), 50, "cut"), (S_[12] - .02, hp(-40, -37, 12), hp(-4, 0, 5.0), 50),
-    (S_[12], hp(-46, -74, 20), hp(-1, 0, 8.0), 50, "cut"), (C12 - .02, hp(-34, -62, 16), hp(-1, 0, 7.0), 50),
-    (C12, (XG + 9, -20, 17), gp_(.4, 0, 5.4), 50, "cut"), (S_[13] - .02, (XG + 5, -14.5, 15.6), gp_(.7, 0, 5.3), 50),
-    (S_[13], (XL - 13, -42, 25), (XL, 0, 7.0), 50, "cut"), (C13 - .02, (XL - 10, -37, 23), (XL + .3, 0, 7.2), 50),
-    (C13, (XG + 6, -34, 18), gp_(-1.0, 0, 4.4), 50, "cut"), (S_[15] - .02, (XG - 1, -30, 17), gp_(-1.2, 0, 5.0), 50),
-    (S_[15], (XG + 7, -13.5, 15.4), gp_(.7, 0, 5.4), 50, "cut"), (S_[16] - .02, (XG + 4, -15.5, 15.4), gp_(.3, 0, 5.8), 50),
-    (S_[16], (XG + 10, -52, 20), gp_(0, 0, 1.4), 50, "cut"), (S_[17] - .02, (XG + 4, -46, 17), gp_(-.4, 0, 2.0), 50),
-    (S_[17], (XL - 34, -30, 16), (XL, -1.5, 7.5), 50, "cut"), (S_[18] - .02, (XL - 29, -26, 14), (XL, -1.5, 7.5), 50),
-    (S_[18], (XB + 27, -22, 45), (XB, 0, 8.0), 50, "cut"), (S_[19] - .02, (XB + 25, -13, 45), (XB, 0, 8.8), 50),
-    (S_[19], (XL + 14, -40, 25), (XL - .5, 0, 7.0), 50, "cut"), (C19 - .02, (XL + 12, -38, 24), (XL - .8, 0, 7.0), 50),
-    (C19, (XG + 3, -27, 17), gp_(-1.2, 0, 5.4), 50, "cut"), (S_[20] - .02, (XG, -24, 16.5), gp_(-1.2, 0, 5.6), 50),
-    (S_[20], hp(-58, -50, 17), hp(-3, 0, 5.4), 50, "cut"), (C20 - .02, hp(-50, -44, 13), hp(-5, 0, 5.0), 50),
-    (C20, (XG - 6, -30, 18), gp_(-1.6, 0, 5.0), 50, "cut"), (S_[21] - .02, (XG - 3, -27, 17), gp_(-1.6, 0, 5.2), 50), (S_[21], (XG - 3, -27, 17), gp_(-1.6, 0, 5.2), 50), (S_[22] - .02, (XG + 4, -15.5, 15.8), gp_(.5, 0, 5.4), 50),
+    (C2, hp(-62, -40, 8.5), hp(-2.5, 0, 5.4), 50, "cut"), (T1 - .02, hp(-50, -38, 7.0), hp(-2.5, 0, 5.2), 50),
+    (T1, (XG + 11, -34, 20), gp_(-1.6, 0, 4.4), 50, "cut"), (S_[1] - .02, (XG + 2, -19, 17.0), gp_(-.8, 0, 5.4), 50),
+    (S_[1], hp(-34, -48, 5.0), hp(-3, 0, 6.0), 50, "cut"), (S_[2] - .02, hp(-31, -45, 5.0), hp(-3, 0, 6.0), 50),
+    (S_[2], hp(-54, -38, 7.5), hp(-3.5, 0, 5.2), 50, "cut"), (S_[3] - .02, hp(-38, -34, 8.0), hp(-2.6, 0, 5.4), 50),
+    (S_[3], (XG - 9, -27, 19), gp_(-1.8, 0, 5.2), 50, "cut"), (S_[4], (XG - 1, -16.5, 16.4), gp_(-.2, 0, 5.4), 50), (S_[4] + .9, (XG, -16.0, 16.2), gp_(0, 0, 5.4), 50), (S_[5] - .02, (XG + 3, -58, 14), gp_(0, 0, .8), 50),
+    (S_[5], hp(-50, -78, 24), hp(-1, 0, 6.0), 50, "cut"), (S_[6] - .02, hp(-14, -46, 15), hp(1.5, 0, 5.6), 50),
+    (S_[6], (XG + 14, -56, 24), gp_(0, 0, .8), 50, "cut"), (C8 - .02, (XG - 8, -44, 16), gp_(-.5, 0, 1.4), 50),
+    (C8, hp(-58, -50, 15), hp(-6, 0, 5.0), 50, "cut"), (S_[8] - .02, hp(-46, -36, 10), hp(-9.5, 0, 4.4), 50),
+    (S_[8], (XL + 15, -42, 26), (XL - .5, 0, 7.0), 50, "cut"), (C9 - .02, (XL + 11, -38, 24), (XL - 1.0, 0, 7.0), 50),
+    (C9, (XG + 4, -30, 17), gp_(-1.2, 0, 5.2), 50, "cut"), (S_[9], (XG + 1, -24, 16.5), gp_(-1.2, 0, 5.6), 50), (S_[10] - .02, (XG - 3, -27, 17), gp_(-1.6, 0, 5.0), 50),
+    (S_[10], hp(-44, -40, 13), hp(-5, 0, 5.0), 50, "cut"), (S_[11] - .02, hp(-40, -37, 12), hp(-4, 0, 5.0), 50),
+    (S_[11], hp(-46, -74, 20), hp(-1, 0, 8.0), 50, "cut"), (C12 - .02, hp(-34, -62, 16), hp(-1, 0, 7.0), 50),
+    (C12, (XG + 9, -20, 17), gp_(.4, 0, 5.4), 50, "cut"), (S_[12] - .02, (XG + 5, -14.5, 15.6), gp_(.7, 0, 5.3), 50),
+    (S_[12], (XL - 13, -42, 25), (XL, 0, 7.0), 50, "cut"), (C13 - .02, (XL - 10, -37, 23), (XL + .3, 0, 7.2), 50),
+    (C13, (XG + 6, -34, 18), gp_(-1.0, 0, 4.4), 50, "cut"), (S_[14] - .02, (XG - 1, -30, 17), gp_(-1.2, 0, 5.0), 50),
+    (S_[14], (XG + 7, -13.5, 15.4), gp_(.7, 0, 5.4), 50, "cut"), (S_[15] - .02, (XG + 4, -15.5, 15.4), gp_(.3, 0, 5.8), 50),
+    (S_[15], (XG + 10, -52, 20), gp_(0, 0, 1.4), 50, "cut"), (S_[16] - .02, (XG + 4, -46, 17), gp_(-.4, 0, 2.0), 50),
+    (S_[16], (XL - 34, -30, 16), (XL, -1.5, 7.5), 50, "cut"), (S_[17] - .02, (XL - 29, -26, 14), (XL, -1.5, 7.5), 50),
+    (S_[17], (XB + 27, -22, 45), (XB, 0, 8.0), 50, "cut"), (S_[18] - .02, (XB + 25, -13, 45), (XB, 0, 8.8), 50),
+    (S_[18], (XL + 14, -40, 25), (XL - .5, 0, 7.0), 50, "cut"), (C19 - .02, (XL + 12, -38, 24), (XL - .8, 0, 7.0), 50),
+    (C19, (XG + 3, -27, 17), gp_(-1.2, 0, 5.4), 50, "cut"), (S_[19] - .02, (XG, -24, 16.5), gp_(-1.2, 0, 5.6), 50),
+    (S_[19], hp(-58, -50, 17), hp(-3, 0, 5.4), 50, "cut"), (C20 - .02, hp(-50, -44, 13), hp(-5, 0, 5.0), 50),
+    (C20, (XG - 6, -30, 18), gp_(-1.6, 0, 5.0), 50, "cut"), (S_[20] - .02, (XG - 3, -27, 17), gp_(-1.6, 0, 5.2), 50), (S_[20], (XG - 3, -27, 17), gp_(-1.6, 0, 5.2), 50), (S_[21] - .02, (XG + 4, -15.5, 15.8), gp_(.5, 0, 5.4), 50),
+    (S_[21], (XB - 27, -20, 43), (XB, 0, 8.2), 50, "cut"), (S_[22] - .02, (XB - 24, -13, 42), (XB, 0, 8.8), 50),
     (S_[22], hp(-44, -46, 12), hp(-6, -2, 5.2), 40, "cut"), (DUR, W0, W1, 40),
 ]
 cam_loc, cam_tgt, cam_lens = [], [], []

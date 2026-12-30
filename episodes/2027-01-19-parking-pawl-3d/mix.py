@@ -21,13 +21,13 @@ X=TL['cues']; W=[(w['text'].lower().strip('.,?!:'),w['start']+TL['vo_offset']) f
 MK=TL['marks']
 loop('street',0,D,.4,.1)
 for a_,b_,v_ in ((0.0,MK['catch1'],.8),(at('rolls')-.15,MK['catch2'],.9)): loop('roll',a_,b_,v_,.05)
-for a_,b_ in ((B(6),B(9)),(at('drops',B(9))-.6,MK['drop'])): loop('gears',a_,b_,.55)
+for a_,b_ in ((B(5),B(8)),(at('drops',B(8))-.6,MK['drop'])): loop('gears',a_,b_,.55)
 Wh=lambda k,v=.24:('ui-air-whoosh',B(k)-.1,v)
-one=[('catch',MK['catch1'],.7),('ui-air-whoosh',1.85,.35),('catch',MK['catch2'],1.0),Wh(2,.3),('ui-soft-impact',at('brakes',B(2)),.4),Wh(3,.35),('ui-clear-ping',at('arm',B(4)),.22),('strain',at('holding')-.3,.45),
- Wh(5,.25),('strain',B(5)+1.5,.55),('ui-soft-impact',at('order',B(5)),.35),Wh(6,.35),Wh(7,.3),('ui-soft-impact',at('notched')-.05,.4),('ui-clear-ping',at('locked'),.2),Wh(9,.25),('lever',B(9)+.14,.9),('drop',MK['drop'],1.2),('ui-clear-ping',at('pawl'),.24),
- Wh(11,.3),('ui-soft-impact',at('turn',B(11)),.4),Wh(12,.3),('strain',at('leans')-.9,1.0),Wh(13,.3),('lever',at('yanked')+.12,1.1),('clunk',MK['clunk'],1.3),Wh(15,.25),('strain',B(15)-.1,.5),('clunk',MK['clunk2'],.8),
- Wh(16,.35),('ui-soft-impact',at('order',B(16)),.35),Wh(17,.25),('pedal',B(17)+.25,1.0),Wh(18,.25),('pedal',B(18)+.45,.9),Wh(19,.25),('lever',at('shift',B(19))+.1,.9),('drop',MK['drop2'],1.0),
- Wh(20,.3),('ui-clear-ping',at('hold'),.24),('ui-soft-impact',at('backup'),.35),Wh(21,.3),('strain',MK['sit']-.3,1.0),Wh(22,.3),('ui-clear-ping',at('me',B(23)),.18)]
+one=[('catch',MK['catch1'],.7),('ui-air-whoosh',1.85,.35),('ui-air-whoosh',at('hanging')-.18,.35),('strain',at('hanging')+.1,.6),('ui-clear-ping',at('arm'),.24),Wh(1,.3),('ui-soft-impact',at('feel'),.35),Wh(2,.3),('catch',MK['catch2'],1.0),Wh(3,.3),('strain',B(3)+.3,.5),
+ ('ui-soft-impact',at('order',B(3)),.35),('ui-air-whoosh',B(4)+1.2,.4),Wh(5,.35),Wh(6,.3),('ui-soft-impact',at('notched')-.05,.4),('ui-clear-ping',at('locked'),.2),Wh(8,.25),('lever',B(8)+.14,.9),('drop',MK['drop'],1.2),('ui-clear-ping',at('pawl'),.24),
+ Wh(10,.3),('ui-soft-impact',at('turn',B(10)),.4),Wh(11,.3),('strain',at('leans')-.9,1.0),Wh(12,.3),('lever',at('yanked')+.12,1.1),('clunk',MK['clunk'],1.3),Wh(14,.25),('strain',B(14)-.1,.5),('clunk',MK['clunk2'],.8),
+ Wh(15,.35),('ui-soft-impact',at('order',B(15)),.35),Wh(16,.25),('pedal',B(16)+.25,1.0),Wh(17,.25),('pedal',B(17)+.45,.9),Wh(18,.25),('lever',at('shift',B(18))+.1,.9),('drop',MK['drop2'],1.0),
+ Wh(19,.3),('ui-clear-ping',at('hold'),.24),('ui-soft-impact',at('backup'),.35),Wh(20,.3),('strain',MK['sit']-.3,1.0),Wh(21,.3),('pedal',at('brake',B(21))+.15,.8),Wh(22,.3),('ui-clear-ping',at('me',B(23)),.18)]
 for n,t,k in one: put(bus,g(n),max(0,t),k)
 p=g('pad-bed'); p=p*10**((rms(v)-22-rms(p))/20); i=0.
 while i<D: put(pad,p,i,1); i+=len(p)/SR-1
