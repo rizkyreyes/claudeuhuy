@@ -435,33 +435,43 @@ def windows(obj, wins):
     _windows(obj, [tuple(q) for q in M_])
 
 assert len(S_) == 25, len(S_)
-C2 = 2.0; XC, XD = 300.0, 400.0
-T_COVER, T_SHUT, T_TUBE, T_HANDLE, T_NARROW, T_PULLS, T_RISES, T_COVERS = K("covers", 1), K("shuts", 1), K("tube", 9), K("handle", 9), K("narrow", 10), K("pulls", 10), K("rises", 12), K("covers", 12)
-T_SPIKE, T_YANK, T_DISC, T_LEVER, T_LOSE, T_SPLASH, T_SOAK, T_CHECK = K("spikes", 13), K("yanks", 13), K("rubbery", 13), K("lever", 13), K("loses", 13), K("splash", 17), K("soak", 21), K("check", 22)
-CUTS_ = mkcuts([C2, S_[1], S_[2], S_[4], S_[6], S_[7], S_[9], S_[10], S_[11], S_[13], S_[14], S_[15], S_[16], S_[17], S_[18], S_[21], S_[22], S_[23]])
-WP = [(0, C2), (S_[23], DUR)]; WF = [(C2, S_[2]), (S_[4], S_[7]), (S_[16], S_[18])]; WH = [(S_[2], S_[4])]; WX = WP + WF + WH; WCUT = [(S_[7], S_[16])]; WCAN = [(S_[18], S_[22])]; WD = [(S_[22], S_[23])]; WNH = [(C2, S_[2]), (S_[11], S_[13]), (S_[17], S_[18])]; WNF = [(S_[4], S_[7]), (S_[16], S_[17])]; WTIP = [(S_[7], S_[10]), (S_[11], S_[13])]
-MARKS = {"shut": T_SHUT, "click": S_[14], "splash": T_SPLASH + .25, "check": T_CHECK}
+C2 = 2.0; C4 = 3.75; XC, XD = 300.0, 400.0; TE = K("even", 18) - .05; TD = K("hello", 22) - .12
+T_SHUT, T_TUBE, T_HANDLE, T_NARROW, T_PULLS, T_RISES, T_COVERS = S_[3] - .60, K("tube", 10), K("handle", 10), K("narrow", 11), K("pulls", 11), K("rises", 13), K("covers", 13)
+T_SPIKE, T_YANK, T_DISC, T_LEVER, T_LOSE, T_SPLASH, T_SOAK, T_CHECK = K("spikes", 14), K("yanks", 14), K("rubbery", 14), K("lever", 14), K("loses", 14), K("splash", 18), K("soak", 22), K("check", 22)
+CUTS_ = mkcuts([C2, C4, S_[1], S_[2], S_[3], S_[4], S_[5], S_[7], S_[8], S_[10], S_[11], S_[12], S_[14], S_[15], S_[16], S_[17], S_[18], TE, S_[19], S_[22], TD, S_[23]])
+WP = []; WF = [(0, S_[5]), (S_[17], S_[19]), (S_[23], DUR)]; WH = [(S_[5], S_[8])]; WX = WF + WH; WCUT = [(S_[8], S_[17])]; WCAN = [(S_[19], TD)]; WD = [(TD, S_[23])]; WNH = [(S_[2], S_[3]), (S_[12], S_[14]), (S_[18], TE)]; WNF = [(0, S_[2]), (S_[3], S_[5]), (S_[17], S_[18]), (TE, S_[19]), (S_[23], DUR)]; WTIP = [(S_[8], S_[11]), (S_[12], S_[14])]; WHND = [(0, S_[2]), (S_[23], DUR)]
+PR = [.85, 1.62, C4 + .75, C4 + 1.55, C4 + 2.35]; PE = S_[24] + .62     # squeezes that only click; PE holds to the end = frame 1
+MARKS = {"shut": T_SHUT, "click": S_[15], "splash": T_SPLASH + .25, "check": T_CHECK, "press": [round(q, 3) for q in PR if q < S_[1]] + [round(PE, 3)]}
 def sq(t):
-    if t < C2 or t >= S_[18]: return 0.0
-    if S_[2] <= t < S_[4]: return 1 - ease((t - S_[3] - .1) / .5)
+    if t < S_[1]:
+        for q in PR:
+            if q - .62 <= t < q: return 1 - .62 * (ease((t - q + .62) / .24) - ease((t - q + .32) / .30))
+        return 1.0
+    if t >= S_[23]: return .38 + .62 * ease((t - PE + .30) / .30)
+    if t >= S_[19]: return 0.0
+    if S_[5] <= t < S_[8]: return 1 - ease((t - S_[6] - .1) / .5)
     return 1.0
 def trip(t):
-    if t < C2: return 0.0
-    if t < S_[4]: return ease((t - T_SHUT) / .10)
+    if t < S_[1]:
+        for q in PR:
+            if q - .62 <= t < q: return 1 - ease((t - q + .52) / .15)
+        return max([ease((t - q) / .08) for q in PR if q <= t] + [0.0]) if t >= PR[0] else 1.0
+    if t < S_[2]: return 1.0
+    if t < S_[3]: return ease((t - T_SHUT) / .10)
     if t < T_LOSE: return 0.0
-    if t < S_[16]: return .30 * ease((t - T_LOSE) / .7) + .70 * ease((t - S_[14] - .02) / .10)
-    if t < S_[18]: return ease((t - T_SPLASH - .25) / .10)
+    if t < S_[17]: return .30 * ease((t - T_LOSE) / .7) + .70 * ease((t - S_[15] - .02) / .10)
+    if t < S_[19]: return ease((t - T_SPLASH - .25) / .10)
+    if t >= S_[23]: return ease((t - PE) / .08)
     return 0.0
 ZA = lambda t: 8.6 - 1.4 * trip(t); ZB = lambda t: lerp(5.2, 8.6, sq(t)); H8 = lambda t: ZA(t) + (ZB(t) - ZA(t)) * .324; lift = lambda t: max(0.0, H8(t) - 7.72); fl = lambda t: clamp01(lift(t) / .45)
 def lev(t):
     """fuel height in the filler neck; the hole sits near z 1.6"""
-    if t < S_[2]: return lerp(-6.5, 2.35, ease((t - S_[1] + .2) / (T_SHUT - S_[1] + .15)) if t > S_[1] - .2 else 0)
-    if t < S_[7]: return -40.0
-    if t < S_[16]: return lerp(-6.5, 2.35, ease((t - T_RISES + .3) / (T_COVERS - T_RISES + .8)))
+    if S_[2] <= t < S_[3]: return lerp(-9.0, 2.35, ease((t - S_[2] + .2) / (T_SHUT - S_[2] + .30)))
+    if S_[12] <= t < S_[17]: return lerp(-6.5, 2.35, ease((t - T_RISES + .3) / (T_COVERS - T_RISES + .8)))
     return -40.0
-tnk = lambda t: lerp(.22, .74, clamp01((t - S_[4]) / (S_[7] - S_[4]))) if t < S_[7] else .48
+tnk = lambda t: .97 if t < S_[2] or t >= S_[23] else lerp(.30, .80, clamp01((t - S_[3]) / (S_[5] - S_[3]))) if t < S_[5] else .48
 cov = lambda t: ease((lev(t) - 1.0) / .6); air = lambda t: (1 - cov(t)) * fl(t)
-suck = lambda t: ease((t - T_SPIKE) / .35) if S_[13] <= t < S_[16] else 0.0; yank = lambda t: ease((t - T_YANK - .05) / .16) if S_[13] <= t < S_[16] else 0.0
+suck = lambda t: ease((t - T_SPIKE) / .35) if S_[14] <= t < S_[17] else 0.0; yank = lambda t: ease((t - T_YANK - .05) / .16) if S_[14] <= t < S_[17] else 0.0
 # ---------- materials ----------
 M_YEL = plastic("Nozzle cover", (.78, .40, .015), .36, 0, .10); M_BLK = plastic("Black rubber", (.012, .013, .015), .55, 0, .25); M_CUTY, _b = mat("Cut metal", (.62, .64, .66), .42, .35); noise_bump(M_CUTY, 5.0, .06)
 def scratched(name, rgb, ro=.28):
@@ -638,6 +648,25 @@ def sky(stops, strength=.9):
 def haze(name, dims, dens, wins, aniso=.35):
     if "--no-volume" in ARGS: return
     V_ = box(name, *dims, None); mv = bpy.data.materials.new(name); mv.use_nodes = True; mv.node_tree.nodes.clear(); g = G(mv.node_tree); vs_ = g.N.new("ShaderNodeVolumeScatter"); vs_.inputs["Density"].default_value = dens; vs_.inputs["Anisotropy"].default_value = aniso; o_ = g.N.new("ShaderNodeOutputMaterial"); g.L(vs_.outputs[0], o_.inputs["Volume"]); V_.data.materials.append(mv); V_.visible_shadow = False; windows(V_, wins)
+def mist(name, dims, dens, wins, vel=(0, 0, -.6), scale=.5, rgb=(.75, .88, 1.0), emis=.25, amount=None, edge=.25):
+    """drifting mist in a box: noise volume that moves with vel, fades towards the box faces, amount(t) scales it"""
+    if "--no-volume" in ARGS: return
+    V_ = box(name, *dims, None); mv = bpy.data.materials.new(name); mv.use_nodes = True; mv.node_tree.nodes.clear(); g = G(mv.node_tree); tc = g.N.new("ShaderNodeTexCoord"); x_ = g.N.new("ShaderNodeSeparateXYZ"); g.L(tc.outputs["Object"], x_.inputs[0]); X = [x_.outputs[i] for i in range(3)]
+    p = g.xyz(*[g.sub(X[i], g.val(lambda t, i=i: vel[i] * t)) for i in range(3)]); n_ = g.smooth(g.noise(p, scale, 4.0, .6), .46, .72); f = n_
+    for i in range(3): a, b = dims[2 * i], dims[2 * i + 1]; e = (b - a) * edge; f = g.mul(f, g.smooth(X[i], a, a + e), g.smooth(X[i], b - e, b, 1.0, 0.0))
+    f = g.mul(f, dens) if amount is None else g.mul(f, dens, g.val(amount)); vs_ = g.N.new("ShaderNodeVolumeScatter"); vs_.inputs["Color"].default_value = (*rgb, 1); vs_.inputs["Anisotropy"].default_value = .2; g.L(f, vs_.inputs["Density"]); em = g.N.new("ShaderNodeEmission"); em.inputs["Color"].default_value = (*rgb, 1); g.L(g.mul(f, emis), em.inputs["Strength"])
+    ad = g.N.new("ShaderNodeAddShader"); g.L(vs_.outputs[0], ad.inputs[0]); g.L(em.outputs[0], ad.inputs[1]); o_ = g.N.new("ShaderNodeOutputMaterial"); g.L(ad.outputs[0], o_.inputs["Volume"]); V_.data.materials.append(mv); V_.visible_shadow = False; windows(V_, wins); return V_
+def loftz(name, secs, m_, n=64, cut=None, ox=None):
+    """rounded-square body from sections (z, half x, half y, exponent); ox(z) shifts a section along x"""
+    bm = bmesh.new(); rows = []
+    for z, hx, hy, e in secs: rows.append([bm.verts.new(((ox(z) if ox else 0) + hx * math.copysign(abs(math.cos(a)) ** (2 / e), math.cos(a)), hy * math.copysign(abs(math.sin(a)) ** (2 / e), math.sin(a)), z)) for a in (2 * math.pi * k / n for k in range(n))])
+    for A, B in zip(rows[:-1], rows[1:]):
+        for k in range(n): bm.faces.new((A[k], A[(k + 1) % n], B[(k + 1) % n], B[k]))
+    bm.faces.new(rows[0][::-1]); bm.faces.new(rows[-1]); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); o = mesh_obj(name, bm, [m_] + ([cut] if cut else []))
+    for p in o.data.polygons: p.use_smooth = True
+    try: o.data.set_sharp_from_angle(angle=math.radians(40))
+    except Exception: pass
+    return o
 # =====================================================================================================
 # nozzle: the same parts whole (outside) and halved (cutaway)
 # =====================================================================================================
@@ -645,7 +674,7 @@ SPT = bez([(-1, 0, 10.6), (-5, 0, 10.5), (-9, 0, 8.7), (-12.5, 0, 5.5), (-16, 0,
 def onp(P, u): i = min(len(P) - 2, int(u * (len(P) - 1))); return P[i].lerp(P[i + 1], u * (len(P) - 1) - i)
 def nrm(P, u): T_ = (onp(P, min(1, u + .01)) - onp(P, max(0, u - .01))).normalized(); return T_.cross(Vector((0, 1, 0))).normalized(), T_
 NH, TH_ = nrm(SPT, UH); PH = onp(SPT, UH) + NH * 1.05; TIP = SPT[-1]
-E_N = empty("Nozzle rig"); inx = lambda t: (0, -9 * (1 - ease((t - S_[23]) / .9)), 7 * (1 - ease((t - S_[23]) / .9))) if t >= S_[23] else (0, 0, 0); bake_loc(E_N, inx)
+E_N = empty("Nozzle rig"); inx = lambda t: tuple(TH_ * (-4.2 * ease((t - S_[23] - .1) / .55) * (1 - ease((t - S_[24] + .35) / .6)))) if t >= S_[23] else (0, 0, 0); bake_loc(E_N, inx)
 BODY = [(-1.6, 9.3), (-1.6, 11.9), (-.6, 12.9), (1.6, 13.4), (2.2, 15.0), (3.0, 15.7), (5.8, 15.7), (6.6, 15.0), (7.0, 14.0), (10, 13.9), (13, 13.7), (17.4, 13.4), (17.4, 10.6), (14, 9.5), (10.2, 9.2), (6, 9.2), (2, 9.0)]
 def idx(o, k, mats):
     o.data.materials.clear()
@@ -672,17 +701,23 @@ SP = sweep("Spout", SPT, 1.05, .90, M_ALU); SP.data.materials.append(M_HOLE); ho
 HS = sweep("Spout half", SPT, 1.05, .90, M_ALU, M_CUTY, halfy=True); holed(HS); windows(HS, WCUT)
 o = sweep("Hole tube", [PH - NH * .02, PH - NH * .55], .20, .15, M_HOLE); adopt(E_N, o); windows(o, WX)
 o = curve_obj("Hole rim", [PH + (TH_ * math.cos(a) + Vector((0, 1, 0)) * math.sin(a)) * .26 for a in (2 * math.pi * k / 32 for k in range(32))], .035, M_ALU, True); adopt(E_N, o); windows(o, WX + WCUT)
-M_RGL = emat("Hole ring", (.22, .80, 1.0), 1.0)[0]; glow_by(M_RGL, lambda t: seg_on(t, .35, C2, .4) * .9 + seg_on(t, S_[8], S_[9], .3) + seg_on(t, S_[11], T_RISES, .3), (.25, .82, 1.0), 3.0); o = no_diffuse(curve_obj("Hole ring", [PH + NH * .06 + (TH_ * math.cos(a) + Vector((0, 1, 0)) * math.sin(a)) * .46 for a in (2 * math.pi * k / 48 for k in range(48))], .035, M_RGL, True)); windows(o, [(.3, C2), (S_[8], S_[9]), (S_[11], S_[12])])
+M_RGL = emat("Hole ring", (.22, .80, 1.0), 1.0)[0]; glow_by(M_RGL, lambda t: seg_on(t, S_[7] + .3, S_[8], .4) * .9 + seg_on(t, S_[9], S_[10], .3) + seg_on(t, S_[12], T_RISES, .3), (.25, .82, 1.0), 3.0); o = no_diffuse(curve_obj("Hole ring", [PH + NH * .06 + (TH_ * math.cos(a) + Vector((0, 1, 0)) * math.sin(a)) * .46 for a in (2 * math.pi * k / 48 for k in range(48))], .035, M_RGL, True)); windows(o, [(S_[7] + .25, S_[8]), (S_[9], S_[10]), (S_[12], S_[13])])
 o = cyl("Spout collar", 1.55, 1.4, (-1.9, 0, 10.6), M_BLK, 48, None, "X"); bevel_mod(o, .15, 2); adopt(E_N, o); windows(o, WX); o = sweep("Collar half", [(-1.2, 0, 10.6), (-2.6, 0, 10.6)], 1.55, 1.05, M_BLK, M_CUTY, halfy=True); windows(o, WCUT)
 for k in range(9): o = curve_obj("Spout spring", [(-2.8 - .16 * k + .16 * a / 6.28, 1.17 * math.cos(a), 10.6 + 1.17 * math.sin(a)) for a in (2 * math.pi * j / 24 for j in range(25))], .055, M_STL); adopt(E_N, o); windows(o, WX)
 # guard, hose, lever, plunger, stem
 G_ = bez([(1.2, 0, 9.0), (1.0, 0, 6.4), (2.4, 0, 4.1), (8, 0, 3.4), (14, 0, 3.9), (17.6, 0, 6.6), (17.0, 0, 10.0)], 60); o = curve_obj("Guard", G_, .42, M_BLK); adopt(E_N, o); windows(o, WX + WCUT)
 HSE = bez([(17.0, 0, 12.0), (21, 0, 12.3), (27, .5, 11.5), (34, 2, 6), (40, 5, -6), (44, 8, -24)], 60); o = sweep("Swivel", [(17.0, 0, 12.0), (19.6, 0, 12.1)], 1.45, 0, M_STL); adopt(E_N, o); windows(o, WX + WCUT); o = sweep("Hose", HSE, 1.15, 0, M_BLK); adopt(E_N, o); windows(o, WX + WCUT)
 E_L = empty("Lever rig"); adopt(E_N, E_L); bake_loc(E_L, lambda t: (4.4, 0, ZA(t))); bake_rot(E_L, lambda t: (0, -math.atan2(ZB(t) - ZA(t), 11.1), 0))
-bm = bmesh.new(); add_box(bm, -.5, 11.4, -.62, .62, -.42, -.10); o = mesh_obj("Lever", bm, M_ALU); bevel_mod(o, .12, 3); adopt(E_L, o); windows(o, WX + WCUT); o = cyl("Lever pivot", .34, 1.7, (0, 0, -.25), M_STL, 32, None, "Y"); adopt(E_L, o); windows(o, WX + WCUT); o = curve_obj("Pivot mark", [(.62 * math.cos(a), -.9, -.25 + .62 * math.sin(a)) for a in (2 * math.pi * k / 40 for k in range(40))], .05, M_RD, True); no_diffuse(o); adopt(E_L, o); windows(o, [(T_LEVER - .1, S_[14])])
+bm = bmesh.new(); add_box(bm, -.5, 11.4, -.62, .62, -.42, -.10); o = mesh_obj("Lever", bm, M_ALU); bevel_mod(o, .12, 3); adopt(E_L, o); windows(o, WX + WCUT); o = cyl("Lever pivot", .34, 1.7, (0, 0, -.25), M_STL, 32, None, "Y"); adopt(E_L, o); windows(o, WX + WCUT); o = curve_obj("Pivot mark", [(.62 * math.cos(a), -.9, -.25 + .62 * math.sin(a)) for a in (2 * math.pi * k / 40 for k in range(40))], .05, M_RD, True); no_diffuse(o); adopt(E_L, o); windows(o, [(T_LEVER - .1, S_[15])])
 E_P = empty("Plunger rig"); adopt(E_N, E_P); bake_loc(E_P, lambda t: (4.4, 0, ZA(t) - 8.6)); o = cyl("Plunger", .24, 4.6, (0, 0, 10.7), M_STL, 32); adopt(E_P, o); windows(o, WCUT); o = cyl("Plunger notch", .16, .34, (0, 0, 13.12), M_BRS, 32); adopt(E_P, o); windows(o, WCUT); o = cyl("Plunger tip", .24, 1.0, (0, 0, 8.75), M_STL, 32); adopt(E_P, o); windows(o, WX)
 E_V = empty("Valve rig"); bake_loc(E_V, lambda t: (8, 0, lift(t))); q = [cyl("Poppet", 1.02, .30, (0, 0, 12.05), M_BRS, 48), cyl("Poppet seal", .92, .16, (0, 0, 11.86), M_DISC, 48), cyl("Stem", .17, 4.5, (0, 0, 9.85), M_STL, 24)]; adopt(E_V, *q); [windows(o, WCUT) for o in q]; o = cyl("Stem tip", .17, 1.7, (0, 0, 8.55), M_STL, 24); E_V2 = empty("Stem rig"); adopt(E_N, E_V2); bake_loc(E_V2, lambda t: (8, 0, lift(t))); adopt(E_V2, o); windows(o, WX)
 SG = curve_obj("Valve spring", [(.62 * math.cos(a), .62 * math.sin(a), a / (2 * math.pi) / 4.5) for a in (2 * math.pi * 4.5 * k / 140 for k in range(141))], .07, M_STL); SG.location = (8, 0, 0); bake_loc(SG, lambda t: (8, 0, 12.2 + lift(t))); bake_scale(SG, lambda t: (1, 1, 1.05 - lift(t))); windows(SG, WCUT)
+# gloved hand on the lever: four fingers move with it, the palm sits behind the grip
+M_GLV, _b = mat("Work glove", (.36, .17, .055), .72); noise_bump(M_GLV, 5.0, .35); M_GLD, _b = mat("Glove back", (.10, .085, .075), .85); noise_bump(M_GLD, 14.0, .4)
+def ell(n_, loc, s_, m_): o = sphere(n_, 1.0, m_, loc, sub=4); o.scale = s_; smooth(o); return o
+for k in range(4):
+    x = 6.4 + 1.42 * k; r_ = (.66, .70, .69, .60)[k]; P_ = bez([(x + .2, 3.0, 4.6), (x + .1, 3.3, 1.4), (x, 2.5, -.7), (x - .05, .7, -1.55), (x - .1, -1.1, -1.45), (x - .1, -2.05, -.45), (x - .1, -2.1, .25)], 48); o = sweep("Finger", P_, lambda u, r_=r_: r_ * (1.0 + .06 * math.cos(u * 21)) * (1 - .10 * u), 0, M_GLV, seg=20); tp = ell("Finger tip", tuple(P_[-1]), (r_ * .9, r_ * .9, r_ * .95), M_GLV); adopt(E_L, o, tp); [windows(q, WHND) for q in (o, tp)]
+for o in (ell("Palm", (13.2, 3.9, 11.4), (3.3, 1.5, 3.2), M_GLD), sweep("Thumb", bez([(15.2, 3.2, 13.2), (13.2, 2.2, 14.7), (11.4, .3, 15.05), (10.2, -1.2, 14.85)], 30), lambda u: .86 - .12 * u, 0, M_GLV, seg=20), ell("Thumb tip", (10.2, -1.2, 14.85), (.76, .76, .74), M_GLV), sweep("Sleeve", bez([(14.6, 4.4, 12.0), (18, 6.5, 14), (24, 11, 17), (34, 18, 21)], 30), lambda u: 2.1 + 1.6 * ease(u * 2.2) , 0, M_GLD, seg=32)): adopt(E_N, o); windows(o, WHND)
 # diaphragm: a rubber disc that domes up; the pin under it holds two balls in the plunger notch
 bm = bmesh.new(); bmesh.ops.create_grid(bm, x_segments=40, y_segments=40, size=1.0)
 for v in bm.verts:
@@ -690,12 +725,12 @@ for v in bm.verts:
 DI = mesh_obj("Diaphragm", bm, M_DISC); smooth(DI); md = DI.modifiers.new("t", "SOLIDIFY"); md.thickness = .10; carve(DI, []); smooth(DI); bake_loc(DI, lambda t: (4.4, 0, 13.75)); bake_scale(DI, lambda t: (1, 1, -.10 + .75 * yank(t) + .06 * math.sin(t * 40) * suck(t) * (1 - yank(t)))); windows(DI, WCUT); half(DI, CTFR := idx(hidden(box("Front cutter 2", -60, 60, -30, -.02, -60, 60, M_DISC)), 0, [M_DISC]))
 o = cyl("Diaphragm cap", .42, .20, (0, 0, 0), M_BRS, 40); bake_loc(o, lambda t: (4.4, 0, 13.72 + .62 * yank(t))); windows(o, WCUT); o = cyl("Pin", .11, .80, (0, 0, 0), M_BRS, 24); bake_loc(o, lambda t: (4.4, 0, 13.30 + .62 * yank(t))); windows(o, WCUT)
 for sx in (-1, 1): o = sphere("Ball", .15, M_STL, sub=3); bake_loc(o, lambda t, sx=sx: (4.4 + sx * lerp(.30, .15, yank(t)), -.05, 13.10)); windows(o, WCUT)
-glow_by(M_DISC, lambda t: seg_on(t, T_DISC - .5, S_[14], .3) * .8, (1.0, .14, .04), 1.0); glow_by(M_BRS, lambda t: seg_on(t, S_[14], S_[14] + .8, .1) * .8, (1.0, .6, .2), 1.0)
+glow_by(M_DISC, lambda t: seg_on(t, T_DISC - .5, S_[15], .3) * .8, (1.0, .14, .04), 1.0); glow_by(M_BRS, lambda t: seg_on(t, S_[15], S_[15] + .8, .1) * .8, (1.0, .6, .2), 1.0)
 # thin air tube from the hole to the space above the disc, and the side port of the narrow spot
 AIRP = bez([PH - NH * .1, onp(SPT, UH - .03) + NH * .62] + [onp(SPT, u) + nrm(SPT, u)[0] * .66 for u in (.72, .55, .38, .22, .08)] + [(-1.0, 0, 9.98), (-.75, 0, 10.9), (-.45, 0, 12.0), (.5, 0, 12.75), (1.9, 0, 13.3), (2.7, 0, 14.75), (3.5, 0, 14.75)], 160)
-M_TUB, _b = mat("Air tube", (.10, .42, .55), .12, alpha=.42); coat(M_TUB, .8, .04); grow_ = lambda t: clamp01((t - T_TUBE + .1) / (T_HANDLE - T_TUBE + .35)); glow_by(M_TUB, lambda t: .10 + seg_on(t, S_[9], S_[11], .5) * .55 + .15 * suck(t), (.15, .75, 1.0), 1.0); o = sweep("Air tube", AIRP, .19, .13, M_TUB, seg=16); windows(o, WCUT)
-o = no_diffuse(curve_obj("Air tube light", AIRP, .06, M_CY)); bake_scalar(o.data, "bevel_factor_end", [max(.001, grow_(t)) for t in TS]); windows(o, [(S_[9], S_[10])])
-PORT = bez([(1.42, 0, 10.9), (1.42, 0, 12.1), (2.2, 0, 13.0), (3.0, 0, 14.35), (3.6, 0, 14.45)], 40); M_PRT, _b = mat("Port tube", (.6, .35, .05), .15, alpha=.45); glow_by(M_PRT, lambda t: .1 + seg_on(t, T_NARROW, S_[11], .4) * .6 + .9 * suck(t), (1.0, .50, .08), 1.0); o = sweep("Port tube", PORT, .17, .12, M_PRT, seg=16); windows(o, WCUT)
+M_TUB, _b = mat("Air tube", (.10, .42, .55), .12, alpha=.42); coat(M_TUB, .8, .04); grow_ = lambda t: clamp01((t - T_TUBE + .1) / (T_HANDLE - T_TUBE + .35)); glow_by(M_TUB, lambda t: .10 + seg_on(t, S_[10], S_[12], .5) * .55 + .15 * suck(t), (.15, .75, 1.0), 1.0); o = sweep("Air tube", AIRP, .19, .13, M_TUB, seg=16); windows(o, WCUT)
+o = no_diffuse(curve_obj("Air tube light", AIRP, .06, M_CY)); bake_scalar(o.data, "bevel_factor_end", [max(.001, grow_(t)) for t in TS]); windows(o, [(S_[10], S_[11])])
+PORT = bez([(1.42, 0, 10.9), (1.42, 0, 12.1), (2.2, 0, 13.0), (3.0, 0, 14.35), (3.6, 0, 14.45)], 40); M_PRT, _b = mat("Port tube", (.6, .35, .05), .15, alpha=.45); glow_by(M_PRT, lambda t: .1 + seg_on(t, T_NARROW, S_[12], .4) * .6 + .9 * suck(t), (1.0, .50, .08), 1.0); o = sweep("Port tube", PORT, .17, .12, M_PRT, seg=16); windows(o, WCUT)
 # ---------- fuel ----------
 PHF = integ(lambda t: 26 * fl(t)); FAM = lambda t: fl(t); M_FL = fluid("Fuel moving", (1.0, .48, .06), PHF, .42, amount=FAM); M_FS = fluid("Fuel still", (1.0, .48, .06), PHF, .42)
 o = sweep("Fuel in", [(17.3 - .25 * k, 0, 12.2) for k in range(35)], .83, 0, M_FS, halfy=True); windows(o, WCUT); o = lathe("Fuel chamber", [(0, 11.62), (1.22, 11.62), (1.22, 13.2), (0, 13.2)], M_FS, 48); o.location = (8, 0, 0); half(o, CTFR); windows(o, WCUT)
@@ -709,7 +744,7 @@ BEAD = src(sphere("Bead src", 1.0, M_FUEL, sub=2)); AIRB = src(sphere("Air src",
 pathflow("Fuel beads", OUT, 130, integ(lambda t: 26 * fl(t) / LT), BEAD, .085, lambda u: .55 if u != .5 else .5, FAM, WCUT)
 pathflow("Fuel beads in", [(17.3 - .25 * k, 0, 12.2) for k in range(38)], 34, integ(lambda t: 26 * fl(t) / 9.3), BEAD, .085, .6, None, WCUT)
 AFL = integ(lambda t: .42 * air(t)); pathflow("Air beads", AIRP, 60, AFL, AIRB, .105, .02, lambda t: clamp01(air(t) * 1.4), WCUT); OUTA = bez([PH + NH * 5 + TH_ * 2.0, PH + NH * 2.4 + TH_ * .5, PH + NH * .6, PH - NH * .2], 30)
-pathflow("Air in", OUTA, 26, integ(lambda t: .9 * air(t)), AIRB, .10, lambda u: 2.6 * (1 - u) ** 1.2, lambda t: clamp01(air(t) * 1.4) * (1 if t < S_[11] else 0), [(S_[8], S_[9] + 1.2)]); pathflow("Air in neck", bez([PH - TH_ * 7.5 + NH * .55, PH - TH_ * 4 + NH * .6, PH - TH_ * 1.2 + NH * .75, PH - NH * .1], 30), 30, integ(lambda t: .7 * air(t)), AIRB, .10, lambda u: .8 * (1 - u), lambda t: clamp01(air(t) * 1.4), [(S_[11], S_[13])])
+pathflow("Air in", OUTA, 26, integ(lambda t: .9 * air(t)), AIRB, .10, lambda u: 2.6 * (1 - u) ** 1.2, lambda t: clamp01(air(t) * 1.4) * (1 if t < S_[12] else 0), [(S_[9], S_[10] + 1.2)]); pathflow("Air in neck", bez([PH - TH_ * 7.5 + NH * .55, PH - TH_ * 4 + NH * .6, PH - TH_ * 1.2 + NH * .75, PH - NH * .1], 30), 30, integ(lambda t: .7 * air(t)), AIRB, .10, lambda u: .8 * (1 - u), lambda t: clamp01(air(t) * 1.4), [(S_[12], S_[14])])
 pathflow("Port beads", PORT[::-1], 14, integ(lambda t: .8 * fl(t) + 1.6 * suck(t)), AIRB, .075, .02, lambda t: max(air(t), suck(t) * .9), WCUT)
 # stream out of the spout, filler neck, tank
 STR = bez([TIP - TH_ * .3, TIP + TH_ * 2.0 + Vector((0, 0, -.3)), TIP + TH_ * 5.0 + Vector((0, 0, -1.4)), TIP + TH_ * 8.0 + Vector((0, 0, -3.0))], 40); PST = integ(lambda t: 34 * fl(t)); M_ST = fluid("Stream", (1.0, .50, .07), PST, .62, gain=.5, scale=(.35, 4), amount=FAM); o = sweep("Stream", STR, lambda u: .82 - .18 * u + .05 * math.sin(u * 19), 0, M_ST); windows(o, WF + WTIP)
@@ -717,13 +752,13 @@ def under(m_, lv):
     """hide the part of a liquid above the level lv(t)"""
     g = G(m_.node_tree); b = bsdf_of(m_); ge = g.N.new("ShaderNodeNewGeometry"); x_ = g.N.new("ShaderNodeSeparateXYZ"); g.L(ge.outputs["Position"], x_.inputs[0]); k = g.m("LESS_THAN", x_.outputs[2], g.val(lv)); lk = b.inputs["Alpha"].links; a0 = lk[0].from_socket if lk else b.inputs["Alpha"].default_value; g.L(g.mul(a0, k), b.inputs["Alpha"])
     lk = b.inputs["Emission Strength"].links; e0 = lk[0].from_socket if lk else b.inputs["Emission Strength"].default_value; g.L(g.mul(e0, k), b.inputs["Emission Strength"]); return m_
-NCK = bez([(-10.3, 0, 7.6), (-13.4, 0, 4.6), (-18.8, 0, -.8), (-25, 0, -7.0), (-33, 0, -12.5), (-42, 0, -15.0)], 80); WN = WF + [(S_[11], S_[13])]
+NCK = bez([(-10.3, 0, 7.6), (-13.4, 0, 4.6), (-18.8, 0, -.8), (-25, 0, -7.0), (-33, 0, -12.5), (-42, 0, -15.0)], 80); WN = WF + [(S_[12], S_[14])]
 M_GLC, _b = emat("Glass cut", (.45, .75, .95), .55); o = sweep("Neck glass", NCK, 2.45, 2.25, M_GLS); windows(o, WNF); o = sweep("Neck glass half", NCK, 2.45, 2.25, M_GLS, M_GLC, halfy=True); windows(o, WNH); o = curve_obj("Neck rim", [NCK[0] + (nrm(NCK, 0)[0] * math.cos(a) + Vector((0, 1, 0)) * math.sin(a)) * 2.42 for a in (2 * math.pi * k / 64 for k in range(64))], .24, M_BLK, True); windows(o, WF)
-M_NF = under(fluid("Neck fuel", (1.0, .47, .05), lambda t: 1.5 * t, .50, gain=.25, scale=(.25, 2.0)), lev); o = sweep("Neck fuel half", NCK, 2.18, 0, M_NF, halfy=True); windows(o, [(S_[1], S_[2]), (S_[11], S_[13])])
-o = pathflow("Splash beads", bez([TIP + TH_ * 6 + Vector((0, 0, -3.5)), TIP + TH_ * 4 + NH * .5, PH + NH * .8 + TH_ * .8, PH + NH * .1], 30), 46, lambda t: .98 * ease((t - T_SPLASH + .10) / .42), BEAD, .17, lambda u: 2.0 - 1.4 * u, lambda t: 1.0 if t > T_SPLASH - .1 else 0.0, [(S_[17], S_[18])])
+M_NF = under(fluid("Neck fuel", (1.0, .47, .05), lambda t: 1.5 * t, .50, gain=.25, scale=(.25, 2.0)), lev); o = sweep("Neck fuel half", NCK, 2.18, 0, M_NF, halfy=True); windows(o, [(S_[2], S_[3]), (S_[12], S_[14])])
+o = pathflow("Splash beads", bez([TIP + TH_ * 6 + Vector((0, 0, -3.5)), TIP + TH_ * 4 + NH * .5, PH + NH * .8 + TH_ * .8, PH + NH * .1], 30), 46, lambda t: .98 * ease((t - T_SPLASH + .10) / .42), BEAD, .17, lambda u: 2.0 - 1.4 * u, lambda t: 1.0 if t > T_SPLASH - .1 else 0.0, [(S_[18], S_[19])])
 TK = (-70, -36, -11, 11, -27, -11.5); o = box("Tank", *TK, M_GLS); bevel_mod(o, 2.4, 6); smooth(o); windows(o, WF); o = curve_obj("Tank edge", [(x, y, -11.4) for x, y in [(-68, -10.8), (-38, -10.8), (-36.2, -9), (-36.2, 9), (-38, 10.8), (-68, 10.8), (-69.8, 9), (-69.8, -9)]], .12, M_CY, True); no_diffuse(o); windows(o, WF)
 M_TF = fluid("Tank fuel", (1.0, .47, .05), lambda t: .8 * t, .55, gain=.0); bm = bmesh.new(); add_box(bm, -69.3, -36.7, -10.4, 10.4, 0, 1); o = mesh_obj("Tank fuel", bm, M_TF); bevel_mod(o, .02, 1); o.location.z = -26.5; bake_scale(o, lambda t: (1, 1, 14.4 * tnk(t))); windows(o, WF); pathflow("Pipe stream", bez([STR[-1], (-27, 0, -8.6), (-34, 0, -13.6), (-41, 0, -15.8), (-44, 0, -19)], 40), 60, integ(lambda t: 1.3 * fl(t)), BEAD, .22, 1.3, FAM, WF)
-CX, CZ = -26.0, 2.2; o = lathe("Small canister", [(0, -3.4), (2.7, -3.4), (3.0, -3.1), (3.0, 3.0), (2.7, 3.4), (.9, 3.5), (.9, 4.2), (0, 4.2)], M_BLK, 64); o.location = (CX, -1.5, CZ); windows(o, WF); o = curve_obj("Canister band", [(CX + 3.03 * math.cos(a), -1.5 + 3.03 * math.sin(a), CZ + 1.6) for a in (2 * math.pi * k / 64 for k in range(64))], .10, M_GO, True); no_diffuse(o); windows(o, [(S_[6], S_[7])]); o = curve_obj("Vapour hose", bez([(CX, -1.5, CZ + 4.0), (CX - 1, -1.5, CZ + 6.5), (CX - 8, -1.5, CZ + 5.5), (-42, -1.5, -4), (-46, 0, -11.5)], 60), .55, M_BLK); windows(o, WF)
+CX, CZ = -26.0, 2.2; o = lathe("Small canister", [(0, -3.4), (2.7, -3.4), (3.0, -3.1), (3.0, 3.0), (2.7, 3.4), (.9, 3.5), (.9, 4.2), (0, 4.2)], M_BLK, 64); o.location = (CX, -1.5, CZ); windows(o, WF); o = curve_obj("Canister band", [(CX + 3.03 * math.cos(a), -1.5 + 3.03 * math.sin(a), CZ + 1.6) for a in (2 * math.pi * k / 64 for k in range(64))], .10, M_GO, True); no_diffuse(o); windows(o, [(C2 + .45, C4), (S_[1], S_[2])]); o = curve_obj("Vapour hose", bez([(CX, -1.5, CZ + 4.0), (CX - 1, -1.5, CZ + 6.5), (CX - 8, -1.5, CZ + 5.5), (-42, -1.5, -4), (-46, 0, -11.5)], 60), .55, M_BLK); windows(o, WF)
 # the drop under the hole: hangs in frame 1, falls, forms again for the last frame
 DR = lathe("Drop", [(0, -.42), (.18, -.38), (.29, -.24), (.31, -.10), (.24, .08), (.11, .25), (.03, .38), (0, .40)], M_DROP, 32); T_F = [1.15, S_[24] + .15]
 def dz(t):
@@ -743,17 +778,17 @@ for x in (-150, 40, 170): o = box("Far pump", x, x + 44, 190, 220, -95, 60, M_WH
 o = box("Ground cut", -120, 120, -80, 120, -46, -45, M_WET); windows(o, WCUT)
 
 # ---------- C: the charcoal canister ----------
-CR, CH = 5.0, 12.0; wet = lambda t: -7.5 + 9.0 * ease((t - S_[21] - .5) / (S_[22] - S_[21] - .7)) if t >= S_[21] else -30
+CR, CH = 5.0, 12.0; wet = lambda t: -7.5 + 9.0 * ease((t - S_[22] - .5) / (TD - S_[22] - .7)) if t >= S_[22] else -30
 M_CHR, _b = mat("Charcoal", (.012, .011, .011), .75); noise_bump(M_CHR, 7.0, .8); g = G(M_CHR.node_tree); ge = g.N.new("ShaderNodeNewGeometry"); x_ = g.N.new("ShaderNodeSeparateXYZ"); g.L(ge.outputs["Position"], x_.inputs[0]); k_ = g.smooth(g.sub(g.val(wet), x_.outputs[2]), -.4, .3); g.L(g.add(g.mul(k_, -.68), .75), _b.inputs["Roughness"]); g.L(g.mixc(k_, (.075, .068, .064), (.030, .016, .006)), _b.inputs["Base Color"])
 sh = lathe("Canister shell", [(0, -CH / 2 - .5), (CR + .1, -CH / 2 - .5), (CR + .45, -CH / 2 - .1), (CR + .45, CH / 2 + .2), (CR + .1, CH / 2 + .6), (1.0, CH / 2 + .7), (1.0, CH / 2 + 2.2), (.7, CH / 2 + 2.2), (.7, CH / 2 + .3), (CR - .1, CH / 2 + .2), (CR, CH / 2), (CR, -CH / 2), (0, -CH / 2)], M_BLK, 96); sh.data.materials.append(M_CUTY); sh.location = (XC, 0, 0); half(sh, idx(hidden(box("Canister cutter", XC - 20, XC + 20, -20, 0, -30, 30, M_CUTY)), 1, [M_BLK, M_CUTY])); windows(sh, WCAN)
 R1 = random.Random(5); GP, GR, GS = [], [], []
 for i in range(1500):
     r_, a, z = (CR - .35) * math.sqrt(R1.random()), R1.uniform(0, math.pi), R1.uniform(-CH / 2 + .3, CH / 2 - 1.0); GP.append((XC + r_ * math.cos(a), r_ * math.sin(a) * (.35 if i % 2 else 1.0) + .15, z)); GR.append((R1.uniform(0, 6), R1.uniform(0, 6), R1.uniform(0, 6))); q = R1.uniform(.34, .62); GS.append((q, q * R1.uniform(.7, 1), q))
 o = instances("Charcoal bits", GP, src(sphere("Bit src", 1.0, M_CHR, sub=2, lump=.55, seed=3)), GR, GS); windows(o, WCAN)
-VPT = bez([(XC, -.2, 9.0), (XC, -.2, 7.0), (XC + .3, -.35, 4.2), (XC - .5, -.4, 1), (XC + .3, -.4, -2.6)], 40); VAP = src(sphere("Vapour src", 1.0, M_VAP, sub=2)); pathflow("Vapour", VPT, 90, integ(lambda t: .34), VAP, .10, lambda u: 0.1 if u < .3 else 2.6 if u < .8 else 4.4, lambda t: ease((t - S_[20]) / .4) * (1 - ease((t - S_[21]) / .3)), [(S_[20], S_[21] + .3)])
-o = pathflow("Vapour wait", VPT, 26, integ(lambda t: .2), VAP, .08, lambda u: 0.1 if u < .3 else 2.4 if u < .8 else 4.0, lambda t: 1.0, [(S_[18], S_[20])])
-M_CF = under(fluid("Canister fuel", (1.0, .45, .05), lambda t: 6 * t, .22, gain=.35, scale=(.3, 3)), wet); o = sweep("Canister fuel", [(XC, .0, -5.9 + .3 * k) for k in range(40)], CR - .1, 0, M_CF, halfy=True); windows(o, [(S_[21], S_[22])])
-M_CS = fluid("Canister stream", (1.0, .50, .07), lambda t: 30 * t, .6, gain=.5, scale=(.4, 4), amount=lambda t: ease((t - S_[21] - .15) / .25)); o = sweep("Canister stream", bez([(XC, -.1, 14), (XC, -.1, 8), (XC + .3, -.15, 3), (XC - .1, -.15, -5)], 40), lambda u: .55 + .08 * math.sin(u * 30), 0, M_CS); windows(o, [(S_[21], S_[22])])
+VPT = bez([(XC, -.2, 9.0), (XC, -.2, 7.0), (XC + .3, -.35, 4.2), (XC - .5, -.4, 1), (XC + .3, -.4, -2.6)], 40); VAP = src(sphere("Vapour src", 1.0, M_VAP, sub=2)); pathflow("Vapour", VPT, 90, integ(lambda t: .34), VAP, .10, lambda u: 0.1 if u < .3 else 2.6 if u < .8 else 4.4, lambda t: ease((t - S_[21]) / .4) * (1 - ease((t - S_[22]) / .3)), [(S_[21], S_[22] + .3)])
+o = pathflow("Vapour wait", VPT, 26, integ(lambda t: .2), VAP, .08, lambda u: 0.1 if u < .3 else 2.4 if u < .8 else 4.0, lambda t: 1.0, [(S_[19], S_[21])])
+M_CF = under(fluid("Canister fuel", (1.0, .45, .05), lambda t: 6 * t, .22, gain=.35, scale=(.3, 3)), wet); o = sweep("Canister fuel", [(XC, .0, -5.9 + .3 * k) for k in range(40)], CR - .1, 0, M_CF, halfy=True); windows(o, [(S_[22], TD)])
+M_CS = fluid("Canister stream", (1.0, .50, .07), lambda t: 30 * t, .6, gain=.5, scale=(.4, 4), amount=lambda t: ease((t - S_[22] - .15) / .25)); o = sweep("Canister stream", bez([(XC, -.1, 14), (XC, -.1, 8), (XC + .3, -.15, 3), (XC - .1, -.15, -5)], 40), lambda u: .55 + .08 * math.sin(u * 30), 0, M_CS); windows(o, [(S_[22], TD)])
 o = curve_obj("Canister hose", bez([(XC, 0, 7.8), (XC, 0, 12), (XC + 3, 2, 17), (XC + 12, 6, 20)], 40), 1.05, M_BLK); windows(o, WCAN); o = box("Canister floor", XC - 60, XC + 60, -40, 60, -8.2, -7, M_WET); windows(o, WCAN)
 # ---------- D: dashboard with the check engine light ----------
 M_DSH, _b = mat("Dash", (.010, .011, .013), .35); noise_bump(M_DSH, 30.0, .15); o = box("Dash panel", XD - 40, XD + 40, 2, 4, -40, 40, M_DSH); windows(o, WD); M_ENG = emat("Engine lamp", (1.0, .42, .03), 1.0)[0]; blink = lambda t: ease((t - T_CHECK + .28) / .06) * (.80 + .20 * math.cos((t - T_CHECK) * 11)); glow_by(M_ENG, lambda t: .03 + blink(t), (1.0, .40, .03), 9.0)
@@ -795,27 +830,31 @@ except Exception as e: print("[grade] skipped", e)
 cam_d = bpy.data.cameras.new("Cam"); cam = bpy.data.objects.new("Cam", cam_d); scene.collection.objects.link(cam); scene.camera = cam
 cam_d.clip_start = 0.01; cam_d.clip_end = 400; cam_d.sensor_fit = "AUTO"; cam_d.sensor_width = 36.0
 PV = Vector(PH); q_ = lambda v: tuple(v)
-FC, FT = (-10.6, -9.2, -4.4), (-14.55, 0, 2.55)
+FC, FT = (5.5, -43, 7.2), (11.0, 0, 9.4)
 SHOTS = [
-    (0.0, FC, FT, 50, "cut"), (C2 - .02, (-11.6, -8.0, -3.2), (-14.6, 0, 2.6), 50),
-    (C2, (-46, -68, 17), (.5, 0, 6.6), 50, "cut"), (S_[1] - .02, (-38, -68, 15), (.5, 0, 6.6), 50),
-    (S_[1], (-15.0, -21, 4.5), (-15.4, 0, 1.6), 50, "cut"), (S_[2] - .02, (-17.0, -17.5, 3.0), (-15.2, 0, 1.8), 50),
-    (S_[2], (34, -48, 24), (7.0, 0, 9.0), 50, "cut"), (S_[4] - .02, (12, -50, 14), (6.0, 0, 8.4), 50),
-    (S_[4], (-14, -168, 10), (-28, 0, -5), 50, "cut"), (S_[6] - .02, (-26, -146, 6), (-31, 0, -6), 50),
-    (S_[6], (-6, -30, 12), (-14, 0, 3), 40, "cut"), (S_[6] + 2.6, (-22, -27, 6), (-26, 0, 1.0), 40), (S_[7] - .02, (-46, -44, -4), (-48, 0, -14), 40),
-    (S_[7], (3, -92, 12), (1.5, 0, 7.6), 50, "cut"), (S_[8], (-3, -72, 10), (-1.5, 0, 7.4), 50), (S_[9] - .02, (-14, -17, 2.5), (-14.2, 0, 2.6), 50),
-    (S_[9], (-14, -19, 3.5), (-13.6, 0, 3.6), 50, "cut"), (S_[9] + 1.6, (-7, -24, 9.5), (-6.0, 0, 9.0), 50), (S_[10] - .02, (2.6, -21, 12.6), (2.4, 0, 12.0), 50),
-    (S_[10], (3.4, -17, 11.8), (2.0, 0, 11.6), 50, "cut"), (T_PULLS, (1.2, -14.0, 11.4), (1.4, 0, 11.5), 50), (S_[11] - .02, (-1.0, -28, 9.5), (-3.4, 0, 9.0), 50),
-    (S_[11], (-17, -19, 1.2), (-15.2, 0, 1.9), 50, "cut"), (S_[13] - .02, (-14.0, -16.5, 2.6), (-15.0, 0, 1.6), 50),
-    (S_[13], (5.6, -15.5, 14.4), (4.2, 0, 13.0), 50, "cut"), (T_DISC + .4, (4.8, -13.0, 13.8), (4.2, 0, 13.0), 50), (T_LEVER, (6.0, -22, 11.6), (5.2, 0, 10.6), 50), (S_[14] - .02, (6.0, -20, 11.0), (5.2, 0, 10.2), 50),
-    (S_[14], (9.6, -16, 12.4), (7.8, 0, 11.2), 50, "cut"), (S_[15] - .02, (9.4, -14.8, 12.2), (7.8, 0, 11.2), 50),
-    (S_[15], (7, -52, 12), (5.0, 0, 9.0), 50, "cut"), (S_[16] - .02, (1, -88, 11), (1.5, 0, 7.6), 50),
-    (S_[16], (-34, -150, 10), (-29, 0, -5), 50, "cut"), (S_[17] - .02, (-24, -118, 6), (-26, 0, -3.5), 50),
-    (S_[17], (-18.5, -19, 1.4), (-15.6, 0, 1.2), 50, "cut"), (S_[18] - .02, (-16.0, -16, 2.2), (-15.2, 0, 1.6), 50),
-    (S_[18], (XC + 9, -32, 9), (XC, 0, 1.4), 50, "cut"), (S_[20], (XC + 3, -27, 5), (XC, 0, 1.0), 50), (S_[21] - .02, (XC - 1, -23, 3.4), (XC, 0, .6), 50),
-    (S_[21], (XC - 6, -24, 4), (XC, 0, .2), 50, "cut"), (S_[22] - .02, (XC - 3, -19, 1.8), (XC, 0, -1.0), 50),
-    (S_[22], (XD + 8, -62, 5), (XD, 1.6, 0), 50, "cut"), (S_[23] - .02, (XD + 1, -33, 1), (XD, 1.6, 0), 50),
-    (S_[23], (-40, -72, 14), (.5, 0, 6.6), 50, "cut"), (S_[24] - .1, (-36, -56, 8), (-2, 0, 6.0), 50), (DUR, FC, FT, 50),
+    (0.0, FC, FT, 50, "cut"), (C2 - .02, (7.4, -37, 6.4), (11.2, 0, 9.2), 50),
+    (C2, (-20.0, -19.5, 5.6), (CX, -1.5, 2.6), 50, "cut"), (C4 - .02, (-22.4, -17.5, 4.4), (CX, -1.5, 2.6), 50),
+    (C4, (-9, -56, 15), (6.0, 0, 8.4), 50, "cut"), (S_[1] - .02, (-2, -46, 12), (8.0, 0, 8.8), 50),
+    (S_[1], (-31.0, -17.5, -1.0), (CX, -1.5, 2.4), 50, "cut"), (S_[2] - .02, (-29.4, -16.0, .2), (CX, -1.5, 2.5), 50),
+    (S_[2], (-10.0, -33, 9.0), (-12.0, 0, 4.2), 50, "cut"), (S_[3] - .02, (-16.4, -18.0, 3.2), (-15.2, 0, 1.8), 50),
+    (S_[3], (-24, -142, 12), (-46, 0, -11), 50, "cut"), (S_[4] - .02, (-36, -118, 4), (-50, 0, -14), 50),
+    (S_[4], (-4, -32, 13), (-12, 0, 5), 50, "cut"), (S_[5] - .02, (-9, -28, 9), (-13.5, 0, 4), 50),
+    (S_[5], (34, -48, 24), (7.0, 0, 9.0), 50, "cut"), (S_[7] - .02, (12, -50, 14), (6.0, 0, 8.4), 50),
+    (S_[7], (-7.0, -17.0, -3.4), (-13.6, 0, 3.4), 50, "cut"), (S_[8] - .02, (-10.8, -8.8, -4.2), (-14.55, 0, 2.55), 50),
+    (S_[8], (3, -92, 12), (1.5, 0, 7.6), 50, "cut"), (S_[9], (-3, -72, 10), (-1.5, 0, 7.4), 50), (S_[10] - .02, (-14, -17, 2.5), (-14.2, 0, 2.6), 50),
+    (S_[10], (-14, -19, 3.5), (-13.6, 0, 3.6), 50, "cut"), (S_[10] + 1.6, (-7, -24, 9.5), (-6.0, 0, 9.0), 50), (S_[11] - .02, (2.6, -21, 12.6), (2.4, 0, 12.0), 50),
+    (S_[11], (3.4, -17, 11.8), (2.0, 0, 11.6), 50, "cut"), (T_PULLS, (1.2, -14.0, 11.4), (1.4, 0, 11.5), 50), (S_[12] - .02, (-1.0, -28, 9.5), (-3.4, 0, 9.0), 50),
+    (S_[12], (-17, -19, 1.2), (-15.2, 0, 1.9), 50, "cut"), (S_[14] - .02, (-14.0, -16.5, 2.6), (-15.0, 0, 1.6), 50),
+    (S_[14], (5.6, -15.5, 14.4), (4.2, 0, 13.0), 50, "cut"), (T_DISC + .4, (4.8, -13.0, 13.8), (4.2, 0, 13.0), 50), (T_LEVER, (6.0, -22, 11.6), (5.2, 0, 10.6), 50), (S_[15] - .02, (6.0, -20, 11.0), (5.2, 0, 10.2), 50),
+    (S_[15], (9.6, -16, 12.4), (7.8, 0, 11.2), 50, "cut"), (S_[16] - .02, (9.4, -14.8, 12.2), (7.8, 0, 11.2), 50),
+    (S_[16], (7, -52, 12), (5.0, 0, 9.0), 50, "cut"), (S_[17] - .02, (1, -88, 11), (1.5, 0, 7.6), 50),
+    (S_[17], (-66, -112, 6), (-52, 0, -16), 50, "cut"), (S_[18] - .02, (-52, -118, 4), (-48.5, 0, -12), 50),
+    (S_[18], (-18.5, -19, 1.4), (-15.6, 0, 1.2), 50, "cut"), (TE - .02, (-16.0, -16, 2.2), (-15.2, 0, 1.6), 50),
+    (TE, (-30, -132, 0), (-47, 0, -12), 50, "cut"), (S_[19] - .02, (-43, -112, -4), (-51.5, 0, -16), 50),
+    (S_[19], (XC + 9, -32, 9), (XC, 0, 1.4), 50, "cut"), (S_[21], (XC + 3, -27, 5), (XC, 0, 1.0), 50), (S_[22] - .02, (XC - 1, -23, 3.4), (XC, 0, .6), 50),
+    (S_[22], (XC - 6, -24, 4), (XC, 0, .2), 50, "cut"), (TD - .02, (XC - 3, -19, 1.8), (XC, 0, -1.0), 50),
+    (TD, (XD + 8, -62, 5), (XD, 1.6, 0), 50, "cut"), (S_[23] - .02, (XD + 1, -33, 1), (XD, 1.6, 0), 50),
+    (S_[23], (-10, -62, 17), (3.5, 0, 7.6), 50, "cut"), (S_[24], (-3, -51, 11), (8.0, 0, 8.8), 50), (DUR, FC, FT, 50),
 ]
 cam_loc, cam_tgt, cam_lens = [], [], []
 for t in TS:

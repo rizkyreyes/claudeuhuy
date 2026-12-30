@@ -20,14 +20,15 @@ B=lambda k:E['b%d'%k]
 X=TL['cues']; W=[(w['text'].lower().strip('.,?!:'),w['start']+TL['vo_offset']) for w in json.load(open('assets/vo/audio_meta.json'))['scenes'][0]['words']]; at=lambda q,a=0: next(t for n,t in W if n==q and t>=a)
 MK=TL['marks']
 loop('hum',0,D,.35,.1)
-for a_,b_,v_ in ((2.0,MK['shut'],.8),(B(4),B(7),.55),(B(7),B(9),.6),(B(9),B(13),.45),(B(13),MK['click'],.5),(B(16),MK['splash'],.6),(B(21)+.1,B(22),.7)): loop('fuel',a_,b_,v_,.04)
-for a_,b_ in ((B(8),B(11)),(B(11),at('covers',B(12))+.1)): loop('air',a_,b_,.6)
-Wh=lambda k,v=.24:('ui-air-whoosh',B(k)-.1,v)
-one=[('drop',1.2,.8),('ui-clear-ping',.35,.22),('ui-air-whoosh',1.9,.4),Wh(1),('clack',MK['shut'],1.0),Wh(2,.3),('ui-soft-impact',at('camera')-.05,.4),('ui-soft-impact',at('computer')-.05,.4),
- Wh(4,.35),('ui-soft-impact',at('clue'),.45),Wh(6,.3),('ui-soft-impact',at('car',B(6)),.4),Wh(7,.35),('ui-soft-impact',at('hole',B(7)),.35),Wh(8,.2),('ui-clear-ping',at('tube'),.24),Wh(10,.3),('ui-soft-impact',at('narrow'),.4),('ui-clear-ping',at('pulls'),.2),
- Wh(11,.3),('ui-soft-impact',at('covers',B(12)),.45),Wh(13,.3),('suck',at('yanks')-.92,1.0),('ui-soft-impact',at('loses'),.4),('clack',MK['click'],1.2),Wh(15,.25),('ui-soft-impact',at('hand'),.35),
- Wh(16,.35),Wh(17,.25),('splash',at('splash')-.12,1.0),('clack',MK['splash'],.9),Wh(18,.35),('coal',at('charcoal')-.1,.8),('ui-clear-ping',at('fumes'),.22),Wh(21,.3),('splash',B(21)+.15,.6),('coal',at('soak')-.2,.6),
- Wh(22,.25),('beep',MK['check']-.28,.9),Wh(23,.35),('hang',B(23)+.75,.9),('ui-clear-ping',at('stop'),.2),('drop',B(24)+.2,.7)]
+for a_,b_,v_ in ((B(2),MK['shut'],.7),(B(3),B(5),.55),(B(8),B(10),.6),(B(10),B(14),.45),(B(14),MK['click'],.5),(B(17),MK['splash'],.6),(B(22)+.1,at('hello')-.1,.7)): loop('fuel',a_,b_,v_,.04)
+for a_,b_ in ((B(9),B(12)),(B(12),at('covers',B(13))+.1)): loop('air',a_,b_,.6)
+Wh=lambda k,v=.24:('ui-air-whoosh',B(k)-.1,v); PR=MK['press']; FC=[p for p in PR if p<B(1)]
+one=[('clack',p,(1.0,.85,.6,.6,.5)[min(4,i)]) for i,p in enumerate(FC)]+[('ui-air-whoosh',1.9,.35),('ui-soft-impact',2.05,.55),('ui-air-whoosh',3.65,.25),Wh(1,.3),('ui-soft-impact',B(1)+.1,.6),Wh(2,.3),('ui-clear-ping',at('know',B(2)),.2),('clack',MK['shut'],1.0),
+ Wh(3,.35),Wh(4,.25),('ui-soft-impact',at('clue'),.45),Wh(5,.3),('ui-soft-impact',at('camera')-.05,.4),('ui-soft-impact',at('computer')-.05,.4),Wh(7,.35),('ui-clear-ping',at('hole',B(7)),.24),
+ Wh(8,.35),('ui-soft-impact',at('hole',B(8)),.35),Wh(9,.2),('ui-clear-ping',at('tube'),.24),Wh(11,.3),('ui-soft-impact',at('narrow'),.4),('ui-clear-ping',at('pulls'),.2),
+ Wh(12,.3),('ui-soft-impact',at('covers',B(13)),.45),Wh(14,.3),('suck',at('yanks')-.92,1.0),('ui-soft-impact',at('loses'),.4),('clack',MK['click'],1.2),Wh(16,.25),('ui-soft-impact',at('hand'),.35),
+ Wh(17,.35),Wh(18,.25),('splash',at('splash')-.12,1.0),('clack',MK['splash'],.9),('ui-air-whoosh',at('even',B(18))-.15,.28),Wh(19,.35),('ui-soft-impact',at('ruining',B(19)),.45),('coal',at('charcoal')-.1,.8),('ui-clear-ping',at('fumes'),.22),Wh(22,.3),('splash',B(22)+.15,.6),('coal',at('soak')+.2,.6),
+ ('ui-air-whoosh',at('hello')-.2,.25),('beep',MK['check']-.28,.9),Wh(23,.35),('ui-clear-ping',at('stop',B(23)),.2),('clack',PR[-1],.9)]
 for n,t,k in one: put(bus,g(n),max(0,t),k)
 p=g('pad-bed'); p=p*10**((rms(v)-22-rms(p))/20); i=0.
 while i<D: put(pad,p,i,1); i+=len(p)/SR-1
