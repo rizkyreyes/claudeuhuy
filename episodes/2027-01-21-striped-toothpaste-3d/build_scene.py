@@ -436,19 +436,19 @@ def windows(obj, wins):
 
 assert len(S_) == 22, len(S_)
 C2 = 1.95; XT, XO, XF, XB = 60.0, 120.0, 200.0, 280.0
-T_CHEAT, T_SQ, T_PIPE, T_WHITE, T_COLOR, T_SNK, T_HOLES, T_GONE = K("cheat", 2), K("squash", 3), K("pipe", 4), K("white", 5), K("color", 6), K("sneaks", 7), K("holes", 7), K("gone", 9)
+T_CHEAT, T_SQ, T_PIPE, T_WHITE, T_COLOR, T_SNK, T_HOLES, T_GONE = K("cheat", 4), K("squash", 2), K("pipe", 5), K("white", 6), K("color", 7), K("sneaks", 8), K("holes", 8), K("gone", 10)
 T_PIE, T_BACKW, T_BACKS, T_CRIMP, T_FLAT, T_TIME, T_MESS, T_MIX, T_FLOW = K("slices", 11), K("back", 13), K("backs", 14), K("crimped", 15), K("flat", 16), K("squash", 17), K("mess", 18), K("mix", 18), K("flow", 19)
-C4 = S_[4] + 2.6; C14 = T_BACKS - .35; C18 = S_[18] + 1.25; C19 = S_[19] + 1.55
-CUTS_ = mkcuts([C2, S_[1], S_[2], S_[3], S_[4], C4, S_[5], S_[7], S_[8], S_[9], S_[10], S_[11], S_[12], S_[14], C14, S_[15], S_[16], S_[17], C18, S_[19], C19, S_[20], S_[21]])
-WT = [(C2, S_[1]), (S_[11], S_[12])]; WO = [(S_[2], S_[3]), (S_[4], S_[9])]; WFL = [(S_[12], S_[17])]; WB_ = [(S_[20], S_[21])]; WA_ = [(0, C2), (S_[1], S_[2]), (S_[3], S_[4]), (S_[9], S_[11]), (S_[17], S_[20]), (S_[21], DUR)]
-T_CUT = 1.05; WOPEN = [(T_CUT, C2), (S_[1], S_[2]), (S_[9], S_[11]), (C18, S_[20])]; WCLO = [(0, T_CUT), (S_[3], S_[4]), (S_[17], C18), (S_[21], DUR)]
+C4 = S_[5] + 2.6; C14 = T_BACKS - .35; C18 = S_[18] + 1.25; C19 = S_[19] + 1.55
+CUTS_ = mkcuts([C2, S_[1], S_[2], S_[3], S_[4], S_[5], C4, S_[6], S_[8], S_[9], S_[10], S_[11], S_[12], S_[14], C14, S_[15], S_[16], S_[17], C18, S_[19], C19, S_[20], S_[21]])
+WT = [(C2, S_[1]), (S_[11], S_[12])]; WO = [(S_[4], S_[10])]; WFL = [(S_[12], S_[17])]; WB_ = [(S_[20], S_[21])]; WA_ = [(0, C2), (S_[1], S_[4]), (S_[10], S_[11]), (S_[17], S_[20]), (S_[21], DUR)]
+T_CUT = 1.05; WOPEN = [(T_CUT, C2), (S_[1], S_[2]), (S_[3], S_[4]), (S_[10], S_[11]), (C18, S_[20])]; WCLO = [(0, T_CUT), (S_[2], S_[3]), (S_[17], C18), (S_[21], DUR)]
 MARKS = {"cut": .15, "open": T_CUT, "press": T_TIME - .05, "crimp": T_CRIMP - .1, "nozzle": S_[14] + .1, "back": T_BACKS - .1, "knife2": S_[21] + .3}
 kz = lambda t: lerp(15.9, .2, ease((t - .12) / (T_CUT - .12))) if t < C2 else 15.9 + 7.0 * (1 - ease((t - S_[21] - .25) / 1.1))
 slab = lambda t: ease((t - T_CUT) / .8) if t < C2 else 1.0
 sqz = lambda t: 0.0 if t < S_[17] else (.72 * ease((t - MARKS["press"]) / .5) + .28 * ease((t - S_[18]) / .8)) if t < S_[21] else 0.0
-prs = lambda t: ease((t - T_SQ + .25) / .9) if S_[3] <= t < S_[4] else 0.0
-squ = lambda t: 0.0 if t < S_[7] else ease((t - T_SNK + .15) / .5)
-RL = lambda t: .02 if t < T_SNK else .02 + 3.7 * clamp01((t - T_SNK) / (S_[9] - T_SNK))      # length of the paste string
+prs = lambda t: ease((t - T_SQ + .25) / .9) if S_[2] <= t < S_[3] else 0.0
+squ = lambda t: 0.0 if t < S_[8] else ease((t - T_SNK + .15) / .5)
+RL = lambda t: .02 if t < T_SNK else .02 + 3.7 * clamp01((t - T_SNK) / (S_[10] - T_SNK))      # length of the paste string
 nz = lambda t: lerp(22.0, 2.5, ease((t - S_[14] - .05) / (C14 - S_[14] - .1))) if t < C14 else lerp(2.5, 13.4, clamp01((t - T_BACKS + .1) / (S_[15] - T_BACKS - .25))) if t < S_[15] - .15 else 13.4 + 14 * ease((t - S_[15] + .15) / .5)
 fil = lambda t: clamp01((nz(t) - 2.5) / 10.0) if t >= C14 else 0.0
 crm = lambda t: ease((t - MARKS["crimp"]) / .45); jaw = lambda t: crm(t) * (1 - ease((t - S_[16] + .25) / .4))
@@ -462,7 +462,7 @@ def paste(name, rgb, s_=.25):
     return m_
 M_PW = paste("Paste white", (.86, .88, .90)); M_PR = paste("Paste red", REDP); M_PB = paste("Paste blue", BLUP); PM = [M_PW, M_PR, M_PB]
 M_TUB = plastic("Tube", (.80, .83, .86), .24, .15, .02); coat(M_TUB, .9, .05); M_TIN = plastic("Tube wall", (.70, .78, .84), .4); M_CAP = plastic("Cap", (.70, .012, .02), .26, .05, .02); coat(M_CAP, .8, .05); M_BAND = plastic("Tube band", (.02, .30, .55), .24); coat(M_BAND, .9, .05)
-M_TGL, _b = mat("Clear tube", (.70, .88, .98), .05, alpha=.12); coat(M_TGL, 1.0, .03); M_OLD = plastic("Old tube", (.62, .55, .40), .34, 0, .10); coat(M_OLD, .5, .12); M_ORD = plastic("Old red", (.42, .05, .035), .4); M_OCUT = plastic("Old tube cut", (.30, .27, .22), .5); M_PIP, _b = mat("Pipe", (.80, .56, .22), .22, 1.0); glow_by(M_PIP, lambda t: seg_on(t, T_PIPE - .1, S_[5], .3) + .25 * seg_on(t, S_[5], S_[9], .3), (1.0, .55, .12), .55)
+M_TGL, _b = mat("Clear tube", (.70, .88, .98), .05, alpha=.12); coat(M_TGL, 1.0, .03); M_OLD = plastic("Old tube", (.62, .55, .40), .34, 0, .10); coat(M_OLD, .5, .12); M_ORD = plastic("Old red", (.42, .05, .035), .4); M_OCUT = plastic("Old tube cut", (.30, .27, .22), .5); M_PIP, _b = mat("Pipe", (.80, .56, .22), .22, 1.0); glow_by(M_PIP, lambda t: seg_on(t, T_PIPE - .1, S_[6], .3) + .25 * seg_on(t, S_[6], S_[10], .3), (1.0, .55, .12), .55)
 M_GHP, _b = mat("Ghost pipe", (.9, .6, .2), .2, alpha=.5); bake_socket(M_GHP.node_tree, _b.inputs["Alpha"], [.62 * (1 - ease((t - T_GONE + .1) / .4)) for t in TS]); _b.inputs["Emission Color"].default_value = (1.0, .5, .1, 1); _b.inputs["Emission Strength"].default_value = .8
 M_KNF, _b = mat("Blade", (.92, .94, .97), .24, 1.0); M_KHD = plastic("Knife handle", (.03, .035, .045), .4); M_MRB, _b = mat("Marble", (.80, .84, .88), .08); coat(M_MRB, 1.0, .03); g_ = G(M_MRB.node_tree); tc_ = g_.N.new("ShaderNodeTexCoord"); vn_ = g_.smooth(g_.m("ABSOLUTE", g_.sub(g_.noise(tc_.outputs["Object"], .09, 8.0, .6), .5)), 0.0, .05); g_.L(g_.ramp(vn_, [(0.0, (.30, .38, .46)), (.45, (.68, .74, .80)), (1.0, (.82, .86, .90))]), _b.inputs["Base Color"])
 M_WAL = pbr("interior_tiles", .035, 0, "Bath wall", 1.0); grade(M_WAL, .10, .85, (.45, .68, .88)); M_STL, _b = mat("Machine steel", (.62, .66, .70), .22, 1.0); M_MCH = plastic("Machine", (.10, .22, .32), .36); M_HOT = emat("Hot jaw", (1.0, .25, .05), 1.0)[0]; glow_by(M_HOT, lambda t: .4 + 1.6 * jaw(t), (1.0, .20, .03), 1.6); M_CRL = emat("Crimp light", (.3, .8, 1.0), 1.0)[0]; glow_by(M_CRL, lambda t: seg_on(t, T_FLAT - .1, S_[17], .25), (.25, .75, 1.0), 3.0)
@@ -721,8 +721,8 @@ o = sq_(shell_tube("Tube open", 0, M_TUB)); half(o, CFA); windows(o, WOPEN); o =
 for k, (a0, a1) in enumerate(AG): o = sq_(sector("Stripe %d" % k, a0, a1, PM[CM[k]], z0=1.5, cut=True)); half(o, CFA); windows(o, WOPEN)
 o = shell_tube("Slab wall", 0, M_TUB); half(o, CBA); part(o, E_SL, WSL); o = shell_tube("Slab band", -.012, M_BAND, 1.0, 5.4, 4.0, .02); half(o, CBA); part(o, E_SL, WSL)
 for k in (2, 3, 4, 5): o = sector("Slab stripe", AG[k][0], AG[k][1], PM[CM[k]], cut=True); half(o, CBA); part(o, E_SL, WSL)
-o = lathe("Neck plug", [(0, 1.5), (.735, 1.5), (.735, 1.84), (0, 1.84)], M_PW, 64); windows(o, [(T_CUT, C2)]); cap_(wins=[(a, b) for a, b in WA_ if a != S_[9]]); o = cap_(wins=[(S_[9], S_[11])]); half(o, CFA)
-o = lathe("Ghost pipe", [(.34, .4), (.46, .4), (.46, 4.6), (.34, 4.6)], M_GHP, 64, True); o.location = (0, YC, 0); windows(o, [(S_[9], S_[10])])
+o = lathe("Neck plug", [(0, 1.5), (.735, 1.5), (.735, 1.84), (0, 1.84)], M_PW, 64); windows(o, [(T_CUT, C2)]); cap_(wins=[(a, b) for a, b in WA_ if a != S_[10]]); o = cap_(wins=[(S_[10], S_[11])]); half(o, CFA)
+o = lathe("Ghost pipe", [(.34, .4), (.46, .4), (.46, 4.6), (.34, 4.6)], M_GHP, 64, True); o.location = (0, YC, 0); windows(o, [(S_[10], S_[11])])
 # knife: blade in the plane of the cut
 E_KN = empty("Knife rig"); bake_loc(E_KN, lambda t: (.5 * math.sin(t * 9) if .12 < t < T_CUT else 17 * ease((t - T_CUT) / .5) if t < C2 else 0, YC, kz(t))); WKN = [(0, C2), (S_[21], DUR)]
 bm = bmesh.new(); pts = [(-4.5, .55), (-3.4, .06), (3.9, 0), (3.9, 2.0), (-2.9, 2.0), (-4.1, 1.3)]
@@ -730,7 +730,7 @@ for y0, s_ in ((-.05, 1), (.05, 1)): pass
 vf = [bm.verts.new((x, 0 if z < .6 else -.055, z)) for x, z in pts]; vb = [bm.verts.new((x, .001 if z < .6 else .055, z)) for x, z in pts]; bm.faces.new(vf); bm.faces.new(vb[::-1]); [bm.faces.new((vf[i], vb[i], vb[(i + 1) % 6], vf[(i + 1) % 6])) for i in range(6)]; bmesh.ops.recalc_face_normals(bm, faces=bm.faces); o = mesh_obj("Blade", bm, M_KNF); part(o, E_KN, WKN); o = loftz("Knife handle", [(0, .3, 1.15, 3), (.5, .42, 1.2, 3), (5, .48, 1.05, 3), (9.5, .5, 1.25, 3), (10, .35, 1.1, 3)], M_KHD, 48); o.rotation_euler = (0, math.pi / 2, math.pi); o.rotation_euler = (math.pi / 2, 0, math.pi / 2); o.location = (3.8, 0, 1.1); part(o, E_KN, WKN); o = cyl("Bolster", 1.05, .5, (3.9, 0, 1.1), M_STL, 48, None, "X"); o.scale = (1, .45, 1); part(o, E_KN, WKN)
 # press pads
 for s in (-1, 1):
-    E_P = empty("Press rig"); bake_loc(E_P, lambda t, s=s: (s * (lerp(9.5, 3.0, prs(t)) if t < S_[4] else lerp(3.4, 1.05, sqz(t)) + 6 * ease((t - C18 + .02) / .01) * (1 if t >= C18 else 0)) + .42 * math.sin(8.2 * 1.5 + 1.0) * sqz(t) * (1 if S_[17] <= t < S_[21] else 0), 0, 8.2)); WPR = [(S_[3], S_[4]), (S_[17], C18)]
+    E_P = empty("Press rig"); bake_loc(E_P, lambda t, s=s: (s * (lerp(9.5, 3.0, prs(t)) if t < S_[5] else lerp(3.4, 1.05, sqz(t)) + 6 * ease((t - C18 + .02) / .01) * (1 if t >= C18 else 0)) + .42 * math.sin(8.2 * 1.5 + 1.0) * sqz(t) * (1 if S_[17] <= t < S_[21] else 0), 0, 8.2)); WPR = [(S_[2], S_[3]), (S_[17], C18)]
     o = cyl("Pad", 2.3, 1.0, (s * .5, 0, 0), M_PAD, 64, None, "X"); bevel_mod(o, .25, 4); part(o, E_P, WPR); o = cyl("Pad plate", 2.5, .4, (s * 1.2, 0, 0), M_STL, 64, None, "X"); bevel_mod(o, .08, 2); part(o, E_P, WPR); o = cyl("Pad rod", .6, 24, (s * 13.2, 0, 0), M_STL, 48, None, "X"); part(o, E_P, WPR)
 # equal flow: three arrows in step
 for i, (x, m_) in enumerate(((-1.02, M_AR), (0, M_AW), (1.02, M_AB))): pass
@@ -744,7 +744,7 @@ for k, (a0, a1) in enumerate(AG):
 # =====================================================================================================
 # O: the 1955 tube. Outlet down, pipe inside the neck, colour around it
 # =====================================================================================================
-ZO = 5.6; E_O = empty("Old rig", (XO, 0, ZO)); CO = hidden(box("Cut O", XO - 20, XO + 20, -20, 0, 0, 40, M_OCUT)); CO2 = hidden(box("Cut O back", XO - 20, XO + 20, 0, 20, 0, 40, M_OCUT)); WOF = [(S_[2], S_[3]), (S_[4], S_[4] + 1.5)]; WOS = [(S_[4], S_[9])]; E_OF = empty("Old front rig"); adopt(E_O, E_OF); bake_loc(E_OF, lambda t: (0, -14 * ease((t - S_[4] - .7) / .8) ** 1.5 if t >= S_[4] else 0, 0))
+ZO = 5.6; E_O = empty("Old rig", (XO, 0, ZO)); CO = hidden(box("Cut O", XO - 20, XO + 20, -20, 0, 0, 40, M_OCUT)); CO2 = hidden(box("Cut O back", XO - 20, XO + 20, 0, 20, 0, 40, M_OCUT)); WOF = [(S_[4], S_[5] + 1.5)]; WOS = [(S_[5], S_[10])]; E_OF = empty("Old front rig"); adopt(E_O, E_OF); bake_loc(E_OF, lambda t: (0, -14 * ease((t - S_[5] - .7) / .8) ** 1.5 if t >= S_[5] else 0, 0))
 OS = [(.52, -1.25), (.66, -1.25), (.66, .55), (.80, .70), (1.55, 1.25), (R0 + .05, 1.75), (R0 + .05, 9.6), (R0 - .08, 9.6), (R0 - .08, 1.85), (1.46, 1.40), (.62, .80), (.52, .60)]
 def oldp(name, prof_, m_, rib=None, whole=False):
     a = lathe(name, prof_, m_, 128, True, rib, True, M_OCUT if m_ is M_OLD else m_); half(a, CO); part(a, E_O, WOS); b = lathe(name + " front", prof_, m_, 128, True, rib, True, M_OCUT if m_ is M_OLD else m_); half(b, CO2); part(b, E_OF, WOF); return a, b
@@ -760,10 +760,10 @@ WC_ = lathe("Colour ring", [(.43, -.95), (.51, -.95), (.51, .60), (.61, .82), (1
 E_RP = empty("String rig", (0, 0, -1.2)); adopt(E_O, E_RP); bake_scale(E_RP, lambda t: (1, 1, RL(t))); o = lathe("String", [(0, 0), (.50, 0), (.50, -.92), (.44, -.97), (.25, -1.0), (0, -1.0)], M_PW, 72); part(o, E_RP, WOS); ST_ = [math.pi / 8 + math.pi / 4 * k for k in range(8)]
 for a in ST_: o = curve_obj("String stripe", [(.455 * math.cos(a), .455 * math.sin(a), -.95 * k / 20) for k in range(21)], .085, M_PR); part(o, E_RP, WOS)
 for a in ST_:
-    if math.sin(a) > 0: o = curve_obj("Inner stripe", [(.31 * math.cos(a), .31 * math.sin(a), -.45 - .8 * k / 10) for k in range(11)], .07, M_PR); part(o, E_O, [(T_SNK, S_[9])])
+    if math.sin(a) > 0: o = curve_obj("Inner stripe", [(.31 * math.cos(a), .31 * math.sin(a), -.45 - .8 * k / 10) for k in range(11)], .07, M_PR); part(o, E_O, [(T_SNK, S_[10])])
 BR = src(sphere("Red bead", 1.0, M_AR, sub=2)); BW = src(sphere("White bead", 1.0, M_AW, sub=2))
-for i, a in enumerate((math.radians(178), math.radians(140), math.radians(40), math.radians(2))): c_, s_ = math.cos(a), max(.02, math.sin(a)) * .3; o = pathflow("Colour flow", bez([(1.5 * c_, s_ - .12, 2.2), (.95 * c_, s_ - .12, 1.1), (.50 * c_, s_ - .1, .5), (.47 * c_, s_ - .1, -.2), (.44 * c_, s_ - .1, -.45), (.30 * c_, s_ - .1, -.62), (.30 * c_, s_ - .1, -1.2)], 60), 26, integ(lambda t: .42), BR, .050, .05, squ, [(S_[7], S_[8])], seed=i); adopt(E_O, o)
-for x in (-.15, .15): o = pathflow("White flow", [(x, -.12, 7.0 - 8.2 * k / 40) for k in range(41)], 40, integ(lambda t: .30), BW, .05, .10, None, [(S_[5], S_[6]), (S_[7], S_[8])], seed=int(x * 100)); adopt(E_O, o)
+for i, a in enumerate((math.radians(178), math.radians(140), math.radians(40), math.radians(2))): c_, s_ = math.cos(a), max(.02, math.sin(a)) * .3; o = pathflow("Colour flow", bez([(1.5 * c_, s_ - .12, 2.2), (.95 * c_, s_ - .12, 1.1), (.50 * c_, s_ - .1, .5), (.47 * c_, s_ - .1, -.2), (.44 * c_, s_ - .1, -.45), (.30 * c_, s_ - .1, -.62), (.30 * c_, s_ - .1, -1.2)], 60), 26, integ(lambda t: .42), BR, .050, .05, squ, [(S_[8], S_[9])], seed=i); adopt(E_O, o)
+for x in (-.15, .15): o = pathflow("White flow", [(x, -.12, 7.0 - 8.2 * k / 40) for k in range(41)], 40, integ(lambda t: .30), BW, .05, .10, None, [(S_[6], S_[7]), (S_[8], S_[9])], seed=int(x * 100)); adopt(E_O, o)
 # =====================================================================================================
 # F: filling line. Clear tube, nozzle with six channels, row of tubes
 # =====================================================================================================
@@ -829,15 +829,15 @@ SHOTS = [
     (0.0, W0, W1, 50, "cut"), (C2 - .02, (-2.6, -19.0, 10.6), (.2, 0, 8.3), 50),
     (C2, (XT + 3.4, -8.6, 18.0), (XT, 0, 7.6), 50, "cut"), (S_[1] - .02, (XT + 1.0, -5.0, 16.4), (XT, 0, 7.9), 50),
     (S_[1], (2.6, -8.6, 10.6), (0, YC, 9.4), 50, "cut"), (S_[2] - .02, (-1.4, -7.4, 6.4), (0, YC, 5.6), 50),
-    (S_[2], (XO - 2.6, -15, 10.0), (XO, 0, 9.6), 50, "cut"), (S_[3] - .02, (XO - 6.4, -31, 15), (XO, 0, 12.6), 50),
-    (S_[3], (6.0, -23, 12.0), (0, 0, 8.4), 50, "cut"), (S_[4] - .02, (3.4, -17.5, 9.8), (0, 0, 8.2), 50),
-    (S_[4], (XO + 7.0, -30, 15.0), (XO, 0, 12.0), 50, "cut"), (C4 - .02, (XO + 3.0, -15.0, 8.6), (XO, 0, 8.0), 50),
-    (C4, (XO - 3.4, -9.6, 8.2), (XO, 0, 7.0), 50, "cut"), (S_[5] - .02, (XO - 1.4, -6.8, 7.2), (XO, 0, 6.6), 50),
-    (S_[5], (XO + 2.6, -11.0, 9.6), (XO, 0, 8.2), 50, "cut"), (S_[6], (XO + 1.8, -9.0, 8.4), (XO, 0, 7.4), 50), (S_[7] - .02, (XO + .6, -7.0, 7.7), (XO, 0, 7.0), 50),
-    (S_[7], (XO - 2.0, -4.6, 6.0), (XO, 0, 5.4), 50, "cut"), (S_[8] - .02, (XO - 1.0, -3.7, 5.3), (XO, 0, 4.9), 50),
-    (S_[8], (XO + 3.4, -8.0, 4.4), (XO, 0, 3.8), 50, "cut"), (S_[9] - .02, (XO + 2.0, -9.6, 4.0), (XO, 0, 3.6), 50),
-    (S_[9], (4.6, -11.0, 5.6), (0, 0, 3.4), 50, "cut"), (S_[10] - .02, (1.2, -8.6, 4.0), (0, 0, 3.2), 50),
-    (S_[10], (-3.0, -10.5, 5.6), (0, 0, 5.0), 50, "cut"), (S_[11] - .02, (-1.4, -13.0, 9.6), (0, 0, 8.0), 50),
+    (S_[2], (6.0, -23, 12.0), (0, 0, 8.4), 50, "cut"), (S_[3] - .02, (3.4, -17.5, 9.8), (0, 0, 8.2), 50),
+    (S_[3], (-3.4, -10.6, 14.0), (0, YC, 11.4), 50, "cut"), (S_[4] - .02, (1.8, -7.4, 8.0), (0, YC, 6.2), 50),
+    (S_[4], (XO - 2.6, -15, 10.0), (XO, 0, 9.6), 50, "cut"), (S_[5] - .02, (XO - 6.4, -31, 15), (XO, 0, 12.6), 50),
+    (S_[5], (XO + 7.0, -30, 15.0), (XO, 0, 12.0), 50, "cut"), (C4 - .02, (XO + 3.0, -15.0, 8.6), (XO, 0, 8.0), 50),
+    (C4, (XO - 3.4, -9.6, 8.2), (XO, 0, 7.0), 50, "cut"), (S_[6] - .02, (XO - 1.4, -6.8, 7.2), (XO, 0, 6.6), 50),
+    (S_[6], (XO + 2.6, -11.0, 9.6), (XO, 0, 8.2), 50, "cut"), (S_[7], (XO + 1.8, -9.0, 8.4), (XO, 0, 7.4), 50), (S_[8] - .02, (XO + .6, -7.0, 7.7), (XO, 0, 7.0), 50),
+    (S_[8], (XO - 2.0, -4.6, 6.0), (XO, 0, 5.4), 50, "cut"), (S_[9] - .02, (XO - 1.0, -3.7, 5.3), (XO, 0, 4.9), 50),
+    (S_[9], (XO + 3.4, -8.0, 4.4), (XO, 0, 3.8), 50, "cut"), (S_[10] - .02, (XO + 2.0, -9.6, 4.0), (XO, 0, 3.6), 50),
+    (S_[10], (4.6, -11.0, 5.6), (0, 0, 3.4), 50, "cut"), (S_[11] - .02, (1.2, -8.6, 4.0), (0, 0, 3.2), 50),
     (S_[11], (XT - 5.4, -11.5, 18.5), (XT, 0, 8.2), 50, "cut"), (S_[12] - .02, (XT - 2.4, -9.0, 18.5), (XT, 0, 8.6), 50),
     (S_[12], (XF - 9, -28, 14), (XF, 0, 8.6), 50, "cut"), (S_[13], (XF - 6, -22, 19), (XF, 0, 10.6), 50), (S_[14] - .02, (XF - 3.0, -13.0, 25), (XF, 0, 13.6), 50),
     (S_[14], (XF + 8.0, -20.5, 13.5), (XF, 0, 9.2), 50, "cut"), (C14 - .02, (XF + 5.0, -14.0, 7.6), (XF, 0, 5.2), 50),

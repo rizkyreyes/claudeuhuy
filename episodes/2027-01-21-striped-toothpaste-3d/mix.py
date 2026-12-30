@@ -20,10 +20,10 @@ B=lambda k:E['b%d'%k]
 X=TL['cues']; W=[(w['text'].lower().strip('.,?!:'),w['start']+TL['vo_offset']) for w in json.load(open('assets/vo/audio_meta.json'))['scenes'][0]['words']]; at=lambda q,a=0: next(t for n,t in W if n==q and t>=a)
 MK=TL['marks']
 loop('room',0,B(12),.5,.1); loop('room',B(17),D,.5,.1); loop('line',B(12),B(17),.8,.08)
-for a_,b_,v_ in ((B(5)+.2,B(7),.5),(B(7),B(8),.9),(B(8),B(9),1.0),(at('backs')-.1,B(15)-.2,1.0),(B(19)+.3,B(20),.7),(B(20)+.1,B(20)+1.7,1.1)): loop('ooze',a_,b_,v_,.08)
+for a_,b_,v_ in ((B(6)+.2,B(8),.5),(B(8),B(9),.9),(B(9),B(10),1.0),(at('backs')-.1,B(15)-.2,1.0),(B(19)+.3,B(20),.7),(B(20)+.1,B(20)+1.7,1.1)): loop('ooze',a_,b_,v_,.08)
 Wh=lambda k,v=.26:('ui-air-whoosh',B(k)-.1,v)
-one=[('slice',MK['cut']-.05,1.2),('open',MK['open'],1.1),('ui-air-whoosh',1.85,.3),Wh(1,.3),('squish2',at('mush')-.1,.8),Wh(2,.3),('ui-soft-impact',at('cheat')-.03,.6),Wh(3,.3),('pad',at('squash')+.25,.7),('ui-air-whoosh',B(4)+.6,.35),
- ('ui-clear-ping',at('pipe',B(4))-.04,.3),Wh(5,.2),Wh(6,.2),('ui-soft-impact',at('color',B(6)),.4),Wh(7,.3),('squish2',at('sneaks')-.1,.9),Wh(8,.3),('ui-clear-ping',at('painted'),.24),Wh(9,.3),('ui-soft-impact',at('gone')-.03,.6),Wh(10,.25),Wh(11,.3)]+[('squish2',at('slices')-.35+.06*k,.45) for k in range(6)]+[('ui-clear-ping',at('pie'),.22),
+one=[('slice',MK['cut']-.05,1.2),('open',MK['open'],1.1),('ui-air-whoosh',1.85,.3),Wh(1,.3),('squish2',at('mush')-.1,.8),Wh(3,.3),('ui-clear-ping',at('stripes',B(3)),.22),Wh(4,.3),('ui-soft-impact',at('cheat')-.03,.6),Wh(2,.3),('pad',at('squash')+.25,.7),('ui-air-whoosh',B(5)+.6,.35),
+ ('ui-clear-ping',at('pipe',B(5))-.04,.3),Wh(6,.2),Wh(7,.2),('ui-soft-impact',at('color',B(7)),.4),Wh(8,.3),('squish2',at('sneaks')-.1,.9),Wh(9,.3),('ui-clear-ping',at('painted'),.24),Wh(10,.3),('ui-soft-impact',at('gone')-.03,.6),Wh(11,.3)]+[('squish2',at('slices')-.35+.06*k,.45) for k in range(6)]+[('ui-clear-ping',at('pie'),.22),
  Wh(12,.35),('servo',B(14)+.1,1.0),('pad',at('backs')-.4,.6),('servo',at('backs')-.05,.55),('servo',at('backs')+1.0,.5),Wh(15,.3),('clamp',MK['crimp']+.25,1.2),Wh(16,.25),('ui-clear-ping',at('flat')-.05,.3),
  Wh(17,.3),('pad',MK['press']+.25,.9),('squish',MK['press']+.15,1.3),('squish',B(18),1.2),('ui-air-whoosh',B(18)+1.15,.3),('ui-soft-impact',at('mix')-.03,.5),Wh(19,.25),Wh(20,.3),Wh(21,.3),('ui-clear-ping',at('me',B(21)),.18)]
 for n,t,k in one: put(bus,g(n),max(0,t),k)

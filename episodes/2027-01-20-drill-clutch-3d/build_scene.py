@@ -434,62 +434,65 @@ def windows(obj, wins):
         else: M_.append([a, b])
     _windows(obj, [tuple(q) for q in M_])
 
-assert len(S_) == 30, len(S_)
-C2 = 1.95; T_CLK, T_NUM, T_SETT, T_WRECK = K("clicking", 0), K("numbers", 3), K("setting", 6), K("wrecks", 6); T_BALLS, T_SPR, T_BOT, T_RIDE = K("balls", 12), K("spring", 12), K("bottom", 13), K("ride", 15)
-T_CK = [K("click", 16, k) for k in range(3)]; T_LOW, T_HIGH, T_BIT, T_CHEW = K("low", 20), K("high", 21), K("bit", 24), K("chew", 27)
-C6 = S_[6] + 2.55; C10 = S_[10] + 1.9; C14 = S_[14] + 1.45; C17 = K("screw", 17) - .25; TO = S_[8] + .12
-CUTS_ = mkcuts([C2, S_[1], S_[2], S_[3], S_[5], S_[6], C6, S_[7], S_[9], S_[10], C10, S_[11], S_[13], S_[14], C14, S_[16], S_[17], C17, S_[18], S_[19], S_[20], S_[21], S_[22], S_[23], S_[25], S_[26], S_[27], S_[28], S_[29]])
-WOPN = [(TO + .7, S_[22]), (S_[25], S_[26])]; WFRT = [(0, TO + .7), (S_[22], S_[25]), (S_[26], DUR)]; WTOP = [(S_[9], S_[10])]; WNT = [(0, S_[9]), (S_[10], DUR)]
-WHOLE = [(S_[26], S_[27])]; WSCR = [(0, S_[26]), (S_[28], DUR)]; WBAD = [(S_[27], S_[28])]; WIC = [(S_[23], S_[28])]
-MARKS = {"stop": T_CLK - .12, "bottom": T_BOT - .05, "open": TO, "icon": S_[23] + .55, "chew": T_CHEW - .35, "low": S_[28] + .9}
+assert len(S_) == 31, len(S_)
+C2 = 1.95; T_CLK, T_NUM, T_SETT, T_WRECK = K("clicking", 0), K("numbers", 2), K("setting", 5), K("wrecks", 6); T_BALLS, T_SPR, T_BOT, T_RIDE = K("balls", 13), K("spring", 13), K("bottom", 14), K("ride", 16)
+T_CK = [K("click", 17, k) for k in range(3)]; T_LOW, T_HIGH, T_BIT, T_CHEW = K("low", 21), K("high", 22), K("bit", 25), K("chew", 28)
+TN = K("nothings", 0) - .10; TU = K("only", 23) - .10; C10 = S_[11] + 1.9; C14 = S_[15] + 1.45; C17 = K("screw", 18) - .25; TO = S_[9] + .12
+CUTS_ = mkcuts([C2, TN, S_[1], S_[2], S_[4], S_[5], S_[6], S_[7], TU, S_[8], S_[10], S_[11], C10, S_[12], S_[14], S_[15], C14, S_[17], S_[18], C17, S_[19], S_[20], S_[21], S_[22], S_[23], S_[24], S_[26], S_[27], S_[28], S_[29], S_[30]])
+WOPN = [(TO + .7, S_[23]), (S_[26], S_[27])]; WFRT = [(0, TO + .7), (S_[23], S_[26]), (S_[27], DUR)]; WTOP = [(S_[10], S_[11])]; WNT = [(0, S_[10]), (S_[11], DUR)]
+WHOLE = [(S_[27], S_[28])]; WSCR = [(0, S_[27]), (S_[29], DUR)]; WBAD = [(S_[28], S_[29])]; WIC = [(S_[24], S_[29])]
+MARKS = {"stop": T_CLK - .12, "bottom": T_BOT - .05, "open": TO, "icon": S_[24] + .55, "chew": T_CHEW - .35, "low": S_[29] + .9}
 def zs(t):
     """height of the screw head over the wood"""
     if t < MARKS["stop"]: return 1.7 * (1 - clamp01(t / MARKS["stop"]))
-    if S_[7] <= t < S_[13]: return 2.4 - 2.0 * clamp01((t - S_[9]) / (S_[13] - S_[9]))
-    if S_[13] <= t < S_[14]: return .4 * (1 - clamp01((t - S_[13]) / (MARKS["bottom"] - S_[13])))
-    if S_[26] <= t < S_[27]: return 1.6 - 4.4 * clamp01((t - S_[26]) / 1.04)
-    if S_[27] <= t < S_[28]: return -1.05 * ease((t - S_[27]) / 1.0)
-    if t >= S_[28]: return 2.6 if t < S_[29] else 2.6 - .9 * clamp01((t - S_[29]) / (DUR - S_[29])) ** 1.2
+    if S_[8] <= t < S_[14]: return 2.4 - 2.0 * clamp01((t - S_[10]) / (S_[14] - S_[10]))
+    if S_[14] <= t < S_[15]: return .4 * (1 - clamp01((t - S_[14]) / (MARKS["bottom"] - S_[14])))
+    if TU <= t < S_[24]: return .62 * (1 - ease((t - S_[24] + .95) / .75))
+    if S_[27] <= t < S_[28]: return 1.6 - 4.4 * clamp01((t - S_[27]) / 1.04)
+    if S_[28] <= t < S_[29]: return -1.05 * ease((t - S_[28]) / 1.0)
+    if t >= S_[29]: return 2.6 if t < S_[30] else 2.6 - .9 * clamp01((t - S_[30]) / (DUR - S_[30])) ** 1.2
     return 0.0
-SPD = lambda t: (9.0 if t < MARKS["stop"] else 0.0 if t < S_[7] else 0.0 if t < S_[9] else 2.0 if t < S_[10] else 5.0 if t < S_[11] else 3.0 if t < S_[13] else 7.0 if t < MARKS["bottom"] else 0.0 if t < S_[25] else 6.0 if t < S_[26] else 16.0 if t < S_[27] else 9.0 if t < S_[28] else 0.0 if t < S_[29] else 6.0)
+SPD = lambda t: (9.0 if t < MARKS["stop"] else 0.0 if t < S_[8] else 0.0 if t < S_[10] else 2.0 if t < S_[11] else 5.0 if t < S_[12] else 3.0 if t < S_[14] else 7.0 if t < MARKS["bottom"] else 0.0 if t < TU else 5.0 if t < S_[24] - .15 else 0.0 if t < S_[26] else 6.0 if t < S_[27] else 16.0 if t < S_[28] else 9.0 if t < S_[29] else 0.0 if t < S_[30] else 6.0)
 ST_ = math.pi / 4
 def rgs(t):
     """how far the ring has slipped, in bumps"""
-    if MARKS["stop"] <= t < S_[3]: return 9.0 * (t - MARKS["stop"])
-    if S_[14] <= t < S_[15]: return .16 * ease((t - S_[14]) / 1.2) + .02 * math.sin(t * 50) * ease((t - S_[14]) / 1.0)
-    if S_[15] <= t < S_[16]: return .16 + .84 * ease((t - T_RIDE + .25) / 1.15)
-    if S_[16] <= t < S_[17]: return sum(ease((t - q + .10) / .20) for q in T_CK)
-    if S_[17] <= t < S_[18]: return 3.2 * (t - S_[17])
-    if S_[20] <= t < S_[21]: return 0 if t < T_LOW + .75 else 3.6 * (t - T_LOW - .75)
-    if S_[21] <= t < S_[22]: a = t - T_HIGH; return 0 if a < .7 else (.20 * ease((a - .7) / .6) + .03 * math.sin(t * 55)) if a < 2.0 else .20 + .80 * ease((a - 2.0) / .22)
+    if MARKS["stop"] <= t < S_[2]: return 9.0 * (t - MARKS["stop"])
+    if S_[15] <= t < S_[16]: return .16 * ease((t - S_[15]) / 1.2) + .02 * math.sin(t * 50) * ease((t - S_[15]) / 1.0)
+    if S_[16] <= t < S_[17]: return .16 + .84 * ease((t - T_RIDE + .25) / 1.15)
+    if S_[17] <= t < S_[18]: return sum(ease((t - q + .10) / .20) for q in T_CK)
+    if S_[18] <= t < S_[19]: return 3.2 * (t - S_[18])
+    if S_[21] <= t < S_[22]: return 0 if t < T_LOW + .75 else 3.6 * (t - T_LOW - .75)
+    if S_[22] <= t < S_[23]: a = t - T_HIGH; return 0 if a < .7 else (.20 * ease((a - .7) / .6) + .03 * math.sin(t * 55)) if a < 2.0 else .20 + .80 * ease((a - 2.0) / .22)
     return 0.0
 pf = lambda a: max(0.0, math.cos(8 * a)) ** 1.4
 LIFT = .32; lift = lambda t: LIFT * pf(math.radians(22.5) - rgs(t) * ST_)
 def idx(t):
     """number at the pointer; 16 = the drill symbol"""
-    if t < S_[3]: return 5.0
-    if t < S_[5]: p = (t - S_[3]) / (S_[5] - S_[3]); s_ = lerp(5, 13, p); f_ = s_ - math.floor(s_); return math.floor(s_) + ease((f_ - .55) / .45)
-    if t < S_[6]: return 13.0
-    if t < S_[7]: s_ = lerp(13, 16, clamp01((t - S_[6] - .4) / 1.9)); f_ = s_ - math.floor(s_); return min(16.0, math.floor(s_) + ease((f_ - .55) / .45))
-    if t < S_[18]: return 5.0
-    if t < S_[20]: return lerp(5, 2, ease((t - S_[18] - .5) / .9))
-    if t < S_[21]: return 2.0
-    if t < S_[22]: return lerp(2, 14, ease((t - S_[21] - .02) / .75))
-    if t < S_[23]: return lerp(9, 2, ease((t - S_[22]) / .6))
-    if t < S_[28]: return lerp(11, 16, ease((t - S_[23] - .05) / .6))
-    return lerp(16, 5, ease((t - S_[28] - .15) / .85))
+    if t < S_[2]: return 5.0
+    if t < S_[4]: p = (t - S_[2]) / (S_[4] - S_[2]); s_ = lerp(5, 13, p); f_ = s_ - math.floor(s_); return math.floor(s_) + ease((f_ - .55) / .45)
+    if t < S_[5]: return 13.0
+    if t < S_[8]:
+        s_ = pw([(S_[5], 13), (S_[5] + 1.7, 16), (S_[6] - .1, 15), (S_[6] + 1.2, 9), (S_[7] + .3, 3), (S_[8] - .2, 5)])(t); f_ = s_ - math.floor(s_); return min(16.0, math.floor(s_) + ease((f_ - .5) / .5))
+    if t < S_[19]: return 5.0
+    if t < S_[21]: return lerp(5, 2, ease((t - S_[19] - .5) / .9))
+    if t < S_[22]: return 2.0
+    if t < S_[23]: return lerp(2, 14, ease((t - S_[22] - .02) / .75))
+    if t < S_[24]: return lerp(9, 2, ease((t - S_[23]) / .6)) + 3 * ease((t - TU - .55) / .45)
+    if t < S_[29]: return lerp(11, 16, ease((t - S_[24] - .05) / .6))
+    return lerp(16, 5, ease((t - S_[29] - .15) / .85))
+MARKS["ticks"] = [round(a_, 3) for a_, b_ in zip(TS[:-1], TS[1:]) if S_[2] <= a_ < S_[8] and int(idx(a_) + .25) != int(idx(b_) + .25)]
 znut = lambda t: 12.38 if idx(t) > 15.6 else lerp(10.55, 11.75, (idx(t) - 1) / 14)
-heat = lambda t: 0.0 if t < MARKS["bottom"] else ease((t - S_[14]) / .5) * (1 - ease((t - S_[17] - .4) / .6)) if t < S_[18] else seg_on(t, T_LOW + .5, S_[21], .3) if t < S_[21] else seg_on(t, T_HIGH + .5, S_[22], .5) if t < S_[22] else 1.0 if S_[25] <= t < S_[26] else 0.0
-buzz = lambda t: 1.0 if MARKS["stop"] <= t < S_[3] or S_[16] <= t < S_[18] else 0.0
+heat = lambda t: 0.0 if t < MARKS["bottom"] else ease((t - S_[15]) / .5) * (1 - ease((t - S_[18] - .4) / .6)) if t < S_[19] else seg_on(t, T_LOW + .5, S_[22], .3) if t < S_[22] else seg_on(t, T_HIGH + .5, S_[23], .5) if t < S_[23] else 1.0 if S_[26] <= t < S_[27] else 0.0
+buzz = lambda t: 1.0 if MARKS["stop"] <= t < S_[2] or S_[17] <= t < S_[19] else 0.0
 # ---------- materials ----------
 def oily(name, rgb, ro=.22, met=1.0):
     m_, b = mat(name, rgb, ro, met); g = G(m_.node_tree); tc = g.N.new("ShaderNodeTexCoord"); n = g.noise(tc.outputs["Object"], 1.8, 6.0, .65); g.L(g.add(g.mul(n, .36), ro - .12), b.inputs["Roughness"]); return m_
 M_BODY = plastic("Body", (.022, .025, .030), .44, 0, .22); M_YEL = plastic("Yellow", (.86, .42, .012), .36, 0, .14); M_CUT = plastic("Cut plastic", (.95, .55, .05), .55, 0, .05); M_RUB = plastic("Rubber", (.012, .013, .015), .62, 0, .3); M_STL = oily("Steel", (.60, .62, .66), .20); M_DRK = oily("Dark steel", (.15, .16, .18), .30); M_RING = oily("Ring gear", (.42, .47, .54), .20); M_BRS = oily("Brass", (.82, .52, .18), .22); M_BALL, _b = mat("Ball", (.86, .88, .92), .06, 1.0); M_SPR = oily("Spring", (.78, .36, .10), .20); M_COP = oily("Copper", (.72, .30, .12), .28); M_NUT = oily("Nut", (.34, .36, .40), .3)
 M_SCR = oily("Screw", (.74, .60, .34), .18); M_BAD = oily("Worn screw", (.58, .50, .36), .34)
 M_WD = pbr("fine_grained_wood", .055, 0, "Board", 2.3); M_WDC = pbr("fine_grained_wood", .09, 0, "Board cut", 2.9); M_BENCH, _b = mat("Bench", (.020, .018, .017), .14); coat(M_BENCH, 1.0, .05); M_WALL = pbr("brushed_concrete", .02, 0, "Wall", .35); M_CHP, _b = mat("Chip", (.82, .56, .28), .85)
-M_NUM, _b = emat("Number", (.92, .92, .88), .75); M_PTR, _b = emat("Pointer", (1.0, .55, .05), 2.6); M_ICO = emat("Symbol", (1.0, .5, .06), 1.0)[0]; glow_by(M_ICO, lambda t: .05 if t < S_[23] else (.05 + 1.5 * ease((t - MARKS["icon"]) / .15)) if t < S_[28] else .05 + 1.4 * (1 - ease((t - S_[28] - .2) / .4)), (1.0, .42, .04), 4.0)
+M_NUM, _b = emat("Number", (.92, .92, .88), .75); M_PTR, _b = emat("Pointer", (1.0, .55, .05), 2.6); M_ICO = emat("Symbol", (1.0, .5, .06), 1.0)[0]; glow_by(M_ICO, lambda t: .05 if t < S_[24] else (.05 + 1.5 * ease((t - MARKS["icon"]) / .15)) if t < S_[29] else .05 + 1.4 * (1 - ease((t - S_[29] - .2) / .4)), (1.0, .42, .04), 4.0)
 M_GO, _b = emat("Twist bead", (1.0, .62, .10), 4.0); M_RD, _b = emat("Push bead", (1.0, .06, .02), 2.4); M_LMP, _b = emat("Lamp", (1.0, .66, .34), 14.0); M_BLU, _b = emat("Blue lamp", (.25, .55, 1.0), 7.0); M_SPK, _b = emat("Spark", (1.0, .55, .14), 6.0)
-glow_by(M_RING, heat, (1.0, .10, .02), .30); glow_by(M_SPR, lambda t: .5 * seg_on(t, T_SPR - .1, S_[13], .3) + .5 * seg_on(t, S_[19], S_[20], .2) + .10, (1.0, .42, .05), 1.0); glow_by(M_BALL, lambda t: .35 * seg_on(t, T_BALLS - .1, T_SPR, .3) + (.8 * math.exp(-min(abs(t - q) for q in T_CK) / .12) if S_[16] <= t < S_[17] else 0), (.75, .88, 1.0), 1.0)
+glow_by(M_RING, heat, (1.0, .10, .02), .30); glow_by(M_SPR, lambda t: .5 * seg_on(t, T_SPR - .1, S_[14], .3) + .5 * seg_on(t, S_[20], S_[21], .2) + .10, (1.0, .42, .05), 1.0); glow_by(M_BALL, lambda t: .35 * seg_on(t, T_BALLS - .1, T_SPR, .3) + (.8 * math.exp(-min(abs(t - q) for q in T_CK) / .12) if S_[17] <= t < S_[18] else 0), (.75, .88, 1.0), 1.0)
 
 # ---------- rings, bursts, booleans, screws ----------
 def ring(name, loc, t0, size, rgb, axis="Y", dur=0.85, n=3, gain=7.0):
@@ -682,13 +685,13 @@ def loftz(name, secs, m_, n=64, cut=None, ox=None):
 # =====================================================================================================
 E_X = empty("Drill rig"); bake_loc(E_X, lambda t: (.02 * buzz(t) * math.sin(t * 113), .02 * buzz(t) * math.sin(t * 131), zs(t) - .38)); bake_rot(E_X, lambda t: (0, 0, .012 * buzz(t) * math.sin(t * 9 * 2 * math.pi)))
 def on(o, par=E_X, wins=None): adopt(par, o); windows(o, wins or [(0, DUR)]); return o
-CF = hidden(box("Cut front", -30, 30, -30, 0, -10, 60, M_CUT)); CB = hidden(box("Cut back", -30, 30, 0, 30, -10, 60, M_CUT)); adopt(E_X, CF, CB); E_FH = empty("Front half rig"); adopt(E_X, E_FH); bake_loc(E_FH, lambda t: (0, -16 * ease((t - TO) / .75) ** 1.5 if TO <= t < S_[22] else 0, 0))
+CF = hidden(box("Cut front", -30, 30, -30, 0, -10, 60, M_CUT)); CB = hidden(box("Cut back", -30, 30, 0, 30, -10, 60, M_CUT)); adopt(E_X, CF, CB); E_FH = empty("Front half rig"); adopt(E_X, E_FH); bake_loc(E_FH, lambda t: (0, -16 * ease((t - TO) / .75) ** 1.5 if TO <= t < S_[23] else 0, 0))
 def shell(name, prof, m_, rib=None, wt=None):
     """closed lathe profile as two halves: the front one lifts off"""
     a = lathe(name + " back", prof, m_, 144, True, rib, True, M_CUT); half(a, CF); on(a, E_X, wt); b = lathe(name + " front", prof, m_, 144, True, rib, True, M_CUT); half(b, CB); on(b, E_FH, WFRT); return a, b
 # spinning set: bit, chuck, shaft, carrier
 turnc = integ(SPD); E_C = empty("Chuck rig"); adopt(E_X, E_C); bake_rot(E_C, lambda t: (0, 0, -turnc(t)))
-o = cyl("Hex bit", .32, 3.6, (0, 0, 2.5), M_STL, 6); on(o, E_C, [(0, S_[26]), (S_[27], DUR)]); bt = lathe("Bit tip", [(0, 0), (.10, .02), (.30, .62), (.32, .9), (0, .9)], M_STL, 32, rib=lambda a, r_, z: -.42 * r_ * (abs(math.sin(2 * a)) ** .7) if z < .7 else 0, smooth=False); on(bt, E_C, [(0, S_[26]), (S_[27], DUR)])
+o = cyl("Hex bit", .32, 3.6, (0, 0, 2.5), M_STL, 6); on(o, E_C, [(0, S_[27]), (S_[28], DUR)]); bt = lathe("Bit tip", [(0, 0), (.10, .02), (.30, .62), (.32, .9), (0, .9)], M_STL, 32, rib=lambda a, r_, z: -.42 * r_ * (abs(math.sin(2 * a)) ** .7) if z < .7 else 0, smooth=False); on(bt, E_C, [(0, S_[27]), (S_[28], DUR)])
 FL = lambda a, r_, z: -.20 * max(0, math.cos(2 * (a + z * 1.9))) ** .8 if z > -2.9 else -.05; tb = lathe("Twist bit", [(0, -3.6), (.42, -3.15)] + [(.42, -3.15 + .10 * k) for k in range(1, 66)] + [(0, 3.4)], M_DRK, 40, rib=FL); on(tb, E_C, WHOLE)
 o = lathe("Chuck nose", [(.34, 3.7), (.62, 3.55), (1.0, 3.7), (1.85, 5.2), (1.95, 5.5), (.34, 5.5)], M_DRK, 96, True); on(o, E_C); o = lathe("Chuck sleeve", [(1.0, 5.5), (2.12, 5.5), (2.2, 5.65), (2.2, 7.6), (2.1, 7.8), (1.0, 7.8)], M_BODY, 144, True, rib=lambda a, r_, z: .07 * (1 if math.sin(24 * a) > 0 else -1) if r_ > 2.15 else 0); on(o, E_C); JAW = src(box("Jaw src", -.13, .13, -.13, .13, -.5, .5, M_STL)); on(instances("Jaws", [(.42 * math.cos(a), .42 * math.sin(a), 3.75) for a in (0, 2.094, 4.189)], JAW, [(0, 0, a) for a in (0, 2.094, 4.189)]), E_C)
 o = cyl("Output shaft", .56, 6.2, (0, 0, 10.7), M_STL, 48); on(o, E_C); o = boxes("Shaft flats", [(-.62, .62, -.2, .2, 8.2, 13.2)], M_DRK); on(o, E_C)
@@ -702,7 +705,7 @@ def spur(n, r, z0, z1, m_, name, hole=0):
         P += [((r + d) * math.cos(c_ + q * h_), (r + d) * math.sin(c_ + q * h_)) for q, d in ((-.92, -.085), (-.60, -.085), (-.36, .075), (.36, .075), (.60, -.085))]
     bm = bmesh.new(); lo = [bm.verts.new((x, y, z0)) for x, y in P]; hi = [bm.verts.new((x, y, z1)) for x, y in P]; bm.faces.new(lo[::-1]); bm.faces.new(hi); [bm.faces.new((lo[i], lo[(i + 1) % len(P)], hi[(i + 1) % len(P)], hi[i])) for i in range(len(P))]; bmesh.ops.recalc_face_normals(bm, faces=bm.faces); o = mesh_obj(name, bm, m_); bevel_mod(o, .02, 2); return o
 rint = lambda t: rgs(t) * ST_
-sunw = integ(lambda t: SPD(t) / .23 + (abs(rgs(t + .5 / FPS) - rgs(t - .5 / FPS)) * FPS * ST_ / .30 if inwin(t, [(S_[14], S_[18]), (S_[20], S_[22])]) else 0)); E_S = empty("Sun rig"); adopt(E_X, E_S); bake_rot(E_S, lambda t: (0, 0, -sunw(t))); on(spur(12, .6, 13.9, 16.2, M_STL, "Sun gear"), E_S); on(cyl("Motor shaft", .30, 5, (0, 0, 17.6), M_STL, 32), E_S)
+sunw = integ(lambda t: SPD(t) / .23 + (abs(rgs(t + .5 / FPS) - rgs(t - .5 / FPS)) * FPS * ST_ / .30 if inwin(t, [(S_[15], S_[19]), (S_[21], S_[23])]) else 0)); E_S = empty("Sun rig"); adopt(E_X, E_S); bake_rot(E_S, lambda t: (0, 0, -sunw(t))); on(spur(12, .6, 13.9, 16.2, M_STL, "Sun gear"), E_S); on(cyl("Motor shaft", .30, 5, (0, 0, 17.6), M_STL, 32), E_S)
 for a in PC:
     E1 = empty("Planet rig", (1.3 * math.cos(a), 1.3 * math.sin(a), 0)); adopt(E_C, E1); E2 = empty("Planet spin"); adopt(E1, E2); bake_rot(E2, lambda t: (0, 0, (sunw(t) - turnc(t)) * .6 / .7)); on(spur(14, .7, 13.95, 15.55, M_BRS, "Planet gear"), E2)
 E_G = empty("Ring rig"); adopt(E_X, E_G); bake_rot(E_G, lambda t: (0, 0, rint(t))); bm = bmesh.new(); N_ = 384; rows = [[], [], [], []]
@@ -718,7 +721,7 @@ E_WS = empty("Washer rig"); adopt(E_X, E_WS); bake_loc(E_WS, lambda t: (0, 0, 13
 E_SP = empty("Spring rig"); adopt(E_X, E_SP); bake_loc(E_SP, lambda t: (0, 0, znut(t))); ztop = lambda t: 13.62 - .86 - .20 - lift(t); bake_scale(E_SP, lambda t: (1, 1, max(.05, ztop(t) - znut(t)))); TR = 4.6; on(curve_obj("Spring", [(2.42 * math.cos(2 * math.pi * TR * k / 260), 2.42 * math.sin(2 * math.pi * TR * k / 260), .06 + .88 * k / 260) for k in range(261)], .165, M_SPR), E_SP)
 E_NT = empty("Nut rig"); adopt(E_X, E_NT); bake_loc(E_NT, lambda t: (0, 0, znut(t))); bake_rot(E_NT, lambda t: (0, 0, math.radians(22.5) * idx(t))); o = lathe("Clutch nut", [(.75, -.62), (2.92, -.62), (2.92, 0), (.75, 0)], M_NUT, 128, True, rib=lambda a, r_, z: -.12 if r_ > 2.9 and math.sin(12 * a) > .3 else 0); on(o, E_NT)
 o = cyl("Threaded core", .98, 3.4, (0, 0, 11.4), M_DRK, 64); on(o); o = helix("Core thread", 1.0, .06, 10.0, 11, .22, M_DRK); on(o)
-o = boxes("Lock stops", [(x - .17, x + .17, -2.98, -2.70, 12.40, 12.56) for x in (-.9, 0, .9)], M_RD); on(o, E_X, [(S_[25], S_[26])])
+o = boxes("Lock stops", [(x - .17, x + .17, -2.98, -2.70, 12.40, 12.56) for x in (-.9, 0, .9)], M_RD); on(o, E_X, [(S_[26], S_[27])])
 # number ring: lower band whole, ribbed upper band opens
 E_R = empty("Number ring rig"); adopt(E_X, E_R); bake_rot(E_R, lambda t: (0, 0, math.radians(22.5) * idx(t))); o = lathe("Number band", [(2.75, 8.62), (3.18, 8.62), (3.24, 8.70), (3.24, 10.30), (3.18, 10.38), (2.75, 10.38)], M_BODY, 160, True); on(o, E_R)
 RBF = lambda a, r_, z: .10 * (1 if math.sin(28 * a) > -.2 else -.4) if r_ > 3.3 else 0; prf = [(3.02, 10.40), (3.26, 10.40), (3.38, 10.55), (3.38, 12.15), (3.28, 12.30), (3.02, 12.30)]; o = lathe("Grip band back", prf, M_YEL, 336, True, RBF, True, M_CUT); half(o, CF); on(o, E_X, WOPN); o = lathe("Grip band", prf, M_YEL, 336, True, RBF); on(o, E_R, WFRT)
@@ -745,13 +748,13 @@ def screw(m_, wins, bad=False):
 screw(M_SCR, WSCR); screw(M_BAD, WBAD, True)
 E_PL = empty("Plug rig", (0, 0, -5.55)); bake_scale(E_PL, lambda t: (1, 1, max(.02, 5.55 + min(0, (zs(t) - 4.6) if not inwin(t, WHOLE) else zs(t) - 3.9)))); o = box("Plug", -.475, .475, .001, .4, 0, 1, M_WDC); adopt(E_PL, o)
 RC = random.Random(5); CHS = src(helix("Chip src", .5, .16, 0, .8, .5, M_CHP)); P = [(RC.gauss(0, 3.4), abs(RC.gauss(0, 2.2)) + .3, .06) for _ in range(420)]; P = [p for p in P if p[0] ** 2 + p[1] ** 2 > 1.4]; instances("Chips", P, CHS, [(RC.uniform(0, 6),) * 3 for _ in P], [(q, q, q) for q in (RC.uniform(.10, .34) for _ in P)]); DST = src(sphere("Dust src", 1.0, M_CHP, sub=1, lump=.5)); P = [(RC.gauss(0, 4.5), RC.uniform(.1, 8), .02) for _ in range(900)]; instances("Sawdust", P, DST, None, [(q, q, q) for q in (RC.uniform(.02, .06) for _ in P)])
-for k, t0 in enumerate([.05, .3, .55, .8, S_[10] + 1.95, S_[10] + 2.4, S_[10] + 2.9, S_[13] + .05, S_[13] + .35, S_[26] + .05, S_[26] + .2, S_[26] + .35, S_[26] + .5, S_[26] + .65, S_[26] + .8, S_[27] + .05, S_[27] + .3, S_[29] + .1, S_[29] + .6, S_[29] + 1.1]): burst("Chips %d" % k, (0, -.1, .12), t0, 26 if inwin(t0, WHOLE) else 12, .16 if inwin(t0, WHOLE) else .10, 9.0, 30.0, .9, (0, -.4, 1.0), CHS if k % 2 == 0 else DST, (.8, .6, .4))
+for k, t0 in enumerate([.05, .3, .55, .8, S_[11] + 1.95, S_[11] + 2.4, S_[11] + 2.9, S_[14] + .05, S_[14] + .35, S_[27] + .05, S_[27] + .2, S_[27] + .35, S_[27] + .5, S_[27] + .65, S_[27] + .8, S_[28] + .05, S_[28] + .3, S_[30] + .1, S_[30] + .6, S_[30] + 1.1, S_[24] - .85, S_[24] - .55]): burst("Chips %d" % k, (0, -.1, .12), t0, 26 if inwin(t0, WHOLE) else 12, .16 if inwin(t0, WHOLE) else .10, 9.0, 30.0, .9, (0, -.4, 1.0), CHS if k % 2 == 0 else DST, (.8, .6, .4))
 for k, t0 in enumerate((T_CHEW - .30, T_CHEW + .05, T_CHEW + .35)): burst("Filings %d" % k, (0, -.2, -.6), t0, 30, .045, 12.0, 26.0, .6, (0, -.5, 1.0), src(sphere("Filing src", 1.0, M_SPK, sub=1)), (.8, .6, .4))
 # twist going down, push coming back
 hel = lambda r_, z0, z1, n, k=90, a0=0.0: [(r_ * math.cos(a0 - 2 * math.pi * n * i / k), r_ * math.sin(a0 - 2 * math.pi * n * i / k), lerp(z0, z1, i / k)) for i in range(k + 1)]
 GB = src(sphere("Twist src", 1.0, M_GO, sub=2)); RB = src(sphere("Push src", 1.0, M_RD, sub=2))
-for a0 in (0, math.pi): o = pathflow("Twist", hel(1.02, 13.2, 3.8, 3.2, a0=a0) + hel(.75, 3.4, .1, 1.6, 40, a0=a0), 60, integ(lambda t: .55), GB, .12, .04, None, [(S_[10], S_[11])], seed=int(a0)); adopt(E_X, o); o = pathflow("Push", hel(.95, .1, 8.0, 2.4, 60, a0=a0) + hel(1.2, 8.4, 13.2, 1.2, 40, a0=a0) + hel(3.0, 13.9, 15.4, .8, 30, a0=a0), 70, integ(lambda t: .60), RB, .12, .04, lambda t: ease((t - S_[14]) / .3), [(S_[14], S_[15])], seed=int(a0) + 5); adopt(E_X, o)
-o = arc_arrow("Slip arrow", 3.35, 14.8, math.radians(-150), math.radians(-40), .11, M_RD, [(S_[17], C17), (T_LOW + .9, S_[21])]); adopt(E_X, o)
+for a0 in (0, math.pi): o = pathflow("Twist", hel(1.02, 13.2, 3.8, 3.2, a0=a0) + hel(.75, 3.4, .1, 1.6, 40, a0=a0), 60, integ(lambda t: .55), GB, .12, .04, None, [(S_[11], S_[12])], seed=int(a0)); adopt(E_X, o); o = pathflow("Push", hel(.95, .1, 8.0, 2.4, 60, a0=a0) + hel(1.2, 8.4, 13.2, 1.2, 40, a0=a0) + hel(3.0, 13.9, 15.4, .8, 30, a0=a0), 70, integ(lambda t: .60), RB, .12, .04, lambda t: ease((t - S_[15]) / .3), [(S_[15], S_[16])], seed=int(a0) + 5); adopt(E_X, o)
+o = arc_arrow("Slip arrow", 3.35, 14.8, math.radians(-150), math.radians(-40), .11, M_RD, [(S_[18], C17), (T_LOW + .9, S_[22])]); adopt(E_X, o)
 # workshop behind
 box("Shop wall", -120, 120, 46, 48, -20, 90, M_WALL)
 RW = random.Random(8)
@@ -788,35 +791,37 @@ cam_d.clip_start = 0.01; cam_d.clip_end = 400; cam_d.sensor_fit = "AUTO"; cam_d.
 W0, W1 = (-6.0, -21.5, 6.6), (.4, 0, 5.4)
 SHOTS = [
     (0.0, W0, W1, 50, "cut"), (C2 - .02, (-4.4, -18.8, 5.4), (.3, 0, 4.6), 50),
-    (C2, (6.5, -14.0, 11.5), (0, 0, 9.8), 50, "cut"), (S_[1] - .02, (4.0, -13.2, 10.8), (0, 0, 9.7), 50),
-    (S_[1], (-16, -40, 17), (4.6, 0, 11.6), 50, "cut"), (S_[2] - .02, (-12, -38, 15), (4.4, 0, 11.4), 50),
-    (S_[2], (-3.4, -11.6, 9.9), (0, 0, 9.4), 50, "cut"), (S_[3] - .02, (-1.4, -9.4, 9.3), (0, 0, 9.3), 50),
-    (S_[3], (2.8, -12.6, 11.4), (0, 0, 9.5), 50, "cut"), (S_[5] - .02, (-1.8, -11.4, 9.9), (0, 0, 9.4), 50),
-    (S_[5], (-9, -20, 14), (.3, 0, 9.0), 50, "cut"), (S_[6] - .02, (-7.6, -17.5, 13), (.2, 0, 9.0), 50),
-    (S_[6], (7.4, -10.4, 12.4), (0, 0, 9.6), 50, "cut"), (C6 - .02, (.6, -9.4, 9.8), (0, 0, 9.5), 50),
-    (C6, (.3, -8.8, 9.6), (0, -1.0, 9.5), 50, "cut"), (S_[7] - .02, (-.5, -7.0, 9.4), (0, -2.0, 9.45), 50),
-    (S_[7], (-14, -38, 18), (3.4, 0, 13.0), 50, "cut"), (S_[9] - .02, (-7, -27, 17), (.6, 0, 14.0), 50),
-    (S_[9], (-4.2, -8.4, 25.5), (0, .1, 14.6), 50, "cut"), (S_[10] - .02, (-2.4, -5.8, 24.0), (0, .1, 14.6), 50),
-    (S_[10], (-5.0, -17.0, 17.5), (0, 0, 13.4), 50, "cut"), (C10 - .02, (-4.4, -16.4, 11.5), (0, 0, 8.8), 50),
-    (C10, (-6.4, -13.5, 6.0), (0, 0, 1.6), 50, "cut"), (S_[11] - .02, (-5.0, -12.0, 4.4), (0, 0, .8), 50),
-    (S_[11], (5.0, -14.0, 12.4), (0, 0, 13.4), 50, "cut"), (T_SPR - .1, (2.2, -11.4, 12.6), (0, 0, 13.0), 50), (S_[13] - .02, (-1.4, -11.6, 12.4), (0, 0, 12.6), 50),
-    (S_[13], (-5.6, -12.2, 5.0), (0, 0, .5), 50, "cut"), (S_[14] - .02, (-4.6, -10.6, 3.8), (0, 0, .1), 50),
-    (S_[14], (4.8, -21.5, 8.6), (0, 0, 7.2), 50, "cut"), (C14 - .02, (3.8, -20.0, 11.6), (0, 0, 9.8), 50),
-    (C14, (3.0, -10.6, 12.6), (0, 0, 13.3), 50, "cut"), (S_[16] - .02, (1.4, -8.8, 12.7), (.2, 0, 13.3), 50),
-    (S_[16], (-2.2, -8.2, 12.5), (0, 0, 13.3), 50, "cut"), (S_[17] - .02, (-1.6, -7.6, 12.6), (0, 0, 13.3), 50),
-    (S_[17], (5.0, -15.4, 16.6), (0, 0, 13.6), 50, "cut"), (C17 - .02, (3.4, -13.8, 15.8), (0, 0, 13.6), 50),
-    (C17, (-5.6, -10.0, 7.0), (0, 0, .4), 50, "cut"), (S_[18] - .02, (-4.6, -8.6, 5.8), (0, 0, .3), 50),
-    (S_[18], (-5.6, -17.0, 12.4), (0, 0, 11.2), 50, "cut"), (S_[19] - .02, (-4.6, -15.2, 11.8), (0, 0, 11.2), 50),
-    (S_[19], (3.6, -10.6, 11.6), (0, 0, 11.8), 50, "cut"), (S_[20] - .02, (3.0, -9.8, 11.6), (0, 0, 11.8), 50),
-    (S_[20], (-3.6, -13.6, 11.4), (0, 0, 11.6), 50, "cut"), (S_[21] - .02, (-2.4, -12.4, 11.5), (0, 0, 11.7), 50),
-    (S_[21], (3.6, -13.6, 11.4), (0, 0, 11.6), 50, "cut"), (S_[22] - .02, (2.2, -12.0, 11.6), (0, 0, 11.8), 50),
-    (S_[22], (-4.0, -13.0, 10.4), (0, 0, 9.2), 50, "cut"), (S_[23] - .02, (-3.4, -12.0, 10.0), (0, 0, 9.3), 50),
-    (S_[23], (2.6, -11.0, 10.4), (0, 0, 9.4), 50, "cut"), (S_[25] - .02, (.4, -8.0, 9.5), (0, -1.0, 9.45), 50),
-    (S_[25], (-3.4, -12.6, 12.0), (0, 0, 12.4), 50, "cut"), (S_[26] - .02, (-2.4, -11.4, 12.1), (0, 0, 12.6), 50),
-    (S_[26], (-6.4, -14.5, 6.6), (0, 0, 1.8), 50, "cut"), (S_[27] - .02, (-5.6, -13.2, 5.0), (0, 0, .4), 50),
-    (S_[27], (4.6, -9.6, 6.4), (0, 0, .4), 50, "cut"), (S_[28] - .02, (3.2, -7.4, 4.8), (0, 0, -.5), 50),
-    (S_[28], (5.4, -14.0, 11.4), (0, 0, 9.6), 50, "cut"), (S_[29] - .02, (2.8, -12.8, 10.4), (0, 0, 9.5), 50),
-    (S_[29], (-9.0, -27.0, 9.5), (.8, 0, 7.4), 50, "cut"), (DUR, W0, W1, 50),
+    (C2, (6.5, -14.0, 11.5), (0, 0, 9.8), 50, "cut"), (TN - .02, (4.0, -13.2, 10.8), (0, 0, 9.7), 50),
+    (TN, (-16, -40, 17), (4.6, 0, 11.6), 50, "cut"), (S_[1] - .02, (-12, -38, 15), (4.4, 0, 11.4), 50),
+    (S_[1], (-3.4, -11.6, 9.9), (0, 0, 9.4), 50, "cut"), (S_[2] - .02, (-1.4, -9.4, 9.3), (0, 0, 9.3), 50),
+    (S_[2], (2.8, -12.6, 11.4), (0, 0, 9.5), 50, "cut"), (S_[4] - .02, (-1.8, -11.4, 9.9), (0, 0, 9.4), 50),
+    (S_[4], (-9, -20, 14), (.3, 0, 9.0), 50, "cut"), (S_[5] - .02, (-7.6, -17.5, 13), (.2, 0, 9.0), 50),
+    (S_[5], (7.4, -10.4, 12.4), (0, 0, 9.6), 50, "cut"), (S_[6] - .02, (.6, -9.4, 9.8), (0, 0, 9.5), 50),
+    (S_[6], (-6.8, -12.6, 12.6), (0, 0, 9.4), 50, "cut"), (S_[7] - .02, (-1.0, -10.6, 10.2), (0, 0, 9.4), 50),
+    (S_[7], (3.0, -9.4, 9.8), (0, 0, 9.4), 50, "cut"), (S_[8] - .02, (5.4, -13.0, 11.6), (0, 0, 9.6), 50),
+    (S_[8], (-14, -38, 18), (3.4, 0, 13.0), 50, "cut"), (S_[10] - .02, (-7, -27, 17), (.6, 0, 14.0), 50),
+    (S_[10], (-4.2, -8.4, 25.5), (0, .1, 14.6), 50, "cut"), (S_[11] - .02, (-2.4, -5.8, 24.0), (0, .1, 14.6), 50),
+    (S_[11], (-5.0, -17.0, 17.5), (0, 0, 13.4), 50, "cut"), (C10 - .02, (-4.4, -16.4, 11.5), (0, 0, 8.8), 50),
+    (C10, (-6.4, -13.5, 6.0), (0, 0, 1.6), 50, "cut"), (S_[12] - .02, (-5.0, -12.0, 4.4), (0, 0, .8), 50),
+    (S_[12], (5.0, -14.0, 12.4), (0, 0, 13.4), 50, "cut"), (T_SPR - .1, (2.2, -11.4, 12.6), (0, 0, 13.0), 50), (S_[14] - .02, (-1.4, -11.6, 12.4), (0, 0, 12.6), 50),
+    (S_[14], (-5.6, -12.2, 5.0), (0, 0, .5), 50, "cut"), (S_[15] - .02, (-4.6, -10.6, 3.8), (0, 0, .1), 50),
+    (S_[15], (4.8, -21.5, 8.6), (0, 0, 7.2), 50, "cut"), (C14 - .02, (3.8, -20.0, 11.6), (0, 0, 9.8), 50),
+    (C14, (3.0, -10.6, 12.6), (0, 0, 13.3), 50, "cut"), (S_[17] - .02, (1.4, -8.8, 12.7), (.2, 0, 13.3), 50),
+    (S_[17], (-2.2, -8.2, 12.5), (0, 0, 13.3), 50, "cut"), (S_[18] - .02, (-1.6, -7.6, 12.6), (0, 0, 13.3), 50),
+    (S_[18], (5.0, -15.4, 16.6), (0, 0, 13.6), 50, "cut"), (C17 - .02, (3.4, -13.8, 15.8), (0, 0, 13.6), 50),
+    (C17, (-5.6, -10.0, 7.0), (0, 0, .4), 50, "cut"), (S_[19] - .02, (-4.6, -8.6, 5.8), (0, 0, .3), 50),
+    (S_[19], (-5.6, -17.0, 12.4), (0, 0, 11.2), 50, "cut"), (S_[20] - .02, (-4.6, -15.2, 11.8), (0, 0, 11.2), 50),
+    (S_[20], (3.6, -10.6, 11.6), (0, 0, 11.8), 50, "cut"), (S_[21] - .02, (3.0, -9.8, 11.6), (0, 0, 11.8), 50),
+    (S_[21], (-3.6, -13.6, 11.4), (0, 0, 11.6), 50, "cut"), (S_[22] - .02, (-2.4, -12.4, 11.5), (0, 0, 11.7), 50),
+    (S_[22], (3.6, -13.6, 11.4), (0, 0, 11.6), 50, "cut"), (S_[23] - .02, (2.2, -12.0, 11.6), (0, 0, 11.8), 50),
+    (S_[23], (-4.0, -13.0, 10.4), (0, 0, 9.2), 50, "cut"), (TU - .02, (-3.4, -12.0, 10.0), (0, 0, 9.3), 50),
+    (TU, (5.2, -12.6, 6.4), (0, 0, 1.2), 50, "cut"), (S_[24] - .02, (4.2, -11.0, 4.6), (0, 0, .5), 50),
+    (S_[24], (2.6, -11.0, 10.4), (0, 0, 9.4), 50, "cut"), (S_[26] - .02, (.4, -8.0, 9.5), (0, -1.0, 9.45), 50),
+    (S_[26], (-3.4, -12.6, 12.0), (0, 0, 12.4), 50, "cut"), (S_[27] - .02, (-2.4, -11.4, 12.1), (0, 0, 12.6), 50),
+    (S_[27], (-6.4, -14.5, 6.6), (0, 0, 1.8), 50, "cut"), (S_[28] - .02, (-5.6, -13.2, 5.0), (0, 0, .4), 50),
+    (S_[28], (4.6, -9.6, 6.4), (0, 0, .4), 50, "cut"), (S_[29] - .02, (3.2, -7.4, 4.8), (0, 0, -.5), 50),
+    (S_[29], (5.4, -14.0, 11.4), (0, 0, 9.6), 50, "cut"), (S_[30] - .02, (2.8, -12.8, 10.4), (0, 0, 9.5), 50),
+    (S_[30], (-9.0, -27.0, 9.5), (.8, 0, 7.4), 50, "cut"), (DUR, W0, W1, 50),
 ]
 cam_loc, cam_tgt, cam_lens = [], [], []
 for t in TS:
