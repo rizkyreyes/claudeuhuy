@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Cover prompts for printed-house-walls-3d. Heroes are made in Google Flow (Nano Banana 3, 9:16) from PA/PB/PC. Prints the prompts: bash make_covers.sh [A B C]
+N="No text, no letters, no numbers, no labels, no logos, no brand names, no people, no faces, no hands, no animals. Keep the top third of the image dark, calm and empty."
+PA="Photoreal premium CGI view from slightly above of the corner of a house wall being 3D printed in concrete, dozens of thin stacked rounded layers, the wall is clearly two separate walls with a wide empty dark gap between them, an orange and steel printer nozzle laying the next wet line on top, dusk sky deep blue and orange, warm work light, the wall large in the lower two thirds. Vertical 9:16 composition. $N"
+PB="Photoreal premium CGI cross section of a 3D printed concrete house wall cut open, layered concrete outside and inside, in the hollow gap a vertical ribbed steel bar standing in fresh concrete and yellow insulation foam beside it, thin steel ties across, dramatic warm side light, dark blue background, the wall large in the lower two thirds. Vertical 9:16 composition. $N"
+PC="Photoreal premium CGI of a small modern 3D printed concrete house at dusk with rounded corners, visible stacked layers and a dark metal roof, the front corner of the wall cut away to show that the wall is hollow with steel bars inside, warm light in the windows, the house large in the lower two thirds. Vertical 9:16 composition. $N"
+for X in ${@:-A B C}; do eval P=\$P$X; echo "== $X"; echo "$P"; done
