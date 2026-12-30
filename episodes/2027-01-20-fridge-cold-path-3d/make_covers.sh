@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Cover prompts for fridge-cold-path-3d. Heroes are made in Google Flow (Nano Banana 3, 9:16) from PA/PB/PC. Prints the prompts: bash make_covers.sh [A B C]
+N="No text, no letters, no numbers, no labels, no logos, no brand names, no people, no faces, no hands, no animals, no fire. Keep the top third of the image dark, calm and empty."
+PA="Photoreal premium CGI of a whole white refrigerator with the freezer on top, side wall cut away, glowing blue cold air flowing from frosted coils in the freezer down a channel behind the back panel and out over the glass shelves, a white milk jug with a blue cap in the door shelf lit in warm orange, dark kitchen, the whole fridge large in the lower two thirds. Vertical 9:16 composition. $N"
+PB="Photoreal premium CGI of a whole white refrigerator with freezer on top, both doors wide open in a dark warm kitchen, cold blue mist falling out onto a tiled floor, tidy food on glass shelves, a white milk jug with a blue cap in the door shelf glowing in orange light, the whole fridge large in the lower two thirds. Vertical 9:16 composition. $N"
+PC="Photoreal premium CGI of a white milk jug with a blue cap cut in half on a glass fridge shelf, ice crystals growing through the milk from a glowing blue vent behind it, inside of a refrigerator with a door shelf visible, the jug large in the lower two thirds, dark above. Vertical 9:16 composition. $N"
+for X in ${@:-A B C}; do eval P=\$P$X; echo "== $X"; echo "$P"; done
