@@ -1,0 +1,1678 @@
+{
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "modelId": "eleven_v4_turbo",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Drop wet concrete into a river, and it falls apart. The cement washes away, and you're left with loose stones. Yet some of the biggest bridges stand on concrete that was poured underwater. The trick is a pipe, and one rule nobody can break. One crew even tried it with a basketball. That went wrong, and I'll get to it. First, crews build a steel wall in the river, around the spot where the pier will stand. The water stays inside. Then a long steel pipe goes down to the bottom, with a plate sealing the end. They fill it with wet concrete and lift it a few inches. The plate comes off, and the concrete spreads into a mound. Now here's the rule. The end of the pipe has to stay buried in that mound. New concrete pushes in from the inside, so it barely touches the water. The mound grows, and the pipe goes up with it. But lift it too high, and water rushes in. The concrete falls through water again, and that part is ruined. So crews try not to stop. One pier in the Columbia River took seventy-two hours of pouring, day and night, through pipes only ten inches wide. And it hardens down there, because concrete doesn't need to dry. The cement reacts with water. Then they pump the river out, and build the pier on a dry floor. And the basketball? On a deep dam job, it went down the pipe first, to keep the water and the concrete apart. But the deep water crushed it. So they switched to a ball made of wood. Follow for more hidden engineering.",
+   "wav": "vo.wav",
+   "duration": 82.42,
+   "speechStart": 0,
+   "speechEnd": 82.5,
+   "words": [
+    {
+     "id": "w0",
+     "text": "Drop",
+     "start": 0,
+     "end": 0.28
+    },
+    {
+     "id": "w1",
+     "text": "wet",
+     "start": 0.32,
+     "end": 0.52
+    },
+    {
+     "id": "w2",
+     "text": "concrete",
+     "start": 0.56,
+     "end": 1.072
+    },
+    {
+     "id": "w3",
+     "text": "into",
+     "start": 1.12,
+     "end": 1.36
+    },
+    {
+     "id": "w4",
+     "text": "a",
+     "start": 1.44,
+     "end": 1.48
+    },
+    {
+     "id": "w5",
+     "text": "river,",
+     "start": 1.52,
+     "end": 2
+    },
+    {
+     "id": "w6",
+     "text": "and",
+     "start": 2.04,
+     "end": 2.08
+    },
+    {
+     "id": "w7",
+     "text": "it",
+     "start": 2.16,
+     "end": 2.24
+    },
+    {
+     "id": "w8",
+     "text": "falls",
+     "start": 2.32,
+     "end": 2.48
+    },
+    {
+     "id": "w9",
+     "text": "apart.",
+     "start": 2.56,
+     "end": 3.04
+    },
+    {
+     "id": "w10",
+     "text": "The",
+     "start": 3.243,
+     "end": 3.283
+    },
+    {
+     "id": "w11",
+     "text": "cement",
+     "start": 3.323,
+     "end": 3.723
+    },
+    {
+     "id": "w12",
+     "text": "washes",
+     "start": 3.803,
+     "end": 4.123
+    },
+    {
+     "id": "w13",
+     "text": "away,",
+     "start": 4.203,
+     "end": 4.603
+    },
+    {
+     "id": "w14",
+     "text": "and",
+     "start": 4.683,
+     "end": 4.763
+    },
+    {
+     "id": "w15",
+     "text": "you're",
+     "start": 4.803,
+     "end": 4.923
+    },
+    {
+     "id": "w16",
+     "text": "left",
+     "start": 5.003,
+     "end": 5.083
+    },
+    {
+     "id": "w17",
+     "text": "with",
+     "start": 5.163,
+     "end": 5.243
+    },
+    {
+     "id": "w18",
+     "text": "loose",
+     "start": 5.403,
+     "end": 5.563
+    },
+    {
+     "id": "w19",
+     "text": "stones.",
+     "start": 5.643,
+     "end": 6.203
+    },
+    {
+     "id": "w20",
+     "text": "Yet",
+     "start": 6.603,
+     "end": 6.843
+    },
+    {
+     "id": "w21",
+     "text": "some",
+     "start": 6.923,
+     "end": 7.003
+    },
+    {
+     "id": "w22",
+     "text": "of",
+     "start": 7.043,
+     "end": 7.083
+    },
+    {
+     "id": "w23",
+     "text": "the",
+     "start": 7.163,
+     "end": 7.323
+    },
+    {
+     "id": "w24",
+     "text": "biggest",
+     "start": 7.403,
+     "end": 7.643
+    },
+    {
+     "id": "w25",
+     "text": "bridges",
+     "start": 7.803,
+     "end": 8.123
+    },
+    {
+     "id": "w26",
+     "text": "stand",
+     "start": 8.283,
+     "end": 8.443
+    },
+    {
+     "id": "w27",
+     "text": "on",
+     "start": 8.523,
+     "end": 8.603
+    },
+    {
+     "id": "w28",
+     "text": "concrete",
+     "start": 8.683,
+     "end": 9.163
+    },
+    {
+     "id": "w29",
+     "text": "that",
+     "start": 9.203,
+     "end": 9.243
+    },
+    {
+     "id": "w30",
+     "text": "was",
+     "start": 9.363,
+     "end": 9.483
+    },
+    {
+     "id": "w31",
+     "text": "poured",
+     "start": 9.523,
+     "end": 9.803
+    },
+    {
+     "id": "w32",
+     "text": "underwater.",
+     "start": 9.963,
+     "end": 10.811
+    },
+    {
+     "id": "w33",
+     "text": "The",
+     "start": 10.918,
+     "end": 10.998
+    },
+    {
+     "id": "w34",
+     "text": "trick",
+     "start": 11.078,
+     "end": 11.398
+    },
+    {
+     "id": "w35",
+     "text": "is",
+     "start": 11.558,
+     "end": 11.598
+    },
+    {
+     "id": "w36",
+     "text": "a",
+     "start": 11.638,
+     "end": 11.718
+    },
+    {
+     "id": "w37",
+     "text": "pipe,",
+     "start": 11.798,
+     "end": 12.275
+    },
+    {
+     "id": "w38",
+     "text": "and",
+     "start": 12.395,
+     "end": 12.515
+    },
+    {
+     "id": "w39",
+     "text": "one",
+     "start": 12.595,
+     "end": 12.755
+    },
+    {
+     "id": "w40",
+     "text": "rule",
+     "start": 12.835,
+     "end": 13.075
+    },
+    {
+     "id": "w41",
+     "text": "nobody",
+     "start": 13.395,
+     "end": 13.795
+    },
+    {
+     "id": "w42",
+     "text": "can",
+     "start": 13.875,
+     "end": 13.955
+    },
+    {
+     "id": "w43",
+     "text": "break.",
+     "start": 14.035,
+     "end": 14.355
+    },
+    {
+     "id": "w44",
+     "text": "One",
+     "start": 14.536,
+     "end": 14.696
+    },
+    {
+     "id": "w45",
+     "text": "crew",
+     "start": 14.776,
+     "end": 15.016
+    },
+    {
+     "id": "w46",
+     "text": "even",
+     "start": 15.136,
+     "end": 15.256
+    },
+    {
+     "id": "w47",
+     "text": "tried",
+     "start": 15.296,
+     "end": 15.416
+    },
+    {
+     "id": "w48",
+     "text": "it",
+     "start": 15.496,
+     "end": 15.536
+    },
+    {
+     "id": "w49",
+     "text": "with",
+     "start": 15.549,
+     "end": 15.589
+    },
+    {
+     "id": "w50",
+     "text": "a",
+     "start": 15.656,
+     "end": 15.736
+    },
+    {
+     "id": "w51",
+     "text": "basketball.",
+     "start": 15.816,
+     "end": 16.456
+    },
+    {
+     "id": "w52",
+     "text": "That",
+     "start": 16.77,
+     "end": 16.93
+    },
+    {
+     "id": "w53",
+     "text": "went",
+     "start": 17.01,
+     "end": 17.09
+    },
+    {
+     "id": "w54",
+     "text": "wrong,",
+     "start": 17.17,
+     "end": 17.65
+    },
+    {
+     "id": "w55",
+     "text": "and",
+     "start": 17.77,
+     "end": 17.89
+    },
+    {
+     "id": "w56",
+     "text": "I'll",
+     "start": 17.917,
+     "end": 17.97
+    },
+    {
+     "id": "w57",
+     "text": "get",
+     "start": 18.05,
+     "end": 18.13
+    },
+    {
+     "id": "w58",
+     "text": "to",
+     "start": 18.21,
+     "end": 18.29
+    },
+    {
+     "id": "w59",
+     "text": "it.",
+     "start": 18.37,
+     "end": 18.512
+    },
+    {
+     "id": "w60",
+     "text": "First,",
+     "start": 18.696,
+     "end": 19.2
+    },
+    {
+     "id": "w61",
+     "text": "crews",
+     "start": 19.28,
+     "end": 19.52
+    },
+    {
+     "id": "w62",
+     "text": "build",
+     "start": 19.6,
+     "end": 19.76
+    },
+    {
+     "id": "w63",
+     "text": "a",
+     "start": 19.84,
+     "end": 19.92
+    },
+    {
+     "id": "w64",
+     "text": "steel",
+     "start": 20.0,
+     "end": 20.32
+    },
+    {
+     "id": "w65",
+     "text": "wall",
+     "start": 20.4,
+     "end": 20.64
+    },
+    {
+     "id": "w66",
+     "text": "in",
+     "start": 20.68,
+     "end": 20.72
+    },
+    {
+     "id": "w67",
+     "text": "the",
+     "start": 20.8,
+     "end": 20.88
+    },
+    {
+     "id": "w68",
+     "text": "river,",
+     "start": 20.96,
+     "end": 21.36
+    },
+    {
+     "id": "w69",
+     "text": "around",
+     "start": 21.52,
+     "end": 21.68
+    },
+    {
+     "id": "w70",
+     "text": "the",
+     "start": 21.72,
+     "end": 21.76
+    },
+    {
+     "id": "w71",
+     "text": "spot",
+     "start": 21.84,
+     "end": 22.08
+    },
+    {
+     "id": "w72",
+     "text": "where",
+     "start": 22.16,
+     "end": 22.24
+    },
+    {
+     "id": "w73",
+     "text": "the",
+     "start": 22.28,
+     "end": 22.32
+    },
+    {
+     "id": "w74",
+     "text": "pier",
+     "start": 22.4,
+     "end": 22.56
+    },
+    {
+     "id": "w75",
+     "text": "will",
+     "start": 22.64,
+     "end": 22.72
+    },
+    {
+     "id": "w76",
+     "text": "stand.",
+     "start": 22.8,
+     "end": 23.28
+    },
+    {
+     "id": "w77",
+     "text": "The",
+     "start": 23.407,
+     "end": 23.487
+    },
+    {
+     "id": "w78",
+     "text": "water",
+     "start": 23.567,
+     "end": 23.887
+    },
+    {
+     "id": "w79",
+     "text": "stays",
+     "start": 23.967,
+     "end": 24.207
+    },
+    {
+     "id": "w80",
+     "text": "inside.",
+     "start": 24.487,
+     "end": 24.883
+    },
+    {
+     "id": "w81",
+     "text": "Then",
+     "start": 25.044,
+     "end": 25.284
+    },
+    {
+     "id": "w82",
+     "text": "a",
+     "start": 25.444,
+     "end": 25.524
+    },
+    {
+     "id": "w83",
+     "text": "long",
+     "start": 25.604,
+     "end": 25.924
+    },
+    {
+     "id": "w84",
+     "text": "steel",
+     "start": 26.004,
+     "end": 26.244
+    },
+    {
+     "id": "w85",
+     "text": "pipe",
+     "start": 26.404,
+     "end": 26.644
+    },
+    {
+     "id": "w86",
+     "text": "goes",
+     "start": 26.724,
+     "end": 26.884
+    },
+    {
+     "id": "w87",
+     "text": "down",
+     "start": 26.964,
+     "end": 27.124
+    },
+    {
+     "id": "w88",
+     "text": "to",
+     "start": 27.204,
+     "end": 27.284
+    },
+    {
+     "id": "w89",
+     "text": "the",
+     "start": 27.324,
+     "end": 27.364
+    },
+    {
+     "id": "w90",
+     "text": "bottom,",
+     "start": 27.444,
+     "end": 27.924
+    },
+    {
+     "id": "w91",
+     "text": "with",
+     "start": 27.964,
+     "end": 28.004
+    },
+    {
+     "id": "w92",
+     "text": "a",
+     "start": 28.084,
+     "end": 28.164
+    },
+    {
+     "id": "w93",
+     "text": "plate",
+     "start": 28.244,
+     "end": 28.564
+    },
+    {
+     "id": "w94",
+     "text": "sealing",
+     "start": 28.644,
+     "end": 28.884
+    },
+    {
+     "id": "w95",
+     "text": "the",
+     "start": 28.964,
+     "end": 29.044
+    },
+    {
+     "id": "w96",
+     "text": "end.",
+     "start": 29.124,
+     "end": 29.444
+    },
+    {
+     "id": "w97",
+     "text": "They",
+     "start": 29.781,
+     "end": 29.941
+    },
+    {
+     "id": "w98",
+     "text": "fill",
+     "start": 30.021,
+     "end": 30.181
+    },
+    {
+     "id": "w99",
+     "text": "it",
+     "start": 30.221,
+     "end": 30.261
+    },
+    {
+     "id": "w100",
+     "text": "with",
+     "start": 30.341,
+     "end": 30.421
+    },
+    {
+     "id": "w101",
+     "text": "wet",
+     "start": 30.501,
+     "end": 30.661
+    },
+    {
+     "id": "w102",
+     "text": "concrete",
+     "start": 30.741,
+     "end": 31.221
+    },
+    {
+     "id": "w103",
+     "text": "and",
+     "start": 31.301,
+     "end": 31.381
+    },
+    {
+     "id": "w104",
+     "text": "lift",
+     "start": 31.461,
+     "end": 31.621
+    },
+    {
+     "id": "w105",
+     "text": "it",
+     "start": 31.701,
+     "end": 31.741
+    },
+    {
+     "id": "w106",
+     "text": "a",
+     "start": 31.781,
+     "end": 31.861
+    },
+    {
+     "id": "w107",
+     "text": "few",
+     "start": 31.941,
+     "end": 32.021
+    },
+    {
+     "id": "w108",
+     "text": "inches.",
+     "start": 32.101,
+     "end": 32.628
+    },
+    {
+     "id": "w109",
+     "text": "The",
+     "start": 32.685,
+     "end": 32.765
+    },
+    {
+     "id": "w110",
+     "text": "plate",
+     "start": 32.845,
+     "end": 33.005
+    },
+    {
+     "id": "w111",
+     "text": "comes",
+     "start": 33.085,
+     "end": 33.325
+    },
+    {
+     "id": "w112",
+     "text": "off,",
+     "start": 33.485,
+     "end": 33.725
+    },
+    {
+     "id": "w113",
+     "text": "and",
+     "start": 33.765,
+     "end": 33.805
+    },
+    {
+     "id": "w114",
+     "text": "the",
+     "start": 33.845,
+     "end": 33.885
+    },
+    {
+     "id": "w115",
+     "text": "concrete",
+     "start": 33.965,
+     "end": 34.445
+    },
+    {
+     "id": "w116",
+     "text": "spreads",
+     "start": 34.525,
+     "end": 34.925
+    },
+    {
+     "id": "w117",
+     "text": "into",
+     "start": 35.005,
+     "end": 35.165
+    },
+    {
+     "id": "w118",
+     "text": "a",
+     "start": 35.205,
+     "end": 35.245
+    },
+    {
+     "id": "w119",
+     "text": "mound.",
+     "start": 35.325,
+     "end": 35.832
+    },
+    {
+     "id": "w120",
+     "text": "Now",
+     "start": 35.973,
+     "end": 36.133
+    },
+    {
+     "id": "w121",
+     "text": "here's",
+     "start": 36.293,
+     "end": 36.533
+    },
+    {
+     "id": "w122",
+     "text": "the",
+     "start": 36.613,
+     "end": 36.653
+    },
+    {
+     "id": "w123",
+     "text": "rule.",
+     "start": 36.693,
+     "end": 37.093
+    },
+    {
+     "id": "w124",
+     "text": "The",
+     "start": 37.206,
+     "end": 37.366
+    },
+    {
+     "id": "w125",
+     "text": "end",
+     "start": 37.446,
+     "end": 37.526
+    },
+    {
+     "id": "w126",
+     "text": "of",
+     "start": 37.606,
+     "end": 37.646
+    },
+    {
+     "id": "w127",
+     "text": "the",
+     "start": 37.686,
+     "end": 37.766
+    },
+    {
+     "id": "w128",
+     "text": "pipe",
+     "start": 37.846,
+     "end": 38.086
+    },
+    {
+     "id": "w129",
+     "text": "has",
+     "start": 38.326,
+     "end": 38.566
+    },
+    {
+     "id": "w130",
+     "text": "to",
+     "start": 38.646,
+     "end": 38.726
+    },
+    {
+     "id": "w131",
+     "text": "stay",
+     "start": 38.806,
+     "end": 38.966
+    },
+    {
+     "id": "w132",
+     "text": "buried",
+     "start": 39.126,
+     "end": 39.446
+    },
+    {
+     "id": "w133",
+     "text": "in",
+     "start": 39.526,
+     "end": 39.606
+    },
+    {
+     "id": "w134",
+     "text": "that",
+     "start": 39.686,
+     "end": 39.766
+    },
+    {
+     "id": "w135",
+     "text": "mound.",
+     "start": 39.846,
+     "end": 40.246
+    },
+    {
+     "id": "w136",
+     "text": "New",
+     "start": 40.546,
+     "end": 40.706
+    },
+    {
+     "id": "w137",
+     "text": "concrete",
+     "start": 40.786,
+     "end": 41.186
+    },
+    {
+     "id": "w138",
+     "text": "pushes",
+     "start": 41.266,
+     "end": 41.586
+    },
+    {
+     "id": "w139",
+     "text": "in",
+     "start": 41.666,
+     "end": 41.746
+    },
+    {
+     "id": "w140",
+     "text": "from",
+     "start": 41.826,
+     "end": 41.906
+    },
+    {
+     "id": "w141",
+     "text": "the",
+     "start": 41.946,
+     "end": 41.986
+    },
+    {
+     "id": "w142",
+     "text": "inside,",
+     "start": 42.066,
+     "end": 42.706
+    },
+    {
+     "id": "w143",
+     "text": "so",
+     "start": 42.786,
+     "end": 42.866
+    },
+    {
+     "id": "w144",
+     "text": "it",
+     "start": 42.986,
+     "end": 43.106
+    },
+    {
+     "id": "w145",
+     "text": "barely",
+     "start": 43.226,
+     "end": 43.426
+    },
+    {
+     "id": "w146",
+     "text": "touches",
+     "start": 43.506,
+     "end": 43.826
+    },
+    {
+     "id": "w147",
+     "text": "the",
+     "start": 43.906,
+     "end": 43.986
+    },
+    {
+     "id": "w148",
+     "text": "water.",
+     "start": 44.146,
+     "end": 44.386
+    },
+    {
+     "id": "w149",
+     "text": "The",
+     "start": 44.57,
+     "end": 44.61
+    },
+    {
+     "id": "w150",
+     "text": "mound",
+     "start": 44.65,
+     "end": 44.89
+    },
+    {
+     "id": "w151",
+     "text": "grows,",
+     "start": 44.97,
+     "end": 45.53
+    },
+    {
+     "id": "w152",
+     "text": "and",
+     "start": 45.57,
+     "end": 45.61
+    },
+    {
+     "id": "w153",
+     "text": "the",
+     "start": 45.65,
+     "end": 45.69
+    },
+    {
+     "id": "w154",
+     "text": "pipe",
+     "start": 45.77,
+     "end": 46.01
+    },
+    {
+     "id": "w155",
+     "text": "goes",
+     "start": 46.09,
+     "end": 46.25
+    },
+    {
+     "id": "w156",
+     "text": "up",
+     "start": 46.33,
+     "end": 46.41
+    },
+    {
+     "id": "w157",
+     "text": "with",
+     "start": 46.49,
+     "end": 46.65
+    },
+    {
+     "id": "w158",
+     "text": "it.",
+     "start": 46.73,
+     "end": 46.89
+    },
+    {
+     "id": "w159",
+     "text": "But",
+     "start": 47.035,
+     "end": 47.115
+    },
+    {
+     "id": "w160",
+     "text": "lift",
+     "start": 47.235,
+     "end": 47.355
+    },
+    {
+     "id": "w161",
+     "text": "it",
+     "start": 47.395,
+     "end": 47.435
+    },
+    {
+     "id": "w162",
+     "text": "too",
+     "start": 47.515,
+     "end": 47.675
+    },
+    {
+     "id": "w163",
+     "text": "high,",
+     "start": 47.835,
+     "end": 48.195
+    },
+    {
+     "id": "w164",
+     "text": "and",
+     "start": 48.235,
+     "end": 48.315
+    },
+    {
+     "id": "w165",
+     "text": "water",
+     "start": 48.475,
+     "end": 48.715
+    },
+    {
+     "id": "w166",
+     "text": "rushes",
+     "start": 48.875,
+     "end": 49.275
+    },
+    {
+     "id": "w167",
+     "text": "in.",
+     "start": 49.355,
+     "end": 49.595
+    },
+    {
+     "id": "w168",
+     "text": "The",
+     "start": 49.767,
+     "end": 49.847
+    },
+    {
+     "id": "w169",
+     "text": "concrete",
+     "start": 49.927,
+     "end": 50.327
+    },
+    {
+     "id": "w170",
+     "text": "falls",
+     "start": 50.487,
+     "end": 50.727
+    },
+    {
+     "id": "w171",
+     "text": "through",
+     "start": 50.807,
+     "end": 50.967
+    },
+    {
+     "id": "w172",
+     "text": "water",
+     "start": 51.087,
+     "end": 51.207
+    },
+    {
+     "id": "w173",
+     "text": "again,",
+     "start": 51.287,
+     "end": 51.847
+    },
+    {
+     "id": "w174",
+     "text": "and",
+     "start": 51.927,
+     "end": 52.007
+    },
+    {
+     "id": "w175",
+     "text": "that",
+     "start": 52.127,
+     "end": 52.247
+    },
+    {
+     "id": "w176",
+     "text": "part",
+     "start": 52.367,
+     "end": 52.487
+    },
+    {
+     "id": "w177",
+     "text": "is",
+     "start": 52.567,
+     "end": 52.647
+    },
+    {
+     "id": "w178",
+     "text": "ruined.",
+     "start": 52.807,
+     "end": 53.421
+    },
+    {
+     "id": "w179",
+     "text": "So",
+     "start": 53.541,
+     "end": 53.661
+    },
+    {
+     "id": "w180",
+     "text": "crews",
+     "start": 53.821,
+     "end": 54.141
+    },
+    {
+     "id": "w181",
+     "text": "try",
+     "start": 54.221,
+     "end": 54.461
+    },
+    {
+     "id": "w182",
+     "text": "not",
+     "start": 54.621,
+     "end": 54.781
+    },
+    {
+     "id": "w183",
+     "text": "to",
+     "start": 54.821,
+     "end": 54.861
+    },
+    {
+     "id": "w184",
+     "text": "stop.",
+     "start": 54.941,
+     "end": 55.341
+    },
+    {
+     "id": "w185",
+     "text": "One",
+     "start": 55.603,
+     "end": 55.763
+    },
+    {
+     "id": "w186",
+     "text": "pier",
+     "start": 55.843,
+     "end": 56.003
+    },
+    {
+     "id": "w187",
+     "text": "in",
+     "start": 56.083,
+     "end": 56.123
+    },
+    {
+     "id": "w188",
+     "text": "the",
+     "start": 56.163,
+     "end": 56.243
+    },
+    {
+     "id": "w189",
+     "text": "Columbia",
+     "start": 56.376,
+     "end": 56.643
+    },
+    {
+     "id": "w190",
+     "text": "River",
+     "start": 56.723,
+     "end": 57.043
+    },
+    {
+     "id": "w191",
+     "text": "took",
+     "start": 57.163,
+     "end": 57.283
+    },
+    {
+     "id": "w192",
+     "text": "seventy-two",
+     "start": 57.443,
+     "end": 58.083
+    },
+    {
+     "id": "w193",
+     "text": "hours",
+     "start": 58.243,
+     "end": 58.643
+    },
+    {
+     "id": "w194",
+     "text": "of",
+     "start": 58.723,
+     "end": 58.803
+    },
+    {
+     "id": "w195",
+     "text": "pouring,",
+     "start": 58.923,
+     "end": 59.421
+    },
+    {
+     "id": "w196",
+     "text": "day",
+     "start": 59.541,
+     "end": 59.661
+    },
+    {
+     "id": "w197",
+     "text": "and",
+     "start": 59.741,
+     "end": 59.901
+    },
+    {
+     "id": "w198",
+     "text": "night,",
+     "start": 59.981,
+     "end": 60.461
+    },
+    {
+     "id": "w199",
+     "text": "through",
+     "start": 60.541,
+     "end": 60.701
+    },
+    {
+     "id": "w200",
+     "text": "pipes",
+     "start": 60.861,
+     "end": 61.021
+    },
+    {
+     "id": "w201",
+     "text": "only",
+     "start": 61.101,
+     "end": 61.341
+    },
+    {
+     "id": "w202",
+     "text": "ten",
+     "start": 61.421,
+     "end": 61.581
+    },
+    {
+     "id": "w203",
+     "text": "inches",
+     "start": 61.621,
+     "end": 61.901
+    },
+    {
+     "id": "w204",
+     "text": "wide.",
+     "start": 61.981,
+     "end": 62.512
+    },
+    {
+     "id": "w205",
+     "text": "And",
+     "start": 62.552,
+     "end": 62.592
+    },
+    {
+     "id": "w206",
+     "text": "it",
+     "start": 62.672,
+     "end": 62.752
+    },
+    {
+     "id": "w207",
+     "text": "hardens",
+     "start": 62.832,
+     "end": 63.232
+    },
+    {
+     "id": "w208",
+     "text": "down",
+     "start": 63.352,
+     "end": 63.472
+    },
+    {
+     "id": "w209",
+     "text": "there,",
+     "start": 63.552,
+     "end": 63.792
+    },
+    {
+     "id": "w210",
+     "text": "because",
+     "start": 63.912,
+     "end": 64.032
+    },
+    {
+     "id": "w211",
+     "text": "concrete",
+     "start": 64.112,
+     "end": 64.592
+    },
+    {
+     "id": "w212",
+     "text": "doesn't",
+     "start": 64.672,
+     "end": 64.912
+    },
+    {
+     "id": "w213",
+     "text": "need",
+     "start": 64.992,
+     "end": 65.072
+    },
+    {
+     "id": "w214",
+     "text": "to",
+     "start": 65.152,
+     "end": 65.232
+    },
+    {
+     "id": "w215",
+     "text": "dry.",
+     "start": 65.432,
+     "end": 65.782
+    },
+    {
+     "id": "w216",
+     "text": "The",
+     "start": 65.822,
+     "end": 65.862
+    },
+    {
+     "id": "w217",
+     "text": "cement",
+     "start": 65.942,
+     "end": 66.342
+    },
+    {
+     "id": "w218",
+     "text": "reacts",
+     "start": 66.422,
+     "end": 66.782
+    },
+    {
+     "id": "w219",
+     "text": "with",
+     "start": 66.822,
+     "end": 66.982
+    },
+    {
+     "id": "w220",
+     "text": "water.",
+     "start": 67.142,
+     "end": 67.613
+    },
+    {
+     "id": "w221",
+     "text": "Then",
+     "start": 67.733,
+     "end": 67.853
+    },
+    {
+     "id": "w222",
+     "text": "they",
+     "start": 67.933,
+     "end": 68.093
+    },
+    {
+     "id": "w223",
+     "text": "pump",
+     "start": 68.133,
+     "end": 68.333
+    },
+    {
+     "id": "w224",
+     "text": "the",
+     "start": 68.373,
+     "end": 68.413
+    },
+    {
+     "id": "w225",
+     "text": "river",
+     "start": 68.533,
+     "end": 68.653
+    },
+    {
+     "id": "w226",
+     "text": "out,",
+     "start": 68.733,
+     "end": 69.053
+    },
+    {
+     "id": "w227",
+     "text": "and",
+     "start": 69.133,
+     "end": 69.213
+    },
+    {
+     "id": "w228",
+     "text": "build",
+     "start": 69.293,
+     "end": 69.373
+    },
+    {
+     "id": "w229",
+     "text": "the",
+     "start": 69.453,
+     "end": 69.533
+    },
+    {
+     "id": "w230",
+     "text": "pier",
+     "start": 69.613,
+     "end": 69.853
+    },
+    {
+     "id": "w231",
+     "text": "on",
+     "start": 69.893,
+     "end": 69.933
+    },
+    {
+     "id": "w232",
+     "text": "a",
+     "start": 70.013,
+     "end": 70.093
+    },
+    {
+     "id": "w233",
+     "text": "dry",
+     "start": 70.213,
+     "end": 70.333
+    },
+    {
+     "id": "w234",
+     "text": "floor.",
+     "start": 70.493,
+     "end": 71.017
+    },
+    {
+     "id": "w235",
+     "text": "And",
+     "start": 71.057,
+     "end": 71.097
+    },
+    {
+     "id": "w236",
+     "text": "the",
+     "start": 71.137,
+     "end": 71.177
+    },
+    {
+     "id": "w237",
+     "text": "basketball?",
+     "start": 71.337,
+     "end": 71.951
+    },
+    {
+     "id": "w238",
+     "text": "On",
+     "start": 71.991,
+     "end": 72.031
+    },
+    {
+     "id": "w239",
+     "text": "a",
+     "start": 72.111,
+     "end": 72.191
+    },
+    {
+     "id": "w240",
+     "text": "deep",
+     "start": 72.271,
+     "end": 72.511
+    },
+    {
+     "id": "w241",
+     "text": "dam",
+     "start": 72.631,
+     "end": 72.751
+    },
+    {
+     "id": "w242",
+     "text": "job,",
+     "start": 72.831,
+     "end": 73.151
+    },
+    {
+     "id": "w243",
+     "text": "it",
+     "start": 73.231,
+     "end": 73.311
+    },
+    {
+     "id": "w244",
+     "text": "went",
+     "start": 73.431,
+     "end": 73.551
+    },
+    {
+     "id": "w245",
+     "text": "down",
+     "start": 73.671,
+     "end": 73.791
+    },
+    {
+     "id": "w246",
+     "text": "the",
+     "start": 73.871,
+     "end": 73.951
+    },
+    {
+     "id": "w247",
+     "text": "pipe",
+     "start": 74.111,
+     "end": 74.271
+    },
+    {
+     "id": "w248",
+     "text": "first,",
+     "start": 74.471,
+     "end": 74.751
+    },
+    {
+     "id": "w249",
+     "text": "to",
+     "start": 74.791,
+     "end": 74.831
+    },
+    {
+     "id": "w250",
+     "text": "keep",
+     "start": 74.911,
+     "end": 75.071
+    },
+    {
+     "id": "w251",
+     "text": "the",
+     "start": 75.151,
+     "end": 75.231
+    },
+    {
+     "id": "w252",
+     "text": "water",
+     "start": 75.391,
+     "end": 75.551
+    },
+    {
+     "id": "w253",
+     "text": "and",
+     "start": 75.591,
+     "end": 75.631
+    },
+    {
+     "id": "w254",
+     "text": "the",
+     "start": 75.671,
+     "end": 75.711
+    },
+    {
+     "id": "w255",
+     "text": "concrete",
+     "start": 75.791,
+     "end": 76.111
+    },
+    {
+     "id": "w256",
+     "text": "apart.",
+     "start": 76.191,
+     "end": 76.793
+    },
+    {
+     "id": "w257",
+     "text": "But",
+     "start": 76.913,
+     "end": 77.033
+    },
+    {
+     "id": "w258",
+     "text": "the",
+     "start": 77.113,
+     "end": 77.193
+    },
+    {
+     "id": "w259",
+     "text": "deep",
+     "start": 77.313,
+     "end": 77.433
+    },
+    {
+     "id": "w260",
+     "text": "water",
+     "start": 77.593,
+     "end": 77.753
+    },
+    {
+     "id": "w261",
+     "text": "crushed",
+     "start": 77.833,
+     "end": 78.073
+    },
+    {
+     "id": "w262",
+     "text": "it.",
+     "start": 78.153,
+     "end": 78.551
+    },
+    {
+     "id": "w263",
+     "text": "So",
+     "start": 78.711,
+     "end": 78.871
+    },
+    {
+     "id": "w264",
+     "text": "they",
+     "start": 78.951,
+     "end": 79.031
+    },
+    {
+     "id": "w265",
+     "text": "switched",
+     "start": 79.151,
+     "end": 79.351
+    },
+    {
+     "id": "w266",
+     "text": "to",
+     "start": 79.391,
+     "end": 79.431
+    },
+    {
+     "id": "w267",
+     "text": "a",
+     "start": 79.471,
+     "end": 79.511
+    },
+    {
+     "id": "w268",
+     "text": "ball",
+     "start": 79.591,
+     "end": 79.751
+    },
+    {
+     "id": "w269",
+     "text": "made",
+     "start": 79.831,
+     "end": 79.911
+    },
+    {
+     "id": "w270",
+     "text": "of",
+     "start": 79.991,
+     "end": 80.071
+    },
+    {
+     "id": "w271",
+     "text": "wood.",
+     "start": 80.191,
+     "end": 80.58
+    },
+    {
+     "id": "w272",
+     "text": "Follow",
+     "start": 80.74,
+     "end": 80.9
+    },
+    {
+     "id": "w273",
+     "text": "for",
+     "start": 80.98,
+     "end": 81.06
+    },
+    {
+     "id": "w274",
+     "text": "more",
+     "start": 81.14,
+     "end": 81.3
+    },
+    {
+     "id": "w275",
+     "text": "hidden",
+     "start": 81.38,
+     "end": 81.62
+    },
+    {
+     "id": "w276",
+     "text": "engineering.",
+     "start": 81.7,
+     "end": 82.5
+    }
+   ]
+  }
+ ]
+}

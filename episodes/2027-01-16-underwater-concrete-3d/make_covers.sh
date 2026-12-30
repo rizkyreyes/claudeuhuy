@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Cover prompts for underwater-concrete-3d. Heroes are made in Google Flow (Nano Banana 3, 9:16) from PA/PB/PC. Prints the prompts: bash make_covers.sh [A B C]
+N="No text, no letters, no numbers, no labels, no logos, no brand names, no people, no faces, no hands, no animals. Keep the top third of the image dark, calm and empty."
+PA="Photoreal premium CGI cutaway of a river, a square box of rusty steel sheet piles standing in deep teal water, a long steel pipe reaching down the middle to the river bed, wet grey concrete flowing out of the buried pipe end and spreading into a large mound with a warm orange glow around the pipe mouth, light rays in the water, brown soil cut below, the pipe and the mound large in the lower two thirds. Vertical 9:16 composition. $N"
+PB="Photoreal premium CGI split view of a massive concrete bridge pier, half above and half below the waterline, the bridge deck high above at dusk, under water the pier stands on a huge block of concrete on the river bed lit by warm light, teal water with light rays, the pier and its foot large in the lower two thirds. Vertical 9:16 composition. $N"
+PC="Photoreal premium CGI macro cutaway of a vertical steel pipe under water, an orange basketball wedged inside the pipe, wet grey concrete with stones pressing down on it from above and dark teal water pushing up from below, dramatic side light, dark rock behind, the ball large in the lower two thirds. Vertical 9:16 composition. $N"
+for X in ${@:-A B C}; do eval P=\$P$X; echo "== $X"; echo "$P"; done

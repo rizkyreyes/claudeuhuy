@@ -470,3 +470,8 @@
 - House against storm: 719K to 885K ("Which House Survives the Hurricane?" is 8x its channel average); garage door and strap explainers 15K to 23K, none shows door first, roof second.
 - Rejected: water heater relief valve, garbage disposal, dryer lint fire, propane tank, empty pool, closet safe room (crowded or low views).
 - Facts: see episodes/2027-01-16-garage-door-roof-3d/sources.txt. The "6 in 10 / 1 in 10" numbers are from FLASH and are credited on screen.
+
+## 2026-12-30 (laptop, Nexlev only) underwater-concrete-3d (3d-144)
+- "How Engineers Pour Concrete Underwater to Build Bridges" 5.7M (154x), tremie clips 195K to 2.3M; clones 1K to 39K, none shows what goes wrong without the pipe.
+- Rejected: frozen pipes, bathroom door gap, uneven stair step, basement toilet ejector, dam ski jump, bridge teeth (clones or low views).
+- Facts: FHWA/RD-81/153, EFFC/DFI tremie guide, Wikipedia (see sources.txt). Related to 3d-02 bridge-pillars-underwater (cofferdam).
