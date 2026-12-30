@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Cover prompts for parking-pawl-3d. Heroes are made in Google Flow (Nano Banana 3, 9:16) from PA/PB/PC. Prints the prompts: bash make_covers.sh [A B C]
+N="No text, no letters, no numbers, no labels, no logos, no brand names, no licence plate, no people, no faces, no hands, no animals, no fire. Keep the top third of the image dark, calm and empty."
+PA="Photoreal premium CGI of a whole generic blue sedan parked nose-up on a steep wet street at night, side view, body transparent like glass, showing steel driveshaft, gearbox and wheels, one small steel arm inside the gearbox glowing bright orange, soft street lamp far behind, puddle reflections, the whole car large in the lower two thirds. Vertical 9:16 composition. $N"
+PB="Photoreal premium CGI split scene, a whole generic blue sedan parked on a steep street at night, and in front of it, large at the bottom, a notched steel gear with a small orange steel arm dropped into one notch, contact point glowing, dark blue background. Vertical 9:16 composition. $N"
+PC="Photoreal premium CGI close view of a notched steel gear on a splined shaft with a small orange steel arm locked into a notch, contact glowing hot, oily metal, a whole generic blue car on a steep hill small and clear behind it at night, the gear large in the lower half. Vertical 9:16 composition. $N"
+for X in ${@:-A B C}; do eval P=\$P$X; echo "== $X"; echo "$P"; done

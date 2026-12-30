@@ -2103,3 +2103,4 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - 31 Dec 2026 (laptop): Rizky reminded us that the first and last image must connect (open loop). Garage door, underwater concrete, wildfire, printed house, log house: last 0.5 s dissolves into the opening frames, no fade to black; wildfire and log house cameras also return to the opening frame. Rule for every new video.
 - 31 Dec 2026 (laptop): child-cap-3d (3d-148) prepared from batch 1 script 1; shared scene kit for the batch in pipeline3d/kit.
 - 31 Dec 2026 (laptop): gas-nozzle-hole-3d (3d-149) prepared from batch 1 script 2.
+- 31 Dec 2026 (laptop): parking-pawl-3d (3d-150) prepared from batch 1 script 3.
