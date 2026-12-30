@@ -1,0 +1,1576 @@
+{
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "modelId": "eleven_v4_turbo",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "A wildfire can burn your house down without the flames ever touching it. What gets in is an ember, a bit of burning wood that rides the wind. In one California fire, three neighborhoods didn't lose a single home. I'll show you what was different. Here are two houses on the same street. The fire is still a mile away, but the embers are already here. They pile up in the gutter, in the dry leaves. They blow into the wood chips along the wall. And they hit the vent under the roof. That vent lets your attic breathe. But the holes in this screen are a quarter inch wide, so embers fly straight through. Inside, they land on cardboard boxes and old newspapers. And the house burns from the inside out. Now look at the house next door. Same wind, same embers. But its screen has holes half that size. The gutter is clean. And the first five feet around the walls is just gravel, so there's nothing to light. Even the fence matters. A wood fence works like a wick, and it leads the fire right to your wall. So here, the last five feet is metal. Does it work? Those three neighborhoods were built for fire, with closed eaves and cleared yards. Four hundred eighty-seven homes, and not one burned. Three ordinary neighborhoods nearby lost one hundred sixty-five. So go look at your vents. If the holes are wider than an eighth of an inch, embers can get in. Follow for more hidden parts of your home.",
+   "wav": "vo.wav",
+   "duration": 76.25,
+   "speechStart": 0,
+   "speechEnd": 76.33,
+   "words": [
+    {
+     "id": "w0",
+     "text": "A",
+     "start": 0,
+     "end": 0.08
+    },
+    {
+     "id": "w1",
+     "text": "wildfire",
+     "start": 0.16,
+     "end": 0.8
+    },
+    {
+     "id": "w2",
+     "text": "can",
+     "start": 0.88,
+     "end": 1.08
+    },
+    {
+     "id": "w3",
+     "text": "burn",
+     "start": 1.12,
+     "end": 1.36
+    },
+    {
+     "id": "w4",
+     "text": "your",
+     "start": 1.44,
+     "end": 1.52
+    },
+    {
+     "id": "w5",
+     "text": "house",
+     "start": 1.68,
+     "end": 1.84
+    },
+    {
+     "id": "w6",
+     "text": "down",
+     "start": 1.96,
+     "end": 2.08
+    },
+    {
+     "id": "w7",
+     "text": "without",
+     "start": 2.24,
+     "end": 2.4
+    },
+    {
+     "id": "w8",
+     "text": "the",
+     "start": 2.48,
+     "end": 2.56
+    },
+    {
+     "id": "w9",
+     "text": "flames",
+     "start": 2.6,
+     "end": 2.96
+    },
+    {
+     "id": "w10",
+     "text": "ever",
+     "start": 3.04,
+     "end": 3.28
+    },
+    {
+     "id": "w11",
+     "text": "touching",
+     "start": 3.4,
+     "end": 3.6
+    },
+    {
+     "id": "w12",
+     "text": "it.",
+     "start": 3.68,
+     "end": 3.99
+    },
+    {
+     "id": "w13",
+     "text": "What",
+     "start": 4.07,
+     "end": 4.15
+    },
+    {
+     "id": "w14",
+     "text": "gets",
+     "start": 4.23,
+     "end": 4.39
+    },
+    {
+     "id": "w15",
+     "text": "in",
+     "start": 4.47,
+     "end": 4.79
+    },
+    {
+     "id": "w16",
+     "text": "is",
+     "start": 4.83,
+     "end": 4.87
+    },
+    {
+     "id": "w17",
+     "text": "an",
+     "start": 4.95,
+     "end": 5.11
+    },
+    {
+     "id": "w18",
+     "text": "ember,",
+     "start": 5.31,
+     "end": 5.642
+    },
+    {
+     "id": "w19",
+     "text": "a",
+     "start": 5.722,
+     "end": 5.802
+    },
+    {
+     "id": "w20",
+     "text": "bit",
+     "start": 5.842,
+     "end": 5.882
+    },
+    {
+     "id": "w21",
+     "text": "of",
+     "start": 5.962,
+     "end": 6.122
+    },
+    {
+     "id": "w22",
+     "text": "burning",
+     "start": 6.202,
+     "end": 6.442
+    },
+    {
+     "id": "w23",
+     "text": "wood",
+     "start": 6.522,
+     "end": 6.762
+    },
+    {
+     "id": "w24",
+     "text": "that",
+     "start": 6.842,
+     "end": 6.922
+    },
+    {
+     "id": "w25",
+     "text": "rides",
+     "start": 7.002,
+     "end": 7.242
+    },
+    {
+     "id": "w26",
+     "text": "the",
+     "start": 7.322,
+     "end": 7.402
+    },
+    {
+     "id": "w27",
+     "text": "wind.",
+     "start": 7.562,
+     "end": 7.925
+    },
+    {
+     "id": "w28",
+     "text": "In",
+     "start": 8.005,
+     "end": 8.085
+    },
+    {
+     "id": "w29",
+     "text": "one",
+     "start": 8.205,
+     "end": 8.325
+    },
+    {
+     "id": "w30",
+     "text": "California",
+     "start": 8.605,
+     "end": 8.885
+    },
+    {
+     "id": "w31",
+     "text": "fire,",
+     "start": 9.045,
+     "end": 9.445
+    },
+    {
+     "id": "w32",
+     "text": "three",
+     "start": 9.605,
+     "end": 9.765
+    },
+    {
+     "id": "w33",
+     "text": "neighborhoods",
+     "start": 9.925,
+     "end": 10.325
+    },
+    {
+     "id": "w34",
+     "text": "didn't",
+     "start": 10.405,
+     "end": 10.565
+    },
+    {
+     "id": "w35",
+     "text": "lose",
+     "start": 10.645,
+     "end": 10.805
+    },
+    {
+     "id": "w36",
+     "text": "a",
+     "start": 10.885,
+     "end": 11.125
+    },
+    {
+     "id": "w37",
+     "text": "single",
+     "start": 11.285,
+     "end": 11.445
+    },
+    {
+     "id": "w38",
+     "text": "home.",
+     "start": 11.525,
+     "end": 12.027
+    },
+    {
+     "id": "w39",
+     "text": "I'll",
+     "start": 12.067,
+     "end": 12.187
+    },
+    {
+     "id": "w40",
+     "text": "show",
+     "start": 12.267,
+     "end": 12.347
+    },
+    {
+     "id": "w41",
+     "text": "you",
+     "start": 12.387,
+     "end": 12.427
+    },
+    {
+     "id": "w42",
+     "text": "what",
+     "start": 12.507,
+     "end": 12.587
+    },
+    {
+     "id": "w43",
+     "text": "was",
+     "start": 12.667,
+     "end": 12.747
+    },
+    {
+     "id": "w44",
+     "text": "different.",
+     "start": 12.907,
+     "end": 13.276
+    },
+    {
+     "id": "w45",
+     "text": "Here",
+     "start": 13.396,
+     "end": 13.516
+    },
+    {
+     "id": "w46",
+     "text": "are",
+     "start": 13.636,
+     "end": 13.756
+    },
+    {
+     "id": "w47",
+     "text": "two",
+     "start": 13.836,
+     "end": 13.916
+    },
+    {
+     "id": "w48",
+     "text": "houses",
+     "start": 13.996,
+     "end": 14.396
+    },
+    {
+     "id": "w49",
+     "text": "on",
+     "start": 14.476,
+     "end": 14.516
+    },
+    {
+     "id": "w50",
+     "text": "the",
+     "start": 14.556,
+     "end": 14.716
+    },
+    {
+     "id": "w51",
+     "text": "same",
+     "start": 14.836,
+     "end": 14.956
+    },
+    {
+     "id": "w52",
+     "text": "street.",
+     "start": 15.036,
+     "end": 15.582
+    },
+    {
+     "id": "w53",
+     "text": "The",
+     "start": 15.662,
+     "end": 15.742
+    },
+    {
+     "id": "w54",
+     "text": "fire",
+     "start": 15.902,
+     "end": 16.062
+    },
+    {
+     "id": "w55",
+     "text": "is",
+     "start": 16.142,
+     "end": 16.222
+    },
+    {
+     "id": "w56",
+     "text": "still",
+     "start": 16.342,
+     "end": 16.462
+    },
+    {
+     "id": "w57",
+     "text": "a",
+     "start": 16.542,
+     "end": 16.622
+    },
+    {
+     "id": "w58",
+     "text": "mile",
+     "start": 16.742,
+     "end": 16.862
+    },
+    {
+     "id": "w59",
+     "text": "away,",
+     "start": 16.942,
+     "end": 17.422
+    },
+    {
+     "id": "w60",
+     "text": "but",
+     "start": 17.462,
+     "end": 17.502
+    },
+    {
+     "id": "w61",
+     "text": "the",
+     "start": 17.582,
+     "end": 17.742
+    },
+    {
+     "id": "w62",
+     "text": "embers",
+     "start": 17.942,
+     "end": 18.142
+    },
+    {
+     "id": "w63",
+     "text": "are",
+     "start": 18.222,
+     "end": 18.382
+    },
+    {
+     "id": "w64",
+     "text": "already",
+     "start": 18.582,
+     "end": 18.782
+    },
+    {
+     "id": "w65",
+     "text": "here.",
+     "start": 18.862,
+     "end": 19.312
+    },
+    {
+     "id": "w66",
+     "text": "They",
+     "start": 19.392,
+     "end": 19.472
+    },
+    {
+     "id": "w67",
+     "text": "pile",
+     "start": 19.552,
+     "end": 19.792
+    },
+    {
+     "id": "w68",
+     "text": "up",
+     "start": 19.832,
+     "end": 19.872
+    },
+    {
+     "id": "w69",
+     "text": "in",
+     "start": 19.952,
+     "end": 19.992
+    },
+    {
+     "id": "w70",
+     "text": "the",
+     "start": 20.032,
+     "end": 20.112
+    },
+    {
+     "id": "w71",
+     "text": "gutter,",
+     "start": 20.192,
+     "end": 20.673
+    },
+    {
+     "id": "w72",
+     "text": "in",
+     "start": 20.699,
+     "end": 20.739
+    },
+    {
+     "id": "w73",
+     "text": "the",
+     "start": 20.766,
+     "end": 20.806
+    },
+    {
+     "id": "w74",
+     "text": "dry",
+     "start": 20.886,
+     "end": 21.046
+    },
+    {
+     "id": "w75",
+     "text": "leaves.",
+     "start": 21.206,
+     "end": 21.848
+    },
+    {
+     "id": "w76",
+     "text": "They",
+     "start": 21.902,
+     "end": 21.955
+    },
+    {
+     "id": "w77",
+     "text": "blow",
+     "start": 22.035,
+     "end": 22.195
+    },
+    {
+     "id": "w78",
+     "text": "into",
+     "start": 22.275,
+     "end": 22.435
+    },
+    {
+     "id": "w79",
+     "text": "the",
+     "start": 22.515,
+     "end": 22.595
+    },
+    {
+     "id": "w80",
+     "text": "wood",
+     "start": 22.675,
+     "end": 22.755
+    },
+    {
+     "id": "w81",
+     "text": "chips",
+     "start": 22.835,
+     "end": 23.075
+    },
+    {
+     "id": "w82",
+     "text": "along",
+     "start": 23.195,
+     "end": 23.315
+    },
+    {
+     "id": "w83",
+     "text": "the",
+     "start": 23.395,
+     "end": 23.475
+    },
+    {
+     "id": "w84",
+     "text": "wall.",
+     "start": 23.795,
+     "end": 24.103
+    },
+    {
+     "id": "w85",
+     "text": "And",
+     "start": 24.209,
+     "end": 24.316
+    },
+    {
+     "id": "w86",
+     "text": "they",
+     "start": 24.396,
+     "end": 24.556
+    },
+    {
+     "id": "w87",
+     "text": "hit",
+     "start": 24.636,
+     "end": 24.716
+    },
+    {
+     "id": "w88",
+     "text": "the",
+     "start": 24.796,
+     "end": 24.876
+    },
+    {
+     "id": "w89",
+     "text": "vent",
+     "start": 25.036,
+     "end": 25.196
+    },
+    {
+     "id": "w90",
+     "text": "under",
+     "start": 25.316,
+     "end": 25.436
+    },
+    {
+     "id": "w91",
+     "text": "the",
+     "start": 25.476,
+     "end": 25.516
+    },
+    {
+     "id": "w92",
+     "text": "roof.",
+     "start": 25.596,
+     "end": 26.184
+    },
+    {
+     "id": "w93",
+     "text": "That",
+     "start": 26.264,
+     "end": 26.344
+    },
+    {
+     "id": "w94",
+     "text": "vent",
+     "start": 26.424,
+     "end": 26.744
+    },
+    {
+     "id": "w95",
+     "text": "lets",
+     "start": 26.824,
+     "end": 26.984
+    },
+    {
+     "id": "w96",
+     "text": "your",
+     "start": 27.064,
+     "end": 27.144
+    },
+    {
+     "id": "w97",
+     "text": "attic",
+     "start": 27.224,
+     "end": 27.464
+    },
+    {
+     "id": "w98",
+     "text": "breathe.",
+     "start": 27.544,
+     "end": 28.182
+    },
+    {
+     "id": "w99",
+     "text": "But",
+     "start": 28.236,
+     "end": 28.289
+    },
+    {
+     "id": "w100",
+     "text": "the",
+     "start": 28.329,
+     "end": 28.369
+    },
+    {
+     "id": "w101",
+     "text": "holes",
+     "start": 28.449,
+     "end": 28.689
+    },
+    {
+     "id": "w102",
+     "text": "in",
+     "start": 28.729,
+     "end": 28.769
+    },
+    {
+     "id": "w103",
+     "text": "this",
+     "start": 28.849,
+     "end": 29.009
+    },
+    {
+     "id": "w104",
+     "text": "screen",
+     "start": 29.209,
+     "end": 29.409
+    },
+    {
+     "id": "w105",
+     "text": "are",
+     "start": 29.449,
+     "end": 29.489
+    },
+    {
+     "id": "w106",
+     "text": "a",
+     "start": 29.649,
+     "end": 29.689
+    },
+    {
+     "id": "w107",
+     "text": "quarter",
+     "start": 29.729,
+     "end": 29.969
+    },
+    {
+     "id": "w108",
+     "text": "inch",
+     "start": 30.049,
+     "end": 30.209
+    },
+    {
+     "id": "w109",
+     "text": "wide,",
+     "start": 30.289,
+     "end": 30.798
+    },
+    {
+     "id": "w110",
+     "text": "so",
+     "start": 30.852,
+     "end": 30.905
+    },
+    {
+     "id": "w111",
+     "text": "embers",
+     "start": 30.985,
+     "end": 31.305
+    },
+    {
+     "id": "w112",
+     "text": "fly",
+     "start": 31.465,
+     "end": 31.625
+    },
+    {
+     "id": "w113",
+     "text": "straight",
+     "start": 31.705,
+     "end": 32.025
+    },
+    {
+     "id": "w114",
+     "text": "through.",
+     "start": 32.385,
+     "end": 32.614
+    },
+    {
+     "id": "w115",
+     "text": "Inside,",
+     "start": 32.654,
+     "end": 33.254
+    },
+    {
+     "id": "w116",
+     "text": "they",
+     "start": 33.294,
+     "end": 33.374
+    },
+    {
+     "id": "w117",
+     "text": "land",
+     "start": 33.454,
+     "end": 33.614
+    },
+    {
+     "id": "w118",
+     "text": "on",
+     "start": 33.694,
+     "end": 33.774
+    },
+    {
+     "id": "w119",
+     "text": "cardboard",
+     "start": 33.854,
+     "end": 34.254
+    },
+    {
+     "id": "w120",
+     "text": "boxes",
+     "start": 34.334,
+     "end": 34.734
+    },
+    {
+     "id": "w121",
+     "text": "and",
+     "start": 34.814,
+     "end": 34.894
+    },
+    {
+     "id": "w122",
+     "text": "old",
+     "start": 34.974,
+     "end": 35.134
+    },
+    {
+     "id": "w123",
+     "text": "newspapers.",
+     "start": 35.214,
+     "end": 36.064
+    },
+    {
+     "id": "w124",
+     "text": "And",
+     "start": 36.09,
+     "end": 36.13
+    },
+    {
+     "id": "w125",
+     "text": "the",
+     "start": 36.197,
+     "end": 36.277
+    },
+    {
+     "id": "w126",
+     "text": "house",
+     "start": 36.437,
+     "end": 36.597
+    },
+    {
+     "id": "w127",
+     "text": "burns",
+     "start": 36.677,
+     "end": 36.997
+    },
+    {
+     "id": "w128",
+     "text": "from",
+     "start": 37.077,
+     "end": 37.157
+    },
+    {
+     "id": "w129",
+     "text": "the",
+     "start": 37.237,
+     "end": 37.317
+    },
+    {
+     "id": "w130",
+     "text": "inside",
+     "start": 37.397,
+     "end": 37.797
+    },
+    {
+     "id": "w131",
+     "text": "out.",
+     "start": 37.957,
+     "end": 38.379
+    },
+    {
+     "id": "w132",
+     "text": "Now",
+     "start": 38.419,
+     "end": 38.579
+    },
+    {
+     "id": "w133",
+     "text": "look",
+     "start": 38.619,
+     "end": 38.659
+    },
+    {
+     "id": "w134",
+     "text": "at",
+     "start": 38.739,
+     "end": 38.779
+    },
+    {
+     "id": "w135",
+     "text": "the",
+     "start": 38.819,
+     "end": 38.899
+    },
+    {
+     "id": "w136",
+     "text": "house",
+     "start": 39.019,
+     "end": 39.139
+    },
+    {
+     "id": "w137",
+     "text": "next",
+     "start": 39.259,
+     "end": 39.379
+    },
+    {
+     "id": "w138",
+     "text": "door.",
+     "start": 39.699,
+     "end": 39.95
+    },
+    {
+     "id": "w139",
+     "text": "Same",
+     "start": 39.99,
+     "end": 40.23
+    },
+    {
+     "id": "w140",
+     "text": "wind,",
+     "start": 40.47,
+     "end": 40.765
+    },
+    {
+     "id": "w141",
+     "text": "same",
+     "start": 40.845,
+     "end": 41.085
+    },
+    {
+     "id": "w142",
+     "text": "embers.",
+     "start": 41.165,
+     "end": 41.757
+    },
+    {
+     "id": "w143",
+     "text": "But",
+     "start": 41.811,
+     "end": 41.864
+    },
+    {
+     "id": "w144",
+     "text": "its",
+     "start": 41.944,
+     "end": 42.104
+    },
+    {
+     "id": "w145",
+     "text": "screen",
+     "start": 42.264,
+     "end": 42.424
+    },
+    {
+     "id": "w146",
+     "text": "has",
+     "start": 42.504,
+     "end": 42.664
+    },
+    {
+     "id": "w147",
+     "text": "holes",
+     "start": 42.744,
+     "end": 43.064
+    },
+    {
+     "id": "w148",
+     "text": "half",
+     "start": 43.144,
+     "end": 43.384
+    },
+    {
+     "id": "w149",
+     "text": "that",
+     "start": 43.504,
+     "end": 43.624
+    },
+    {
+     "id": "w150",
+     "text": "size.",
+     "start": 43.944,
+     "end": 44.21
+    },
+    {
+     "id": "w151",
+     "text": "The",
+     "start": 44.236,
+     "end": 44.276
+    },
+    {
+     "id": "w152",
+     "text": "gutter",
+     "start": 44.343,
+     "end": 44.583
+    },
+    {
+     "id": "w153",
+     "text": "is",
+     "start": 44.663,
+     "end": 44.823
+    },
+    {
+     "id": "w154",
+     "text": "clean.",
+     "start": 45.143,
+     "end": 45.434
+    },
+    {
+     "id": "w155",
+     "text": "And",
+     "start": 45.46,
+     "end": 45.5
+    },
+    {
+     "id": "w156",
+     "text": "the",
+     "start": 45.567,
+     "end": 45.647
+    },
+    {
+     "id": "w157",
+     "text": "first",
+     "start": 45.807,
+     "end": 45.967
+    },
+    {
+     "id": "w158",
+     "text": "five",
+     "start": 46.087,
+     "end": 46.207
+    },
+    {
+     "id": "w159",
+     "text": "feet",
+     "start": 46.247,
+     "end": 46.367
+    },
+    {
+     "id": "w160",
+     "text": "around",
+     "start": 46.487,
+     "end": 46.607
+    },
+    {
+     "id": "w161",
+     "text": "the",
+     "start": 46.647,
+     "end": 46.687
+    },
+    {
+     "id": "w162",
+     "text": "walls",
+     "start": 46.767,
+     "end": 47.087
+    },
+    {
+     "id": "w163",
+     "text": "is",
+     "start": 47.167,
+     "end": 47.247
+    },
+    {
+     "id": "w164",
+     "text": "just",
+     "start": 47.367,
+     "end": 47.487
+    },
+    {
+     "id": "w165",
+     "text": "gravel,",
+     "start": 47.567,
+     "end": 48.125
+    },
+    {
+     "id": "w166",
+     "text": "so",
+     "start": 48.151,
+     "end": 48.191
+    },
+    {
+     "id": "w167",
+     "text": "there's",
+     "start": 48.218,
+     "end": 48.418
+    },
+    {
+     "id": "w168",
+     "text": "nothing",
+     "start": 48.538,
+     "end": 48.658
+    },
+    {
+     "id": "w169",
+     "text": "to",
+     "start": 48.738,
+     "end": 48.818
+    },
+    {
+     "id": "w170",
+     "text": "light.",
+     "start": 49.138,
+     "end": 49.337
+    },
+    {
+     "id": "w171",
+     "text": "Even",
+     "start": 49.377,
+     "end": 49.537
+    },
+    {
+     "id": "w172",
+     "text": "the",
+     "start": 49.617,
+     "end": 49.697
+    },
+    {
+     "id": "w173",
+     "text": "fence",
+     "start": 49.777,
+     "end": 50.017
+    },
+    {
+     "id": "w174",
+     "text": "matters.",
+     "start": 50.097,
+     "end": 50.712
+    },
+    {
+     "id": "w175",
+     "text": "A",
+     "start": 50.752,
+     "end": 50.832
+    },
+    {
+     "id": "w176",
+     "text": "wood",
+     "start": 50.912,
+     "end": 51.152
+    },
+    {
+     "id": "w177",
+     "text": "fence",
+     "start": 51.192,
+     "end": 51.472
+    },
+    {
+     "id": "w178",
+     "text": "works",
+     "start": 51.552,
+     "end": 51.712
+    },
+    {
+     "id": "w179",
+     "text": "like",
+     "start": 51.792,
+     "end": 51.872
+    },
+    {
+     "id": "w180",
+     "text": "a",
+     "start": 52.032,
+     "end": 52.072
+    },
+    {
+     "id": "w181",
+     "text": "wick,",
+     "start": 52.112,
+     "end": 52.507
+    },
+    {
+     "id": "w182",
+     "text": "and",
+     "start": 52.533,
+     "end": 52.573
+    },
+    {
+     "id": "w183",
+     "text": "it",
+     "start": 52.64,
+     "end": 52.72
+    },
+    {
+     "id": "w184",
+     "text": "leads",
+     "start": 52.84,
+     "end": 52.96
+    },
+    {
+     "id": "w185",
+     "text": "the",
+     "start": 53.04,
+     "end": 53.12
+    },
+    {
+     "id": "w186",
+     "text": "fire",
+     "start": 53.32,
+     "end": 53.52
+    },
+    {
+     "id": "w187",
+     "text": "right",
+     "start": 53.6,
+     "end": 53.76
+    },
+    {
+     "id": "w188",
+     "text": "to",
+     "start": 53.8,
+     "end": 53.84
+    },
+    {
+     "id": "w189",
+     "text": "your",
+     "start": 53.92,
+     "end": 54.0
+    },
+    {
+     "id": "w190",
+     "text": "wall.",
+     "start": 54.08,
+     "end": 54.572
+    },
+    {
+     "id": "w191",
+     "text": "So",
+     "start": 54.612,
+     "end": 54.772
+    },
+    {
+     "id": "w192",
+     "text": "here,",
+     "start": 54.852,
+     "end": 55.212
+    },
+    {
+     "id": "w193",
+     "text": "the",
+     "start": 55.252,
+     "end": 55.332
+    },
+    {
+     "id": "w194",
+     "text": "last",
+     "start": 55.412,
+     "end": 55.652
+    },
+    {
+     "id": "w195",
+     "text": "five",
+     "start": 55.732,
+     "end": 55.972
+    },
+    {
+     "id": "w196",
+     "text": "feet",
+     "start": 56.012,
+     "end": 56.212
+    },
+    {
+     "id": "w197",
+     "text": "is",
+     "start": 56.292,
+     "end": 56.452
+    },
+    {
+     "id": "w198",
+     "text": "metal.",
+     "start": 56.532,
+     "end": 57.033
+    },
+    {
+     "id": "w199",
+     "text": "Does",
+     "start": 57.087,
+     "end": 57.14
+    },
+    {
+     "id": "w200",
+     "text": "it",
+     "start": 57.18,
+     "end": 57.22
+    },
+    {
+     "id": "w201",
+     "text": "work?",
+     "start": 57.3,
+     "end": 57.792
+    },
+    {
+     "id": "w202",
+     "text": "Those",
+     "start": 57.832,
+     "end": 58.072
+    },
+    {
+     "id": "w203",
+     "text": "three",
+     "start": 58.192,
+     "end": 58.312
+    },
+    {
+     "id": "w204",
+     "text": "neighborhoods",
+     "start": 58.432,
+     "end": 58.792
+    },
+    {
+     "id": "w205",
+     "text": "were",
+     "start": 58.872,
+     "end": 59.112
+    },
+    {
+     "id": "w206",
+     "text": "built",
+     "start": 59.232,
+     "end": 59.352
+    },
+    {
+     "id": "w207",
+     "text": "for",
+     "start": 59.432,
+     "end": 59.512
+    },
+    {
+     "id": "w208",
+     "text": "fire,",
+     "start": 59.592,
+     "end": 60.08
+    },
+    {
+     "id": "w209",
+     "text": "with",
+     "start": 60.134,
+     "end": 60.187
+    },
+    {
+     "id": "w210",
+     "text": "closed",
+     "start": 60.267,
+     "end": 60.667
+    },
+    {
+     "id": "w211",
+     "text": "eaves",
+     "start": 60.747,
+     "end": 60.987
+    },
+    {
+     "id": "w212",
+     "text": "and",
+     "start": 61.067,
+     "end": 61.147
+    },
+    {
+     "id": "w213",
+     "text": "cleared",
+     "start": 61.227,
+     "end": 61.547
+    },
+    {
+     "id": "w214",
+     "text": "yards.",
+     "start": 61.627,
+     "end": 62.343
+    },
+    {
+     "id": "w215",
+     "text": "Four",
+     "start": 62.423,
+     "end": 62.663
+    },
+    {
+     "id": "w216",
+     "text": "hundred",
+     "start": 62.703,
+     "end": 63.063
+    },
+    {
+     "id": "w217",
+     "text": "eighty-seven",
+     "start": 63.143,
+     "end": 63.703
+    },
+    {
+     "id": "w218",
+     "text": "homes,",
+     "start": 63.943,
+     "end": 64.236
+    },
+    {
+     "id": "w219",
+     "text": "and",
+     "start": 64.29,
+     "end": 64.343
+    },
+    {
+     "id": "w220",
+     "text": "not",
+     "start": 64.503,
+     "end": 64.663
+    },
+    {
+     "id": "w221",
+     "text": "one",
+     "start": 64.743,
+     "end": 64.983
+    },
+    {
+     "id": "w222",
+     "text": "burned.",
+     "start": 65.103,
+     "end": 65.717
+    },
+    {
+     "id": "w223",
+     "text": "Three",
+     "start": 65.823,
+     "end": 65.93
+    },
+    {
+     "id": "w224",
+     "text": "ordinary",
+     "start": 66.13,
+     "end": 66.33
+    },
+    {
+     "id": "w225",
+     "text": "neighborhoods",
+     "start": 66.41,
+     "end": 66.85
+    },
+    {
+     "id": "w226",
+     "text": "nearby",
+     "start": 66.89,
+     "end": 67.45
+    },
+    {
+     "id": "w227",
+     "text": "lost",
+     "start": 67.53,
+     "end": 67.77
+    },
+    {
+     "id": "w228",
+     "text": "one",
+     "start": 67.93,
+     "end": 68.01
+    },
+    {
+     "id": "w229",
+     "text": "hundred",
+     "start": 68.09,
+     "end": 68.33
+    },
+    {
+     "id": "w230",
+     "text": "sixty-five.",
+     "start": 68.41,
+     "end": 69.391
+    },
+    {
+     "id": "w231",
+     "text": "So",
+     "start": 69.431,
+     "end": 69.751
+    },
+    {
+     "id": "w232",
+     "text": "go",
+     "start": 69.831,
+     "end": 69.911
+    },
+    {
+     "id": "w233",
+     "text": "look",
+     "start": 69.951,
+     "end": 69.991
+    },
+    {
+     "id": "w234",
+     "text": "at",
+     "start": 70.071,
+     "end": 70.151
+    },
+    {
+     "id": "w235",
+     "text": "your",
+     "start": 70.191,
+     "end": 70.231
+    },
+    {
+     "id": "w236",
+     "text": "vents.",
+     "start": 70.311,
+     "end": 70.847
+    },
+    {
+     "id": "w237",
+     "text": "If",
+     "start": 70.887,
+     "end": 70.967
+    },
+    {
+     "id": "w238",
+     "text": "the",
+     "start": 71.047,
+     "end": 71.127
+    },
+    {
+     "id": "w239",
+     "text": "holes",
+     "start": 71.247,
+     "end": 71.367
+    },
+    {
+     "id": "w240",
+     "text": "are",
+     "start": 71.447,
+     "end": 71.527
+    },
+    {
+     "id": "w241",
+     "text": "wider",
+     "start": 71.607,
+     "end": 71.847
+    },
+    {
+     "id": "w242",
+     "text": "than",
+     "start": 71.927,
+     "end": 72.007
+    },
+    {
+     "id": "w243",
+     "text": "an",
+     "start": 72.087,
+     "end": 72.167
+    },
+    {
+     "id": "w244",
+     "text": "eighth",
+     "start": 72.247,
+     "end": 72.407
+    },
+    {
+     "id": "w245",
+     "text": "of",
+     "start": 72.447,
+     "end": 72.487
+    },
+    {
+     "id": "w246",
+     "text": "an",
+     "start": 72.527,
+     "end": 72.567
+    },
+    {
+     "id": "w247",
+     "text": "inch,",
+     "start": 72.647,
+     "end": 73.052
+    },
+    {
+     "id": "w248",
+     "text": "embers",
+     "start": 73.092,
+     "end": 73.412
+    },
+    {
+     "id": "w249",
+     "text": "can",
+     "start": 73.492,
+     "end": 73.572
+    },
+    {
+     "id": "w250",
+     "text": "get",
+     "start": 73.652,
+     "end": 73.732
+    },
+    {
+     "id": "w251",
+     "text": "in.",
+     "start": 73.812,
+     "end": 74.25
+    },
+    {
+     "id": "w252",
+     "text": "Follow",
+     "start": 74.41,
+     "end": 74.57
+    },
+    {
+     "id": "w253",
+     "text": "for",
+     "start": 74.65,
+     "end": 74.73
+    },
+    {
+     "id": "w254",
+     "text": "more",
+     "start": 74.81,
+     "end": 75.05
+    },
+    {
+     "id": "w255",
+     "text": "hidden",
+     "start": 75.17,
+     "end": 75.29
+    },
+    {
+     "id": "w256",
+     "text": "parts",
+     "start": 75.37,
+     "end": 75.53
+    },
+    {
+     "id": "w257",
+     "text": "of",
+     "start": 75.61,
+     "end": 75.69
+    },
+    {
+     "id": "w258",
+     "text": "your",
+     "start": 75.73,
+     "end": 75.77
+    },
+    {
+     "id": "w259",
+     "text": "home.",
+     "start": 75.85,
+     "end": 76.33
+    }
+   ]
+  }
+ ]
+}

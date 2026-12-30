@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Cover prompts for wildfire-attic-vent-3d. Heroes are made in Google Flow (Nano Banana 3, 9:16) from PA/PB/PC. Prints the prompts: bash make_covers.sh [A B C]
+N="No text, no letters, no numbers, no labels, no logos, no brand names, no people, no faces, no hands, no animals. Keep the top third of the image dark, calm and empty."
+PA="Photoreal premium CGI cutaway of a small American house at night, the roof and attic cut open like a dollhouse, a stream of glowing orange embers blowing in through a vent under the eave and landing on cardboard boxes in the attic that begin to burn with glowing edges, a line of wildfire on a dark ridge far behind, smoky deep orange and blue sky, the house large in the lower two thirds. Vertical 9:16 composition. $N"
+PB="Photoreal premium CGI close view from below of a rectangular attic vent with a metal wire mesh screen under the wooden eave of a house at night, bright glowing embers flying toward the mesh and slipping through its holes, warm orange light on the wood, dark smoky sky, the vent large in the lower two thirds. Vertical 9:16 composition. $N"
+PC="Photoreal premium CGI view of two similar American houses side by side on a street at night, flames coming out of the roof of the cream house on the right, the blue house on the left untouched with warm window light and a strip of gravel around its walls, embers in the air, wildfire on a far ridge, both houses large in the lower two thirds. Vertical 9:16 composition. $N"
+for X in ${@:-A B C}; do eval P=\$P$X; echo "== $X"; echo "$P"; done

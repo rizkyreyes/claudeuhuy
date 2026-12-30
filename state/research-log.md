@@ -475,3 +475,8 @@
 - "How Engineers Pour Concrete Underwater to Build Bridges" 5.7M (154x), tremie clips 195K to 2.3M; clones 1K to 39K, none shows what goes wrong without the pipe.
 - Rejected: frozen pipes, bathroom door gap, uneven stair step, basement toilet ejector, dam ski jump, bridge teeth (clones or low views).
 - Facts: FHWA/RD-81/153, EFFC/DFI tremie guide, Wikipedia (see sources.txt). Related to 3d-02 bridge-pillars-underwater (cofferdam).
+
+## 2026-12-30 (laptop, Nexlev only) wildfire-attic-vent-3d (3d-145)
+- "How a House Survives a Wildfire" 1.1M, its clones 14K to 18K; none follows the embers into the attic or uses a real count.
+- Rejected: bank vault (20 clones), gas pump nozzle, combination safe, flood vents, tornado house, leak inside a wall, elevator falls.
+- Facts: IBHS Witch Creek report + vent study, FEMA Marshall Fire guide, KQED (see sources.txt).
