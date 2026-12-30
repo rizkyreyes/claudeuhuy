@@ -1,0 +1,1192 @@
+{
+ "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+ "modelId": "eleven_v4_turbo",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "This cap is spinning, it's clicking, and it's getting you nowhere. That's not broken. That's the lock doing its job. Because this isn't one cap. It's two. The inside one grips the bottle. The outside one is just a loose shell. And stay to the end, because the way they test these is kind of wild. So how does a loose shell ever open the bottle? Look between the caps. Both have teeth, but little springy tabs hold them apart. Twist without pushing, and the shell's teeth just slide up these ramps and drop off. Click. Click. Click. Now push down. The teeth lock together, and two caps become one. Twist, and it's off. But why can you close it without pushing? Turn it the other way, and those same ramps catch the teeth. And that test? Real kids, around four years old, get five minutes to break in. Then a grown-up shows them how. They can even use their teeth. Five more minutes. The cap passes if eighty percent still can't open it. So some kids can. Lock it, then put it up high. What should we open up next? Tell me in the comments.",
+   "wav": "vo.wav",
+   "duration": 62.88,
+   "speechStart": 0,
+   "speechEnd": 62.96,
+   "words": [
+    {
+     "id": "w0",
+     "text": "This",
+     "start": 0,
+     "end": 0.21
+    },
+    {
+     "id": "w1",
+     "text": "cap",
+     "start": 0.24,
+     "end": 0.44
+    },
+    {
+     "id": "w2",
+     "text": "is",
+     "start": 0.48,
+     "end": 0.6
+    },
+    {
+     "id": "w3",
+     "text": "spinning,",
+     "start": 0.64,
+     "end": 1.2
+    },
+    {
+     "id": "w4",
+     "text": "it's",
+     "start": 1.48,
+     "end": 1.68
+    },
+    {
+     "id": "w5",
+     "text": "clicking,",
+     "start": 1.84,
+     "end": 2.4
+    },
+    {
+     "id": "w6",
+     "text": "and",
+     "start": 2.44,
+     "end": 2.48
+    },
+    {
+     "id": "w7",
+     "text": "it's",
+     "start": 2.52,
+     "end": 2.64
+    },
+    {
+     "id": "w8",
+     "text": "getting",
+     "start": 2.72,
+     "end": 2.88
+    },
+    {
+     "id": "w9",
+     "text": "you",
+     "start": 2.96,
+     "end": 3.12
+    },
+    {
+     "id": "w10",
+     "text": "nowhere.",
+     "start": 3.2,
+     "end": 4.08
+    },
+    {
+     "id": "w11",
+     "text": "That's",
+     "start": 4.16,
+     "end": 4.32
+    },
+    {
+     "id": "w12",
+     "text": "not",
+     "start": 4.4,
+     "end": 4.48
+    },
+    {
+     "id": "w13",
+     "text": "broken.",
+     "start": 4.56,
+     "end": 5.28
+    },
+    {
+     "id": "w14",
+     "text": "That's",
+     "start": 5.36,
+     "end": 5.52
+    },
+    {
+     "id": "w15",
+     "text": "the",
+     "start": 5.6,
+     "end": 5.68
+    },
+    {
+     "id": "w16",
+     "text": "lock",
+     "start": 5.8,
+     "end": 5.92
+    },
+    {
+     "id": "w17",
+     "text": "doing",
+     "start": 6,
+     "end": 6.16
+    },
+    {
+     "id": "w18",
+     "text": "its",
+     "start": 6.24,
+     "end": 6.4
+    },
+    {
+     "id": "w19",
+     "text": "job.",
+     "start": 6.48,
+     "end": 7.2
+    },
+    {
+     "id": "w20",
+     "text": "Because",
+     "start": 7.36,
+     "end": 7.52
+    },
+    {
+     "id": "w21",
+     "text": "this",
+     "start": 7.6,
+     "end": 7.68
+    },
+    {
+     "id": "w22",
+     "text": "isn't",
+     "start": 7.76,
+     "end": 8.08
+    },
+    {
+     "id": "w23",
+     "text": "one",
+     "start": 8.2,
+     "end": 8.32
+    },
+    {
+     "id": "w24",
+     "text": "cap.",
+     "start": 8.48,
+     "end": 8.96
+    },
+    {
+     "id": "w25",
+     "text": "It's",
+     "start": 9,
+     "end": 9.2
+    },
+    {
+     "id": "w26",
+     "text": "two.",
+     "start": 9.28,
+     "end": 10
+    },
+    {
+     "id": "w27",
+     "text": "The",
+     "start": 10.08,
+     "end": 10.16
+    },
+    {
+     "id": "w28",
+     "text": "inside",
+     "start": 10.36,
+     "end": 10.56
+    },
+    {
+     "id": "w29",
+     "text": "one",
+     "start": 10.64,
+     "end": 10.88
+    },
+    {
+     "id": "w30",
+     "text": "grips",
+     "start": 10.96,
+     "end": 11.2
+    },
+    {
+     "id": "w31",
+     "text": "the",
+     "start": 11.24,
+     "end": 11.28
+    },
+    {
+     "id": "w32",
+     "text": "bottle.",
+     "start": 11.36,
+     "end": 11.96
+    },
+    {
+     "id": "w33",
+     "text": "The",
+     "start": 12,
+     "end": 12.16
+    },
+    {
+     "id": "w34",
+     "text": "outside",
+     "start": 12.36,
+     "end": 12.56
+    },
+    {
+     "id": "w35",
+     "text": "one",
+     "start": 12.64,
+     "end": 12.88
+    },
+    {
+     "id": "w36",
+     "text": "is",
+     "start": 12.96,
+     "end": 13.04
+    },
+    {
+     "id": "w37",
+     "text": "just",
+     "start": 13.12,
+     "end": 13.2
+    },
+    {
+     "id": "w38",
+     "text": "a",
+     "start": 13.28,
+     "end": 13.36
+    },
+    {
+     "id": "w39",
+     "text": "loose",
+     "start": 13.4,
+     "end": 13.6
+    },
+    {
+     "id": "w40",
+     "text": "shell.",
+     "start": 13.68,
+     "end": 14.4
+    },
+    {
+     "id": "w41",
+     "text": "And",
+     "start": 14.48,
+     "end": 14.56
+    },
+    {
+     "id": "w42",
+     "text": "stay",
+     "start": 14.64,
+     "end": 14.72
+    },
+    {
+     "id": "w43",
+     "text": "to",
+     "start": 14.8,
+     "end": 14.88
+    },
+    {
+     "id": "w44",
+     "text": "the",
+     "start": 14.92,
+     "end": 14.96
+    },
+    {
+     "id": "w45",
+     "text": "end,",
+     "start": 15.04,
+     "end": 15.32
+    },
+    {
+     "id": "w46",
+     "text": "because",
+     "start": 15.36,
+     "end": 15.6
+    },
+    {
+     "id": "w47",
+     "text": "the",
+     "start": 15.68,
+     "end": 15.76
+    },
+    {
+     "id": "w48",
+     "text": "way",
+     "start": 15.84,
+     "end": 15.92
+    },
+    {
+     "id": "w49",
+     "text": "they",
+     "start": 16.04,
+     "end": 16.16
+    },
+    {
+     "id": "w50",
+     "text": "test",
+     "start": 16.28,
+     "end": 16.4
+    },
+    {
+     "id": "w51",
+     "text": "these",
+     "start": 16.56,
+     "end": 16.72
+    },
+    {
+     "id": "w52",
+     "text": "is",
+     "start": 16.8,
+     "end": 17.04
+    },
+    {
+     "id": "w53",
+     "text": "kind",
+     "start": 17.12,
+     "end": 17.36
+    },
+    {
+     "id": "w54",
+     "text": "of",
+     "start": 17.44,
+     "end": 17.52
+    },
+    {
+     "id": "w55",
+     "text": "wild.",
+     "start": 17.6,
+     "end": 18.44
+    },
+    {
+     "id": "w56",
+     "text": "So",
+     "start": 18.48,
+     "end": 18.8
+    },
+    {
+     "id": "w57",
+     "text": "how",
+     "start": 18.84,
+     "end": 18.88
+    },
+    {
+     "id": "w58",
+     "text": "does",
+     "start": 18.96,
+     "end": 19.04
+    },
+    {
+     "id": "w59",
+     "text": "a",
+     "start": 19.12,
+     "end": 19.28
+    },
+    {
+     "id": "w60",
+     "text": "loose",
+     "start": 19.32,
+     "end": 19.6
+    },
+    {
+     "id": "w61",
+     "text": "shell",
+     "start": 19.8,
+     "end": 20
+    },
+    {
+     "id": "w62",
+     "text": "ever",
+     "start": 20.08,
+     "end": 20.32
+    },
+    {
+     "id": "w63",
+     "text": "open",
+     "start": 20.44,
+     "end": 20.56
+    },
+    {
+     "id": "w64",
+     "text": "the",
+     "start": 20.6,
+     "end": 20.64
+    },
+    {
+     "id": "w65",
+     "text": "bottle?",
+     "start": 20.68,
+     "end": 21.44
+    },
+    {
+     "id": "w66",
+     "text": "Look",
+     "start": 21.52,
+     "end": 21.6
+    },
+    {
+     "id": "w67",
+     "text": "between",
+     "start": 21.8,
+     "end": 22
+    },
+    {
+     "id": "w68",
+     "text": "the",
+     "start": 22.08,
+     "end": 22.16
+    },
+    {
+     "id": "w69",
+     "text": "caps.",
+     "start": 22.36,
+     "end": 22.88
+    },
+    {
+     "id": "w70",
+     "text": "Both",
+     "start": 22.96,
+     "end": 23.12
+    },
+    {
+     "id": "w71",
+     "text": "have",
+     "start": 23.2,
+     "end": 23.44
+    },
+    {
+     "id": "w72",
+     "text": "teeth,",
+     "start": 23.52,
+     "end": 24
+    },
+    {
+     "id": "w73",
+     "text": "but",
+     "start": 24.08,
+     "end": 24.16
+    },
+    {
+     "id": "w74",
+     "text": "little",
+     "start": 24.24,
+     "end": 24.48
+    },
+    {
+     "id": "w75",
+     "text": "springy",
+     "start": 24.68,
+     "end": 25.013
+    },
+    {
+     "id": "w76",
+     "text": "tabs",
+     "start": 25.147,
+     "end": 25.28
+    },
+    {
+     "id": "w77",
+     "text": "hold",
+     "start": 25.36,
+     "end": 25.44
+    },
+    {
+     "id": "w78",
+     "text": "them",
+     "start": 25.48,
+     "end": 25.52
+    },
+    {
+     "id": "w79",
+     "text": "apart.",
+     "start": 25.68,
+     "end": 26.373
+    },
+    {
+     "id": "w80",
+     "text": "Twist",
+     "start": 26.427,
+     "end": 26.64
+    },
+    {
+     "id": "w81",
+     "text": "without",
+     "start": 26.72,
+     "end": 27.04
+    },
+    {
+     "id": "w82",
+     "text": "pushing,",
+     "start": 27.16,
+     "end": 27.627
+    },
+    {
+     "id": "w83",
+     "text": "and",
+     "start": 27.653,
+     "end": 27.68
+    },
+    {
+     "id": "w84",
+     "text": "the",
+     "start": 27.76,
+     "end": 27.84
+    },
+    {
+     "id": "w85",
+     "text": "shell's",
+     "start": 27.92,
+     "end": 28.16
+    },
+    {
+     "id": "w86",
+     "text": "teeth",
+     "start": 28.24,
+     "end": 28.48
+    },
+    {
+     "id": "w87",
+     "text": "just",
+     "start": 28.56,
+     "end": 28.72
+    },
+    {
+     "id": "w88",
+     "text": "slide",
+     "start": 28.8,
+     "end": 29.04
+    },
+    {
+     "id": "w89",
+     "text": "up",
+     "start": 29.12,
+     "end": 29.2
+    },
+    {
+     "id": "w90",
+     "text": "these",
+     "start": 29.32,
+     "end": 29.44
+    },
+    {
+     "id": "w91",
+     "text": "ramps",
+     "start": 29.48,
+     "end": 29.84
+    },
+    {
+     "id": "w92",
+     "text": "and",
+     "start": 29.92,
+     "end": 30
+    },
+    {
+     "id": "w93",
+     "text": "drop",
+     "start": 30.12,
+     "end": 30.24
+    },
+    {
+     "id": "w94",
+     "text": "off.",
+     "start": 30.32,
+     "end": 30.92
+    },
+    {
+     "id": "w95",
+     "text": "Click.",
+     "start": 30.96,
+     "end": 31.52
+    },
+    {
+     "id": "w96",
+     "text": "Click.",
+     "start": 31.6,
+     "end": 32.2
+    },
+    {
+     "id": "w97",
+     "text": "Click.",
+     "start": 32.24,
+     "end": 32.96
+    },
+    {
+     "id": "w98",
+     "text": "Now",
+     "start": 33.08,
+     "end": 33.2
+    },
+    {
+     "id": "w99",
+     "text": "push",
+     "start": 33.32,
+     "end": 33.44
+    },
+    {
+     "id": "w100",
+     "text": "down.",
+     "start": 33.52,
+     "end": 34.213
+    },
+    {
+     "id": "w101",
+     "text": "The",
+     "start": 34.267,
+     "end": 34.32
+    },
+    {
+     "id": "w102",
+     "text": "teeth",
+     "start": 34.36,
+     "end": 34.56
+    },
+    {
+     "id": "w103",
+     "text": "lock",
+     "start": 34.64,
+     "end": 34.8
+    },
+    {
+     "id": "w104",
+     "text": "together,",
+     "start": 34.88,
+     "end": 35.4
+    },
+    {
+     "id": "w105",
+     "text": "and",
+     "start": 35.44,
+     "end": 35.6
+    },
+    {
+     "id": "w106",
+     "text": "two",
+     "start": 35.68,
+     "end": 35.84
+    },
+    {
+     "id": "w107",
+     "text": "caps",
+     "start": 35.92,
+     "end": 36.24
+    },
+    {
+     "id": "w108",
+     "text": "become",
+     "start": 36.32,
+     "end": 36.56
+    },
+    {
+     "id": "w109",
+     "text": "one.",
+     "start": 36.64,
+     "end": 37.24
+    },
+    {
+     "id": "w110",
+     "text": "Twist,",
+     "start": 37.28,
+     "end": 37.787
+    },
+    {
+     "id": "w111",
+     "text": "and",
+     "start": 37.813,
+     "end": 37.84
+    },
+    {
+     "id": "w112",
+     "text": "it's",
+     "start": 37.92,
+     "end": 38.08
+    },
+    {
+     "id": "w113",
+     "text": "off.",
+     "start": 38.16,
+     "end": 38.827
+    },
+    {
+     "id": "w114",
+     "text": "But",
+     "start": 38.933,
+     "end": 39.04
+    },
+    {
+     "id": "w115",
+     "text": "why",
+     "start": 39.12,
+     "end": 39.28
+    },
+    {
+     "id": "w116",
+     "text": "can",
+     "start": 39.32,
+     "end": 39.36
+    },
+    {
+     "id": "w117",
+     "text": "you",
+     "start": 39.44,
+     "end": 39.52
+    },
+    {
+     "id": "w118",
+     "text": "close",
+     "start": 39.6,
+     "end": 39.84
+    },
+    {
+     "id": "w119",
+     "text": "it",
+     "start": 39.92,
+     "end": 40
+    },
+    {
+     "id": "w120",
+     "text": "without",
+     "start": 40.16,
+     "end": 40.32
+    },
+    {
+     "id": "w121",
+     "text": "pushing?",
+     "start": 40.44,
+     "end": 41.08
+    },
+    {
+     "id": "w122",
+     "text": "Turn",
+     "start": 41.12,
+     "end": 41.28
+    },
+    {
+     "id": "w123",
+     "text": "it",
+     "start": 41.32,
+     "end": 41.36
+    },
+    {
+     "id": "w124",
+     "text": "the",
+     "start": 41.44,
+     "end": 41.6
+    },
+    {
+     "id": "w125",
+     "text": "other",
+     "start": 41.68,
+     "end": 41.84
+    },
+    {
+     "id": "w126",
+     "text": "way,",
+     "start": 41.92,
+     "end": 42.2
+    },
+    {
+     "id": "w127",
+     "text": "and",
+     "start": 42.24,
+     "end": 42.32
+    },
+    {
+     "id": "w128",
+     "text": "those",
+     "start": 42.44,
+     "end": 42.56
+    },
+    {
+     "id": "w129",
+     "text": "same",
+     "start": 42.64,
+     "end": 42.88
+    },
+    {
+     "id": "w130",
+     "text": "ramps",
+     "start": 42.96,
+     "end": 43.28
+    },
+    {
+     "id": "w131",
+     "text": "catch",
+     "start": 43.4,
+     "end": 43.52
+    },
+    {
+     "id": "w132",
+     "text": "the",
+     "start": 43.56,
+     "end": 43.6
+    },
+    {
+     "id": "w133",
+     "text": "teeth.",
+     "start": 43.68,
+     "end": 44.36
+    },
+    {
+     "id": "w134",
+     "text": "And",
+     "start": 44.4,
+     "end": 44.48
+    },
+    {
+     "id": "w135",
+     "text": "that",
+     "start": 44.56,
+     "end": 44.64
+    },
+    {
+     "id": "w136",
+     "text": "test?",
+     "start": 44.72,
+     "end": 45.52
+    },
+    {
+     "id": "w137",
+     "text": "Real",
+     "start": 45.64,
+     "end": 45.76
+    },
+    {
+     "id": "w138",
+     "text": "kids,",
+     "start": 45.96,
+     "end": 46.2
+    },
+    {
+     "id": "w139",
+     "text": "around",
+     "start": 46.24,
+     "end": 46.56
+    },
+    {
+     "id": "w140",
+     "text": "four",
+     "start": 46.64,
+     "end": 46.72
+    },
+    {
+     "id": "w141",
+     "text": "years",
+     "start": 46.8,
+     "end": 46.96
+    },
+    {
+     "id": "w142",
+     "text": "old,",
+     "start": 47.04,
+     "end": 47.44
+    },
+    {
+     "id": "w143",
+     "text": "get",
+     "start": 47.52,
+     "end": 47.6
+    },
+    {
+     "id": "w144",
+     "text": "five",
+     "start": 47.68,
+     "end": 47.92
+    },
+    {
+     "id": "w145",
+     "text": "minutes",
+     "start": 48,
+     "end": 48.24
+    },
+    {
+     "id": "w146",
+     "text": "to",
+     "start": 48.32,
+     "end": 48.4
+    },
+    {
+     "id": "w147",
+     "text": "break",
+     "start": 48.52,
+     "end": 48.64
+    },
+    {
+     "id": "w148",
+     "text": "in.",
+     "start": 48.72,
+     "end": 49.24
+    },
+    {
+     "id": "w149",
+     "text": "Then",
+     "start": 49.28,
+     "end": 49.52
+    },
+    {
+     "id": "w150",
+     "text": "a",
+     "start": 49.6,
+     "end": 49.68
+    },
+    {
+     "id": "w151",
+     "text": "grown-up",
+     "start": 49.8,
+     "end": 50.08
+    },
+    {
+     "id": "w152",
+     "text": "shows",
+     "start": 50.16,
+     "end": 50.24
+    },
+    {
+     "id": "w153",
+     "text": "them",
+     "start": 50.32,
+     "end": 50.4
+    },
+    {
+     "id": "w154",
+     "text": "how.",
+     "start": 50.48,
+     "end": 51.08
+    },
+    {
+     "id": "w155",
+     "text": "They",
+     "start": 51.12,
+     "end": 51.2
+    },
+    {
+     "id": "w156",
+     "text": "can",
+     "start": 51.24,
+     "end": 51.28
+    },
+    {
+     "id": "w157",
+     "text": "even",
+     "start": 51.36,
+     "end": 51.52
+    },
+    {
+     "id": "w158",
+     "text": "use",
+     "start": 51.6,
+     "end": 51.68
+    },
+    {
+     "id": "w159",
+     "text": "their",
+     "start": 51.76,
+     "end": 51.84
+    },
+    {
+     "id": "w160",
+     "text": "teeth.",
+     "start": 51.92,
+     "end": 52.64
+    },
+    {
+     "id": "w161",
+     "text": "Five",
+     "start": 52.76,
+     "end": 52.88
+    },
+    {
+     "id": "w162",
+     "text": "more",
+     "start": 52.96,
+     "end": 53.04
+    },
+    {
+     "id": "w163",
+     "text": "minutes.",
+     "start": 53.12,
+     "end": 53.867
+    },
+    {
+     "id": "w164",
+     "text": "The",
+     "start": 53.893,
+     "end": 53.92
+    },
+    {
+     "id": "w165",
+     "text": "cap",
+     "start": 54,
+     "end": 54.24
+    },
+    {
+     "id": "w166",
+     "text": "passes",
+     "start": 54.48,
+     "end": 54.72
+    },
+    {
+     "id": "w167",
+     "text": "if",
+     "start": 54.84,
+     "end": 54.96
+    },
+    {
+     "id": "w168",
+     "text": "eighty",
+     "start": 55.04,
+     "end": 55.24
+    },
+    {
+     "id": "w169",
+     "text": "percent",
+     "start": 55.28,
+     "end": 55.76
+    },
+    {
+     "id": "w170",
+     "text": "still",
+     "start": 55.84,
+     "end": 56.08
+    },
+    {
+     "id": "w171",
+     "text": "can't",
+     "start": 56.16,
+     "end": 56.32
+    },
+    {
+     "id": "w172",
+     "text": "open",
+     "start": 56.4,
+     "end": 56.56
+    },
+    {
+     "id": "w173",
+     "text": "it.",
+     "start": 56.64,
+     "end": 57.08
+    },
+    {
+     "id": "w174",
+     "text": "So",
+     "start": 57.12,
+     "end": 57.44
+    },
+    {
+     "id": "w175",
+     "text": "some",
+     "start": 57.56,
+     "end": 57.68
+    },
+    {
+     "id": "w176",
+     "text": "kids",
+     "start": 57.8,
+     "end": 57.92
+    },
+    {
+     "id": "w177",
+     "text": "can.",
+     "start": 58.24,
+     "end": 58.64
+    },
+    {
+     "id": "w178",
+     "text": "Lock",
+     "start": 58.72,
+     "end": 58.88
+    },
+    {
+     "id": "w179",
+     "text": "it,",
+     "start": 58.96,
+     "end": 59.333
+    },
+    {
+     "id": "w180",
+     "text": "then",
+     "start": 59.387,
+     "end": 59.44
+    },
+    {
+     "id": "w181",
+     "text": "put",
+     "start": 59.52,
+     "end": 59.6
+    },
+    {
+     "id": "w182",
+     "text": "it",
+     "start": 59.64,
+     "end": 59.68
+    },
+    {
+     "id": "w183",
+     "text": "up",
+     "start": 59.76,
+     "end": 59.84
+    },
+    {
+     "id": "w184",
+     "text": "high.",
+     "start": 59.92,
+     "end": 60.52
+    },
+    {
+     "id": "w185",
+     "text": "What",
+     "start": 60.56,
+     "end": 60.64
+    },
+    {
+     "id": "w186",
+     "text": "should",
+     "start": 60.68,
+     "end": 60.72
+    },
+    {
+     "id": "w187",
+     "text": "we",
+     "start": 60.8,
+     "end": 60.88
+    },
+    {
+     "id": "w188",
+     "text": "open",
+     "start": 60.96,
+     "end": 61.04
+    },
+    {
+     "id": "w189",
+     "text": "up",
+     "start": 61.12,
+     "end": 61.2
+    },
+    {
+     "id": "w190",
+     "text": "next?",
+     "start": 61.28,
+     "end": 61.88
+    },
+    {
+     "id": "w191",
+     "text": "Tell",
+     "start": 61.92,
+     "end": 62
+    },
+    {
+     "id": "w192",
+     "text": "me",
+     "start": 62.04,
+     "end": 62.08
+    },
+    {
+     "id": "w193",
+     "text": "in",
+     "start": 62.12,
+     "end": 62.16
+    },
+    {
+     "id": "w194",
+     "text": "the",
+     "start": 62.2,
+     "end": 62.24
+    },
+    {
+     "id": "w195",
+     "text": "comments.",
+     "start": 62.32,
+     "end": 62.96
+    }
+   ]
+  }
+ ]
+}

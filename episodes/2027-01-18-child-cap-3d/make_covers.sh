@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Cover prompts for child-cap-3d. Heroes are made in Google Flow (Nano Banana 3, 9:16) from PA/PB/PC. Prints the prompts: bash make_covers.sh [A B C]
+N="No text, no letters, no numbers, no labels, no logos, no brand names, no people, no faces, no hands, no animals. Keep the top third of the image dark, calm and empty."
+PA="Photoreal premium CGI of a whole translucent amber pill bottle with a white ribbed child-resistant cap, the front half of the cap is cut away so two rings of teeth inside are visible, orange teeth above and teal teeth below with small red spring tabs between them, white pills in the bottle, dark background, warm side light, glossy dark table with reflection, the bottle large in the lower two thirds. Vertical 9:16 composition. $N"
+PB="Photoreal premium CGI exploded view of a pill bottle cap: a white ribbed outer cap floats above a teal inner cap screwed on a translucent amber bottle, a ring of glowing orange teeth between the two caps, small sparks, dark background, warm rim light, the bottle and both caps large in the lower two thirds. Vertical 9:16 composition. $N"
+PC="Photoreal premium CGI of a whole translucent amber pill bottle with a white ribbed cap spinning in place, curved golden light trails around the cap, small bright sparks at the rim, white pills inside, dark wooden shelf, dramatic side light, the bottle large in the lower two thirds. Vertical 9:16 composition. $N"
+for X in ${@:-A B C}; do eval P=\$P$X; echo "== $X"; echo "$P"; done
