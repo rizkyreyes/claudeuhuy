@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Cover prompts for log-house-shrink-3d. Heroes are made in Google Flow (Nano Banana 3, 9:16) from PA/PB/PC. Prints the prompts: bash make_covers.sh [A B C]
+N="No text, no letters, no numbers, no labels, no logos, no brand names, no people, no faces, no hands, no animals. Keep the top third of the image dark, calm and empty."
+PA="Photoreal premium CGI of a whole cozy log house in a dark conifer forest at dusk, round golden logs, warm light in the windows, the log walls have sunk and the roof floats a little above them on two wooden posts, a glowing orange gap between the top log and the roof, light mist, the house large in the lower two thirds. Vertical 9:16 composition. $N"
+PB="Photoreal premium CGI close view of a window in a round log wall, the heavy log above has sunk and presses on the wooden window frame, the glass is cracked in long lines, warm light from inside, cold blue dusk outside, dramatic side light, the window large in the lower two thirds. Vertical 9:16 composition. $N"
+PC="Photoreal premium CGI of the corner of a log house with crossed round log ends showing tree rings, a tall plain wooden measuring stick without markings standing beside it reaching clearly higher than the top log, a thin glowing red band of empty space above the wall, dark blue forest background, warm side light, the corner large in the lower two thirds. Vertical 9:16 composition. $N"
+for X in ${@:-A B C}; do eval P=\$P$X; echo "== $X"; echo "$P"; done
