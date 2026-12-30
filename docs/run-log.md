@@ -2088,3 +2088,8 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - load-bearing-wall-3d (3d-142): topic picked, script, voice, scene, titles, sound and publish pack ready; low-res pass of the whole video checked; final render waits for the door lock render.
 - garage-door-roof-3d (3d-143): topic picked, script, voice, scene, titles, sound and publish pack ready; low-res pass of the whole video and every title checked over it; final render waits for the load-bearing wall render.
 - underwater-concrete-3d (3d-144): topic picked, script, voice, scene, titles, sound and publish pack ready; low-res pass of the whole video and every title checked over it (bucket now swings away before its title, bridge deck sits below the text); final render waits for the garage door render.
+
+## 2026-12-30 (laptop, scheduled morning run 07:11 WIB)
+- No pods. No render started: the night session holds the GPU (door-lock-strike-plate-3d final) and has 3d-142 to 3d-144 lined up.
+- Buffer is empty because the posts moved to Metricool (brand 9279193) on 29 Dec evening: TikTok/Facebook seen up to 21 Jan, YouTube up to 21 Feb. Buffer NOT refilled, that would post every video twice.
+- Carousels c28/c29 still `ready` with past slots: left for Rizky. Cloud prep not triggered (paused since 15 Dec). One YouTube comment waiting for a reply (dishwasher); draft shown to Rizky, nothing posted.
