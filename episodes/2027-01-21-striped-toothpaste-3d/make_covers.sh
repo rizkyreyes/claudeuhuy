@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Cover prompts for striped-toothpaste-3d. Heroes are made in Google Flow (Nano Banana 3, 9:16) from PA/PB/PC. Prints the prompts: bash make_covers.sh [A B C]
+N="No text, no letters, no numbers, no labels, no logos, no brand names, no people, no faces, no hands, no animals. Keep the top third of the image dark, calm and empty."
+PA="Photoreal premium CGI of a whole plain white toothpaste tube standing on its red cap, the front half cut away lengthwise to show glossy red, white and blue toothpaste stripes touching each other with no wall between them, polished marble counter, dark blue tiled bathroom, the whole tube large in the lower two thirds. Vertical 9:16 composition. $N"
+PB="Photoreal premium CGI of a plain white toothpaste tube standing on its red cap and cut straight across, the cut face shows red, white and blue toothpaste like slices of a pie, a neat striped ribbon of toothpaste on the marble in front, dark blue tiled bathroom, the tube large in the lower two thirds. Vertical 9:16 composition. $N"
+PC="Photoreal premium CGI of a whole plain white toothpaste tube squeezed in the middle and cut open lengthwise, the red, white and blue stripes inside bend like waves but stay perfectly separate, a clean steel kitchen knife lying beside it on polished marble, dark blue tiled bathroom, the tube large in the lower two thirds. Vertical 9:16 composition. $N"
+for X in ${@:-A B C}; do eval P=\$P$X; echo "== $X"; echo "$P"; done

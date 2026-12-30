@@ -2107,3 +2107,4 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - garage-door-roof-3d (3d-143) rendered and finished on the laptop; full and short in media/.
 - 31 Dec 2026 (laptop): fridge-cold-path-3d (3d-151) prepared from batch 1 script 4.
 - 31 Dec 2026 (laptop): drill-clutch-3d (3d-152) prepared from batch 1 script 5.
+- 31 Dec 2026 (laptop): striped-toothpaste-3d (3d-153) prepared from batch 1 script 6. Batch 1 is complete.
