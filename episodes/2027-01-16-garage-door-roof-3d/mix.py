@@ -34,6 +34,6 @@ p=g('pad-bed'); p=p*10**((rms(v)-22-rms(p))/20); i=0.
 while i<D: put(pad,p,i,1); i+=len(p)/SR-1
 # duck foley under speech
 env=np.sqrt(np.convolve(vo[::48]**2,np.ones(120)/120,'same')); bus*=1.75; duck=np.interp(np.arange(N)/48,np.arange(len(env)),1-.38*np.clip(env/.06,0,1)); bus*=duck
-m=vo+bus+pad; q=int(.8*SR); m[-q:]*=np.linspace(1,0,q)
+m=vo+bus+pad; q=int(.12*SR); m[-q:]*=np.linspace(1,0,q)
 print('voice %.1f foley %.1f pad %.1f dB'%(rms(v),rms(bus),rms(pad)))
 m=np.tanh(m/max(1,np.abs(m).max())*1.05)*.92; w=wave.open(sys.argv[1],'w'); w.setparams((1,2,SR,0,'NONE','')); w.writeframes((m*32767).astype('<i2').tobytes()); w.close()
