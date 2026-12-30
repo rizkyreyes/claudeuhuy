@@ -4,3 +4,4 @@ Hero from Google Flow (Nano Banana 3, 9:16, 2K), prompts PA/PB/PC in `make_cover
 - **B** cutaway house, one wall glowing gold down to the footing
 - **C** sledgehammer leaning on a plain wall with a ceiling crack above it
 Check: no people, hands, text or logos drawn by the AI.
+Picked by Rizky (30 Dec 2026): option **A**. Plain 2K hero saved as `cover/hero_A.png`.
