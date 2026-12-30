@@ -21,3 +21,11 @@ def plastic(name, rgb, rough=.34, sss=.0, bump=.05):
         except Exception: pass
     return m_
 M_DUST, _b = mat("Dust", (.8, .7, .55), .9); M_RAW = M_DUST
+_windows = windows
+def windows(obj, wins):
+    """windows() with touching or overlapping spans merged, so a later span is never hidden by the end of an earlier one"""
+    M_ = []
+    for a, b in sorted(wins):
+        if M_ and a <= M_[-1][1] + 1e-3: M_[-1][1] = max(M_[-1][1], b)
+        else: M_.append([a, b])
+    _windows(obj, [tuple(q) for q in M_])

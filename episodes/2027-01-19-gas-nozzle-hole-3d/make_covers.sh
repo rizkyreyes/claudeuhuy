@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Cover prompts for gas-nozzle-hole-3d. Heroes are made in Google Flow (Nano Banana 3, 9:16) from PA/PB/PC. Prints the prompts: bash make_covers.sh [A B C]
+N="No text, no letters, no numbers, no labels, no logos, no brand names, no people, no faces, no hands, no animals, no fire. Keep the top third of the image dark, calm and empty."
+PA="Photoreal premium CGI of a whole gas pump nozzle with a yellow body, black grip and curved scratched aluminium spout, a tiny hole on the underside near the spout tip glowing bright cyan, one amber drop hanging under it, gas station at night with soft lamps far behind, wet ground reflections, the nozzle large in the lower two thirds. Vertical 9:16 composition. $N"
+PB="Photoreal premium CGI cutaway of a whole gas pump nozzle, yellow body cut open to show amber fuel flowing inside, a thin glowing blue air tube running from the spout tip up to a round red rubber disc, steel lever and valve with spring, dark blue background, warm rim light, the nozzle large in the lower two thirds. Vertical 9:16 composition. $N"
+PC="Photoreal premium CGI of a gas pump nozzle spout inside a clear glass filler pipe, amber fuel rising until it touches a tiny hole near the tip of the spout, the hole ringed with cyan light, yellow nozzle body above, dark night background, the spout large in the lower two thirds. Vertical 9:16 composition. $N"
+for X in ${@:-A B C}; do eval P=\$P$X; echo "== $X"; echo "$P"; done
