@@ -692,7 +692,7 @@ sk = g.ramp(up_, [(0.0, (.46, .34, .30)), (.07, (.30, .29, .33)), (.20, (.10, .1
 if "--no-volume" not in ARGS:
     def haze(name, dims, dens, wins):
         V_ = box(name, *dims, None); mv = bpy.data.materials.new(name); mv.use_nodes = True; mv.node_tree.nodes.clear(); g = G(mv.node_tree); vs_ = g.N.new("ShaderNodeVolumeScatter"); vs_.inputs["Density"].default_value = dens; vs_.inputs["Anisotropy"].default_value = .4; o_ = g.N.new("ShaderNodeOutputMaterial"); g.L(vs_.outputs[0], o_.inputs["Volume"]); V_.data.materials.append(mv); V_.visible_shadow = False; windows(V_, wins)
-    haze("Forest mist", (-30, 30, -5, 34, -.6, 9), .012, WA); haze("Air L", (XL - 1.6, XL + 4, -1.4, 2.4, .01, 3.4), .05, WL); haze("Air P", (XP - 2.7, XP + 2.7, -.7, 2.5, .01, HT - .02), .03, WP)
+    haze("Forest mist", (-30, 30, -5, 34, -.6, 9), .012, WA); haze("Air L", (XL - 1.6, XL + 4, -1.4, 2.4, .01, 3.4), .05, WL); haze("Air P", (XP - 2.7, XP + 2.7, -.7, 2.5, .023, HT - .02), .03, WP)
 fx.glare(threshold=1.6, strength=0.32, size=6)
 nt = scene.compositing_node_group
 try:

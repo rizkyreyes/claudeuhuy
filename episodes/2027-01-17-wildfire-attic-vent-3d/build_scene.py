@@ -823,7 +823,7 @@ clm = g.ramp(up, [(0.0, (.60, .30, .16)), (.12, (.30, .20, .18)), (.35, (.05, .0
 if "--no-volume" not in ARGS:
     def haze(name, dims, dens, wins):
         V_ = box(name, *dims, None); mv = bpy.data.materials.new(name); mv.use_nodes = True; mv.node_tree.nodes.clear(); g = G(mv.node_tree); vs_ = g.N.new("ShaderNodeVolumeScatter"); vs_.inputs["Density"].default_value = dens; vs_.inputs["Anisotropy"].default_value = .4; vs_.inputs["Color"].default_value = (1.0, .95, .90, 1); o_ = g.N.new("ShaderNodeOutputMaterial"); g.L(vs_.outputs[0], o_.inputs["Volume"]); V_.data.materials.append(mv); V_.visible_shadow = False; windows(V_, wins)
-    haze("Attic smoke", (XB - 3.4, XB + 3.4, .02, 5.95, HZ + .1, 4.6), .10, [(S_[11], S_[13])]); haze("Smoke air", (-32, 32, -30, 45, -.1, 14), .008, WA); haze("Torch air", (XW - 4, XW + 4, -4, 0, .2, 2.6), .06, [(S_[25], S_[26])])
+    haze("Attic smoke", (XB - 3.4, XB + 3.4, .02, 5.95, HZ + .1, 4.6), .10, [(S_[11], S_[13])]); haze("Smoke air", (-32, 32, -30, 45, -.1, 14), .008, WA); haze("Torch air", (XW - 4, XW + 4, -4, -.015, .2, 2.6), .06, [(S_[25], S_[26])])
 fx.glare(threshold=1.6, strength=0.32, size=6)
 nt = scene.compositing_node_group
 try:

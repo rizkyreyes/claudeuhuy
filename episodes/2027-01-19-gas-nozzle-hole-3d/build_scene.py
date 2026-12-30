@@ -807,7 +807,7 @@ for nm, loc, sz, en, rgb, tg, W_ in (("X key", (-14, -20, 34), 16, 21000, (.85, 
     ("C key", (XC - 14, -20, 18), 9, 15000, warm, (XC, 0, 0), WCAN), ("C fill", (XC + 16, -18, 4), 12, 6500, cool, (XC, 0, 0), WCAN), ("C rim", (XC + 8, 14, 16), 8, 12000, yel, (XC, 0, 2), WCAN), ("D top", (XD, -14, 26), 14, 2600, cool, (XD, 2, 0), WD)): _, d_ = area(nm, loc, sz, 0, rgb, tg); lit(d_, W_, en)
 spot("Beam X", (-4, 16, 60), (-6, 0, 4), 120000, (.75, .88, 1.0), 34, WXF + WP); spot("Beam N", (26, 12, 40), (2, 0, 10), 90000, (.80, .90, 1.0), 22, WCUT); spot("Beam C", (XC + 24, -6, 28), (XC, 0, 0), 60000, warm, 20, WCAN); finish_lights()
 sky([(0.0, (.010, .016, .030)), (.25, (.014, .024, .046)), (.45, (.010, .020, .046)), (1.0, (.003, .006, .016))], 1.0)
-haze("Air X", (-60, 40, -14, 30, -40, 62), .0016, WXF); haze("Air N", (-24, 30, -10, 14, -20, 42), .0030, WCUT); haze("Air C", (XC - 22, XC + 24, -12, 14, -7, 30), .0035, WCAN)
+haze("Air X", (-60, 40, -14, 30, -40, 62), .0016, WXF); haze("Air N", (-24, 30, -10, 14, -20, 42), .0030, WCUT); haze("Air C", (XC - 22, XC + 24, -12, 14, -6.93, 30), .0035, WCAN)
 FST = lambda t, d: 8.0 if d > 40 else 5.6 if d > 18 else 9.0
 
 fx.glare(threshold=1.6, strength=0.32, size=6)
