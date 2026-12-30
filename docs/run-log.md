@@ -2104,3 +2104,4 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - 31 Dec 2026 (laptop): child-cap-3d (3d-148) prepared from batch 1 script 1; shared scene kit for the batch in pipeline3d/kit.
 - 31 Dec 2026 (laptop): gas-nozzle-hole-3d (3d-149) prepared from batch 1 script 2.
 - 31 Dec 2026 (laptop): parking-pawl-3d (3d-150) prepared from batch 1 script 3.
+- garage-door-roof-3d (3d-143) rendered and finished on the laptop; full and short in media/.
