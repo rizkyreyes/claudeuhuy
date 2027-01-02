@@ -594,11 +594,14 @@ def pW(t):   # printed layers of the wall
     if t < S_[8]: return 45 + 16.9 * ease((t - S_[7] - .1) / (T_SIX + .5 - S_[7]))
     if t < S_[10]: return 62.0
     if t < T_BARS: return 60.0
-    return 60.0 + 3.0 * ease((t - T_TIES - .45) / 1.2)
+    return 60.0 + .333 * ease((t - T_TIES - .45) / (S_[12] - T_TIES - .45))   # one line, the nozzle lays it as it goes
 W1 = [(S_[7], S_[12])]; MW1 = printed("Printed W", 1.2, pW, 1.5)
 _b = bsdf_of(MW1); g = G(MW1.node_tree); o_ = at_node(g, "ord"); band = g.mul(g.smooth(o_, 45.0, 45.02), g.smooth(o_, 60.98, 61.0, 1.0, 0.0)); _b.inputs["Emission Color"].default_value = (1.0, .55, .10, 1); g.L(g.mul(band, g.add(.35, g.mul(.65, g.smooth(g.m("FRACT", o_), .0, .4))), g.val(lambda t: .20 * seg_on(t, S_[7] + .1, S_[8], .4))), _b.inputs["Emission Strength"])
 o = beads("Wall W", PW_, 0, 64, H, WD * 1.06, MW1, XW, pW); windows(o, W1)
-NW = nozzle("Nozzle W", 1.0, 1.4); bake_loc(NW, lambda t: (XW + (at(PW_, pW(t) * 1.0)[0] if t < S_[8] or T_TIES < t < S_[12] else 2.6), at(PW_, pW(t))[1] if t < S_[8] or T_TIES < t < S_[12] else YO, (math.floor(pW(t)) + 1) * H + (.012 if t < S_[8] or T_TIES + .4 < t < S_[12] else .5))); windows(NW, [(S_[7], S_[8]), (S_[10], S_[12])])
+def nw(t):   # fast layers: the nozzle glides along once, slower than the layers grow, so it never strobes
+    if t < S_[8]: return .22 + 1.5 * ease((t - S_[7]) / (S_[8] - S_[7])), YO, (pW(t) + 1) * H + .012
+    u = max(0.0, pW(t) - 60.0) if t >= T_TIES else 0.0; x, y = at(PW_, min(u, .3329)); return x, y, 61 * H + .012 + 1.2 * (1 - ease((t - T_TIES + .15) / .6))
+NW = nozzle("Nozzle W", 1.0, 1.4); bake_loc(NW, lambda t: (XW + nw(t)[0], nw(t)[1], nw(t)[2])); windows(NW, [(S_[7], S_[8]), (S_[10], S_[12])])
 dim("One foot", (XW - .008, -.022, 45 * H), (XW - .008, -.022, 61 * H), .016, .0035, M_CY, [(T_SIX - .3, S_[8])], (0, 1, 0))
 ZB = 60 * H; BR = .008
 def rebar(name, a, b, r_, m_=None):
