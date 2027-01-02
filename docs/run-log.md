@@ -2114,3 +2114,4 @@ Newest at the bottom. One entry per run: date (Asia/Jakarta), scheduled, produce
 - printed-house-walls-3d (3d-146) rendered and finished on the laptop; full and short in media/.
 - log-house-shrink-3d (3d-147) rendered and finished on the laptop; full and short in media/.
 - child-cap-3d (3d-148) rendered and finished on the laptop; full and short in media/.
+- gas-nozzle-hole-3d (3d-149) rendered and finished on the laptop; full and short in media/.
