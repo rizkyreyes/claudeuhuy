@@ -577,7 +577,7 @@ def tabs(name, m_, cut=None):
         rows = []
         for i in range(41):
             s = i / 40; a = math.radians(a0) + .66 * s; z = s ** 1.25; q = .10
-            rows.append([bm.verts.new((r_ * math.cos(a), r_ * math.sin(a), max(-.03, z - dz))) for r_, dz in ((.42, 0), (.98, 0), (.98, q), (.42, q))])
+            rows.append([bm.verts.new((r_ * math.cos(a), r_ * math.sin(a), max(.001, z - dz))) for r_, dz in ((.42, 0), (.98, 0), (.98, q), (.42, q))])
         for A, B in zip(rows[:-1], rows[1:]):
             for j in range(4): bm.faces.new((A[j], A[(j + 1) % 4], B[(j + 1) % 4], B[j]))
         bm.faces.new(rows[0]); bm.faces.new(rows[-1][::-1])
