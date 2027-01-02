@@ -613,13 +613,18 @@ def integ(fn):
     s = 0.0; D_ = {}
     for t in TS: D_[round(t, 4)] = s; s += fn(t) / FPS
     return lambda t: D_.get(round(t, 4), 0.0)
-def pathflow(name, path, n, phase, inst, size=1.0, jit=0.0, amount=None, wins=None, spin=0.0, seed=0, u0=0.0, u1=1.0):
+def inb(v):
+    """spread vector inside the unit half ball behind the section plane"""
+    k = max(1.0, Vector(v).length); return (v[0] / k, abs(v[1]) / k, v[2] / k)
+def pathflow(name, path, n, phase, inst, size=1.0, jit=0.0, amount=None, wins=None, spin=0.0, seed=0, u0=0.0, u1=1.0, bore=None):
     """n instances running along a path; phase(t) in path lengths; jit = sideways spread (number or fn(u))"""
     cv = curve_obj(name + " path", path, 0.0, None); hidden(cv); R_ = random.Random(seed or name); jf = jit if callable(jit) else (lambda u: jit)
-    o = pts_obj(name, [(0, 0, 0)] * n, ph=("FLOAT", [(i + R_.random() * .8) / n for i in range(n)]), jt=("FLOAT_VECTOR", [(R_.gauss(0, .5), R_.gauss(0, .5), R_.gauss(0, .5)) for _ in range(n)]), sz=("FLOAT", [R_.uniform(.55, 1.25) for _ in range(n)]), rt=("FLOAT_VECTOR", [(R_.uniform(0, 6), R_.uniform(0, 6), R_.uniform(0, 6)) for _ in range(n)]))
+    o = pts_obj(name, [(0, 0, 0)] * n, ph=("FLOAT", [(i + R_.random() * .8) / n for i in range(n)]), jt=("FLOAT_VECTOR", [inb((R_.gauss(0, .5), R_.gauss(0, .5), R_.gauss(0, .5))) if bore else (R_.gauss(0, .5), R_.gauss(0, .5), R_.gauss(0, .5)) for _ in range(n)]), sz=("FLOAT", [R_.uniform(.55, 1.25) for _ in range(n)]), rt=("FLOAT_VECTOR", [(R_.uniform(0, 6), R_.uniform(0, 6), R_.uniform(0, 6)) for _ in range(n)]))
     ng, g, gi, go = gn_new(name); fr = g.m("FRACT", g.add(attr(g, "ph", "FLOAT"), g.val(phase))); u = g.add(g.mul(fr, u1 - u0), u0)
     oi = g.N.new("GeometryNodeObjectInfo"); oi.inputs["Object"].default_value = cv; sc = g.N.new("GeometryNodeSampleCurve"); sc.mode = "FACTOR"; g.L(oi.outputs["Geometry"], sc.inputs[0]); g.L(u, gsock(sc.inputs, "Factor"))
-    j0, j1 = jf(0.0), jf(1.0); jm = jf(.5); js = g.add(g.mul(g.smooth(u, 0.0, .5, j0, jm), g.m("LESS_THAN", u, .5)), g.mul(g.smooth(u, .5, 1.0, jm, j1), g.m("GREATER_THAN", u, .4999))); vm = g.N.new("ShaderNodeVectorMath"); vm.operation = "SCALE"; g.L(attr(g, "jt", "FLOAT_VECTOR"), vm.inputs[0]); g.L(js, vm.inputs["Scale"])
+    j0, j1 = jf(0.0), jf(1.0); jm = jf(.5); js = g.add(g.mul(g.smooth(u, 0.0, .5, j0, jm), g.m("LESS_THAN", u, .5)), g.mul(g.smooth(u, .5, 1.0, jm, j1), g.m("GREATER_THAN", u, .4999)))
+    if bore: px = g.N.new("ShaderNodeSeparateXYZ"); g.L(gsock(sc.outputs, "Position"), px.inputs[0]); js = bore(g, px.outputs[0])
+    vm = g.N.new("ShaderNodeVectorMath"); vm.operation = "SCALE"; g.L(attr(g, "jt", "FLOAT_VECTOR"), vm.inputs[0]); g.L(js, vm.inputs["Scale"])
     va = g.N.new("ShaderNodeVectorMath"); g.L(gsock(sc.outputs, "Position"), va.inputs[0]); g.L(vm.outputs[0], va.inputs[1]); sp = g.N.new("GeometryNodeSetPosition"); g.L(gi.outputs[0], sp.inputs["Geometry"]); g.L(va.outputs[0], sp.inputs["Position"])
     io = g.N.new("GeometryNodeInstanceOnPoints"); ob = g.N.new("GeometryNodeObjectInfo"); ob.inputs["Object"].default_value = inst; g.L(sp.outputs[0], io.inputs["Points"]); g.L(ob.outputs["Geometry"], io.inputs["Instance"])
     rv = g.N.new("ShaderNodeVectorMath"); rv.operation = "SCALE"; g.L(attr(g, "rt", "FLOAT_VECTOR"), rv.inputs[0]); g.L(g.add(g.mul(fr, spin), 1.0), rv.inputs["Scale"]); g.L(rv.outputs[0], io.inputs["Rotation"])
@@ -733,6 +738,7 @@ o = no_diffuse(curve_obj("Air tube light", AIRP, .06, M_CY)); bake_scalar(o.data
 PORT = bez([(1.42, 0, 10.9), (1.42, 0, 12.1), (2.2, 0, 13.0), (3.0, 0, 14.35), (3.6, 0, 14.45)], 40); M_PRT, _b = mat("Port tube", (.6, .35, .05), .15, alpha=.45); glow_by(M_PRT, lambda t: .1 + seg_on(t, T_NARROW, S_[12], .4) * .6 + .9 * suck(t), (1.0, .50, .08), 1.0); o = sweep("Port tube", PORT, .17, .12, M_PRT, seg=16); windows(o, WCUT)
 # ---------- fuel ----------
 PHF = integ(lambda t: 26 * fl(t)); FAM = lambda t: fl(t); M_FL = fluid("Fuel moving", (1.0, .48, .06), PHF, .42, amount=FAM); M_FS = fluid("Fuel still", (1.0, .48, .06), PHF, .42)
+for m_ in (M_FL, M_FS): b = bsdf_of(m_); b.inputs["Specular IOR Level"].default_value = 0; b.inputs["Coat Weight"].default_value = 0   # the flat cut face would mirror the lamp panels
 o = sweep("Fuel in", [(17.3 - .25 * k, 0, 12.2) for k in range(35)], .83, 0, M_FS, halfy=True); windows(o, WCUT); o = lathe("Fuel chamber", [(0, 11.62), (1.22, 11.62), (1.22, 13.2), (0, 13.2)], M_FS, 48); o.location = (8, 0, 0); half(o, CTFR); windows(o, WCUT)
 OUT = [Vector((8.6 - .2 * k, 0, 10.6)) for k in range(48)] + SPT[1:]; LO = [0.0]
 for a, b in zip(OUT[:-1], OUT[1:]): LO.append(LO[-1] + (b - a).length)
@@ -741,8 +747,8 @@ def rout(u):
     return (.75 if x > 3.4 else lerp(.75, .34, ease((3.4 - x) / 2.0)) if x > 1.4 else lerp(.34, .87, ease((1.4 - x) / 3.2)))
 o = sweep("Fuel out", OUT, rout, 0, M_FL, halfy=True); windows(o, WCUT); o = lathe("Fuel seat", [(0, 10.0), (.72, 10.0), (.72, 11.7), (0, 11.7)], M_FL, 40); o.location = (8, .01, 0); half(o, CTFR); windows(o, WCUT)
 BEAD = src(sphere("Bead src", 1.0, M_FUEL, sub=2)); AIRB = src(sphere("Air src", 1.0, M_AIR, sub=2)); LT = LO[-1]
-pathflow("Fuel beads", OUT, 130, integ(lambda t: 26 * fl(t) / LT), BEAD, .085, lambda u: .55 if u != .5 else .5, FAM, WCUT)
-pathflow("Fuel beads in", [(17.3 - .25 * k, 0, 12.2) for k in range(38)], 34, integ(lambda t: 26 * fl(t) / 9.3), BEAD, .085, .6, None, WCUT)
+pathflow("Fuel beads", OUT, 130, integ(lambda t: 26 * fl(t) / LT), BEAD, .085, .5, FAM, WCUT, bore=lambda g, x: g.sub(g.add(g.mul(g.smooth(x, -1.8, 1.4, .87, .34), g.m("LESS_THAN", x, 1.4)), g.mul(g.smooth(x, 1.4, 3.4, .34, .75), g.m("GREATER_THAN", x, 1.39999))), .13))
+pathflow("Fuel beads in", [(17.3 - .25 * k, 0, 12.2) for k in range(38)], 34, integ(lambda t: 26 * fl(t) / 9.3), BEAD, .085, .6, None, WCUT, bore=lambda g, x: g.val(v=.70))
 AFL = integ(lambda t: .42 * air(t)); pathflow("Air beads", AIRP, 60, AFL, AIRB, .105, .02, lambda t: clamp01(air(t) * 1.4), WCUT); OUTA = bez([PH + NH * 5 + TH_ * 2.0, PH + NH * 2.4 + TH_ * .5, PH + NH * .6, PH - NH * .2], 30)
 pathflow("Air in", OUTA, 26, integ(lambda t: .9 * air(t)), AIRB, .10, lambda u: 2.6 * (1 - u) ** 1.2, lambda t: clamp01(air(t) * 1.4) * (1 if t < S_[12] else 0), [(S_[9], S_[10] + 1.2)]); pathflow("Air in neck", bez([PH - TH_ * 7.5 + NH * .55, PH - TH_ * 4 + NH * .6, PH - TH_ * 1.2 + NH * .75, PH - NH * .1], 30), 30, integ(lambda t: .7 * air(t)), AIRB, .10, lambda u: .8 * (1 - u), lambda t: clamp01(air(t) * 1.4), [(S_[12], S_[14])])
 pathflow("Port beads", PORT[::-1], 14, integ(lambda t: .8 * fl(t) + 1.6 * suck(t)), AIRB, .075, .02, lambda t: max(air(t), suck(t) * .9), WCUT)
