@@ -33,7 +33,7 @@ one=[('ui-air-whoosh',1.85,.3),('ui-air-whoosh',at('stops')+.25,.3),('ui-soft-im
  Wh(19,.3)]+rng_(B(19)+.55,.8,3)+[('ui-soft-impact',at('spring',B(20)),.45),Wh(21,.2)]+[('click',at('low',B(21))+.95+k/3.6,.8) for k in range(int((B(22)-at('low',B(21))-.95)*3.6))]+rng_(B(22)+.05,.7,9,.8)+[('squeeze',at('high',B(22))+.8,1.1),('click',at('high',B(22))+2.02,1.4)]+rng_(B(23)+.02,.55,7)+[('ui-air-whoosh',at('only',B(23))-.2,.25),('bite',B(24)-.95,.5)]+rng_(B(24)+.08,.5,5)+[('ui-clear-ping',MK['icon']-.04,.32),
  ('ui-soft-impact',B(26)+.1,.6),Wh(27,.3),Wh(28,.25),('chew',MK['chew'],1.1),Wh(29,.25)]+rng_(B(29)+.2,.8,10)+tk+[Wh(30,.25),('ui-clear-ping',at('me',B(30)),.18)]
 # 2 Jan 2027: running noise sits on its own quiet bed so it never covers the voice
-for n,t,k in one: put(bus,g(n),max(0,t),k*(.3 if 'whoosh' in n else .6 if n in('squeeze','chew','bite','off') else .8))
+for n,t,k in one: put(bus,g(n),max(0,t),k*(.3 if 'whoosh' in n else .22 if n=='click' else .14 if n=='squeeze' else .27 if n in('chew','bite','off','tick') else .4))
 p=g('pad-bed'); p=p*10**((rms(v)-22-rms(p))/20); i=0.
 while i<D: put(pad,p,i,1); i+=len(p)/SR-1
 # duck foley under speech
