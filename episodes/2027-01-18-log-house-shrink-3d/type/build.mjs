@@ -47,7 +47,7 @@ const T = [
   { t0: at("more", 67), t1: TL.duration, text: "for more hidden engineering", ...X, y: 462, size: 58, w: 700, in: "up", hold: 1 },
 ];
 // soft dark gradient behind the titles where the sky glows or a wall fills the top of the frame
-const SC = [[0, EV.b5], [EV.b11, TL.duration]];
+const SC = [[0, EV.b5], [23.1, 26.092], [EV.b11, TL.duration]];   // middle pair = tape close-up, title sits on the yellow tape
 const L = [];
 const STOP = new Set("a an the and or so it its it's to of in on for is are be by if you your you'll they they're that that's this has them then those with from at up".split(" "));
 const tok = s => s.toLowerCase().replace(/[*~]/g, "").split(/[^a-z0-9']+/).filter(q => q && !STOP.has(q));
