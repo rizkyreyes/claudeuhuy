@@ -7,14 +7,14 @@ def rd(p):
     x=np.frombuffer(b,dtype={2:'<i2',4:'<i4'}[s]).astype(np.float64)/{2:32768,4:2**31}[s] if s!=3 else (np.frombuffer(b,np.uint8).reshape(-1,3).astype(np.int32)@np.array([1,256,65536])+2**23)%2**24/2**23-1
     x=x.reshape(-1,c).mean(1); return resample_poly(x,SR,r) if r!=SR else x
 S={}; g=lambda n: S.setdefault(n,rd(f'sfx/{n}.wav')); rms=lambda x:20*np.log10(np.sqrt(np.mean(x**2))+1e-9)
-bus=np.zeros(N); vo=np.zeros(N); pad=np.zeros(N)
+bus=np.zeros(N); bed=np.zeros(N); vo=np.zeros(N); pad=np.zeros(N)
 def put(b,x,t,v):
     i=int(t*SR); 
     if i<N: k=min(len(x),N-i); b[i:i+k]+=v*x[:k]
 def loop(n,a,b,v,f=.18):
     x=g(n); L=int((b-a)*SR); y=np.zeros(L); xf=int(.25*SR); i=0
     while i<L: k=min(len(x),L-i); y[i:i+k]+=x[:k]; i+=len(x)-xf
-    q=min(int(f*SR),L//2); y[:q]*=np.linspace(0,1,q); y[-q:]*=np.linspace(1,0,q); put(bus,y,a,v)
+    q=min(int(f*SR),L//2); y[:q]*=np.linspace(0,1,q); y[-q:]*=np.linspace(1,0,q); put(bed,y,a,v)
 v=rd('assets/vo/vo.wav'); put(vo,v,TL['vo_offset'],1)
 B=lambda k:E['b%d'%k]
 X=TL['cues']; W=[(w['text'].lower().strip('.,?!:'),w['start']+TL['vo_offset']) for w in json.load(open('assets/vo/audio_meta.json'))['scenes'][0]['words']]; at=lambda q,a=0: next(t for n,t in W if n==q and t>=a)
@@ -29,11 +29,12 @@ one=[('clack',p,(1.0,.85,.6,.6,.5)[min(4,i)]) for i,p in enumerate(FC)]+[('ui-ai
  Wh(12,.3),('ui-soft-impact',at('covers',B(13)),.45),Wh(14,.3),('suck',at('yanks')-.92,1.0),('ui-soft-impact',at('loses'),.4),('clack',MK['click'],1.2),Wh(16,.25),('ui-soft-impact',at('hand'),.35),
  Wh(17,.35),Wh(18,.25),('splash',at('splash')-.12,1.0),('clack',MK['splash'],.9),('ui-air-whoosh',at('even',B(18))-.15,.28),Wh(19,.35),('ui-soft-impact',at('ruining',B(19)),.45),('coal',at('charcoal')-.1,.8),('ui-clear-ping',at('fumes'),.22),Wh(22,.3),('splash',B(22)+.15,.6),('coal',at('soak')+.2,.6),
  ('ui-air-whoosh',at('hello')-.2,.25),('beep',MK['check']-.28,.9),Wh(23,.35),('ui-clear-ping',at('stop',B(23)),.2),('clack',PR[-1],.9)]
-for n,t,k in one: put(bus,g(n),max(0,t),k)
+# 2 Jan 2027: wind and flow noise covered the voice, so running noise goes to its own quiet bed and whooshes are softer
+for n,t,k in one: put(bus,g(n),max(0,t),k*(.3 if 'whoosh' in n else .6 if n in('suck','splash','coal') else .8))
 p=g('pad-bed'); p=p*10**((rms(v)-22-rms(p))/20); i=0.
 while i<D: put(pad,p,i,1); i+=len(p)/SR-1
 # duck foley under speech
-env=np.sqrt(np.convolve(vo[::48]**2,np.ones(120)/120,'same')); bus*=3.7; duck=np.interp(np.arange(N)/48,np.arange(len(env)),1-.38*np.clip(env/.06,0,1)); bus*=duck
+env=np.sqrt(np.convolve(vo[::48]**2,np.ones(120)/120,'same')); bus=3.7*(bus+.16*bed); duck=np.interp(np.arange(N)/48,np.arange(len(env)),1-.5*np.clip(env/.06,0,1)); bus*=duck
 m=vo+bus+pad; q=int(.12*SR); m[-q:]*=np.linspace(1,0,q)
 print('voice %.1f foley %.1f pad %.1f dB'%(rms(v),rms(bus),rms(pad)))
 m=np.tanh(m/max(1,np.abs(m).max())*1.05)*.92; w=wave.open(sys.argv[1],'w'); w.setparams((1,2,SR,0,'NONE','')); w.writeframes((m*32767).astype('<i2').tobytes()); w.close()
